@@ -1,0 +1,76 @@
+Research/Architecture.lean
+  s_e43c3c8adda5d9::t_73a9f25bdd9061 49-54,58,70-72
+  s_e43c3c8adda5d9::t_236e20ddf77a48 158,162,172-173
+  s_e43c3c8adda5d9::t_ade4ce0dd530f6 210,226-228
+  s_e43c3c8adda5d9::t_9c619f061e926c 43-48,55-57,59-69,73
+  s_e43c3c8adda5d9::t_75859eb448fe4f 1-42,74-118,128-130,177,191-192,230
+  s_e43c3c8adda5d9::t_debe0918e36a7a 197-209,211-225,229
+  s_e43c3c8adda5d9::t_379bfdd61d2bca 119-127,131-157,159-161,163-171,174-176,182
+  s_e43c3c8adda5d9::t_50775e51d7897a 178-181,183-190,193-196
+Research/BranchingUniverse.md
+  s_e43c3c8adda5d9::t_b5229bc42de147 1-22,24-38,40-80
+  s_e43c3c8adda5d9::t_b664c79d04a5cb 23,39,81
+_research/blume-kohout-zurek-2006.md
+  s_e43c3c8adda5d9::t_b664c79d04a5cb 7
+  s_e43c3c8adda5d9::t_d8314aeba9ff0f 1-6,8-13
+Research/BranchingUniverse.lean
+  s_e43c3c8adda5d9::t_a1263f92a4e5bd 141,146-184
+  s_e43c3c8adda5d9::t_b28f807568fb0e 1-95,97-112,116,119-140
+  s_e43c3c8adda5d9::t_b664c79d04a5cb 96
+  s_e43c3c8adda5d9::t_61957573724d0f 113-115,117-118,142-145
+README.md
+  s_e43c3c8adda5d9::t_b5229bc42de147 52,56
+Research/Map.lean
+  s_e43c3c8adda5d9::t_a1263f92a4e5bd 1,1264-1267
+Research/Cosmology.lean
+  s_e43c3c8adda5d9::t_a1263f92a4e5bd 192,206,211
+Research/README.md
+  s_e43c3c8adda5d9::t_b664c79d04a5cb 7
+  s_e43c3c8adda5d9::t_b5229bc42de147 5-6,8,69,80
+_data/library.json
+  s_e43c3c8adda5d9::t_b294889d352ef8 23-24,42-43,50-51,68-76,389-636,1271-1433
+_javascript/semantic-layout.mjs
+  s_e43c3c8adda5d9::t_ef46070de81825 52-53,304-307,314-315,320
+_posts/2026-08-14-where-is-everybody.md
+  s_e43c3c8adda5d9::t_0f9cad89383ee1 75-76
+_posts/2026-12-23-the-architecture-of-many-worlds.md
+  s_e43c3c8adda5d9::t_91d890f6c13dfb 34-37
+_posts/2026-12-23-the-price-of-another-world.md
+  s_e43c3c8adda5d9::t_329d947949914b 30-31
+_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md
+  s_e43c3c8adda5d9::t_8e905cf014a663 45-50
+_research/arrighi-dowek-2011.md
+  s_e43c3c8adda5d9::t_67dbcd133908b7 1-13
+_research/carroll-nellenback-2019.md
+  s_e43c3c8adda5d9::t_4a82341d457784 1-11
+_research/gell-mann-hartle-1998.md
+  s_e43c3c8adda5d9::t_78463c8b3d4b2b 1-13
+_research/touil-2024.md
+  s_e43c3c8adda5d9::t_d15639e298283a 1-11
+_research/vidal-2003.md
+  s_e43c3c8adda5d9::t_7459c3383b8f01 1-16
+_research/wallace-2012.md
+  s_e43c3c8adda5d9::t_2978ebc6a0f314 1-11
+assets/argument-graphs/epistemic-map.json
+  s_e43c3c8adda5d9::t_f760678ced3e0a 342,376,388,396-417,520-615,2320-2492,3349-3417
+assets/js/argument-graph.js
+  s_e43c3c8adda5d9::t_65eb51313f3d36 4,7,321
+test/argument_graph_test.rb
+  s_e43c3c8adda5d9::t_c00b897740088f 53-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "abe6ccd013e528623dc78983f57b57a9abb7121f",
+  "prompts": {},
+  "sessions": {
+    "s_e43c3c8adda5d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a080-fec8-73b0-b790-0d1d2d2f2fa7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
