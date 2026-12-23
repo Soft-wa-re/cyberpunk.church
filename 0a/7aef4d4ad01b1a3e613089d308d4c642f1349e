@@ -1,0 +1,30 @@
+Research/Branching.lean
+  s_e43c3c8adda5d9::t_815e1b7f40e2fa 117-137,139-163
+  s_e43c3c8adda5d9::t_a97ca7756efafe 138
+Research/Cosmology.lean
+  s_e43c3c8adda5d9::t_739172457072ad 67-74,149-152,198
+Research/README.md
+  s_e43c3c8adda5d9::t_5c991067562b62 57-64,67
+_data/library.json
+  s_e43c3c8adda5d9::t_929b17bba63290 29-31,872-901
+_posts/2026-12-23-can-observer-measure-survive-optimization.md
+  s_e43c3c8adda5d9::t_cae51a74e38888 32-47
+assets/argument-graphs/epistemic-map.json
+  s_e43c3c8adda5d9::t_d218844485a2e3 356,2107-2124,3011-3018
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0a7aef4d4ad01b1a3e613089d308d4c642f1349e",
+  "prompts": {},
+  "sessions": {
+    "s_e43c3c8adda5d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a080-fec8-73b0-b790-0d1d2d2f2fa7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
