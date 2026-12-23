@@ -1,53 +1,69 @@
-#!/usr/bin/env ruby
 # frozen_string_literal: true
 
 require "fileutils"
-require_relative "../lib/argument_graph"
+require "json"
+require "open3"
+require "yaml"
 
-root = Pathname(__dir__).parent
-check_only = ARGV.delete("--check")
-abort("Usage: ruby scripts/build_argument_graphs.rb [--check]") unless ARGV.empty?
+module ArticleReferences
+  LINK = /\[[^\]\n]+\]\(([^)\n]+)\)\{:[^}\n]*\.mapped-claim[^}\n]*\}/
+  TARGET = /\A#argument-map\?node=([a-z0-9]+(?:-[a-z0-9]+)*)\z/
 
-begin
-  graphs = ArgumentGraph::Compiler.new(root).compile
-  destination = root.join("assets", "argument-graphs")
-  expected_paths = graphs.transform_values do |graph|
-    destination.join("#{graph.fetch("id")}.json")
+  def self.errors(source, graph)
+    header = source[/\A---\s*\n(.*?)\n---\s*\n/m, 1]
+    fields = header && YAML.safe_load(header) || {}
+    targets = source.scan(LINK).flatten
+    unless fields.key?("argument_graph")
+      return [] if targets.empty? && !fields.key?("argument_graph_view")
+      return ["mapped claims and views require argument_graph frontmatter"]
+    end
+    return ["expected argument_graph: #{graph.fetch('id')}"] unless fields["argument_graph"] == graph.fetch("id")
+
+    if fields.key?("argument_graph_view")
+      view = graph.fetch("views").find { |v| v.fetch("id") == fields["argument_graph_view"] }
+      return ["unknown view '#{fields['argument_graph_view']}'"] unless view
+    end
+
+    ids = graph.fetch("nodes").map { |n| n.fetch("id") }
+    targets.filter_map do |target|
+      id = target[TARGET, 1]
+      if !id
+        "mapped claim '#{target}' must target #argument-map?node=<node-id>"
+      elsif !ids.include?(id)
+        "mapped claim refers to nonexistent node '#{id}'"
+      elsif view && !view.fetch("nodes").include?(id)
+        "mapped claim node '#{id}' is not included in view '#{view['id']}'"
+      end
+    end
+  rescue Psych::Exception => e
+    ["invalid frontmatter: #{e.message.lines.first.strip}"]
   end
+end
 
-  if check_only
-    stale = []
-    graphs.each do |id, graph|
-      path = expected_paths.fetch(id)
-      expected = JSON.pretty_generate(graph) + "\n"
-      stale << path.relative_path_from(root).to_s unless path.file? && path.read == expected
-    end
-    expected = expected_paths.values.map(&:expand_path)
-    Dir[destination.join("*.json")].each do |path|
-      pathname = Pathname(path).expand_path
-      stale << pathname.relative_path_from(root).to_s unless expected.include?(pathname)
-    end
+if $PROGRAM_NAME == __FILE__
+  check = ARGV.delete("--check")
+  abort "Usage: ruby scripts/build_argument_graphs.rb [--check]" unless ARGV.empty?
+  Dir.chdir(File.expand_path("..", __dir__))
+  system("lake", "build", exception: true)
+  json, status = Open3.capture2(".lake/build/bin/graph")
+  exit 1 unless status.success?
+  graph = JSON.parse(json)
+  abort "Expected graph id epistemic-map" unless graph.fetch("id") == "epistemic-map"
 
-    unless stale.empty?
-      raise ArgumentGraph::ValidationError,
-            stale.map { |path| "#{path}: generated JSON is missing or out of date; run npm run arguments:build" }
-    end
+  errors = Dir["_posts/*"].sort.select { |path| File.file?(path) }.flat_map do |path|
+    ArticleReferences.errors(File.read(path), graph).map { |error| "#{path}: #{error}" }
+  end
+  abort errors.join("\n") unless errors.empty?
+
+  directory = "assets/argument-graphs"
+  path = "#{directory}/epistemic-map.json"
+  extras = Dir["#{directory}/*.json"] - [path]
+  if check
+    abort "Unexpected graph artifacts: #{extras.join(', ')}" unless extras.empty?
+    abort "#{path} missing or stale. Run npm run arguments:build" unless File.file?(path) && File.read(path) == json
   else
-    FileUtils.mkdir_p(destination)
-    graphs.each do |id, graph|
-      expected_paths.fetch(id).write(JSON.pretty_generate(graph) + "\n")
-    end
-
-    expected = expected_paths.values.map(&:expand_path)
-    Dir[destination.join("*.json")].each do |path|
-      FileUtils.rm_f(path) unless expected.include?(Pathname(path).expand_path)
-    end
+    FileUtils.mkdir_p(directory)
+    File.write(path, json)
+    FileUtils.rm_f(extras)
   end
-
-  verb = check_only ? "Validated" : "Built"
-  puts "#{verb} #{graphs.length} argument graph#{graphs.length == 1 ? "" : "s"}."
-rescue ArgumentGraph::ValidationError => e
-  warn "Argument graph validation failed:"
-  e.errors.each { |error| warn "  - #{error}" }
-  exit 1
 end

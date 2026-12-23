@@ -39,7 +39,12 @@ defaults:
 markdown: kramdown
 permalink: /:title/
 exclude:
-  - lib
+  - .lake
+  - Main.lean
+  - Research
+  - lakefile.toml
+  - lake-manifest.json
+  - lean-toolchain
   - node_modules
   - package-lock.json
   - package.json
