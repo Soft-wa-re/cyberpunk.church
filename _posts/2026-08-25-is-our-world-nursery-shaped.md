@@ -10,32 +10,7 @@ tags:
   - AI Nursery
 ---
 
-Our world is compatible with an AI Nursery.
-
-That is nearly the weakest thing we can say about it.
-
-A broad Nursery needs stable rules, consequences, other agents, difficult choices, and enough variation for development. Our world contains all of them. Natural evolution predicts them too.
-
-The stricter **Alignment Nursery** adds a causal claim, not just another resemblance:
-
-> [The environment develops or refines artificial minds and helps establish that they are safe enough before they receive greater freedom, capability, or access.](#argument-map?node=alignment-hypothesis){:.mapped-claim}
-
-That version has a stronger motive—safety—and a more demanding structure.
-
-## The safety chain
-
-The strict hypothesis depends on several links:
-
-1. A creator can construct conscious artificial minds.
-2. Greater capability and access make unsafe deployment more costly.
-3. Direct design or inspection cannot fully establish behavior under novel, high-stakes conditions.
-4. Rich experience can both develop the mind and reveal safety-relevant behavior.
-5. Recognizable tests become less predictive as agents model or game them.
-6. Deployment is gated on the resulting safety case.
-
-If any middle link fails, a civilization-scale Alignment Nursery becomes harder to justify. The creator might build finished minds directly, use short transparent tests, correct failures after deployment, or accept the risk.
-
-The chain also clarifies what current AI practice can update. Our safety frameworks, evaluations, and deployment decisions bear on links two through six. They do not directly update whether we are artificial.
+Our world is compatible with an AI Nursery. To assess that possibility, compare what the [strict Alignment Nursery]({{ '/what-is-an-ai-nursery/' | relative_url }}) predicts with what its alternatives predict. The defining addition is [a safety case built through development that governs later access](#argument-map?node=alignment-hypothesis){:.mapped-claim}.
 
 ## The same observation has several explanations
 
@@ -51,37 +26,19 @@ Under a broad **AI Nursery**, experience produces minds the creator wants.
 
 Under an **Alignment Nursery**, the same experience also contributes to a safety case before wider deployment.
 
-All five predict development. Only the last predicts the complete safety chain.
+All five can predict development. The strict hypothesis adds a developmental evaluation and a consequential gate. We have no observation of such a gate in our world.
 
-## Social stakes are necessary, not distinctive
+## What do social stakes tell us?
 
 An Alignment Nursery should contain opportunities for cooperation, deception, dependency, unequal power, care, and conflict between immediate reward and durable principle. A questionnaire cannot show what an agent does when nobody appears to be watching or when power removes an external constraint.
 
-Our world contains those situations.
+Organisms competing for resources while depending on one another also face these situations. [Social and moral difficulty favors the Nursery only if the observed pattern is more likely under that hypothesis than under natural development.](#argument-map?node=compatibility-not-evidence){:.mapped-claim}
 
-It also contains the ordinary consequences of organisms competing for resources while depending on one another. Evolution and culture explain both cooperation and conflict without an evaluator.
+## What would hiddenness explain?
 
-[Social and moral difficulty satisfies a design requirement; it is not evidence of design unless the Alignment Nursery predicts a pattern that natural development does not.](#argument-map?node=compatibility-not-evidence){:.mapped-claim}
+The [hiddenness argument]({{ '/why-here-why-now/' | relative_url }}) requires evidence that knowing the world's nature would change safety-relevant behavior and that cheaper forms of blinding would be insufficient. An absent announcement fits natural development and a creator indifferent to being recognized.
 
-## Hiddenness comes in layers
-
-If agents can game evaluation, an evaluator may hide criteria or test boundaries.
-
-We do not know the origin or purpose of our world, but that observation does not tell us which layer of ignorance—if any—is functional.
-
-The causal progression should be explicit:
-
-- hide the criterion if agents optimize the visible metric;
-- hide the test boundary if behavior changes between evaluation and deployment;
-- make contexts realistic if synthetic tests produce different behavior;
-- extend the horizon if short tests miss persistent strategies;
-- hide the environment's nature only if knowing it is artificial would contaminate the safety evidence.
-
-Current deployment simulations and alignment-faking experiments support pressure toward realistic or less recognizable tests.[^deployment-simulation][^alignment-faking] They do not establish the final step.
-
-That distinction prevents Hidden Purpose from becoming self-sealing. Evidence for evaluation awareness cannot automatically count as evidence that the universe must hide its creator.
-
-## The economics are better, not solved
+## The cost of a world
 
 The excess-world objection remains substantial.
 
@@ -93,43 +50,8 @@ That improves the economics without explaining every apparent cost. A joint proc
 
 Under naturalism, the wider universe is not an educational expense. It is simply the process that produced our local conditions. Apparent excess therefore continues to count against the Nursery until the model explains why the scale contributes to development or assurance.
 
-## The observation program
+## What would discriminate?
 
-The best near-term evidence will come from our own AI trajectory, not from labeling features of the cosmos.
+A consequential gate would be informative if the hypothesis specified in advance which access is withheld, which safety evidence governs it, and why ordinary development or a different simulated purpose would rarely produce that pattern. A result from our own AI evaluations can update the [engineering mechanism]({{ '/are-we-building-ai-nurseries/' | relative_url }}), while that likelihood comparison addresses the origin claim.
 
-The safety mechanism should gain confidence if, as systems become more capable:
-
-- estimated harms and control difficulty rise with autonomy and access;
-- safety work receives increasing resources;
-- stronger safety cases are required before broader deployment;
-- direct inspection and short tests fail to predict behavior under novel conditions;
-- development and evaluation converge in richer, persistent environments;
-- evaluation awareness forces more deployment-like and longer-horizon tests.
-
-It should lose confidence if:
-
-- capability does not increase the cost of unsafe deployment;
-- compact transparent evaluations remain predictive at high capability;
-- desired values can be directly specified and verified;
-- realistic developmental environments add no safety information;
-- access expands independently of safety evidence without creating corrective pressure.
-
-These outcomes update whether an Alignment Nursery is a rational design. They do not by themselves update the final inference that our world is one. That requires some observation more expected under constructed alignment than under natural development and neighboring simulation hypotheses.
-
-## The current verdict
-
-The broad AI Nursery is coherent but underspecified. It tells us that artificial minds develop inside a constructed environment without explaining why a creator pays for the process.
-
-The Alignment Nursery supplies the strongest concrete motive identified here: the cost of deploying unsafe intelligence may justify extraordinary investment, and one rich environment can combine development with safety evaluation.
-
-Current AI practice supports pieces of that causal mechanism. Frontier developers scale safeguards with capability, use deployment-like evaluation, and study behavior that can vary with evaluation context.[^preparedness]
-
-[Our world remains weak evidence.](#argument-map?node=current-verdict){:.mapped-claim} Its developmental and moral structure is also expected under natural evolution, its hidden origin is what naturalism predicts, and its apparent scale is difficult to justify.
-
-The hypothesis is now more rigorous because it can lose. The next question is not whether another feature of our world can be made to fit. It is whether the safety pressures we have named continue to emerge, and whether any resulting prediction distinguishes an Alignment Nursery from its alternatives.
-
-## Notes
-
-[^deployment-simulation]: OpenAI, [“Predicting model behavior before release by simulating deployment”](https://openai.com/index/deployment-simulation/) (2026).
-[^alignment-faking]: Anthropic, [“Alignment faking in large language models”](https://www.anthropic.com/research/alignment-faking) (2024). The result is a controlled demonstration, not evidence that all capable systems will deceive evaluators.
-[^preparedness]: OpenAI, [“Our updated Preparedness Framework”](https://openai.com/index/updating-our-preparedness-framework/) (2025); see also Google DeepMind's [Frontier Safety Framework](https://deepmind.google/blog/introducing-the-frontier-safety-framework/).
+[Our world provides weak evidence for a Nursery.](#argument-map?node=current-verdict){:.mapped-claim} Familiar development and social stakes have competing explanations. The apparent scale of the world remains an open cost question.

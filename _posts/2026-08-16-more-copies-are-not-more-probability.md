@@ -11,19 +11,11 @@ tags:
   - Measure
 ---
 
-Nick Bostrom's Simulation Argument begins with multiplication.[^bostrom]
+[Bostrom's Simulation Argument]({{ '/are-you-living-in-a-computer-simulation/' | relative_url }}) asks what follows if simulated observers outnumber their originals. To turn that count into odds, we need a rule for sampling or weighting observers.
 
-If civilizations can create conscious ancestor simulations, and if they create very many of them, simulated observers could outnumber the original observers. The numerical pressure is easy to feel: if almost everyone with experiences like yours is simulated, why expect to be among the few originals?
-
-But a population is not yet a probability distribution.
-
-The missing step is the foundation of everything that follows.
-
-> [More copies do not by themselves determine which observer-instantiation we should expect to be.](#argument-map?node=multiplicity-not-probability){:.mapped-claim}
+> [More copies do not by themselves determine self-location.](#argument-map?node=multiplicity-not-probability){:.mapped-claim}
 
 ## Reality may make copies in many ways
-
-Simulation is only one possible source of observer multiplicity.
 
 An enormous universe may contain spatially separated observers with the same local evidence. Quantum theories may contain multiple future outcomes. Cosmological processes may produce multiple universes. Biological reproduction produces related observers. Constructed worlds may produce artificial observers. Some mathematical ontologies contain every suitable structure without requiring any one of them to be generated from another.
 
@@ -49,11 +41,7 @@ We still need to know:
 - whether unlike implementations belong in the same reference class;
 - whether all qualifying instances receive equal weight.
 
-These are not small corrections to the count. They determine what the count means.
-
 The same lesson appears in Everettian quantum mechanics. The existence of multiple branches does not license naive equal branch counting. Work on self-locating uncertainty in Everettian theories treats the weighting rule—rather than branch existence—as the central probability problem.[^everett-measure]
-
-> [Self-location requires a measure over the compatible observers or histories.](#argument-map?node=measure-required){:.mapped-claim}
 
 Call that measure `mu`. If `H` is a candidate observer-history and `E` is our evidence, the structure we eventually need looks like:
 
@@ -61,48 +49,10 @@ Call that measure `mu`. If `H` is a candidate observer-history and `E` is our ev
 P(H | E, model) ∝ mu_model(H) × P(E | H, model)
 ```
 
-This is not a solution. It is an accounting identity that exposes the missing assumptions.
+Here `mu_model` supplies the pre-evidence weights. The likelihood controls how much of each weight survives conditioning.
 
-## When multiplicity really is neutral
+## When copies change the odds
 
-There is a tempting response: perhaps multiplication never matters. If every possible world is duplicated a million times, the normalized proportions remain the same.
+Copying every class by the same factor preserves its share. Giving one class more weight per original can shift the odds. The [Differential Multiplicity Principle]({{ '/the-differential-multiplicity-principle/' | relative_url }}) gives the exact test for a specified class. First we need to decide [what receives measure]({{ '/what-receives-measure/' | relative_url }}).
 
-That is true in the special case where the multiplication is independent of the property being inferred.
-
-If red and blue balls are both duplicated by the same factor, their ratio does not change. If red balls reproduce more rapidly than blue balls, it does.
-
-The same rule applies to worlds.
-
-> **Differential Multiplicity Principle:** multiplicity changes an anthropic probability whenever the mechanism producing multiplicity correlates with production of the observer measure relevant to that probability.
-
-The neutral case requires the multiplicity mechanism to be conditionally independent of observer fertility under the model, evidence, and seed measure being used. Equal multiplication is the simplest example.
-
-[Neutral multiplicity is therefore an independence condition, not the default effect of having many worlds.](#argument-map?node=neutral-multiplicity){:.mapped-claim}
-
-Suppose universes with one set of laws rarely produce intelligence, while universes with another set produce civilizations that construct vast numbers of observer-containing worlds. A multiverse mechanism that favors one law set over the other changes the eventual observer distribution.
-
-[Multiplicity is no longer neutral when it correlates with observer reproduction.](#argument-map?node=differential-multiplicity){:.mapped-claim}
-
-This is why physical laws, computation costs, civilization formation, and recursive simulation will matter later. They determine not merely how many worlds exist, but how much descendant observer measure different worlds can produce.
-
-## Bostrom is one special case
-
-Bostrom supplies an important pressure: constructed minds might be replicated in numbers that overwhelm the original population.
-
-But his argument does not settle:
-
-- the measure over observers;
-- the cost of producing each observer-history;
-- the depth of recursive construction;
-- whether host and simulated physics match;
-- whether "base" observers receive any prior advantage;
-- whether the relevant unit is an observer, a moment, or a history.
-
-Those are not objections that make population reasoning useless. They show us what must be formalized before it can carry the weight placed on it.
-
-The next question is therefore not how many simulated people there might be.
-
-It is: **what exactly receives measure?**
-
-[^bostrom]: Nick Bostrom, [“Are You Living in a Computer Simulation?”](https://simulation-argument.com/simulation/) (2003).
-[^everett-measure]: Charles T. Sebens and Sean M. Carroll, [“Self-Locating Uncertainty and the Origin of Probability in Everettian Quantum Mechanics”](https://arxiv.org/abs/1405.7577) (2014). The paper argues for a particular Everettian probability rule; it is cited here for the narrower lesson that branch multiplicity does not justify naive equal counting.
+[^everett-measure]: Charles T. Sebens and Sean M. Carroll, [“Self-Locating Uncertainty and the Origin of Probability in Everettian Quantum Mechanics”](https://arxiv.org/abs/1405.7577) (2014), argue for a particular Everettian probability rule.

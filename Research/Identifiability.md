@@ -1,0 +1,49 @@
+# What can a civilization infer about the architecture of its own reality from inside it?
+
+An observation can distinguish architectures only if those architectures give different responses to an experiment the observer can perform. A civilization may be able to establish that a distant intervention affects a local outcome, bound how fast the effect arrives, or rule out a class of causal explanations. Whether it can identify the underlying implementation is a further question. The answer depends on how candidate implementations constrain the available responses.
+
+Specify the quantity to infer, the candidate architectures, the preparations and actions available to the observer, the accessible records, and the horizon. In a stochastic model, two architectures are equivalent for that interface if every permitted experiment induces the same transcript law. A quantity is identifiable if it has the same value in every model with that law. This is the usual identification criterion applied to the observer's actual experimental access. [Pearl on causal inference](https://pmc.ncbi.nlm.nih.gov/articles/PMC2836213/) · [Shpitser and Pearl on identification](https://arxiv.org/abs/1302.4948)
+
+## Three levels of inference
+
+| Target | What an experiment can establish | What else the inference needs |
+|---|---|---|
+| Effective dynamics | A pulse prepared at one site changes a later readout at another. | A calibrated preparation and readout, and an account of what was held fixed. |
+| Constraints on causal architecture | A class of isolated models cannot reproduce that response. A known locality bound gives a minimum arrival time. | A specified model class. Agreement with one relay model leaves open other mechanisms that produce the same response. |
+| Upstream ancestry or implementation count | A restricted host model may predict a visible latency, failure, or access restriction. | A reason that the upstream architecture must leave that observable signature. A comparison of observer counts also needs a sampling rule. |
+
+A real precedent for the middle row is a Bell experiment. Joint outcome statistics for different measurement settings constrain local hidden-variable models under explicit assumptions about locality and the settings. The conclusion applies to a class of explanations for accessible correlations. It does not supply a test of where the implementation resides. [Bell](https://inspirehep.net/literature/31657) · [Hensen et al.](https://www.nature.com/articles/nature15759)
+
+## An exact separation with a causal horizon
+
+Let sites on a half-line hold bits. The reader can see only site zero at integer times. Compare two laws. The stationary law leaves each site alone. The relay law replaces site *i* with the previous value at *i* + 1.
+
+Allow two initial preparations. All sites can be zero, or a single pulse can be prepared at site *d* > 0 while every other site remains zero. Under the first preparation, the two laws agree forever at the endpoint. Under the pulse preparation they agree at every time before *d*. At time *d* the stationary law gives zero and the relay gives one. Lean verifies all three claims in `remotePulseComparison`. The comparison assumes access to the stated remote preparation and a timed endpoint readout. Any function of just the endpoint readings before *d* receives identical input in the two cases.
+
+`propagationCone` explains why that horizon matters for both laws. For radius *r*, a change in only one initial site outside distance *hr* from the endpoint cannot affect any reading through time *h*. The relay reaches the corresponding bound for *r* = 1. The earliest successful test shows that a remote change matters. It cannot establish that the tested system is uniquely a shift.
+
+## The same experiment prices exact replay
+
+`localCheckpoint` combines `propagationCone` with `labelFactorization`. It proves that the first *hr* + 1 sites suffice to replay the endpoint transcript from time zero through *h*. For the shift, `shiftCheckpointExact` proves that a checkpoint suffices **if and only if** equal checkpoint labels imply agreement at each of the first *h* + 1 sites.
+
+For unrestricted binary preparations this yields exactly 2^(*h* + 1) necessary checkpoint symbols for the shift. Every pattern of *h* + 1 bits can be supplied, and the transcript recovers it. Storing the pattern attains the bound. Lean checks the exact factorization criterion. The symbol count is its finite counting consequence. The count concerns a deterministic decoder with only the checkpoint and the readout time as inputs. Extra side information, a restricted preparation set, allowable error, or a different readout can change it. The stationary law needs only the bit at site zero, even at arbitrarily long horizons.
+
+Passive statistics alone would price both systems at one symbol for the sole all-zero preparation. Measuring which information can be discarded therefore requires a choice about the set of admissible experiments. This is closely related to predictive equivalence for input-output processes. The contribution here is a worked comparison joining the existing locality and checkpoint proofs, with an exact time of separation and different checkpoint costs. [Barnett and Crutchfield](https://arxiv.org/abs/1412.2690)
+
+## Equivalence under all available actions
+
+There is a complementary limit. Suppose a hidden implementation has states `s`, a visible state is `project s`, and every action sends the projection to the same next visible state that the visible law predicts. The implementation and visible law then agree after every action sequence from a shared visible initial state. Lean checks the statement in `interventionProjection`. Applying the result to every sequence prefix gives the full visible transcript. An observer who chooses each action from that transcript also sees the same sequence by induction. This implication needs the same action set and observations that depend only on the projection.
+
+For example, a host can retain a hidden clock or log while exposing exactly the projected updates of a native process. A clock that affects an accessible timing measurement breaks the premise and may give a test. If every physically available timing and readout operation still commutes with the projection, those observations cannot distinguish the two specified implementations. This is a sufficient condition for underdetermination, not an assertion that a physically realizable host always exists. Quantum process tensors provide a related precedent for defining detectable memory through the available interventions. [Pollock et al.](https://arxiv.org/abs/1801.09811)
+
+## The sampling qualification
+
+Equivalent laws for a designated experimenter do not by themselves identify the distribution of reports from a sampled observer. Suppose both architectures contain equally many reports of outcomes 0 and 1 before selection. If one selection protocol retains both equally, the sampled probability of 1 is one half. If another retains all the 1 reports and half the 0 reports, it becomes two thirds. The observable difference belongs to the combined model of dynamics and selection. `shareEquality` and `conditionalShare` already give the relevant finite tests. Srednicki and Hartle make the analogous dependence on a self-location rule explicit in cosmology. [Srednicki and Hartle](https://arxiv.org/abs/0906.0042)
+
+## Where the research could advance
+
+The pulse result gives a baseline with one intervention and one reader. The more consequential comparison is between civilizations with access to different sets of records. For a short-lived signal that is available to several individually limited observers, determine which observers can combine enough evidence before it becomes unavailable. Look for two models that agree for every allowed local protocol but differ once records can be brought together under a specified communication constraint. Require a lower bound and an experiment attaining it. Test whether the result persists with noisy records and adaptive choice.
+
+A publishable result would connect an exact access or resource threshold to a causal property that can be independently stated, then show which stronger property remains underdetermined. The initial constructions establish the vocabulary and a verified baseline. Their ingredients are familiar from locality, identification, and predictive sufficiency. Priority for a broader result remains open.
+
+[Lean declarations](Identifiability.lean) · [Checkpoint criterion](Histories.lean) · [Causal propagation](Architecture.lean)

@@ -22,9 +22,7 @@ The AI Nursery and Alignment Nursery remain important applications. They are not
 
 ### Differential Multiplicity Principle
 
-Multiplicity is neutral only when the mechanism producing multiplicity is independent of the property being inferred.
-
-If some physical laws or world types generate much more simulated observer measure than others, a multiverse that differentially produces those laws changes the expected location of observers. The neutral case is the special case in which the multiplicity mechanism is conditionally independent of observer fertility under the relevant model, evidence, and seed measure. A covariance statement is meaningful only after that distribution over world types has been specified.
+Under direct reweighting, a class keeps its share exactly when its mean multiplier equals that of its complement, assuming both groups start with positive mass and the final total is positive. Uniform multiplication and independence are sufficient cases. See [The Differential Multiplicity Principle](_posts/2026-08-21-the-differential-multiplicity-principle.md).
 
 ### Ontological priority is not anthropic priority
 
@@ -50,7 +48,7 @@ P(next evidence | history, snapshot)
     ≪ P(next evidence | history, persistent world)
 ```
 
-Observer histories are therefore a necessary domain of analysis, but not an automatic solution. We still need a measure and a model of what generates the histories.
+Observer histories make causal continuity explicit. A model on histories or moments still needs weights and conditional predictions for successive observations.
 
 ### Host physics and child physics may differ
 
@@ -110,7 +108,7 @@ Job: Separate multiplicity from measure.
 
 Possible copies can arise through spatial duplication, quantum branching, cosmological reproduction, biological reproduction, constructed worlds, and mathematical or computational plenitude.
 
-The existence of copies does not tell an observer which copy to expect to be. State the Differential Multiplicity Principle and show that neutrality requires independence between the production mechanism and the property being inferred.
+The existence of copies does not tell an observer which copy to expect to be. Introduce the sampling problem. Leave the exact neutrality test to the Differential Multiplicity Principle essay.
 
 Destination: Every population argument owes the reader a measure.
 
@@ -212,7 +210,7 @@ Destination: Keep generator priors and physical reproduction rates in separate t
 
 Job: State the lemma explicitly and show why variable laws matter.
 
-Neutral multiplicity is the special case in which the mechanism generating worlds is independent of their capacity to produce the observer class under discussion.
+Neutrality for a specified class requires equal effective reweighting of the class and its complement.
 
 If world types differ in habitability, available energy, computation costs, civilization formation, or constructed-world production, multiplicity reweights observer locations.
 

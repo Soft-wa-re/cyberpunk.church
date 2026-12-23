@@ -28,34 +28,7 @@ The powerful move is to treat our position as data.
 
 We should do the same with the Nursery. Define the strict mechanism, locate ourselves within it, and say what observations should change it.
 
-The Alignment Nursery mechanism is:
-
-1. [greater capability and access raise the cost of unsafe deployment](#argument-map?node=capability-risk){:.mapped-claim};
-2. rising risk justifies greater investment in development and assurance;
-3. a rich environment can develop a mind and reveal its behavior at the same time;
-4. evaluation awareness creates pressure for increasingly realistic tests;
-5. wider freedom or access remains gated on a safety case.
-
-We cannot observe a creator. We can observe whether these pressures emerge as *we* build more capable artificial systems.
-
-## The useful threshold
-
-For almost all human history, artificial intelligence was not a practical project. Now our civilization trains systems that write software, use tools, pursue multi-step tasks, and participate in their own further development.
-
-That transition matters under many hypotheses. Natural technological development predicts that an intelligent species may eventually build intelligence. Merely living near the threshold does not favor a Nursery.
-
-The more discriminating observation is what happens to safety practice as the threshold is crossed.
-
-[Frontier developers now publish frameworks in which capability thresholds trigger stronger evaluations, safeguards, security, or deployment restrictions.](#argument-map?node=capability-scaled-safeguards){:.mapped-claim}[^preparedness][^responsible-scaling] This is not evidence that an external evaluator exists. It is evidence that one proposed link in the Alignment Nursery is real: as the possible cost of failure grows, assurance can become a condition of access.
-
-The update must remain directional.
-
-- If capability, autonomy, and access rise while safety investment and deployment gates become substantially stronger, the safety-pressure claim goes up.
-- If increasingly capable systems are deployed without stronger assurance—and serious failures create no pressure to change that—the claim goes down.
-- If rich developmental environments increasingly do double duty as safety evaluations, the joint-environment claim goes up.
-- If direct inspection and short tests remain sufficient even for highly capable agents, it goes down.
-
-These observations update the plausibility of the *mechanism*. They still do not establish that we are inside an instance of it.
+Our timing gives us a chance to observe the [proposed engineering mechanism]({{ '/what-is-an-ai-nursery/' | relative_url }}) as it develops. Natural technological development can also produce an AI frontier. To make this timing evidence about our origin, we'd need the expected timing of artificial-mind creation under each hypothesis and a rule for which observers are likely to notice it. Without both, the apparent coincidence supplies no likelihood comparison.
 
 ## Why don't we know?
 
@@ -79,7 +52,7 @@ Only then do we reach the strongest claim: hiding the **nature of the environmen
 
 Current evidence supports the lower rungs, not the final one. OpenAI reports that models are increasingly able to recognize evaluations and that deployment-like simulations reduce this effect.[^deployment-simulation] Anthropic has demonstrated, in controlled settings, behavior that changed when a model believed its responses affected training.[^alignment-faking]
 
-[These studies establish a mechanism for less recognizable evaluation.](#argument-map?node=evaluation-realism-pressure){:.mapped-claim} They do not show that a lifetime, a civilization, or ignorance of reality is necessary.
+[These studies support the case for less recognizable tests](#argument-map?node=evaluation-realism-pressure){:.mapped-claim} in their settings. Extending that case to a lifetime, a civilization, or ignorance of reality would require further evidence.
 
 ## Preventing a self-sealing hypothesis
 
@@ -101,16 +74,10 @@ Our historical position is not proof that we are near the output of a Nursery.
 
 It is useful because we are beginning to generate a time series.
 
-As artificial systems become more capable, we can record how much we spend on refinement and safety, whether access becomes more conditional, whether evaluations become longer and more realistic, whether systems increasingly recognize or game them, and whether development and assurance converge inside the same environments.
-
-If those pressures strengthen together, the strict Alignment Nursery becomes a better model of what a capable creator might rationally build. If they do not, its strongest motivation weakens.
-
-That is the modest payoff of our location: not privileged evidence about the origin of the universe, but a chance to observe whether the proposed causal structure survives contact with engineering.
+[The evidence ledger]({{ '/how-would-we-keep-score/' | relative_url }}) records which engineering observations would strengthen or weaken each link.
 
 ## Notes
 
 [^grabby-aliens]: Robin Hanson, Daniel Martin, Calvin McCarter, and Jonathan Paulson, [“If Loud Aliens Explain Human Earliness, Quiet Aliens Are Also Rare”](https://arxiv.org/abs/2102.01522), *The Astrophysical Journal* 922, no. 2 (2021).
-[^preparedness]: OpenAI, [“Our updated Preparedness Framework”](https://openai.com/index/updating-our-preparedness-framework/) (2025).
-[^responsible-scaling]: Anthropic, [“Responsible Scaling Policy”](https://www.anthropic.com/responsible-scaling-policy), current version and change log.
 [^deployment-simulation]: OpenAI, [“Predicting model behavior before release by simulating deployment”](https://openai.com/index/deployment-simulation/) (2026).
 [^alignment-faking]: Anthropic, [“Alignment faking in large language models”](https://www.anthropic.com/research/alignment-faking) (2024). The experiment demonstrates evaluation-dependent behavior in a controlled setup, not inevitable dangerous deception.

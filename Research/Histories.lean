@@ -2,29 +2,63 @@ import Init
 
 namespace Research
 
-/-- Our work model for Schwitzgebel's snapshot scenario. Cost units are
-additive work, with all copying, storage and scheduling charged to overhead. -/
-def independentCost (runs past future : Nat) := runs * (past + future)
-def checkpointCost (runs past future overhead : Nat) := past + runs*future + overhead
+/-- Work to run each continuation from scratch, paying for the prefix each time. -/
+def independentCost (past : Nat) (costs : List Nat) := costs.length * past + costs.sum
 
-/-- A shared prefix pays off precisely when avoided work exceeds overhead.
-For zero runs there is no saving, even with free checkpointing. -/
-theorem checkpointCriterion (runs past future overhead : Nat) :
-    checkpointCost runs past future overhead < independentCost runs past future ↔
-      overhead < (runs - 1) * past := by
+/-- Work to run the prefix once and pay the total overhead of reusing it. -/
+def checkpointCost (past overhead : Nat) (costs : List Nat) := past + costs.sum + overhead
+
+/-- With at least one job, the same accounting prices extra work without
+requiring strict savings. Equality allows the expanded schedule to fit. -/
+theorem checkpointBudget (past overhead extra : Nat) (costs : List Nat)
+    (nonempty : 0 < costs.length) :
+    checkpointCost past overhead costs + extra ≤ independentCost past costs ↔
+      overhead + extra ≤ (costs.length - 1) * past := by
+  have prefixFits : past ≤ costs.length * past := by
+    simpa using Nat.mul_le_mul_right past nonempty
   unfold checkpointCost independentCost
-  rw [Nat.mul_add, Nat.sub_mul, Nat.one_mul]
+  rw [Nat.sub_mul, Nat.one_mul]
   omega
 
+/-- Continuation costs cancel because both schedules run the same jobs.
+Zero runs never produce strict savings. -/
+theorem checkpointCriterion (past overhead : Nat) (costs : List Nat) :
+    checkpointCost past overhead costs < independentCost past costs ↔
+      overhead < (costs.length - 1) * past := by
+  cases costs with
+  | nil => simp [checkpointCost, independentCost]
+  | cons cost rest =>
+    simpa [Nat.add_comm 1] using
+      checkpointBudget past overhead 1 (cost :: rest) (by simp)
+
 /-- Strict savings mean some budget admits only the shared implementation. -/
-theorem separatingBudget (runs past future overhead : Nat) :
-    (∃ budget, checkpointCost runs past future overhead ≤ budget ∧
-      budget < independentCost runs past future) ↔ overhead < (runs - 1) * past := by
+theorem separatingBudget (past overhead : Nat) (costs : List Nat) :
+    (∃ budget, checkpointCost past overhead costs ≤ budget ∧
+      budget < independentCost past costs) ↔ overhead < (costs.length - 1) * past := by
   rw [← checkpointCriterion]
   constructor
   · rintro ⟨_, h, k⟩
     exact Nat.lt_of_le_of_lt h k
   · exact fun h => ⟨_, Nat.le_refl _, h⟩
+
+/-- A deterministic output factors through a label exactly when it is
+constant on each fiber. The fallback is used only for unrealized labels. -/
+theorem labelFactorization {State Label Output : Type} (label : State → Label)
+    (output : State → Output) (fallback : Output) :
+    (∀ x y, label x = label y → output x = output y) ↔
+      ∃ read : Label → Output, ∀ x, read (label x) = output x := by
+  classical
+  constructor
+  · intro constant
+    let read (l : Label) : Output :=
+      if h : ∃ x, label x = l then output (Classical.choose h) else fallback
+    refine ⟨read, fun x => ?_⟩
+    have existsState : ∃ y, label y = label x := ⟨x, rfl⟩
+    unfold read
+    rw [dif_pos existsState]
+    exact constant _ x (Classical.choose_spec existsState)
+  · rintro ⟨read, h⟩ x y same
+    rw [← h x, ← h y, same]
 
 /-- Finite analogue of Garriga & Vilenkin. Region indices are distinct,
 even if their coarse pasts agree. No physical realizability premise. -/

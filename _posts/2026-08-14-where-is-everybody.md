@@ -8,17 +8,9 @@ argument_graph: epistemic-map
 argument_graph_view: where-is-everybody
 ---
 
-The strangest part of the Fermi Paradox[^fermi-paradox] is not that we do not see aliens. It is that, as far as we can tell, nobody has made themselves obvious.
+The Fermi paradox[^fermi-paradox] starts with an ambiguity. We have sampled too little of the sky to expect a distant transmission, inhabited planet, or unfamiliar technology to turn up by chance. But a civilization that settled the Solar System, visibly altered nearby stars, or sent an unmistakable message would be harder to miss.
 
-Those are different observations. The search for extraterrestrial intelligence[^seti] has operated for less than a century and sampled only a tiny fraction of the possible frequencies, places, and times. We could easily have missed a distant transmission, an inhabited planet, or a technology we do not know how to recognize. We have barely begun to look.
-
-But an obvious civilization would not depend on us pointing the right telescope at the right star at the right moment. It might leave probes, artifacts, altered solar systems, enormous energy signatures, or a message designed to be unmistakable. The harder question is why, in a galaxy billions of years older than we are, no technological civilization appears to have done anything that removes the ambiguity.
-
-Nothing visible controls the Solar System. No probes openly mine the asteroid belt. No visible external power contests or suppresses humanity's technological rise. Nearby stars show no confirmed signs of vast engineering, and wider surveys have not found a galaxy clearly transformed by technology. As far as we can tell, humanity has emerged into an unclaimed neighborhood in a galaxy billions of years older than we are.
-
-Each of those observations is incomplete. We have not inspected every asteroid, and we do not know every form advanced technology might take. What we lack is a confirmed technosignature:[^technosignature] an extraterrestrial signal, artifact, probe, or work of engineering. That absence is not proof that nobody else exists. It means that every possible civilization is, for now, indistinguishable from no civilization at all.
-
-That is the stubborn observation the paradox has to explain.
+We have no confirmed technosignature[^technosignature], and we have barely begun to search. Which kinds of civilization would we have expected to notice anyway?
 
 ## An old galaxy and a young species
 
@@ -40,7 +32,7 @@ These remote surveys are young. The Hart–Tipler question is more severe becaus
 
 ## How to manufacture a paradox
 
-The paradox only appears when several uncertain claims are multiplied together. The Drake equation[^drake-equation] organizes a similar chain, although the purpose here is not to produce a confident number.
+A strong expectation of detection requires several uncertain premises. The Drake equation[^drake-equation] organizes a similar chain.
 
 First, suitable worlds must be common enough. We now know that planets themselves are common, but a planet is not the same thing as a durable home for complex life. The relevant conditions may depend on a stable climate, chemistry, geology, a protective atmosphere, the behavior of the host star, and factors we have not learned to ask about.
 
@@ -58,7 +50,7 @@ Finally, our searches must be capable of finding what is there. This is easy to 
 
 None of these assumptions is secure. The paradox emerges when we grant moderately optimistic values to enough of them. Many suitable worlds, multiplied by a decent chance of life, multiplied by some chance of intelligence, survival, expansion, and detectability, should produce a visible result. We look up and do not see one.
 
-At least one term in that multiplication must be smaller than the optimistic story suggests.
+A null result lowers confidence in combinations that strongly predicted detection.
 
 ## The broad answers
 
@@ -72,9 +64,11 @@ Most proposed solutions fall into a few families.
 
 This answer has a difficult burden: it need not explain why every civilization stays home, but it must explain why nearly all of them do. If civilizations are numerous and varied, even one persistent expansionist society could eventually become difficult to miss.
 
+Would access to many alternative histories make expansion less valuable? Only if those histories supplied what a civilization wanted from other places. Running a local simulation might answer a question about evolution. It cannot deliver the raw materials of another star. And ordinary decoherence gives us no general way to collect the findings of our counterparts in other branches. [Even an expanding population could leave some systems unsettled.]({{ '/research/carroll-nellenback-2019/' | relative_url }})
+
 **Perhaps they are present but remain ambiguous.** Our searches may be looking for the technological equivalent of smoke signals. Evidence might be too distant, too old, too small, or too unlike our expectations. Civilizations could conceal themselves intentionally, as proposed by the Zoo hypothesis,[^zoo-hypothesis] although universal secrecy faces the same coordination problem as universal non-expansion. It is easy to imagine one quiet civilization. If civilizations are common and diverse, it is harder to explain why every one of them is quiet enough to be confused with nature.
 
-**Perhaps our premise is wrong in some deeper way.** We may misunderstand what advanced technology looks like, how intelligence behaves, or which features of the universe are available for engineering. This category is useful as a reminder of our ignorance, but it is not yet much of an explanation. A mystery cannot be solved merely by pointing out that the answer may be mysterious.
+**Perhaps our premise is wrong in some deeper way.** We may misunderstand what advanced technology looks like, how intelligence behaves, or which features of the universe are available for engineering. This category is useful as a reminder of our ignorance, but it is not yet much of an explanation.
 
 These possibilities are not mutually exclusive. Life could be uncommon, intelligence rarer, and long-lived technological civilization rarer still. The galaxy may contain many worlds with microbes, a few with complex ecosystems, and no lineage that has spread far enough to reach us.
 
@@ -90,15 +84,12 @@ We cannot simultaneously assume that life is common, technological intelligence 
 
 Aliens could exist nearby or throughout the galaxy without our knowing it. That is not the strange part. The strange part is that, after billions of years in which even one civilization might have become conspicuous, the galaxy still looks unclaimed.
 
-The Fermi Paradox does not tell us which assumption is wrong. It may be that technological life is rare, that it rarely survives, that it remains quiet, or simply that we have not learned how to see it.
-
 It also tells us only about this universe. The empty sky may constrain what other civilizations have done under the same physics we inhabit. It cannot tell us whether our universe has a parent, whether other levels of reality exist, or what the laws of such a reality would be.
 
 That leaves a stranger question than where everybody is: is this sky all there is?
 
 ## Notes
 
-[^seti]: [Search for extraterrestrial intelligence](https://en.wikipedia.org/wiki/Search_for_extraterrestrial_intelligence)
 [^technosignature]: [Technosignature](https://en.wikipedia.org/wiki/Technosignature)
 [^fermi-paradox]: [Fermi paradox](https://en.wikipedia.org/wiki/Fermi_paradox)
 [^self-replicating-spacecraft]: [Self-replicating spacecraft](https://en.wikipedia.org/wiki/Self-replicating_spacecraft)

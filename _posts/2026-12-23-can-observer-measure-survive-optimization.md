@@ -21,19 +21,17 @@ Write *M(e, n)* for the weight of the past when it runs *e* times and serves *n*
 2. **Independence from later choices.** [Adding a future to a single fixed past](#argument-map?node=future-premise){:.mapped-claim} leaves that past’s weight unchanged.
 3. **Copy sensitivity.** Two independent runs of the same past count for more than one.
 
-The first demand equates two independent runs with one shared run serving two futures. The second lets us remove one of those futures.
+Sharing equates *n* independent runs with one shared run serving *n* futures. Independence equates that shared run with one serving a single future. For two copies:
 
     M(2, 2) = M(1, 2) = M(1, 1)
 
-[The third demand is impossible under the first two.](#argument-map?node=branching-conflict){:.mapped-claim} We never had to say how much more a second copy should count.
+[The first two demands rule out a strict gain at every positive copy count.](#argument-map?node=branching-conflict){:.mapped-claim} We never had to say how much more a second copy should count.
 
 Suppose instead that we keep sharing and assign exactly one unit to each independent run. Then every arrangement serving *n* paths has the same weight as *n* independent runs. Path counting is forced on this domain. We have given up independence from later choices.
 
 ## Yesterday and today
 
-You have changed since yesterday. A census might find one person on each day. A diary could record two days of experience along one connected life. Adding another page doesn't by itself add another life.
-
-That is the [distinction between stock, flow and history]({{ '/what-receives-measure/' | relative_url }}). Executions count work performed. States describe configurations. Even if we treat two occasions as two conscious moments, they can belong to a single history. Our provisional **μ(H)** assigns weight to that history. Nothing in this choice gives each physical run or each future a unit of weight.
+A census, observer-time, and a measure of whole trajectories answer different questions. [Our working history measure]({{ '/what-receives-measure/' | relative_url }}) needs a rule for how to weight the possibilities that extend a shared past.
 
 Suppose yesterday's history has weight one. Today we distinguish two mutually exclusive continuations within the same model, with weights ¼ and ¾. Both include yesterday. For evidence already available yesterday with likelihood *L*, their combined contribution is
 

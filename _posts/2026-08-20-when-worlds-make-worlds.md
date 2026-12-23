@@ -33,7 +33,7 @@ R_sim = descendant observer-history measure
 
 [Cheap replication can give constructed observers a numerical advantage.](#argument-map?node=simulation-replication-advantage){:.mapped-claim} But [finite resources can keep that advantage small or drive it below replacement.](#argument-map?node=physical-reproduction-cost){:.mapped-claim}
 
-The numerator is deliberately not “number of simulations.” A short empty world, a frozen copy, and a civilization containing billions of persistent conscious lives should not be treated as equal outputs. The units must match whatever observer-history measure we eventually defend.
+The numerator and denominator use the same stipulated observer measure. Raw simulation counts and active-world counts are separate quantities.
 
 ## Worlds can produce different kinds of worlds
 
@@ -52,17 +52,15 @@ K_ij = expected descendant observer-history measure
 
 The kernel can incorporate many bottlenecks without pretending they are independent: the probability intelligence develops, whether it survives, its accessible resources, the cost of computation, the possibility of artificial consciousness, and the purposes for which it constructs worlds.
 
-This is the formal version of simulation fertility. The units come before the matrix.
-
 ## Recursion changes the result
 
-Constructed civilizations may construct further worlds. If `m_n` is the observer-measure distribution at depth `n`, a simplified model evolves as:
+If the same linear kernel applies at every generation, the expected observer mass `m_n` at depth `n` evolves as:
 
 ```text
 m_(n+1) = m_n K
 ```
 
-[Nested simulations form a branching process, so total measure depends on reproduction across the entire tree rather than the existence of a single simulated layer.](#argument-map?node=recursive-observer-reproduction){:.mapped-claim}
+[Descendants may produce further descendants, so a census across depths adds the mass of each generation.](#argument-map?node=recursive-observer-reproduction){:.mapped-claim}
 
 In a finite, stationary toy model, the spectral radius of `K` gives a useful dividing line for the full matrix series:
 
@@ -76,7 +74,7 @@ For a particular starting distribution `m_0`, only the part of the kernel reacha
 
 [Whether recursive observer measure converges is a property of reproduction rates and the measure—not of depth by itself.](#argument-map?node=reproduction-convergence){:.mapped-claim}
 
-Real models may have changing resources, nonstationary civilizations, finite lifetimes, or infinite measures. They may impose a physical cutoff, normalization, discount, or different measure rule. The toy criterion is not a cosmological result. It shows which quantity a serious model must constrain.
+Real models may have changing resources, nonstationary civilizations, finite lifetimes, or infinite measures. They may impose a physical cutoff, normalization, discount, or different measure rule. The criterion concerns the mass series in this finite linear model.
 
 ## Short descriptions can be expensive to run
 
@@ -88,4 +86,4 @@ One earlier intuition was that deeper simulations should receive lower prior pro
 
 Algorithmic priors may tell us how much prior weight to give a compact generative rule. Resource accounting tells us whether that rule can actually produce the observer histories it describes. Neither substitutes for the other.
 
-We now have the pieces needed to ask when adding more worlds changes anthropic odds. The answer is not “always” and not “never.” It depends on whether reproduction is differential.
+A kernel can also change which laws dominate descendants. The [two-type examples]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}) show why total output alone misses that change.

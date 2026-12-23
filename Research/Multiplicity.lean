@@ -21,6 +21,13 @@ theorem shareComparison (s b t c : Rat) (hs : 0 < s + b) (ht : 0 < t + c) :
       ← Rat.mul_assoc, ← Rat.div_def, Rat.div_lt_iff hs]
   grind
 
+/-- Shares agree exactly when their part and complement cross products agree. -/
+theorem shareEquality (s b t c : Rat) (hs : 0 < s + b) (ht : 0 < t + c) :
+    share s (s + b) = share t (t + c) ↔ s * c = t * b := by
+  have up := shareComparison s b t c hs ht
+  have down := shareComparison t c s b ht hs
+  grind
+
 /-- Two positive classes. Holding weights per copy fixed, the first gains share
 exactly when its replication factor is greater. -/
 theorem differentialReplication (s b x y : Rat)

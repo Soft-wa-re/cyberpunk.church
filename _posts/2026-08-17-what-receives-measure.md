@@ -21,26 +21,13 @@ There is no theory-neutral answer. A person persists through time. A program may
 
 ## The denominator comes first
 
-The familiar question is whether simulated observers outnumber biological ones. That comparison treats two uncertain categories as if they came from a shared census.
+A census could count organisms, conscious animals, or each physical implementation of an artificial mind. A measure over moments gives more weight to longer or faster-lived minds if it weights each moment equally. A measure over histories needs a rule for distinguishing trajectories and weighting them.
 
-But what belongs in that census?
-
-- organisms capable of report;
-- all conscious animals;
-- artificial systems with persistent identities;
-- every physical implementation of the same computation;
-- distinct conscious moments;
-- or complete observer-histories?
-
-The choice can reverse the conclusion. A measure over moments favors long or fast-lived minds. A measure over implementations may favor cheap duplication. A measure over branches needs a principled branch weight. A measure over histories must say when two histories are distinct and how much each receives.
-
-[Counts of humans, animals, and artificial systems are not directly comparable until the relevant unit and reference class are specified.](#argument-map?node=incommensurable-counts){:.mapped-claim}
-
-Our own world may eventually provide empirical information about which artificial systems deserve inclusion. It cannot eliminate the conceptual choice by counting first.
+[Comparing humans, animals, and artificial systems requires a shared unit and a reference class.](#argument-map?node=incommensurable-counts){:.mapped-claim}
 
 ## Why histories are attractive
 
-An isolated observer-moment can contain apparent memories of a past that never occurred. If we count such moments exactly like lives with long causal histories, cheap copies and accidental observers can dominate simply because they are cheap to instantiate.
+An isolated observer-moment can contain apparent memories of a past that never occurred. Cheap copies or accidental observers could dominate a moment-based measure if they are sufficiently abundant and receive comparable weight.
 
 That motivates a measure over observer-histories. Let `H` represent a persisting history rather than one frozen mental state:
 
@@ -49,8 +36,6 @@ mu(H) = measure assigned to observer-history H
 ```
 
 > [Persistent observer-histories are a more promising unit than isolated observer-moments when our evidence includes continued experience and memory.](#argument-map?node=observer-history-measure){:.mapped-claim}
-
-This is a proposal about the *domain* of the measure. It is not yet a rule for assigning its values.
 
 [Writing `mu(H)` names what needs to be weighted; it does not tell us how histories should be weighted.](#argument-map?node=measure-rule-unsettled){:.mapped-claim}
 
@@ -66,7 +51,7 @@ The distinction can be made concrete.
 
 These answer different questions. None is automatically correct for anthropic reasoning.
 
-For now, observer-history measure is our working language because it lets later observations update a persisting trajectory rather than a succession of unrelated snapshots. We will keep the weighting rule explicit and unsettled.
+We use observer histories to keep causal continuity explicit. A moment-based model can also account for sequential evidence if it specifies how observations are linked.
 
 Only then can we ask the self-locating question cleanly:
 

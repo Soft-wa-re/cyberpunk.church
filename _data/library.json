@@ -1,5 +1,12 @@
 {
   "articles": {
+    "the-price-of-another-world": [
+      "Research.checkpointCriterion",
+      "Research.checkpointBudget",
+      "Research.separatingBudget",
+      "Research.cheaperButDisputed",
+      "Research.archivedExpansion"
+    ],
     "which-observers-count": [
       "Research.matchingHistoryBound",
       "Research.matchingMajority",
@@ -18,16 +25,10 @@
       "Research.competingMeasures",
       "Research.branchingAfterEvidence"
     ],
-    "the-price-of-another-world": [
-      "Research.variedContinuations",
-      "Research.cheaperButDisputed"
-    ],
     "can-observer-measure-survive-optimization": [
       "Research.sharingConflict",
       "Research.pathCharacterization",
-      "Research.pathsDependOnFuture",
       "Research.prefixRefinement",
-      "Research.prefixShareCriterion",
       "Research.fixedReferenceRefinement",
       "Research.mergeOrDuplicate",
       "Research.positionAmbiguity"
@@ -35,17 +36,24 @@
     "the-island-universe": [
       "Research.islandFactorization",
       "Research.islandEvolution",
-      "Research.diagonalBlindSpot"
+      "Research.diagonalBlindSpot",
+      "Research.remotePulseComparison"
     ],
     "the-architecture-of-many-worlds": [
-      "Research.insufficientCheckpoint"
+      "Research.labelFactorization",
+      "Research.insufficientCheckpoint",
+      "Research.localCheckpoint",
+      "Research.shiftCheckpointExact",
+      "Research.interventionProjection",
+      "Research.spatialDiversityLimit"
     ],
     "the-reproductive-advantage-of-physical-laws": [
       "Research.selectionCriterion",
       "Research.diagonalSelection",
       "Research.equalFertilitySwitch",
       "Research.crossoverThreshold",
-      "Research.threeGenerations"
+      "Research.threeGenerations",
+      "Research.generationBudget"
     ]
   },
   "topics": {
@@ -62,6 +70,15 @@
     ],
     "Cosmology and multiplicity": [
       "garriga-vilenkin-2001"
+    ],
+    "The branching universe": [
+      "wallace-2012",
+      "touil-2024",
+      "blume-kohout-zurek-2006",
+      "gell-mann-hartle-1998",
+      "vidal-2003",
+      "arrighi-dowek-2011",
+      "carroll-nellenback-2019"
     ]
   },
   "papers": {
@@ -87,6 +104,7 @@
         "Research.originalCancellation",
         "Research.uniformReplication",
         "Research.shareComparison",
+        "Research.shareEquality",
         "Research.differentialReplication",
         "Research.equalWeightBridge",
         "Research.averagedCounterexample"
@@ -131,6 +149,7 @@
         "Research.patchedDisjunction",
         "Research.uniformReplication",
         "Research.shareComparison",
+        "Research.shareEquality",
         "Research.differentialReplication",
         "Research.patchWitness",
         "Research.equalWeightBridge",
@@ -254,6 +273,7 @@
       "status": "Our mathematical model",
       "proofs": [
         "Research.checkpointCriterion",
+        "Research.checkpointBudget",
         "Research.separatingBudget",
         "Research.divergentContinuations"
       ],
@@ -298,7 +318,8 @@
         "world-priors-and-execution",
         "history-and-work",
         "the-price-of-another-world",
-        "the-island-universe"
+        "the-island-universe",
+        "in-defense-of-simulating-with-quantum-mechanics"
       ],
       "related": [
         "schwitzgebel-2013",
@@ -374,6 +395,260 @@
         "wolpert-2025"
       ],
       "focus": "repeating-pasts"
+    },
+    "wallace-2012": {
+      "year": 2012,
+      "view": "branching-universe",
+      "venue": "Oxford University Press · Chapter 2, The Emergence of Multiplicity",
+      "url": "https://academic.oup.com/book/25622/chapter-abstract/193004385",
+      "topic": "The branching universe",
+      "title": "The Emergent Multiverse",
+      "question": "Can large-scale histories emerge from a single dynamical law?",
+      "note": "Chapter 2, publisher’s synopsis. Interpretive framework.",
+      "id": "wallace-2012",
+      "authors": [
+        "David Wallace"
+      ],
+      "anchors": [
+        "checkpoint-sufficiency"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-island-universe",
+        "the-architecture-of-many-worlds",
+        "in-defense-of-simulating-with-quantum-mechanics"
+      ],
+      "related": [
+        "touil-2024",
+        "blume-kohout-zurek-2006",
+        "gell-mann-hartle-1998",
+        "vidal-2003",
+        "arrighi-dowek-2011",
+        "carroll-nellenback-2019"
+      ],
+      "focus": "emergent-branches"
+    },
+    "touil-2024": {
+      "year": 2024,
+      "view": "branching-universe",
+      "venue": "Quantum 8, 1494 · 10 October",
+      "url": "https://quantum-journal.org/papers/q-2024-10-10-1494/",
+      "topic": "The branching universe",
+      "title": "Branching States as The Emergent Structure of a Quantum Universe",
+      "question": "Which correlations constrain a state to lie near branching form?",
+      "note": "Theorem around Eq. (11), arXiv:2208.05497. The global state is pure.",
+      "id": "touil-2024",
+      "authors": [
+        "Akram Touil",
+        "Fabio Anza",
+        "Sebastian Deffner",
+        "James P. Crutchfield"
+      ],
+      "anchors": [
+        "checkpoint-sufficiency"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-island-universe",
+        "the-architecture-of-many-worlds",
+        "in-defense-of-simulating-with-quantum-mechanics"
+      ],
+      "related": [
+        "wallace-2012",
+        "blume-kohout-zurek-2006",
+        "gell-mann-hartle-1998",
+        "vidal-2003",
+        "arrighi-dowek-2011",
+        "carroll-nellenback-2019"
+      ],
+      "focus": "emergent-branches"
+    },
+    "blume-kohout-zurek-2006": {
+      "year": 2006,
+      "view": "branching-universe",
+      "venue": "Physical Review A 73, 062310",
+      "url": "https://arxiv.org/abs/quant-ph/0505031",
+      "topic": "The branching universe",
+      "title": "Quantum Darwinism: Entanglement, Branches, and the Emergent Classicality of Redundantly Stored Quantum Information",
+      "question": "How many fragments independently carry the same information?",
+      "note": "The random and singly branching ensembles. Our decoder requires perfect recovery.",
+      "id": "blume-kohout-zurek-2006",
+      "authors": [
+        "Robin Blume-Kohout",
+        "Wojciech H. Zurek"
+      ],
+      "anchors": [
+        "island-factorization"
+      ],
+      "status": "Our mathematical model",
+      "proofs": [
+        "Research.productRecordCriterion",
+        "Research.residualInterference",
+        "Research.fragmentCapacity",
+        "Research.redundancyFront"
+      ],
+      "article_views": [
+        "the-island-universe",
+        "the-architecture-of-many-worlds",
+        "branching-universe"
+      ],
+      "related": [
+        "wallace-2012",
+        "touil-2024",
+        "gell-mann-hartle-1998",
+        "vidal-2003",
+        "arrighi-dowek-2011",
+        "carroll-nellenback-2019"
+      ],
+      "focus": "fragment-records"
+    },
+    "gell-mann-hartle-1998": {
+      "year": 1998,
+      "view": "branching-universe",
+      "venue": "Fourth Drexel Conference proceedings · preprint 1995",
+      "url": "https://arxiv.org/abs/gr-qc/9509054",
+      "topic": "The branching universe",
+      "title": "Strong Decoherence",
+      "question": "When does a later description preserve records of an earlier alternative?",
+      "note": "Conditions (1) and (2) in the abstract concern allowable extensions and persistence of records.",
+      "id": "gell-mann-hartle-1998",
+      "authors": [
+        "Murray Gell-Mann",
+        "James B. Hartle"
+      ],
+      "anchors": [
+        "checkpoint-sufficiency"
+      ],
+      "status": "Our mathematical model",
+      "proofs": [
+        "Research.reversibleSplitter",
+        "Research.phaseWitness",
+        "Research.survivingRecord"
+      ],
+      "article_views": [
+        "the-island-universe",
+        "the-architecture-of-many-worlds",
+        "in-defense-of-simulating-with-quantum-mechanics"
+      ],
+      "related": [
+        "wallace-2012",
+        "touil-2024",
+        "blume-kohout-zurek-2006",
+        "vidal-2003",
+        "arrighi-dowek-2011",
+        "carroll-nellenback-2019"
+      ],
+      "focus": "phase-memory"
+    },
+    "vidal-2003": {
+      "year": 2003,
+      "view": "branching-universe",
+      "venue": "Physical Review Letters 91, 147902",
+      "url": "https://arxiv.org/abs/quant-ph/0301063",
+      "topic": "The branching universe",
+      "title": "Efficient Classical Simulation of Slightly Entangled Quantum Computations",
+      "question": "What makes a quantum evolution cheap to represent classically?",
+      "note": "Preprint Eq. (4), Lemmas 1–2 and Theorem 1. The bound concerns a whole computation.",
+      "id": "vidal-2003",
+      "authors": [
+        "Guifré Vidal"
+      ],
+      "anchors": [
+        "work-without-measure"
+      ],
+      "status": "Our mathematical model",
+      "proofs": [
+        "Research.signObstruction"
+      ],
+      "article_views": [
+        "the-price-of-another-world",
+        "branching-universe"
+      ],
+      "related": [
+        "wallace-2012",
+        "touil-2024",
+        "blume-kohout-zurek-2006",
+        "gell-mann-hartle-1998",
+        "arrighi-dowek-2011",
+        "carroll-nellenback-2019"
+      ],
+      "focus": "coefficient-sign"
+    },
+    "arrighi-dowek-2011": {
+      "year": 2011,
+      "view": "branching-universe",
+      "venue": "arXiv:1102.1612",
+      "url": "https://arxiv.org/abs/1102.1612",
+      "topic": "The branching universe",
+      "title": "The physical Church-Turing thesis and the principles of quantum theory",
+      "question": "How far can locally stored information travel in a fixed time?",
+      "note": "§2, Gandy’s conditions, and the quantum generalization. We isolate the propagation premise.",
+      "id": "arrighi-dowek-2011",
+      "authors": [
+        "Pablo Arrighi",
+        "Gilles Dowek"
+      ],
+      "anchors": [
+        "island-factorization"
+      ],
+      "status": "Our mathematical model",
+      "proofs": [
+        "Research.propagationCone",
+        "Research.shiftBoundary",
+        "Research.recordFront",
+        "Research.redundancyFront"
+      ],
+      "article_views": [
+        "the-island-universe",
+        "the-architecture-of-many-worlds",
+        "branching-universe"
+      ],
+      "related": [
+        "wallace-2012",
+        "touil-2024",
+        "blume-kohout-zurek-2006",
+        "gell-mann-hartle-1998",
+        "vidal-2003",
+        "carroll-nellenback-2019"
+      ],
+      "focus": "record-cone"
+    },
+    "carroll-nellenback-2019": {
+      "year": 2019,
+      "view": "branching-universe",
+      "venue": "The Astronomical Journal 158, 117",
+      "url": "https://arxiv.org/abs/1902.04450",
+      "topic": "The branching universe",
+      "title": "The Fermi Paradox and the Aurora Effect: Exo-civilization Settlement, Expansion and Steady States",
+      "question": "Can an inhabited galaxy leave some systems unvisited?",
+      "note": "Finite settlement lifetimes and partial occupancy in the steady-state model.",
+      "id": "carroll-nellenback-2019",
+      "authors": [
+        "Jonathan Carroll-Nellenback",
+        "Adam Frank",
+        "Jason Wright",
+        "Caleb Scharf"
+      ],
+      "anchors": [
+        "fermi-question"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "branching-universe"
+      ],
+      "related": [
+        "wallace-2012",
+        "touil-2024",
+        "blume-kohout-zurek-2006",
+        "gell-mann-hartle-1998",
+        "vidal-2003",
+        "arrighi-dowek-2011"
+      ],
+      "focus": "historical-substitution"
     }
   },
   "proofs": {
@@ -393,8 +668,21 @@
     "Research.shareComparison": {
       "file": "Research/Multiplicity.lean",
       "code": "theorem shareComparison (s b t c : Rat) (hs : 0 < s + b) (ht : 0 < t + c) :\n    share s (s + b) < share t (t + c) ↔ s * c < t * b := by\n  unfold share\n  rw [Rat.lt_div_iff ht, Rat.div_def, Rat.mul_assoc, Rat.mul_comm (s + b)⁻¹,\n      ← Rat.mul_assoc, ← Rat.div_def, Rat.div_lt_iff hs]\n  grind",
-      "summary": "Compare simulated shares using base populations",
+      "summary": "Compare shares using each class and its complement",
       "name": "Research.shareComparison",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "two-class-replication",
+      "papers": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.shareEquality": {
+      "file": "Research/Multiplicity.lean",
+      "code": "theorem shareEquality (s b t c : Rat) (hs : 0 < s + b) (ht : 0 < t + c) :\n    share s (s + b) = share t (t + c) ↔ s * c = t * b := by\n  have up := shareComparison s b t c hs ht\n  have down := shareComparison t c s b ht hs\n  grind",
+      "summary": "Characterize when two class shares are equal",
+      "name": "Research.shareEquality",
       "kind": "extension",
       "label": "Our extension",
       "claim": "two-class-replication",
@@ -616,8 +904,8 @@
     },
     "Research.checkpointCriterion": {
       "file": "Research/Histories.lean",
-      "code": "theorem checkpointCriterion (runs past future overhead : Nat) :\n    checkpointCost runs past future overhead < independentCost runs past future ↔\n      overhead < (runs - 1) * past := by\n  unfold checkpointCost independentCost\n  rw [Nat.mul_add, Nat.sub_mul, Nat.one_mul]\n  omega",
-      "summary": "Find the break-even overhead",
+      "code": "theorem checkpointCriterion (past overhead : Nat) (costs : List Nat) :\n    checkpointCost past overhead costs < independentCost past costs ↔\n      overhead < (costs.length - 1) * past := by\n  cases costs with\n  | nil => simp [checkpointCost, independentCost]\n  | cons cost rest =>\n    simpa [Nat.add_comm 1] using\n      checkpointBudget past overhead 1 (cost :: rest) (by simp)",
+      "summary": "Find strict savings with unequal continuation costs",
       "name": "Research.checkpointCriterion",
       "kind": "abstraction",
       "label": "Our abstraction",
@@ -626,9 +914,21 @@
         "schwitzgebel-2013"
       ]
     },
+    "Research.checkpointBudget": {
+      "file": "Research/Histories.lean",
+      "code": "theorem checkpointBudget (past overhead extra : Nat) (costs : List Nat)\n    (nonempty : 0 < costs.length) :\n    checkpointCost past overhead costs + extra ≤ independentCost past costs ↔\n      overhead + extra ≤ (costs.length - 1) * past := by\n  have prefixFits : past ≤ costs.length * past := by\n    simpa using Nat.mul_le_mul_right past nonempty\n  unfold checkpointCost independentCost\n  rw [Nat.sub_mul, Nat.one_mul]\n  omega",
+      "summary": "Price extra jobs within the original budget",
+      "name": "Research.checkpointBudget",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "checkpoint-savings",
+      "papers": [
+        "schwitzgebel-2013"
+      ]
+    },
     "Research.separatingBudget": {
       "file": "Research/Histories.lean",
-      "code": "theorem separatingBudget (runs past future overhead : Nat) :\n    (∃ budget, checkpointCost runs past future overhead ≤ budget ∧\n      budget < independentCost runs past future) ↔ overhead < (runs - 1) * past := by\n  rw [← checkpointCriterion]\n  constructor\n  · rintro ⟨_, h, k⟩\n    exact Nat.lt_of_le_of_lt h k\n  · exact fun h => ⟨_, Nat.le_refl _, h⟩",
+      "code": "theorem separatingBudget (past overhead : Nat) (costs : List Nat) :\n    (∃ budget, checkpointCost past overhead costs ≤ budget ∧\n      budget < independentCost past costs) ↔ overhead < (costs.length - 1) * past := by\n  rw [← checkpointCriterion]\n  constructor\n  · rintro ⟨_, h, k⟩\n    exact Nat.lt_of_le_of_lt h k\n  · exact fun h => ⟨_, Nat.le_refl _, h⟩",
       "summary": "Identify when only branching fits the budget",
       "name": "Research.separatingBudget",
       "kind": "abstraction",
@@ -741,7 +1041,7 @@
     },
     "Research.evidenceDirection": {
       "file": "Research/Evidence.lean",
-      "code": "theorem evidenceDirection (S B x y q : Rat) (hs : 0 < S) (hb : 0 < B)\n    (observed : conditionalShare S B x y = some q) :\n    (share S (S+B) < q ↔ y < x) ∧ (q < share S (S+B) ↔ x < y) ∧\n      (q = share S (S+B) ↔ x = y) := by\n  unfold conditionalShare at observed\n  split at observed\n  · obtain ⟨_,_,_,_,_,_,pos⟩ := ‹0 ≤ S ∧ _›\n    cases observed\n    have total : 0 < S+B := by grind\n    have up := shareComparison S B (S*x) (B*y) total pos\n    have down := shareComparison (S*x) (B*y) S B pos total\n    have forward := Rat.mul_lt_mul_left (a := y) (b := x) (Rat.mul_pos hs hb)\n    have reverse := Rat.mul_lt_mul_left (a := x) (b := y) (Rat.mul_pos hs hb)\n    grind\n  · contradiction",
+      "code": "theorem evidenceDirection (S B x y q : Rat) (hs : 0 < S) (hb : 0 < B)\n    (observed : conditionalShare S B x y = some q) :\n    (share S (S+B) < q ↔ y < x) ∧ (q < share S (S+B) ↔ x < y) ∧\n      (q = share S (S+B) ↔ x = y) := by\n  unfold conditionalShare at observed\n  split at observed\n  · obtain ⟨_,_,_,_,_,_,pos⟩ := ‹0 ≤ S ∧ _›\n    cases observed\n    have total : 0 < S+B := by grind\n    have up := shareComparison S B (S*x) (B*y) total pos\n    have down := shareComparison (S*x) (B*y) S B pos total\n    have forward := Rat.mul_lt_mul_left (a := y) (b := x) (Rat.mul_pos hs hb)\n    have reverse := Rat.mul_lt_mul_left (a := x) (b := y) (Rat.mul_pos hs hb)\n    have equal := shareEquality (S*x) (B*y) S B pos total\n    grind\n  · contradiction",
       "summary": "Characterize increases, decreases and equality",
       "name": "Research.evidenceDirection",
       "kind": "extension",
@@ -751,7 +1051,7 @@
     },
     "Research.evidenceMajority": {
       "file": "Research/Evidence.lean",
-      "code": "theorem evidenceMajority (S B x y q : Rat)\n    (observed : conditionalShare S B x y = some q) :\n    (q < 1/2 ↔ S*x < B*y) ∧ (1/2 < q ↔ B*y < S*x) ∧\n      (q = 1/2 ↔ S*x = B*y) := by\n  unfold conditionalShare at observed\n  split at observed\n  · obtain ⟨_,_,_,_,_,_,pos⟩ := ‹0 ≤ S ∧ _›\n    cases observed\n    have two : (0:Rat) < 1+1 := by decide +kernel\n    have left := shareComparison (S*x) (B*y) 1 1 pos two\n    have right := shareComparison 1 1 (S*x) (B*y) two pos\n    rw [show (1:Rat)/2 = share 1 (1+1) by decide +kernel]\n    grind\n  · contradiction",
+      "code": "theorem evidenceMajority (S B x y q : Rat)\n    (observed : conditionalShare S B x y = some q) :\n    (q < 1/2 ↔ S*x < B*y) ∧ (1/2 < q ↔ B*y < S*x) ∧\n      (q = 1/2 ↔ S*x = B*y) := by\n  unfold conditionalShare at observed\n  split at observed\n  · obtain ⟨_,_,_,_,_,_,pos⟩ := ‹0 ≤ S ∧ _›\n    cases observed\n    have two : (0:Rat) < 1+1 := by decide +kernel\n    have left := shareComparison (S*x) (B*y) 1 1 pos two\n    have right := shareComparison 1 1 (S*x) (B*y) two pos\n    have equal := shareEquality (S*x) (B*y) 1 1 pos two\n    rw [show (1:Rat)/2 = share 1 (1+1) by decide +kernel]\n    grind\n  · contradiction",
       "summary": "Find the majority threshold including ties",
       "name": "Research.evidenceMajority",
       "kind": "extension",
@@ -819,19 +1119,9 @@
       "claim": "past-counts",
       "papers": []
     },
-    "Research.variedContinuations": {
-      "file": "Research/Branching.lean",
-      "code": "theorem variedContinuations (past overhead : Nat) (costs : List Nat) :\n    past + costs.sum + overhead < (costs.map (fun c => past+c)).sum ↔\n      overhead < (costs.length-1)*past := by\n  have total : (costs.map (fun c => past+c)).sum = costs.length*past + costs.sum := by\n    induction costs with\n    | nil => simp\n    | cons c rest ih =>\n      simp only [List.map_cons, List.sum_cons, ih, List.length_cons, Nat.succ_mul]\n      omega\n  rw [total, Nat.sub_mul, Nat.one_mul]\n  omega",
-      "summary": "Allow a different cost for every continuation",
-      "name": "Research.variedContinuations",
-      "kind": "extension",
-      "label": "Our extension",
-      "claim": "work-without-measure",
-      "papers": []
-    },
     "Research.cheaperButDisputed": {
       "file": "Research/Branching.lean",
-      "code": "theorem cheaperButDisputed (n past future overhead : Nat) (saves : overhead < (n-1)*past) :\n    (∃ budget, checkpointCost n past future overhead ≤ budget ∧\n      budget < independentCost n past future) ∧\n    executionMass 1 n < pathMass 1 n := by\n  refine ⟨(separatingBudget n past future overhead).mpr saves, ?_⟩\n  change 1 < n\n  by_cases h : 1 < n\n  · exact h\n  · rw [show n - 1 = 0 by omega, Nat.zero_mul] at saves\n    omega",
+      "code": "theorem cheaperButDisputed (past overhead : Nat) (costs : List Nat)\n    (saves : overhead < (costs.length - 1) * past) :\n    (∃ budget, checkpointCost past overhead costs ≤ budget ∧\n      budget < independentCost past costs) ∧\n    executionMass 1 costs.length < pathMass 1 costs.length := by\n  refine ⟨(separatingBudget past overhead costs).mpr saves, ?_⟩\n  change 1 < costs.length\n  by_cases h : 1 < costs.length\n  · exact h\n  · rw [show costs.length - 1 = 0 by omega, Nat.zero_mul] at saves\n    omega",
       "summary": "Separate affordability from observer accounting",
       "name": "Research.cheaperButDisputed",
       "kind": "synthesis",
@@ -841,8 +1131,8 @@
     },
     "Research.sharingConflict": {
       "file": "Research/Branching.lean",
-      "code": "theorem sharingConflict (m : PastMeasure) (shared : sharingInvariant m)\n    (localPast : futureIndependent m) : m 2 2 = m 1 1 := by\n  rw [shared 2 2 (by decide) (by decide), localPast 2 (by decide)]",
-      "summary": "Prove the two-copy conflict without normalization",
+      "code": "theorem sharingConflict (m : PastMeasure) (shared : sharingInvariant m)\n    (localPast : futureIndependent m) (n : Nat) (positive : 0 < n) :\n    m n n = m 1 1 := by\n  rw [shared n n positive (Nat.le_refl _), localPast n positive]",
+      "summary": "Rule out copy sensitivity at every positive copy count",
       "name": "Research.sharingConflict",
       "kind": "extension",
       "label": "Our extension",
@@ -859,16 +1149,6 @@
       "claim": "branching-conflict",
       "papers": []
     },
-    "Research.pathsDependOnFuture": {
-      "file": "Research/Branching.lean",
-      "code": "theorem pathsDependOnFuture (m : PastMeasure) (shared : sharingInvariant m)\n    (copies : countsCopies m) (n : Nat) (many : 1 < n) : m 1 1 < m 1 n := by\n  rw [pathCharacterization m shared copies 1 n (by decide) (by omega),\n      copies 1 (by decide)]\n  exact many",
-      "summary": "Extend the conflict to every larger path count",
-      "name": "Research.pathsDependOnFuture",
-      "kind": "extension",
-      "label": "Our extension",
-      "claim": "branching-conflict",
-      "papers": []
-    },
     "Research.prefixRefinement": {
       "file": "Research/Branching.lean",
       "code": "theorem prefixRefinement {H : Type} (mass : H → Rat) (children : H → List Rat) :\n    (∀ h, (children h).sum = mass h) ↔\n    (∀ (group : List H) (likelihood : H → Rat),\n      (group.map fun h => ((children h).map fun w => w * likelihood h).sum).sum =\n      (group.map fun h => mass h * likelihood h).sum) := by\n  have distribute (ws : List Rat) (r : Rat) :\n      (ws.map fun w => w*r).sum = ws.sum*r := by\n    induction ws with\n    | nil => simp\n    | cons w rest ih => simp only [List.map_cons, List.sum_cons, ih, Rat.add_mul]\n  constructor\n  · intro balanced group likelihood\n    apply congrArg List.sum\n    apply List.map_congr_left\n    intro h _\n    exact (distribute _ _).trans (congrArg (· * likelihood h) (balanced h))\n  · intro preserve h\n    simpa [distribute, Rat.add_zero] using preserve [h] (fun _ => 1)",
@@ -879,19 +1159,9 @@
       "claim": "prefix-refinement",
       "papers": []
     },
-    "Research.prefixShareCriterion": {
-      "file": "Research/Branching.lean",
-      "code": "theorem prefixShareCriterion (a b : Rat) (xs ys : List Rat)\n    (ha : 0 < a) (hb : 0 < b) (total : 0 < xs.sum + ys.sum) :\n    share xs.sum (xs.sum + ys.sum) = share a (a+b) ↔\n      xs.sum * b = a * ys.sum := by\n  have up := shareComparison a b xs.sum ys.sum (by grind) total\n  have down := shareComparison xs.sum ys.sum a b total (by grind)\n  grind",
-      "summary": "Test proportional changes against a moving comparison class",
-      "name": "Research.prefixShareCriterion",
-      "kind": "synthesis",
-      "label": "Our synthesis",
-      "claim": "prefix-refinement",
-      "papers": []
-    },
     "Research.fixedReferenceRefinement": {
       "file": "Research/Branching.lean",
-      "code": "theorem fixedReferenceRefinement (a b : Rat) (xs : List Rat)\n    (ha : 0 < a) (hb : 0 < b) (hx : 0 ≤ xs.sum) :\n    share xs.sum (xs.sum + b) = share a (a+b) ↔ xs.sum = a := by\n  have test := prefixShareCriterion a b xs [b] ha hb (by simp; grind)\n  simp only [List.sum_cons, List.sum_nil, Rat.add_zero] at test\n  rw [test]\n  have cancel := Rat.mul_lt_mul_right (a := xs.sum) (b := a) hb\n  have reverse := Rat.mul_lt_mul_right (a := a) (b := xs.sum) hb\n  grind",
+      "code": "theorem fixedReferenceRefinement (a b : Rat) (xs : List Rat)\n    (ha : 0 < a) (hb : 0 < b) (hx : 0 ≤ xs.sum) :\n    share xs.sum (xs.sum + b) = share a (a+b) ↔ xs.sum = a := by\n  rw [shareEquality _ _ _ _ (by grind) (by grind)]\n  have cancel := Rat.mul_lt_mul_right (a := xs.sum) (b := a) hb\n  have reverse := Rat.mul_lt_mul_right (a := a) (b := xs.sum) hb\n  grind",
       "summary": "Hold the comparison weight fixed",
       "name": "Research.fixedReferenceRefinement",
       "kind": "extension",
@@ -901,7 +1171,7 @@
     },
     "Research.mergeOrDuplicate": {
       "file": "Research/Branching.lean",
-      "code": "theorem mergeOrDuplicate (left right : List Nat) (a b : Nat) :\n    representedMass (left ++ a :: b :: right) =\n      representedMass (left ++ (a+b) :: right) ∧\n    representedMass (left ++ left) = 2 * representedMass left := by\n  simp [representedMass, Nat.add_assoc, Nat.two_mul]",
+      "code": "theorem mergeOrDuplicate (left right : List Nat) (a b : Nat) :\n    (left ++ a :: b :: right).sum = (left ++ (a+b) :: right).sum ∧\n    (left ++ left).sum = 2 * left.sum := by\n  simp [Nat.add_assoc, Nat.two_mul]",
       "summary": "Check the bookkeeping for merges and duplication",
       "name": "Research.mergeOrDuplicate",
       "kind": "abstraction",
@@ -911,7 +1181,7 @@
     },
     "Research.positionAmbiguity": {
       "file": "Research/Branching.lean",
-      "code": "theorem positionAmbiguity (m : PastMeasure) :\n    ¬ (m 1 2 = representedMass [2] ∧ m 1 2 = representedMass [1]) := by\n  simp [representedMass]\n  omega",
+      "code": "theorem positionAmbiguity (m : PastMeasure) :\n    ¬ (m 1 2 = [2].sum ∧ m 1 2 = [1].sum) := by\n  simp\n  omega",
       "summary": "Show why two counts cannot recover position labels",
       "name": "Research.positionAmbiguity",
       "kind": "counterexample",
@@ -921,7 +1191,7 @@
     },
     "Research.islandFactorization": {
       "file": "Research/Islands.lean",
-      "code": "theorem islandFactorization {A B : Type} (a₀ : A) (b₀ : B) (step : A × B → A × B) :\n    isolated step ↔ ∃ f : A → A, ∃ g : B → B, ∀ a b, step (a,b) = (f a, g b) := by\n  constructor\n  · intro h\n    exact ⟨fun a => (step (a,b₀)).1, fun b => (step (a₀,b)).2,\n      fun a b => Prod.ext (h.1 a b b₀) (h.2 b a a₀)⟩\n  · rintro ⟨f,g,h⟩\n    constructor <;> intros <;> simp only [h]",
+      "code": "theorem islandFactorization {A B : Type} (a₀ : A) (b₀ : B) (step : A × B → A × B) :\n    isolated step ↔ ∃ f : A → A, ∃ g : B → B, ∀ a b, step (a,b) = (f a, g b) := by\n  constructor\n  · rintro ⟨localA, localB⟩\n    obtain ⟨f, hf⟩ := (labelFactorization Prod.fst (fun p => (step p).1) a₀).mp\n      (by\n        rintro ⟨a, b⟩ ⟨a', b'⟩ same\n        change a = a' at same\n        subst a'\n        exact localA a b b')\n    obtain ⟨g, hg⟩ := (labelFactorization Prod.snd (fun p => (step p).2) b₀).mp\n      (by\n        rintro ⟨a, b⟩ ⟨a', b'⟩ same\n        change b = b' at same\n        subst b'\n        exact localB b a a')\n    exact ⟨f, g, fun a b => Prod.ext (hf (a,b)).symm (hg (a,b)).symm⟩\n  · rintro ⟨f,g,h⟩\n    constructor <;> intros <;> simp only [h]",
       "summary": "Factor a joint update into two local functions",
       "name": "Research.islandFactorization",
       "kind": "abstraction",
@@ -949,11 +1219,61 @@
       "claim": "correlated-islands",
       "papers": []
     },
+    "Research.remotePulseComparison": {
+      "file": "Research/Identifiability.lean",
+      "code": "theorem remotePulseComparison (distance : Nat) (remote : 0 < distance) :\n    let prepare (pulse : Bool) (i : Nat) := pulse && decide (i = distance)\n    let stationary (pulse : Bool) (t : Nat) := evolve id (prepare pulse) t 0\n    let relay (pulse : Bool) (t : Nat) := evolve (fun s j => s (j + 1)) (prepare pulse) t 0\n    (∀ t, stationary false t = relay false t) ∧\n    (∀ pulse t, t < distance → stationary pulse t = relay pulse t) ∧\n    stationary true distance = false ∧ relay true distance = true := by\n  dsimp only\n  have stationary (pulse : Bool) (t : Nat) :\n      evolve id (fun i : Nat => pulse && decide (i = distance)) t 0 = false := by\n    induction t with\n    | zero => simp [evolve, Nat.ne_of_lt remote]\n    | succ t ih => exact ih\n  refine ⟨fun t => ?_, fun pulse t early => ?_, stationary true distance, ?_⟩\n  · rw [stationary false t, shiftBoundary]\n    rfl\n  · rw [stationary pulse t, shiftBoundary, Nat.zero_add]\n    simp [Nat.ne_of_lt early]\n  · rw [shiftBoundary, Nat.zero_add]\n    simp",
+      "summary": "Find the first endpoint observation that distinguishes a stationary system from a relay",
+      "name": "Research.remotePulseComparison",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "correlated-islands",
+      "papers": []
+    },
+    "Research.labelFactorization": {
+      "file": "Research/Histories.lean",
+      "code": "theorem labelFactorization {State Label Output : Type} (label : State → Label)\n    (output : State → Output) (fallback : Output) :\n    (∀ x y, label x = label y → output x = output y) ↔\n      ∃ read : Label → Output, ∀ x, read (label x) = output x := by\n  classical\n  constructor\n  · intro constant\n    let read (l : Label) : Output :=\n      if h : ∃ x, label x = l then output (Classical.choose h) else fallback\n    refine ⟨read, fun x => ?_⟩\n    have existsState : ∃ y, label y = label x := ⟨x, rfl⟩\n    unfold read\n    rw [dif_pos existsState]\n    exact constant _ x (Classical.choose_spec existsState)\n  · rintro ⟨read, h⟩ x y same\n    rw [← h x, ← h y, same]",
+      "summary": "Characterize when a label suffices for a deterministic output",
+      "name": "Research.labelFactorization",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "checkpoint-sufficiency",
+      "papers": []
+    },
     "Research.insufficientCheckpoint": {
       "file": "Research/Islands.lean",
-      "code": "theorem insufficientCheckpoint {regions labels : Nat} {α : Type}\n    (more : labels < regions) (past : Fin regions → Fin labels) (future : Fin regions → α)\n    (unique : ∀ i j, past i = past j → future i = future j → i = j) :\n    ¬ ∃ resume : Fin labels → α, ∀ i, resume (past i) = future i := by\n  obtain ⟨i,j,_,same,different⟩ := divergentContinuations more past future unique\n  rintro ⟨resume,h⟩\n  exact different ((h i).symm.trans ((congrArg resume same).trans (h j)))",
-      "summary": "Rule out deterministic replay from a coarse label",
+      "code": "theorem insufficientCheckpoint {regions labels : Nat} {α : Type}\n    (more : labels < regions) (past : Fin regions → Fin labels) (future : Fin regions → α)\n    (unique : ∀ i j, past i = past j → future i = future j → i = j) :\n    ¬ ∃ resume : Fin labels → α, ∀ i, resume (past i) = future i := by\n  obtain ⟨i,j,_,same,different⟩ := divergentContinuations more past future unique\n  intro replay\n  exact different ((labelFactorization past future (future i)).mpr replay i j same)",
+      "summary": "Apply the criterion to repeated past labels",
       "name": "Research.insufficientCheckpoint",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "checkpoint-sufficiency",
+      "papers": []
+    },
+    "Research.localCheckpoint": {
+      "file": "Research/Identifiability.lean",
+      "code": "theorem localCheckpoint {S : Type} (fallback : S) (step : (Nat → S) → Nat → S)\n    (radius horizon : Nat)\n    (locality : ∀ x y i, (∀ j, j ≤ i + radius → i ≤ j + radius → x j = y j) →\n      step x i = step y i) :\n    ∃ replay : (Fin (horizon * radius + 1) → S) → Fin (horizon + 1) → S,\n      ∀ x t, replay (fun j => x j.val) t = evolve step x t.val 0 := by\n  let checkpoint (x : Nat → S) (j : Fin (horizon * radius + 1)) := x j.val\n  let transcript (x : Nat → S) (t : Fin (horizon + 1)) := evolve step x t.val 0\n  obtain ⟨replay, correct⟩ := (labelFactorization checkpoint transcript (fun _ => fallback)).mp (by\n    intro x y same\n    funext t\n    apply propagationCone step radius locality\n    intro j upper _\n    have ht : t.val ≤ horizon := by omega\n    have hj : j < horizon * radius + 1 := by\n      have bound := Nat.mul_le_mul_right radius ht\n      omega\n    exact congrFun same ⟨j, hj⟩)\n  exact ⟨replay, fun x t => congrFun (correct x) t⟩",
+      "summary": "Replay an endpoint transcript from its backward cone",
+      "name": "Research.localCheckpoint",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "checkpoint-sufficiency",
+      "papers": []
+    },
+    "Research.shiftCheckpointExact": {
+      "file": "Research/Identifiability.lean",
+      "code": "theorem shiftCheckpointExact {S Label : Type} (fallback : S) (horizon : Nat)\n    (label : (Nat → S) → Label) :\n    (∃ replay : Label → Fin (horizon + 1) → S,\n      ∀ x t, replay (label x) t = evolve (fun s j => s (j + 1)) x t.val 0) ↔\n    (∀ x y, label x = label y → ∀ j : Fin (horizon + 1), x j.val = y j.val) := by\n  simp only [shiftBoundary, Nat.zero_add]\n  let window (x : Nat → S) (t : Fin (horizon + 1)) := x t.val\n  simpa only [funext_iff, window] using\n    (labelFactorization label window (fun _ => fallback)).symm",
+      "summary": "Characterize every exact endpoint checkpoint for a shift",
+      "name": "Research.shiftCheckpointExact",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "checkpoint-sufficiency",
+      "papers": []
+    },
+    "Research.interventionProjection": {
+      "file": "Research/Identifiability.lean",
+      "code": "theorem interventionProjection {State View Action : Type}\n    (project : State → View) (step : State → Action → State)\n    (viewStep : View → Action → View)\n    (commutes : ∀ s a, project (step s a) = viewStep (project s) a)\n    (initial : State) (actions : List Action) :\n    project (actions.foldl step initial) = actions.foldl viewStep (project initial) := by\n  induction actions generalizing initial with\n  | nil => rfl\n  | cons action rest ih =>\n    simp only [List.foldl_cons, ih, commutes]",
+      "summary": "Preserve responses when each allowed action respects a projection",
+      "name": "Research.interventionProjection",
       "kind": "extension",
       "label": "Our extension",
       "claim": "checkpoint-sufficiency",
@@ -1007,6 +1327,169 @@
       "kind": "abstraction",
       "label": "Our abstraction",
       "claim": "type-selection",
+      "papers": []
+    },
+    "Research.reversibleSplitter": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem reversibleSplitter (x y : Rat) :\n    splitter (splitter (x,y)) = (x,y) ∧\n    (splitter (x,y)).1 * (splitter (x,y)).1 +\n      (splitter (x,y)).2 * (splitter (x,y)).2 = x*x + y*y := by\n  simp only [splitter, Prod.mk.injEq]\n  grind",
+      "summary": "Check inversion and norm preservation",
+      "name": "Research.reversibleSplitter",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "phase-memory",
+      "papers": [
+        "gell-mann-hartle-1998"
+      ]
+    },
+    "Research.phaseWitness": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem phaseWitness :\n    let p := splitter (1,0)\n    let q := (p.1, -p.2)\n    (p.1*p.1, p.2*p.2) = (q.1*q.1, q.2*q.2) ∧\n    (splitter p).2 = 0 ∧ (splitter q).2 = 24/25 := by decide +kernel",
+      "summary": "Recombine equal intensities with different signs",
+      "name": "Research.phaseWitness",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "phase-memory",
+      "papers": [
+        "gell-mann-hartle-1998"
+      ]
+    },
+    "Research.survivingRecord": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem survivingRecord {H S E : Type} (run : H → S × E) (read : E → H)\n    (correct : ∀ h, read (run h).2 = h) (a b : H) (different : a ≠ b) :\n    run a ≠ run b := by\n  have decode : Function.LeftInverse (fun p => read p.2) run := correct\n  exact fun merged => different (decode.injective merged)",
+      "summary": "Test a proposed merger against one surviving record",
+      "name": "Research.survivingRecord",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "phase-memory",
+      "papers": [
+        "gell-mann-hartle-1998"
+      ]
+    },
+    "Research.productRecordCriterion": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem productRecordCriterion (a b : Rat) (ha : a ≠ 0) (hb : b ≠ 0)\n    (overlaps : List Rat) :\n    a*a + b*b + 2*a*b*(overlaps.foldr (· * ·) 1) = a*a + b*b ↔\n      (0 : Rat) ∈ overlaps := by\n  have zero : overlaps.foldr (· * ·) (1 : Rat) = 0 ↔ (0 : Rat) ∈ overlaps := by\n    induction overlaps with\n    | nil => simp\n    | cons x xs ih =>\n      simp only [List.foldr_cons, Rat.mul_eq_zero, ih, List.mem_cons]\n      grind\n  have nz : (2:Rat)*a*b ≠ 0 := by simp [Rat.mul_eq_zero,ha,hb]\n  rw [← zero, ← Rat.mul_eq_zero (a := 2*a*b) |>.trans (or_iff_right nz)]\n  grind",
+      "summary": "Find when the product-record cross term vanishes",
+      "name": "Research.productRecordCriterion",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "fragment-records",
+      "papers": [
+        "blume-kohout-zurek-2006"
+      ]
+    },
+    "Research.residualInterference": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem residualInterference (a b q : Rat) (overlaps : List Rat)\n    (bound : ∀ x ∈ overlaps, x*x ≤ q) :\n    let term := 2*a*b*(overlaps.foldr (· * ·) 1)\n    term*term ≤ (2*a*b)*(2*a*b)*q^overlaps.length := by\n  have sq (x : Rat) : 0 ≤ x*x := by\n    by_cases h : 0 ≤ x\n    · exact Rat.mul_nonneg h h\n    have neg : 0 ≤ -x := by grind\n    have pos := Rat.mul_nonneg neg neg\n    grind\n  have estimate : (overlaps.foldr (· * ·) (1:Rat)) * (overlaps.foldr (· * ·) 1)\n      ≤ q^overlaps.length := by\n    induction overlaps with\n    | nil => simp [Rat.pow_zero, Rat.le_refl]\n    | cons x xs ih =>\n      have head := bound x (by simp)\n      have tail := ih (fun y hy => bound y (by simp [hy]))\n      let t := xs.foldr (· * ·) (1:Rat)\n      have first := Rat.mul_le_mul_of_nonneg_left head (sq t)\n      have second := Rat.mul_le_mul_of_nonneg_right tail (Rat.le_trans (sq x) head)\n      simp only [List.length_cons, List.foldr_cons, Rat.pow_succ]\n      rw [show x*t*(x*t) = t*t*(x*x) by grind]\n      exact Rat.le_trans first second\n  have scaled := Rat.mul_le_mul_of_nonneg_left estimate (sq (2*a*b))\n  dsimp only\n  have regroup (x y : Rat) : x*y*(x*y) = x*x*(y*y) := by grind\n  rw [regroup (2*a*b)]\n  exact scaled",
+      "summary": "Bound residual interference for imperfect product records",
+      "name": "Research.residualInterference",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "fragment-records",
+      "papers": [
+        "blume-kohout-zurek-2006"
+      ]
+    },
+    "Research.fragmentCapacity": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem fragmentCapacity {histories symbols : Nat}\n    (write : Fin histories → Fin symbols) (read : Fin symbols → Fin histories)\n    (correct : ∀ h, read (write h) = h) : histories ≤ symbols := by\n  apply Nat.le_of_not_lt\n  intro excess\n  obtain ⟨i,j,ne,eq⟩ := repeatedPast excess write\n  exact ne (Function.LeftInverse.injective correct eq)",
+      "summary": "Bound alternatives recoverable from any single fragment",
+      "name": "Research.fragmentCapacity",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "fragment-records",
+      "papers": [
+        "blume-kohout-zurek-2006"
+      ]
+    },
+    "Research.signObstruction": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem signObstruction :\n    (∃ x y u v : Rat, x*u = 1 ∧ x*v = 1 ∧ y*u = 1 ∧ y*v = 1) ∧\n    ¬ (∃ x y u v : Rat, x*u = 1 ∧ x*v = 1 ∧ y*u = 1 ∧ y*v = -1) := by\n  refine ⟨⟨1,1,1,1,by decide +kernel⟩, ?_⟩\n  rintro ⟨x,y,u,v,a,b,c,d⟩\n  have minor : x*u*(y*v) = x*v*(y*u) := by grind\n  rw [a,b,c,d] at minor\n  exact absurd minor (by decide +kernel)",
+      "summary": "Test a two-by-two product representation",
+      "name": "Research.signObstruction",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "coefficient-sign",
+      "papers": [
+        "vidal-2003"
+      ]
+    },
+    "Research.propagationCone": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem propagationCone {S : Type} (step : (Nat → S) → Nat → S) (r : Nat)\n    (locality : ∀ x y i, (∀ j, j ≤ i+r → i ≤ j+r → x j = y j) → step x i = step y i)\n    (x y : Nat → S) (n i : Nat)\n    (agree : ∀ j, j ≤ i+n*r → i ≤ j+n*r → x j = y j) :\n    evolve step x n i = evolve step y n i := by\n  induction n generalizing i with\n  | zero => exact agree i (by simp) (by simp)\n  | succ n ih =>\n    simp only [Nat.succ_mul] at agree\n    apply locality\n    intro j hj hj'\n    exact ih j fun k hk hk' => agree k (by omega) (by omega)",
+      "summary": "Propagate agreement on the backwards cone",
+      "name": "Research.propagationCone",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "record-cone",
+      "papers": [
+        "arrighi-dowek-2011"
+      ]
+    },
+    "Research.shiftBoundary": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem shiftBoundary {S : Type} (x : Nat → S) (n i : Nat) :\n    evolve (fun s j => s (j+1)) x n i = x (i+n) := by\n  induction n generalizing i with\n  | zero => rfl\n  | succ n ih =>\n    simp only [evolve, ih]\n    congr 1\n    omega",
+      "summary": "Reach the cone boundary with one uniform rule",
+      "name": "Research.shiftBoundary",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "record-cone",
+      "papers": [
+        "arrighi-dowek-2011"
+      ]
+    },
+    "Research.recordFront": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem recordFront {S : Type} (step : (Nat → S) → Nat → S) (r : Nat)\n    (locality : ∀ x y i, (∀ j, j ≤ i+r → i ≤ j+r → x j = y j) → step x i = step y i)\n    (prepare : Bool → Nat → S) (src i n : Nat)\n    (only : ∀ j, j ≠ src → prepare false j = prepare true j)\n    (decode : S → Bool) (correct : ∀ b, decode (evolve step (prepare b) n i) = b) :\n    src ≤ i+n*r ∧ i ≤ src+n*r := by\n  apply Classical.byContradiction\n  intro outside\n  have same := propagationCone step r locality (prepare false) (prepare true) n i\n    (fun j l h => only j (by intro eq; subst j; exact outside ⟨l,h⟩))\n  exact Bool.false_ne_true ((correct false).symm.trans ((congrArg decode same).trans (correct true)))",
+      "summary": "Constrain the position of a perfect local decoder",
+      "name": "Research.recordFront",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "record-cone",
+      "papers": [
+        "arrighi-dowek-2011"
+      ]
+    },
+    "Research.redundancyFront": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem redundancyFront {S : Type} (step : (Nat → S) → Nat → S) (r : Nat)\n    (locality : ∀ x y i, (∀ j, j ≤ i+r → i ≤ j+r → x j = y j) → step x i = step y i)\n    (prepare : Bool → Nat → S) (n count : Nat)\n    (only : ∀ j, j ≠ 0 → prepare false j = prepare true j)\n    (site : Fin count → Nat) (distinct : ∀ i j, site i = site j → i = j)\n    (read : Fin count → S → Bool)\n    (correct : ∀ i b, read i (evolve step (prepare b) n (site i)) = b) :\n    count ≤ n*r + 1 := by\n  have bound (i : Fin count) : site i < n*r+1 := by\n    have reach := (recordFront step r locality prepare 0 (site i) n only (read i) (correct i)).2\n    omega\n  apply Nat.le_of_not_lt\n  intro tooMany\n  obtain ⟨i,j,ne,eq⟩ := repeatedPast tooMany (fun i => ⟨site i,bound i⟩)\n  exact ne (distinct i j (congrArg Fin.val eq))",
+      "summary": "Combine a local cone with a count of distinct record locations",
+      "name": "Research.redundancyFront",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "redundancy-front",
+      "papers": [
+        "arrighi-dowek-2011",
+        "blume-kohout-zurek-2006"
+      ]
+    },
+    "Research.spatialDiversityLimit": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem spatialDiversityLimit {regions seeds : Nat} {E : Type}\n    (more : seeds < regions) (seed : Fin regions → Fin seeds) (env : Fin regions → E)\n    (step : Fin seeds × E → Fin seeds × E) (sep : isolated step) :\n    ∃ i j, i ≠ j ∧ ∀ n,\n      (evolve step (seed i, env i) n).1 = (evolve step (seed j, env j) n).1 := by\n  obtain ⟨i,j,ne,same⟩ := repeatedPast more seed\n  obtain ⟨f,g,h⟩ := islandEvolution (seed i) (env i) step sep\n  exact ⟨i,j,ne,fun n => by rw [h,h,same]⟩",
+      "summary": "Combine finite recurrence and island evolution",
+      "name": "Research.spatialDiversityLimit",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "spatial-seed-limit",
+      "papers": []
+    },
+    "Research.archivedExpansion": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem archivedExpansion (symbols past overhead child k : Nat) (costs : List Nat)\n    (nonempty : 0 < costs.length) :\n    ((∃ write : Fin costs.length → Fin symbols, ∃ read : Fin symbols → Fin costs.length,\n        ∀ h, read (write h) = h) ∧\n      checkpointCost past overhead costs + k * child ≤ independentCost past costs) ↔\n      costs.length ≤ symbols ∧ overhead + k * child ≤ (costs.length - 1) * past := by\n  rw [checkpointBudget past overhead (k * child) costs nonempty]\n  constructor\n  · rintro ⟨⟨write, read, correct⟩, budget⟩\n    exact ⟨fragmentCapacity write read correct, budget⟩\n  · rintro ⟨room, budget⟩\n    refine ⟨⟨fun i => i.castLE room,\n      fun j => if h : j.val < costs.length then ⟨j.val, h⟩ else ⟨0, nonempty⟩, ?_⟩, budget⟩\n    intro i\n    simp [i.isLt]",
+      "summary": "Test archive capacity and extra work together",
+      "name": "Research.archivedExpansion",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "archive-budget",
+      "papers": []
+    },
+    "Research.generationBudget": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem generationBudget (aa ab ba bb u v : Rat)\n    (haa : 0 ≤ aa) (hab : 0 ≤ ab) (hba : 0 ≤ ba) (hbb : 0 ≤ bb) :\n    (aa*u + ab*v ≤ u ∧ ba*u + bb*v ≤ v) ↔\n    ∀ a b : Rat, 0 ≤ a → 0 ≤ b → ∀ n : Nat,\n      let p := evolve (offspring aa ab ba bb) (a,b) n\n      p.1*u + p.2*v ≤ a*u + b*v := by\n  constructor\n  · rintro ⟨rowA,rowB⟩ a b ha hb n\n    have bound (n : Nat) :\n        let p := evolve (offspring aa ab ba bb) (a,b) n\n        0 ≤ p.1 ∧ 0 ≤ p.2 ∧ p.1*u + p.2*v ≤ a*u + b*v := by\n      induction n with\n      | zero => exact ⟨ha, hb, Rat.le_refl⟩\n      | succ n ih =>\n        obtain ⟨nonnegA, nonnegB, previous⟩ := ih\n        let p := evolve (offspring aa ab ba bb) (a,b) n\n        change 0 ≤ p.1 at nonnegA\n        change 0 ≤ p.2 at nonnegB\n        have ra := Rat.mul_le_mul_of_nonneg_left rowA nonnegA\n        have rb := Rat.mul_le_mul_of_nonneg_left rowB nonnegB\n        change 0 ≤ p.1*aa + p.2*ba ∧ 0 ≤ p.1*ab + p.2*bb ∧\n          (p.1*aa + p.2*ba)*u + (p.1*ab + p.2*bb)*v ≤ a*u + b*v\n        refine ⟨Rat.add_nonneg (Rat.mul_nonneg nonnegA haa) (Rat.mul_nonneg nonnegB hba),\n          Rat.add_nonneg (Rat.mul_nonneg nonnegA hab) (Rat.mul_nonneg nonnegB hbb), ?_⟩\n        change p.1*u + p.2*v ≤ a*u + b*v at previous\n        grind\n    exact (bound n).2.2\n  · intro all\n    constructor\n    · simpa [evolve, offspring, Rat.zero_mul, Rat.one_mul, Rat.add_zero] using all 1 0 (by decide) (by decide) 1\n    · simpa [evolve, offspring, Rat.zero_mul, Rat.one_mul, Rat.zero_add] using all 0 1 (by decide) (by decide) 1",
+      "summary": "Characterize bounded concurrent demand",
+      "name": "Research.generationBudget",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "architecture-budget",
       "papers": []
     }
   }

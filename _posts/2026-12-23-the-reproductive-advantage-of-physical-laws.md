@@ -42,6 +42,12 @@ B leads in the next generation exactly when **a < 4b**. Starting from 100 units 
 
 B gains share well before it takes the lead. The proof distinguishes those two events.
 
+## Can the children fit?
+
+For a capacity calculation, take the same coefficients as a separate example mapping active units to active units. Price one active A unit at four and one B unit at one. A parent of type B would need 0.2 × 4 + 3 = 3.8 units for output where it had one before. Its row fails the per-parent budget test.
+
+For a fixed nonnegative matrix, [checking both pure parent types is necessary and sufficient to bound every generation by its starting capacity for every mixture](#argument-map?node=architecture-budget){:.mapped-claim}. This assumes parents release their capacity. With expected active counts the bound is on expected demand. Applying it to observer-history weights requires a justified cost per unit of that measure.
+
 ## Which generation are we sampling?
 
 Each row counts just one generation. A census that includes parents and grandparents answers a different question. A census conditioned on evidence about our own physics could change the answer again.

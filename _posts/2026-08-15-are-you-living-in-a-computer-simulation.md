@@ -8,19 +8,11 @@ argument_graph: epistemic-map
 argument_graph_view: simulation-argument
 ---
 
-The phrase *simulation theory* has come to mean almost any suspicion that reality is not what it appears to be.
-
-Maybe the universe is a program. Maybe consciousness has been placed inside an artificial world. Maybe reality has layers, and ours exists inside something larger. These are different hypotheses. Giving them one name does not give them the same evidence.
-
-Nick Bostrom's Simulation Argument[^bostrom-paper] is narrower. It does not begin with glitches in the Matrix, quantum mechanics, or the intuition that the universe looks programmed. It begins with a possible future for civilizations like ours and asks a question about populations:
-
-If advanced civilizations can create conscious simulations of their ancestors, and if they create enormous numbers of them, why should we expect to belong to the small original population rather than one of the simulations?
-
-That is the argument. The claim that we are simulated is only one possible answer.
+Nick Bostrom's Simulation Argument[^bostrom-paper] asks what follows if advanced civilizations create enormous populations of conscious simulations of their ancestors. Why expect to belong to the small original population?
 
 ## The argument is not the hypothesis
 
-Bostrom's conclusion is a trilemma. At least one of the following must be true:
+Bostrom argues for a conditional trilemma. Under his premises, at least one of the following holds:
 
 1. Almost no civilization at our stage survives to become technologically mature.
 2. Almost no technologically mature civilization creates a significant number of ancestor simulations.
@@ -28,13 +20,7 @@ Bostrom's conclusion is a trilemma. At least one of the following must be true:
 
 The possibilities can overlap, and the argument does not assign each of them a one-in-three probability. It says we cannot confidently deny all three at once.
 
-Suppose civilizations like ours usually survive long enough to acquire enormous computational resources. That makes the first proposition unlikely. Suppose at least some of the survivors use a small portion of those resources to simulate conscious people living through histories like their own. That makes the second unlikely.
-
-The simulations would then multiply. There may be only one original history, but a mature civilization could run millions of variations, each containing billions of conscious observers. Simulated people with human-type experiences could vastly outnumber the biological people who lived before the technology existed.
-
-If we have no observation that distinguishes us from those simulated observers, Bostrom argues that our belief should track the population. If almost everyone with experiences like ours is simulated, we should expect to be simulated too.
-
-The conclusion is not produced by increasingly realistic video games. It is produced by multiplying conscious observers.
+If enough civilizations survive and run enough faithful copies, simulated observers can dominate the relevant population. The original calculation used a common ancestral population in both terms. [Bostrom and Kulczycki’s correction]({{ '/research/bostrom-kulczycki-2011/' | relative_url }}) shows how unequal populations can skew that estimate and states the extra conditions for two repairs.
 
 ## What has to be true
 
@@ -60,7 +46,7 @@ Capability is not motive.
 
 Advanced civilizations might consider conscious simulations unethical. They might find them useless, prohibit them, or lose every desire we can imagine for creating them.
 
-But abstention must be nearly universal. If a tiny minority can create enormous simulated populations, the exceptions may still outnumber all original observers. Bostrom does not need everyone to want an ancestor simulation. He needs a few civilizations to want many.
+A small minority of producers can dominate the observer population if their output is large enough relative to the original population.
 
 This makes speculation about posthuman motives unavoidable and unreliable. Research, entertainment, nostalgia, and education are motives available to us. A mature civilization may no longer contain anything psychologically continuous with present-day humanity.
 
@@ -84,7 +70,7 @@ He also does not give us a way to estimate every possible creator.
 
 We cannot extrapolate from humanity's computers and assume that a being outside our reality followed the same technological path. If our world is artificial, its laws may describe the constructed environment rather than the machinery beneath it. Its creators could face different resources, limits, and motives—or be so unlike us that those words no longer transfer.
 
-Bostrom avoids that problem by making a narrower argument about civilizations with histories and observers like ours. If we are not simulated, our physics can help us reason about what our descendants might build. If we are simulated, the third branch is already true. That protects the trilemma, but it does not produce a probability for arbitrary parent realities.
+Bostrom avoids that problem by making a narrower argument about civilizations with histories and observers like ours. If we are not simulated, our physics can help us reason about what our descendants might build. Learning that we are simulated would settle our own origin. It would take further evidence to infer that almost all observers like us share it.
 
 The Fermi Paradox has a similarly limited role. An apparently unclaimed galaxy may tell us something about how often technological civilizations survive or become conspicuous. That bears on the first branch. It tells us nothing directly about creators outside our observable universe.
 
@@ -92,15 +78,11 @@ The Fermi Paradox has a similarly limited role. An apparently unclaimed galaxy m
 
 The usual simulation story imagines future descendants reconstructing beings like themselves. But perhaps the inhabitants are not reconstructions at all.
 
-Perhaps the minds are the product.
-
-Perhaps the world exists because artificial minds need somewhere to develop.
-
 That is no longer Bostrom's ancestor-simulation argument. His population estimates cannot simply be carried over: we do not know how many such minds would be created, whether they belong in our reference class, or why their creators would make them.
 
 But his argument exposes the questions we need to answer. Can an artificial mind be conscious? Would it need an experienced world? Why would anyone create it? And what, if anything, can a mind inside that world learn about its origin?
 
-Bostrom's argument does not choose a door for us. Its value is that it shows us where the hinges are.
+The [AI Nursery hypothesis]({{ '/what-is-an-ai-nursery/' | relative_url }}) takes up those questions.
 
 ## Notes
 

@@ -28,7 +28,7 @@ Suppose there is also one observer elsewhere watching an indistinguishable storm
 
 ## Can better evidence settle it?
 
-Learning something equally common in both groups leaves each answer unchanged. A shared positive retention rate cancels from the numerator and denominator. We can be more specific about the weather and remain just as uncertain about the right measure.
+Evidence equally common in both groups [leaves each answer unchanged]({{ '/when-evidence-beats-multiplicity/' | relative_url }}). More detail about the weather cannot help if both counts retain the same fraction in each group.
 
 There is a further wrinkle. If the researchers decide tomorrow to add a fourth experiment, path counting assigns yesterday another unit. Execution counting leaves yesterday alone.
 

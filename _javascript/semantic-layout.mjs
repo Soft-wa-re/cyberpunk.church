@@ -49,7 +49,8 @@ export const SEMANTIC_LAYOUT_RULES = Object.freeze({
   attackGap: 92,
   alternativeOffset: 92,
   relaxationPasses: 12,
-  challengePasses: 48
+  challengeTolerance: 0.05,
+  maxChallengePasses: 256
 });
 
 export function semanticFlow(edge) {
@@ -300,18 +301,23 @@ export function computeSemanticLayout(graph) {
   const challengeEdges = edges
     .filter((edge) => edge.type === "attacks" || edge.type === "contradicts")
     .sort((left, right) => left.id.localeCompare(right.id));
-  for (let pass = 0; pass < SEMANTIC_LAYOUT_RULES.challengePasses; pass += 1) {
+  for (let pass = 0; pass < SEMANTIC_LAYOUT_RULES.maxChallengePasses; pass += 1) {
+    // Packing a layer can move a previously separated objection back up.
+    // Recheck actual gaps and stop as soon as the packed layout is stable.
+    let moved = false;
     challengeEdges.forEach((edge) => {
       const source = positions.get(edge.from);
       const target = positions.get(edge.to);
       if (!source || !target) return;
 
       const correction = SEMANTIC_LAYOUT_RULES.attackGap - (source.y - target.y);
-      if (correction <= 0) return;
+      if (correction <= SEMANTIC_LAYOUT_RULES.challengeTolerance) return;
+      moved = true;
       source.y += correction / 2;
       target.y -= correction / 2;
     });
 
+    if (!moved) break;
     layers.forEach((layer) => {
       const desiredY = new Map(layer.map((node) => [node.id, positions.get(node.id).y]));
       placeLayer(layer, desiredY, positions);

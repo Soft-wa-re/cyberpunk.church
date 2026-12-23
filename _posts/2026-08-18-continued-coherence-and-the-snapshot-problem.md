@@ -17,27 +17,15 @@ That state could be produced without producing the life it remembers. A simulato
 
 > [A snapshot observer can match present evidence without possessing the history that evidence appears to record.](#argument-map?node=snapshot-observers){:.mapped-claim}
 
-This is not merely a strange possibility. It is a test of our measure.
-
 ## Tomorrow is new evidence
 
 At this moment, a sufficiently exact snapshot and a persistent observer can be observationally identical. The models differ in what happens next.
 
 Let `E<=t` be everything observed through today, and let `E(t+1)` be another ordinary interval in which memories remain connected, records agree, and the same physical regularities continue.
 
-For a cheap snapshot model:
+[A coherent continuation favors the model that made it more likely](#argument-map?node=coherence-discriminates-snapshots){:.mapped-claim}. Compare the two models' conditional probabilities for `E(t+1)` given `E<=t`, under the same observation and selection protocol. A snapshot model can lose by predicting little continuation. A model that also produces orderly successors may fare differently.
 
-```text
-P(E(t+1) | E<=t, snapshot)
-    <<
-P(E(t+1) | E<=t, persistent history)
-```
-
-[Each additional period of ordinary, connected experience is evidence against models that cheaply produce only the present observer-state.](#argument-map?node=coherence-discriminates-snapshots){:.mapped-claim}
-
-This update accumulates. A hypothesis optimized to explain one frame must repeatedly pay for unexpected continuation. A persistent process predicts continuation from the start.
-
-That is the precise value of continued coherence. It does not prove that our apparent history is real. It discriminates between models that predict a continuing history and models that predict little beyond the current state.
+The successive likelihood ratios multiply. Each is conditioned on the evidence so far, so this update needs no assumption that different days are independent.
 
 ## What coherence does not tell us
 
@@ -63,8 +51,6 @@ Counting histories instead of moments may help, but it does not solve the proble
 
 [Observer-history measure is a framework for stating the problem, not a finished answer.](#argument-map?node=measure-rule-unsettled){:.mapped-claim}
 
-We have nevertheless learned something observable: another coherent day moves probability away from hypotheses that expected only a convincing present. It need not move probability away from all simulations.
-
-That leaves a different question. What exactly makes one world a simulation of another?
+The same [evidence comparison]({{ '/when-evidence-beats-multiplicity/' | relative_url }}) applies regardless of whether the candidates were produced by a simulator or a natural fluctuation.
 
 [^boltzmann]: Sean M. Carroll, [“Why Boltzmann Brains Are Bad”](https://arxiv.org/abs/1702.00850) (2017), develops the case that a cosmology dominated by observers arising from fluctuations fails as a successful account of our orderly data.
