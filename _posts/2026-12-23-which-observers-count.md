@@ -25,7 +25,7 @@ That last calculation assumes [a replay preserves the witness and the relevant m
 
 ## How much coverage is enough?
 
-Let *P* be the number of producer histories, *f* the fraction containing a match, and *A* the mean number of matches in those that have any. Let *Q* other matching histories average *C* matches each. Give each producer at least *N* faithful copies.
+Let *P* be the number of producer histories, *f* the fraction containing a match, and *A* the mean number of matches in those that have any. Let *Q* other matching histories average *C* matches each. Give each producer at least *N* faithful copies, each preserving the weights of the matches it contains.
 
     Original matches        PfA + QC
     Simulated matches       at least N × PfA
@@ -44,6 +44,6 @@ If every replay preserves the side of the door too, each archived witness contri
 
 Suppose one of the twenty simulated witnesses was inside, compared with five of the ten originals. Among everyone who remembers the escape, two thirds are simulated. Among those who remember it **from inside**, only one sixth are.
 
-Someone inside the lab knows which calculation applies. The remaining problem is deciding which other details carry information. That is why the authors' requirement that there be no further defeating evidence matters.
+For a reader with the finer evidence, the coarse majority has reversed. The authors’ no-defeater premise matters because the replay was faithful only at the coarser level.
 
 [Next — When Evidence Beats Multiplicity →]({{ '/when-evidence-beats-multiplicity/' | relative_url }})

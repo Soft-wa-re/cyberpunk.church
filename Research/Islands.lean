@@ -13,9 +13,20 @@ nonempty state spaces. They do not constrain the actual initial state. -/
 theorem islandFactorization {A B : Type} (a₀ : A) (b₀ : B) (step : A × B → A × B) :
     isolated step ↔ ∃ f : A → A, ∃ g : B → B, ∀ a b, step (a,b) = (f a, g b) := by
   constructor
-  · intro h
-    exact ⟨fun a => (step (a,b₀)).1, fun b => (step (a₀,b)).2,
-      fun a b => Prod.ext (h.1 a b b₀) (h.2 b a a₀)⟩
+  · rintro ⟨localA, localB⟩
+    obtain ⟨f, hf⟩ := (labelFactorization Prod.fst (fun p => (step p).1) a₀).mp
+      (by
+        rintro ⟨a, b⟩ ⟨a', b'⟩ same
+        change a = a' at same
+        subst a'
+        exact localA a b b')
+    obtain ⟨g, hg⟩ := (labelFactorization Prod.snd (fun p => (step p).2) b₀).mp
+      (by
+        rintro ⟨a, b⟩ ⟨a', b'⟩ same
+        change b = b' at same
+        subst b'
+        exact localB b a a')
+    exact ⟨f, g, fun a b => Prod.ext (hf (a,b)).symm (hg (a,b)).symm⟩
   · rintro ⟨f,g,h⟩
     constructor <;> intros <;> simp only [h]
 
@@ -51,7 +62,7 @@ theorem insufficientCheckpoint {regions labels : Nat} {α : Type}
     (unique : ∀ i j, past i = past j → future i = future j → i = j) :
     ¬ ∃ resume : Fin labels → α, ∀ i, resume (past i) = future i := by
   obtain ⟨i,j,_,same,different⟩ := divergentContinuations more past future unique
-  rintro ⟨resume,h⟩
-  exact different ((h i).symm.trans ((congrArg resume same).trans (h j)))
+  intro replay
+  exact different ((labelFactorization past future (future i)).mpr replay i j same)
 
 end Research

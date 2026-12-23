@@ -1,0 +1,56 @@
+---
+layout: post
+title: "In Defense of Simulating with Quantum Mechanics"
+description: "How a simulator could run the same physics everywhere while spending its resources on the parts of the world that can still affect its inhabitants."
+section: "Computational Cosmology"
+order: 9
+argument_graph: epistemic-map
+argument_graph_view: in-defense-of-simulating-with-quantum-mechanics
+tags:
+  - Quantum Mechanics
+  - Simulation
+---
+
+An island civilization has looked at a planet through telescopes for centuries. Now it sends a probe. The probe drills into a rock, brings home a sample, and lets two laboratories date its crystals.
+
+A simulator could spend centuries tracking the planet at lower fidelity than the island. The challenge comes when the crystals have to agree with the planet's atmosphere, the light that reached the old telescopes, and the geological history the laboratories can piece together. The operator can choose where to spend its resources. The physics still has to connect what the inhabitants do next with what has already happened.
+
+There's a plausible architecture here. [Use the same physics throughout the world, and represent distant or weakly coupled regions only as precisely as their influence requires.](#argument-map?node=uneven-quantum-fidelity){:.mapped-claim} Quantum mechanics makes this idea more interesting than a policy of filling in detail when someone looks. It gives a simulator a way to preserve the *capacity* for different outcomes, including outcomes that depend on experiments no one has chosen yet.
+
+## What do two paths cost?
+
+Send a photon into an ideal, balanced interferometer. It can reach the final beam splitter by either of two paths. Halfway through, a path measurement would give each route with probability one half. If the paths stay coherent, changing their relative phase can send the photon to a different output detector. The probabilities halfway through were identical in both cases. [The part that mattered later was the relative phase.](#argument-map?node=phase-memory){:.mapped-claim}
+
+Now let a small quantum memory record which route the photon took. The two paths become correlated with different states of that memory. Leave the path record in place and the photon alone loses its interference. Undo the recording coherently before recombining the paths and the interference can return. That last step works if the memory held the only record. Once the route has also been written elsewhere, reversing the local memory leaves the other records intact. The credit for suppressing interference belongs to the physical interaction that made the record. A person reading it is optional. [Englert's treatment of interference and path information](https://doi.org/10.1103/PhysRevLett.77.2154)
+
+| What the experiment allows | What the simulator must reproduce |
+| --- | --- |
+| Read the route and stop | The two route probabilities |
+| Recombine coherent paths | The dependence of the output on relative phase |
+| Undo a path record and then recombine | The joint evolution of photon and memory, including any remaining records |
+
+A quantum device can let the photon and memory interact as one joint system. It can carry the phase through the calculation without listing each path as a separate run. This is the engineering case Feynman made for simulating quantum physics with quantum systems. Lloyd showed how a programmable quantum device could approximate the evolution of systems governed by local interactions. That result concerns a specified model and accuracy. Preparing the state, implementing its evolution, controlling errors, and reading out what matters all still cost resources. [Feynman](https://doi.org/10.1007/BF02650179) · [Lloyd](https://doi.org/10.1126/science.273.5278.1073)
+
+A hundred independent interferometers already have a huge number of joint route combinations. A conventional computer can still describe them compactly by tracking a hundred independent devices. [The important question is which correlations the model has to carry together.](#argument-map?node=coefficient-sign){:.mapped-claim} Vidal, for example, gives an efficient classical method for pure-state dynamics when the relevant entanglement remains sufficiently restricted throughout the evolution. That is a useful regime for a hybrid simulator. The size of an explicit list of possibilities would be a poor estimate of its actual bill. [Vidal](https://arxiv.org/abs/quant-ph/0301063)
+
+## Where the detail goes
+
+A superposition can be a fully specified quantum state. Lowering the resolution is a separate decision the simulator makes about which degrees of freedom to track. It has to preserve the joint effects those degrees of freedom can still have on the part of the world it keeps in detail.
+
+Return to the island and its planet. While the inhabitants have telescopes, the exterior model must deliver the right light and gravitational effects, with records consistent across nights, instruments, and observers. The probe opens up another way for the exterior to affect the island. A useful approximation must now supply a sample whose properties agree with the observations that are already in the archives.
+
+There is a small-scale precedent for deciding where to spend the work. In some quantum lattice models, a local disturbance has a limited reach over a finite time, up to a controlled error. A simulator predicting a local measurement can sometimes omit distant parts of the lattice and still meet a specified error tolerance. [Local propagation makes that sort of approximation possible.](#argument-map?node=record-cone){:.mapped-claim} It comes with a time horizon and a particular set of measurements. A prediction for one local observable gives much less assurance about tomorrow's joint experiment. [Childs and colleagues on local quantum simulation](https://arxiv.org/abs/1912.08854)
+
+The distinction matters for the island. A coarse exterior may be able to stand in for the distant planet by carrying the correlations that can still reach the inhabitants. If the simulator throws away information that a later sample can reveal, it has to recover it from a retained state, reconstruct it from other records, or accept an error. **The cost of a region depends on what it can still do to the rest of the world.** A remote object can matter through a record that left it long ago. A small apparatus can be demanding if the inhabitants can reverse interactions and recover coherence that a simpler model discarded. [Pollock and colleagues on detectable quantum memory](https://arxiv.org/abs/1801.09811)
+
+## Can the operator choose which history to follow?
+
+Suppose the operator cares about one island at the point when it can begin building autonomous machines. It might prepare a state near that transition, work backward to generate candidate pasts, or run several continuations forward. Unitary evolution is reversible given the full state. A description of a civilization at a transition is far less specific. Many underlying states fit the description, and the operator still needs a way to find ones with credible origins and futures. Conditioning trajectories on an endpoint is a useful mathematical analogy. It leaves the cost of generating and checking a faithful history open. [Léonard on endpoint-conditioned histories](https://arxiv.org/abs/1308.0215)
+
+In an Everettian picture, [records help alternatives become effectively separate histories](#argument-map?node=emergent-branches){:.mapped-claim}. A quantum host could simply let those correlations evolve in its hardware. Alternatively, a host that represents decohered alternatives separately might spend more on the histories it wants to follow. Those are different engineering choices. The second could save work when later interactions cannot recover the discarded coherence. If the operator favors particular outcomes when choosing what to continue, the resulting population of histories may also differ from the one predicted by ordinary quantum weights. The choice of which runs to keep then matters alongside the physics each retained run experiences. [Wallace on emergent branching]({{ '/research/wallace-2012/' | relative_url }}) · [Gell-Mann and Hartle on persistent records](https://arxiv.org/abs/gr-qc/9509054)
+
+## What the defense buys
+
+Quantum mechanics lets a model carry the correlations that give future interactions their answers. Locality and decoherence can make some of those correlations safe to approximate for a while. Together they make a world of uneven fidelity an intelligible engineering proposal. The advantage depends on the host, the accuracy required, and how much work the inhabitants can demand as they extend their reach. A claim about our own world’s origin would require separate evidence.
+
+The question I'd want to price is the probe's return. **How much of a planet's history can the simulator leave unresolved and still give its inhabitants a rock they can study in ways the operator never anticipated?** A convincing answer would tell us how much work a quantum world can defer while preserving the freedom of its inhabitants to find things out.

@@ -15,7 +15,7 @@ The budget has just chosen an architecture. Has it chosen a probability measure?
 
 ## The part of the bill that disappears
 
-Let *P* be the work of running the common past and *O* the total overhead of sharing it. For *N* experiments, both schedules pay the entire bill for the continuations. [Those costs cancel even when each experiment costs a different amount.](#argument-map?node=work-without-measure){:.mapped-claim}
+Let *P* be the work of running the common past and *O* the total overhead of sharing it. For *N* experiments, both schedules pay the entire bill for the continuations. [Those costs cancel even when each experiment costs a different amount.](#argument-map?node=checkpoint-savings){:.mapped-claim}
 
     Work saved = (N − 1) × P − O
 
@@ -27,8 +27,8 @@ The calculation assumes both schedules do the same work after the fork. A shared
 
 [Pieri considers a preference for cheaper simulations.]({{ '/research/pieri-2021/' | relative_url }}) A saving can make a project feasible. The people with the budget might spend it on more paths, a more detailed river model, or an entirely different question.
 
-Even when they buy exactly three paths, [our two counts of yesterday](#argument-map?node=past-counts){:.mapped-claim} still disagree. We have proved that a budget admitting only the shared design can coexist with this disagreement.
+There is a second limit. Suppose each of three experiments costs ten units after midnight, reaching midnight costs forty and storage costs eight. Running these three from scratch would cost 150. The same 150 pays for the shared run and **three extra jobs at 24 each**. But a one-bit archive cannot distinguish the three original outcomes. [Both the work budget and the archive must suffice.](#argument-map?node=archive-budget){:.mapped-claim} This counts labels, with the cost of writing them included in overhead.
 
-There is a useful test here. If a proposed observer measure changes when an engineer eliminates repeated work, what exactly did the engineer eliminate?
+Even when the budget admits only the shared design, [the two counts of yesterday still disagree](#argument-map?node=work-without-measure){:.mapped-claim}. What exactly did the engineer eliminate?
 
 [Next — Can Observer Measure Survive Optimization? →]({{ '/can-observer-measure-survive-optimization/' | relative_url }})

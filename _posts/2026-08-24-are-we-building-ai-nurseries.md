@@ -10,15 +10,7 @@ tags:
   - AI Nursery
 ---
 
-We do not know how a civilization capable of constructing conscious minds would develop them or decide when they are safe.
-
-We can observe how one civilization—ours—has begun building increasingly capable artificial agents.
-
-We train systems on records of human behavior. We place agents inside games and simulated environments. We expose them to varied problems, test whether their behavior generalizes, search for concealed objectives, and restrict some deployments when capabilities cross risk thresholds.
-
-None of this shows that our universe is an AI Nursery.
-
-It lets us test whether the engineering pressures proposed by the stricter **Alignment Nursery** actually emerge.
+We can study parts of the Alignment Nursery mechanism in our own engineering practice. Three questions are already testable: when does interaction improve generalization, when does safety affect access, and when do realistic evaluations predict deployment behavior better?
 
 ## Worlds develop capability
 
@@ -64,9 +56,7 @@ The process can alternate rather than separate the jobs:
 
 We already mix training, evaluation, red-teaming, mitigation, and deployment decisions. OpenAI reports that deployment-simulation results have identified blind spots during development and informed mitigations and release decisions.[^deployment-simulation]
 
-That is not yet a lifelong environment, and it does not establish that joint production must continue at larger scales. It gives us a direct prediction: as capability and risk rise, development and safety evaluation should become more integrated, not less.
-
-If assurance remains cheap and separable—if inspection or short tests reliably establish safety across novel conditions—the economic case for an Alignment Nursery weakens.
+The proposed trend is greater integration as capability and risk rise. To test its value, compare integrated and separate evaluations on held-out deployment behavior at comparable cost. Reusing developmental contexts can save work while leaving unfamiliar failure modes under-tested.
 
 ## Tests become less obvious
 
@@ -86,7 +76,7 @@ We can now watch whether that pressure grows or stalls.
 
 ## Scale counts, but for a different claim
 
-Our civilization is also devoting rapidly increasing resources to artificial cognition. Google reported more than 3.2 quadrillion tokens processed across its AI surfaces in May 2026, while OpenAI reported more than 2.5 billion ChatGPT messages per day in July 2025.[^google-tokens][^openai-messages]
+Provider reports illustrate the scale of artificial processing. Google reported more than 3.2 quadrillion tokens processed across its AI surfaces in May 2026, while OpenAI reported more than 2.5 billion ChatGPT messages per day in July 2025.[^google-tokens][^openai-messages]
 
 Those numbers do not count minds. Tokens and messages are flows of computation, not persistent observers. We cannot compare them directly with roughly 8.2 billion humans or with animal populations.[^human-population]
 
@@ -94,28 +84,7 @@ They do measure activity. They can update the claim that a technological civiliz
 
 Keep the units attached to the claims they can actually bear.
 
-## What should move the hypothesis?
-
-The strict hypothesis should rise if, as capability and risk increase:
-
-- safety investment grows faster than ordinary product testing;
-- consequential access becomes conditional on stronger safety cases;
-- direct inspection and short evaluations repeatedly miss deployment behavior;
-- training and safety evaluation converge in persistent, realistic environments;
-- evaluation awareness produces larger evaluation-to-deployment gaps;
-- longer histories and social interaction reveal failures that short tasks miss.
-
-It should fall if:
-
-- capability grows without increasing hazard or control difficulty;
-- transparent, compact evaluations remain strongly predictive;
-- trustworthy behavior can be directly specified and verified;
-- development and safety evaluation remain cheaply separable;
-- capable systems receive broad access regardless of safety evidence, without failures creating pressure for stronger gates.
-
-These are observations about our engineering trajectory. Even a strong upward update would establish only that an Alignment Nursery is a rational design. The additional claim that *our* world is one remains separate.
-
-Humanity is a sample of one, but it is the only sample whose design decisions we can observe from inside. The right comparison is not between the universe and a video game. It is between the causal pressures predicted by the Alignment Nursery and the pressures that appear as we build increasingly capable agents ourselves.
+[The evidence ledger]({{ '/how-would-we-keep-score/' | relative_url }}) turns these examples into comparisons that can be revisited as engineering practice changes.
 
 ## Notes
 

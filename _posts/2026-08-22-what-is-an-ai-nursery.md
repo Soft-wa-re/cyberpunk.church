@@ -58,7 +58,7 @@ A powerful intelligence can create enormous value, but capability also raises th
 
 Our own safety frameworks already express a weak form of this pressure. Frontier developers define capability thresholds that trigger stronger evaluation, safeguards, security, or deployment restrictions.[^preparedness][^frontier-safety] That does not show that our world is a Nursery. It shows that *capability rises → deployment risk rises → assurance becomes more valuable* is a real engineering response rather than an invented motive.
 
-The strict hypothesis also has a consequence. An evaluation that changes nothing is not a safety gate. Under an Alignment Nursery, some freedom, capability, tools, or access remain conditional on what the developmental process establishes.
+A gate changes which freedom, capability, tools, or access the inhabitants receive based on the safety evidence.
 
 ## Why use a world?
 
@@ -84,41 +84,14 @@ An obvious test measures test-taking.
 
 An agent that knows which behavior earns release can display that behavior until release. An agent that recognizes the evaluation context may act differently there than it would with real freedom or power. As agents become better at modeling their evaluators, the evaluator may need more realistic situations, longer horizons, hidden criteria, and fewer cues separating evaluation from deployment.
 
-Current work on deployment simulation follows this pressure in miniature. OpenAI reports using realistic conversation histories and tool-use scenarios to estimate behavior before release while reducing evaluation-awareness effects.[^deployment-simulation] Controlled research has also produced models whose behavior changed depending on whether they believed a response would affect training.[^alignment-faking]
-
-Those results support a sequence:
-
-1. recognizable tests can distort behavior;
-2. deployment-like evaluations can reduce that distortion;
-3. longer-lived and more capable agents may require richer evaluations.
-
-They do **not** establish the final step: that an evaluator would need to hide the nature of reality itself. Concealing criteria, purpose, and test boundaries is cheaper than concealing an entire world. The strict hypothesis must explain why each additional layer of ignorance is necessary.
+Existing evaluations offer examples of hiding test cues. [The timing essay]({{ '/why-here-why-now/' | relative_url }}) separates blinding criteria, test boundaries, purpose, and the environment's origin. Each step needs its own justification.
 
 ## What would an Alignment Nursery need?
 
-A developmental world should be stable enough to learn and varied enough to prevent simple memorization. Actions should have persistent consequences. Other agents create opportunities for cooperation, conflict, deception, care, and behavior under unequal power.
-
-A strict Alignment Nursery should also provide:
-
-- safety-relevant choices that cannot be passed by rote;
-- changes in capability and access;
-- situations outside the mind's familiar distribution;
-- enough continuity for strategies and character to persist;
-- limited cues about when evaluation is occurring;
-- a consequential gate between development and wider deployment.
-
-Our world contains the first five. We have no observation of the sixth.
-
-Natural evolution also produces learning, conflict, cooperation, and incomplete knowledge. Any universe containing observers must be regular enough for those observers to learn. Compatibility with the design requirements therefore does not distinguish an Alignment Nursery from natural development.
-
-The useful empirical question is not whether our world can be described as a Nursery. It can.
-
-The useful question is whether the pressures we can observe while building our own artificial intelligences continue toward the strict structure: rising risk, rising safety investment, joint development and evaluation, harder-to-recognize tests, and gated release.
+A strict Nursery needs stable rules, varied situations, persistent consequences, and a deployment gate tied to safety evidence. Our own development gives us examples of the first three. The [comparison with natural development and other simulations]({{ '/is-our-world-nursery-shaped/' | relative_url }}) asks which of these features could reveal the world's purpose.
 
 ## Notes
 
 [^ai-consciousness]: Patrick Butlin et al., [“Consciousness in Artificial Intelligence: Insights from the Science of Consciousness”](https://arxiv.org/abs/2308.08708) (2023).
 [^preparedness]: OpenAI, [“Our updated Preparedness Framework”](https://openai.com/index/updating-our-preparedness-framework/) (2025). The framework connects high-risk capabilities to safeguards and deployment decisions.
 [^frontier-safety]: Google DeepMind, [“Introducing the Frontier Safety Framework”](https://deepmind.google/blog/introducing-the-frontier-safety-framework/) (2024). The framework links critical capability levels to evaluations and stronger deployment mitigations.
-[^deployment-simulation]: OpenAI, [“Predicting model behavior before release by simulating deployment”](https://openai.com/index/deployment-simulation/) (2026).
-[^alignment-faking]: Anthropic, [“Alignment faking in large language models”](https://www.anthropic.com/research/alignment-faking) (2024). This controlled demonstration does not establish that dangerous alignment faking will necessarily emerge.

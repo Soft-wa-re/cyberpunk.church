@@ -23,13 +23,21 @@ That depends on what the archive leaves out.
 
 Every row has a distinct past–future pair. Any program given just A must return the same answer both times if it is deterministic. It cannot reproduce this table.
 
-[The obstruction holds for any finite number of regions exceeding the number of past labels](#argument-map?node=checkpoint-sufficiency){:.mapped-claim}, provided the complete pairs are distinct. Some label must repeat, and its two futures must then differ.
+[A label suffices for deterministic replay exactly when equal labels require equal outputs.](#argument-map?node=checkpoint-sufficiency){:.mapped-claim} If there are more regions than labels and all past–future pairs differ, two regions must share a label and require different outputs.
 
 ## What a checkpoint has to remember
 
-A replay system could include additional state, take a branch identifier as input, or record a random seed. The archive might still save enormous amounts of work. We have only ruled out exact deterministic replay from the coarse label alone.
+A replay system could include additional state, take a branch identifier as input, or record a random seed. The archive might still save enormous amounts of work. Each of these gives the replay more input than the coarse label alone.
 
 If the complete pairs can repeat too, the conclusion changes. Replace rain with clear in the first row. A single rule now predicts all three futures.
+
+## Replay depends on the horizon
+
+On a deterministic half-line where a site can read up to *r* neighbors away, its endpoint readings through time *h* depend only on initial sites 0 through *hr*. For the nearest-neighbor shift, the endpoint reads each of the first *h* + 1 bits in order. Any exact checkpoint for those readings must distinguish all those bit patterns. This prices the information needed for a specified readout. The identical checkpoint need not suffice for a different experiment.
+
+## When more islands repeat the experiment
+
+Give each island the same deterministic rule and a complete local starting state. If there are more islands than possible local starting states, [some pair has the same local trajectory at every finite time](#argument-map?node=spatial-seed-limit){:.mapped-claim}, provided each island evolves independently. The surrounding universes can be entirely different. To get different outcomes from equal local seeds we must change a premise, perhaps by admitting an incoming signal.
 
 Spatial duplication, reuse of a calculation and duplication of an observer are three different propositions. To move from the first to the second we need to know whether the stored information suffices. To reach the third we still need a measure.
 

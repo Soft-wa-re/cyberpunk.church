@@ -85,7 +85,8 @@ def nodes : List Node := [
     epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.uniformReplication, .extension, "Explain why uniform replication preserves a share"⟩,
-      ⟨``Research.shareComparison, .extension, "Compare simulated shares using base populations"⟩,
+      ⟨``Research.shareComparison, .extension, "Compare shares using each class and its complement"⟩,
+      ⟨``Research.shareEquality, .extension, "Characterize when two class shares are equal"⟩,
       ⟨``Research.differentialReplication, .extension, "Determine which class gains share"⟩],
     sources? := some [bostrom.cite, patch.cite] },
 
@@ -173,12 +174,13 @@ def nodes : List Node := [
       ⟨``Research.averagedEfficiency, .synthesis, "Combine the resource and model bounds"⟩],
     sources? := some [hierarchy.cite, kipping.cite] },
 
-  { id := "checkpoint-savings", type := .conclusion,
+  { id := "checkpoint-savings", type := .conclusion, article? := some "the-price-of-another-world",
     title := "Checkpoint reuse pays only below an overhead threshold",
-    body := "Our checkpointCriterion compares N independent histories of work P+F with one shared past P, N continuations costing F each and total overhead O. For N ≥ 1, sharing saves work exactly when O < (N−1)P. separatingBudget proves this is exactly when some budget admits only the shared design.",
+    body := "Both schedules pay for the same N continuations, which can have different costs. Sharing saves work exactly when overhead is below the work avoided by removing N−1 prefix executions. A budget admits only the shared schedule exactly when there are strict savings.",
     epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
-      ⟨``Research.checkpointCriterion, .abstraction, "Find the break-even overhead"⟩,
+      ⟨``Research.checkpointCriterion, .abstraction, "Find strict savings with unequal continuation costs"⟩,
+      ⟨``Research.checkpointBudget, .extension, "Price extra jobs within the original budget"⟩,
       ⟨``Research.separatingBudget, .abstraction, "Identify when only branching fits the budget"⟩],
     sources? := some [branching.cite] },
 
@@ -270,8 +272,8 @@ def edges : List Edge := [
     «from» := "checkpoint-savings", to := "branch-allocation", type := .supports },
   { id := "branch-allocation-assumes-cost-frequency-premise",
     «from» := "branch-allocation", to := "cost-frequency-premise", type := .assumes },
-  { id := "branch-allocation-depends-on-measure-required",
-    «from» := "branch-allocation", to := "measure-required", type := .«depends-on» },
+  { id := "branch-allocation-depends-on-multiplicity-not-probability",
+    «from» := "branch-allocation", to := "multiplicity-not-probability", type := .«depends-on» },
   { id := "repeating-pasts-supports-observer-multiplicity",
     «from» := "repeating-pasts", to := "observer-multiplicity", type := .supports },
   { id := "designated-history-limit-supports-multiplicity-not-probability",
@@ -298,7 +300,7 @@ def views : List View := [
     nodes := ["observer-multiplicity", "repeating-pasts", "designated-history-limit",
       "multiplicity-not-probability", "alternative-futures", "checkpoint-savings",
       "physical-reproduction-cost", "cost-frequency-premise", "branch-allocation",
-      "measure-required", "self-simulation-prerequisites", "description-execution-distinction"] }
+      "self-simulation-prerequisites", "description-execution-distinction"] }
 ]
 
 end Research.Literature

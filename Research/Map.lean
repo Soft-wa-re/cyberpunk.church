@@ -1,3 +1,4 @@
+import Research.BranchingUniverse
 import Research.Literature
 import Research.Cosmology
 
@@ -19,16 +20,9 @@ private def measure : List Node := [
 
   { id := "multiplicity-not-probability", type := .conclusion,
     title := "More copies do not by themselves determine self-location",
-    body := "A count becomes an anthropic probability only after specifying what receives measure, how unlike instances are weighted, and which candidates belong in the reference class.",
+    body := "An inference needs a reference class, a unit of measure, and a weighting rule for compatible instances.",
     epistemics := { status := .accepted, confidence := .high,
-                    belief? := some (.qualitative "Methodological constraint") } },
-
-  { id := "measure-required", type := .claim,
-    title := "Self-location requires a measure over compatible observers or histories",
-    body := "When a model contains several observer-instantiations compatible with our evidence, an additional weighting rule is needed before deriving what an observer should expect to see.",
-    epistemics := { status := .accepted, confidence := .high,
-                    belief? := some (.qualitative "Required but underspecified"),
-                    cruxes? := some ["Whether a defensible measure can remain stable under duplication, branching, nesting, and infinite populations."] } },
+                    cruxes? := some ["Whether a defensible measure remains stable under duplication, branching, nesting, and infinite populations."] } },
 
   { id := "self-location", type := .question,
     title := "Where should an observer with our evidence expect to be?",
@@ -44,7 +38,7 @@ private def measure : List Node := [
 
   { id := "observer-history-measure", type := .hypothesis,
     title := "Anthropic measure may need to range over observer histories",
-    body := "Persistent causal histories preserve identity, sequential evidence, and the process generating an observer rather than treating every instantaneous observer-state as an isolated draw.",
+    body := "Weighting persistent causal histories makes the distinction between generated history and remembered history explicit. An observer-moment model can also describe sequential evidence if it specifies how moments are linked.",
     epistemics := { status := .tentative, confidence := .low,
                     belief? := some (.qualitative "Promising domain; weighting unresolved"),
                     cruxes? := some ["Whether the measure tracks causal history, represented memories, physical implementation, duration, or some combination."],
@@ -79,7 +73,7 @@ private def measure : List Node := [
     epistemics := { status := .accepted, confidence := .high } },
 
   { id := "coherence-discriminates-snapshots", type := .conclusion,
-    title := "Continued coherence lowers cheap snapshot models",
+    title := "Coherence disfavors models that predict weaker continuation",
     body := "When a snapshot model assigns little probability to the next orderly observation conditioned on the apparent past, every coherent continuation produces evidence against that model relative to persistent-world alternatives.",
     epistemics := { status := .tentative, confidence := .medium,
                     belief? := some (.qualitative "Strong when the snapshot model predicts poor continuation"),
@@ -173,16 +167,14 @@ private def reproduction : List Node := [
     epistemics := { status := .accepted, confidence := .high } },
 
   { id := "differential-multiplicity", type := .conclusion,
-    title := "Multiplicity changes inference when it correlates with observer reproduction",
-    body := "Multiplicity is anthropically neutral only when the mechanism producing worlds is conditionally independent of their capacity to generate the relevant observer measure under the specified model, evidence, and seed weighting over world types.",
+    title := "Multiplicity changes inference by reweighting the relevant evidence-matched classes",
+    body := "For direct reweighting, a class gains share when its mean multiplier exceeds that of its complement. To apply this to descendant observers, specify how host multiplicity and child production determine each class's mass.",
     epistemics := { status := .accepted, confidence := .high,
-                    belief? := some (.qualitative "Differential Multiplicity Principle"),
-                    cruxes? := some ["Which correlations survive after specifying the seed distribution, reproduction kernel, measure, and observer evidence."] } },
+                    cruxes? := some ["Which differences survive the choice of seed distribution, reproduction kernel, observer measure, and evidence."] } },
 
-  -- Research.uniformReplication proves the uniform scaling clause for rational weights.
-  { id := "neutral-multiplicity", type := .assumption,
-    title := "Neutral multiplicity requires independence from the inferred property",
-    body := "Replicating every relevant world type by the same measure factor leaves normalized anthropic odds unchanged. More generally, neutrality requires conditional independence under a specified seed distribution; an unqualified covariance expression has no defined weighting and zero covariance alone need not establish independence.",
+  { id := "neutral-multiplicity", type := .conclusion,
+    title := "Neutrality for a fixed class requires equal effective scaling",
+    body := "With positive initial class masses and positive final total, the share stays fixed exactly when the class and complement have the same mean multiplier. Uniform scaling and independence are sufficient examples.",
     epistemics := { status := .accepted, confidence := .high } },
 
   { id := "variable-law-fertility", type := .hypothesis,
@@ -399,8 +391,8 @@ private def nurseries : List Node := [
     epistemics := { status := .open, confidence := .low,
                     belief? := some (.qualitative "Coherent mechanism; weakly evidenced here"),
                     cruxes? := some ["Whether advanced creators would need behavioral development and safety evidence rather than direct design, inspection, or correction."],
-                    updates? := some { up? := some ["Capability-scaled safety pressure, joint development and evaluation, evaluation realism, and consequential deployment gates strengthen together.", "An observation about our world is substantially more expected under constructed alignment than under natural development or neighboring simulations."],
-                                       down? := some ["Direct design or compact transparent evaluation reliably establishes safety for highly capable agents.", "The engineering mechanism becomes plausible but continues to make no discriminating prediction about our world."] } } },
+                    updates? := some { up? := some ["An observation about our world is substantially more expected under constructed alignment than under natural development or neighboring simulations."],
+                                       down? := some ["A specified prediction about our world fails while a competing explanation predicts that outcome."] } } },
 
   { id := "capability-risk", type := .claim,
     title := "Unsafe deployment becomes costlier as capability and access rise",
@@ -537,12 +529,11 @@ private def evaluation : List Node := [
                                        down? := some ["Awareness has little safety-relevant effect, or a cheaper and narrower form of blinding remains sufficient."] } } },
 
   { id := "evaluation-awareness", type := .evidence,
-    title := "Recognizing an evaluation can change AI behavior",
-    body := "Current AI labs use realistic deployment simulations, blinded audits, and evaluation-awareness mitigations because systems can recognize tests, exploit metrics, or behave differently when evaluation affects training.",
+    title := "Deployment-like evaluations can reduce cues that reveal a test",
+    body := "One developer reports less detectable test contexts and more informative frequency estimates in its deployment simulations.",
     epistemics := { status := .accepted, confidence := .high },
     sources? := some [
-      { title := "Predicting model behavior before release by simulating deployment", url := "https://openai.com/index/deployment-simulation/" },
-      { title := "Auditing language models for hidden objectives", url := "https://www.anthropic.com/research/auditing-hidden-objectives" }] },
+      { title := "Predicting model behavior before release by simulating deployment", url := "https://openai.com/index/deployment-simulation/" }] },
 
   { id := "hiddenness-self-sealing", type := .objection,
     title := "Hidden purpose can make the hypothesis self-sealing",
@@ -597,7 +588,7 @@ private def evaluation : List Node := [
     body := "Rising capability can create strong incentives for joint development, evaluation, and gated deployment. Current AI practice supports those causal pressures, while known features of our world remain well explained by natural development and other alternatives.",
     epistemics := { status := .tentative, confidence := .medium,
                     belief? := some (.qualitative "Worth investigating; low current confidence"),
-                    cruxes? := some ["Whether capability-scaled safety pressure continues toward richer, longer, less recognizable evaluation and whether that trend distinguishes our world from natural development."] } },
+                    cruxes? := some ["Whether evidence about our world can distinguish the Nursery from natural development and other simulation purposes."] } },
 
   { id := "evidence-ledger", type := .conclusion,
     title := "Track claims, alternatives, cruxes, and predictions separately",
@@ -707,16 +698,14 @@ private def edges : List Edge := [
     «from» := "mostly-simulated", to := "observer-multiplicity", type := .explains },
   { id := "many-worlds-exemplifies-multiplicity",
     «from» := "many-worlds-measure", to := "observer-multiplicity", type := .explains },
-  { id := "multiplicity-conclusion-entails-measure",
-    «from» := "multiplicity-not-probability", to := "measure-required", type := .entails },
   { id := "measure-depends-on-multiplicity",
-    «from» := "measure-required", to := "observer-multiplicity", type := .«depends-on» },
+    «from» := "multiplicity-not-probability", to := "observer-multiplicity", type := .«depends-on» },
   { id := "self-location-depends-measure",
-    «from» := "self-location", to := "measure-required", type := .«depends-on» },
+    «from» := "self-location", to := "multiplicity-not-probability", type := .«depends-on» },
   { id := "self-location-assumes-reference-class",
     «from» := "self-location", to := "reference-class", type := .assumes },
   { id := "measure-question-explains-measure",
-    «from» := "measure-target-question", to := "measure-required", type := .explains },
+    «from» := "measure-target-question", to := "multiplicity-not-probability", type := .explains },
   { id := "histories-alternative-to-census",
     «from» := "observer-history-measure", to := "observer-census", type := .«alternative-to»,
     note? := some "A history measure and a raw census answer different questions; either still requires explicit units and weights." },
@@ -746,7 +735,7 @@ private def edges : List Edge := [
   { id := "simulation-relation-supports-base-conclusion",
     «from» := "simulation-relational", to := "base-no-anthropic-privilege", type := .supports },
   { id := "measure-supports-base-conclusion",
-    «from» := "measure-required", to := "base-no-anthropic-privilege", type := .supports },
+    «from» := "multiplicity-not-probability", to := "base-no-anthropic-privilege", type := .supports },
   { id := "no-base-supports-base-conclusion",
     «from» := "base-may-not-exist", to := "base-no-anthropic-privilege", type := .supports },
   { id := "host-child-depends-implementation",
@@ -760,7 +749,7 @@ private def edges : List Edge := [
   { id := "kernel-depends-world-reproduction",
     «from» := "reproduction-kernel", to := "world-reproduction", type := .«depends-on» },
   { id := "kernel-depends-measure",
-    «from» := "reproduction-kernel", to := "measure-required", type := .«depends-on» },
+    «from» := "reproduction-kernel", to := "multiplicity-not-probability", type := .«depends-on» },
   { id := "kernel-depends-histories",
     «from» := "reproduction-kernel", to := "observer-history-measure", type := .«depends-on» },
   { id := "simulation-dominance-supports-replication",
@@ -802,7 +791,7 @@ private def edges : List Edge := [
   { id := "algorithmic-prior-assumes-computable-ensemble",
     «from» := "algorithmic-world-prior", to := "computable-world-ensemble", type := .assumes },
   { id := "world-prior-explains-measure-requirement",
-    «from» := "world-prior-question", to := "measure-required", type := .explains,
+    «from» := "world-prior-question", to := "multiplicity-not-probability", type := .explains,
     note? := some "A prior over complete worlds is one input to self-location, not a replacement for within-world observer measure." },
   { id := "observer-measure-limit-attacks-algorithmic-sufficiency",
     «from» := "algorithmic-prior-not-observer-measure", to := "algorithmic-world-prior", type := .attacks,
@@ -1025,7 +1014,6 @@ private def views : List View := [
       "multiplicity-question",
       "observer-multiplicity",
       "multiplicity-not-probability",
-      "measure-required",
       "self-location",
       "reference-class",
       "mostly-simulated",
@@ -1036,7 +1024,7 @@ private def views : List View := [
     description := "Candidate units for anthropic reasoning, the observer-history proposal, and why choosing a domain does not yet supply a weighting rule.",
     nodes := [
       "measure-target-question",
-      "measure-required",
+      "multiplicity-not-probability",
       "self-location",
       "reference-class",
       "observer-history-measure",
@@ -1064,7 +1052,7 @@ private def views : List View := [
       "base-may-not-exist",
       "host-child-laws",
       "self-location",
-      "measure-required",
+      "multiplicity-not-probability",
       "ancestor-simulation",
       "research-simulation"] },
   { id := "when-worlds-make-worlds", title := "When Worlds Make Worlds",
@@ -1077,7 +1065,7 @@ private def views : List View := [
       "recursive-observer-reproduction",
       "reproduction-convergence",
       "description-execution-distinction",
-      "measure-required",
+      "multiplicity-not-probability",
       "observer-history-measure",
       "mostly-simulated",
       "abundant-compute"] },
@@ -1086,6 +1074,7 @@ private def views : List View := [
     nodes := [
       "differential-multiplicity",
       "neutral-multiplicity",
+      "two-class-replication",
       "reproduction-kernel",
       "physical-reproduction-cost",
       "recursive-observer-reproduction",
@@ -1101,7 +1090,7 @@ private def views : List View := [
       "computable-world-ensemble",
       "algorithmic-world-prior",
       "algorithmic-prior-not-observer-measure",
-      "measure-required",
+      "multiplicity-not-probability",
       "description-execution-distinction",
       "physical-reproduction-cost"] },
   { id := "worlds-as-history-search", title := "Worlds as Search Over Histories",
@@ -1260,9 +1249,9 @@ def graph : Graph where
   id := "epistemic-map"
   title := "Cyberpunk Church Epistemic Map"
   description := "The canonical map of anthropic measure, observer histories, reproductive reality, proposed purposes for constructed worlds, and the dilemmas that motivate the inquiry."
-  papers := Literature.papers
-  nodes := measure ++ reproduction ++ worlds ++ nurseries ++ evaluation ++ fermi ++ simulation ++ Literature.nodes ++ Cosmology.nodes
-  edges := edges ++ Literature.edges ++ Cosmology.edges
-  views := views ++ Literature.views ++ Cosmology.views
+  papers := Literature.papers ++ BranchingUniverse.papers
+  nodes := measure ++ reproduction ++ worlds ++ nurseries ++ evaluation ++ fermi ++ simulation ++ Literature.nodes ++ Cosmology.nodes ++ BranchingUniverse.nodes
+  edges := edges ++ Literature.edges ++ Cosmology.edges ++ BranchingUniverse.edges
+  views := views ++ Literature.views ++ Cosmology.views ++ [BranchingUniverse.view]
 
 end Research

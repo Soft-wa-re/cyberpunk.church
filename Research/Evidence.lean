@@ -32,11 +32,12 @@ theorem evidenceDirection (S B x y q : Rat) (hs : 0 < S) (hb : 0 < B)
     have down := shareComparison (S*x) (B*y) S B pos total
     have forward := Rat.mul_lt_mul_left (a := y) (b := x) (Rat.mul_pos hs hb)
     have reverse := Rat.mul_lt_mul_left (a := x) (b := y) (Rat.mul_pos hs hb)
+    have equal := shareEquality (S*x) (B*y) S B pos total
     grind
   · contradiction
 
-/-- If S > B initially, the first equivalence characterizes a reversal.
-The other cases separate a surviving majority from an exact tie. -/
+/-- The majority after filtering depends on retained mass. If S > B
+initially, a strict majority for B is a reversal. -/
 theorem evidenceMajority (S B x y q : Rat)
     (observed : conditionalShare S B x y = some q) :
     (q < 1/2 ↔ S*x < B*y) ∧ (1/2 < q ↔ B*y < S*x) ∧
@@ -48,6 +49,7 @@ theorem evidenceMajority (S B x y q : Rat)
     have two : (0:Rat) < 1+1 := by decide +kernel
     have left := shareComparison (S*x) (B*y) 1 1 pos two
     have right := shareComparison 1 1 (S*x) (B*y) two pos
+    have equal := shareEquality (S*x) (B*y) 1 1 pos two
     rw [show (1:Rat)/2 = share 1 (1+1) by decide +kernel]
     grind
   · contradiction
@@ -62,8 +64,8 @@ theorem replicationAfterEvidence (S B N x y : Rat)
 
 /-- Our finite version of Bostrom & Kulczycki's second patch (pp. 3–5).
 Of P producer histories a fraction f contain matches, averaging A matches
-among those. Q counts OTHER histories with matches, averaging C. S counts
-simulated matches. Faithful replication supplies the lower bound. -/
+among those. Interpret f as a fraction only when f ≤ 1. Q counts other
+histories with matches, averaging C. S counts simulated matches. Faithful replication supplies the lower bound. -/
 theorem matchingHistoryBound (P f A Q C N S : Rat)
     (hp : 0 < P) (hf : 0 < f) (ha : 0 < A) (hq : 0 ≤ Q) (hc : 0 ≤ C)
     (hn : 0 < N) (copies : N*(P*f)*A ≤ S) :

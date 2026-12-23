@@ -26,7 +26,7 @@ Two questions that sound almost identical have different answers.
 
 At one match per thousand simulated observers in our example, the two groups tie. At one per hundred, the simulated group loses most of its tickets and still wins comfortably.
 
-If neither group contains a match, the observation has ruled out this entire sampling model. Our Lean calculation returns no conditional share in that case.
+If neither group contains a match, the sampling model assigns the observation zero likelihood and Lean returns no conditional share.
 
 ## A second draw
 
@@ -40,6 +40,6 @@ Now take an observation certain under the first model and only a quarter as like
 
 [The ceiling moved because the model weights moved.](#argument-map?node=posterior-weight){:.mapped-claim} This is our example with different likelihoods. Kipping's existence-only comparison uses equal likelihoods.
 
-Both calculations require choices about what gets a ticket. Things become stranger when several histories share the very same person up to the moment of the draw.
+The example supplies both likelihoods and the within-model weights. For an application, derive both from the same observation protocol so each piece of evidence enters the update once.
 
 [Next — How Many Times Did Yesterday Happen? →]({{ '/how-many-times-did-yesterday-happen/' | relative_url }})
