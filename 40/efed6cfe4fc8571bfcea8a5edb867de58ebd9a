@@ -1,0 +1,91 @@
+assets/argument-graphs/epistemic-map.json
+  s_e43c3c8adda5d9::t_4f6547e7028be6 307-407,1483-1486,1535,1541,1544,1549-1553,1563,1566-1569,1580,1583-1586,1597,1610,1613-1625,1637,1650,1653-1665,1676,1682,1688,1691-1697,1708,1711-1717,1728,1734,1737-1740,1751,1757,1760-1763,1775,1778-1784,1795,1798-1801,1813,1819,1835,1838-1844,1854,1857-1860,1870,1877,1880-1883,1894
+  s_e43c3c8adda5d9::t_852278dac23625 1545-1548
+_includes/research-link.html
+  s_e43c3c8adda5d9::t_2813dfc094b734 1-2,4-5
+  s_e43c3c8adda5d9::t_0b74045f454a63 3
+research.html
+  s_e43c3c8adda5d9::t_0b74045f454a63 9-22
+  s_e43c3c8adda5d9::t_2813dfc094b734 1-8,23-25
+_config.yml
+  s_e43c3c8adda5d9::t_2813dfc094b734 38-43,63-67
+_layouts/default.html
+  s_e43c3c8adda5d9::t_852278dac23625 9,14-19
+  s_e43c3c8adda5d9::t_2813dfc094b734 13,20-22
+_layouts/post.html
+  s_e43c3c8adda5d9::t_2813dfc094b734 10-24
+Research/Literature.lean
+  s_e43c3c8adda5d9::t_82ba2315b98ee7 2-3,7-63,65-79,86,88-90,96-98,104-106,112,118-123,129,135-140,146-149,155,158,164-166,172-174,180-183,189-191,198,204-207,213-215,221-223,229
+  s_e43c3c8adda5d9::t_289856487b521c 64,156-157
+  s_e43c3c8adda5d9::t_852278dac23625 87
+_layouts/research.html
+  s_e43c3c8adda5d9::t_2813dfc094b734 1-11,17,19,21-26,36-39,41-57,59
+  s_e43c3c8adda5d9::t_852278dac23625 12-16,20,40,58
+  s_e43c3c8adda5d9::t_0b74045f454a63 18,27-35
+assets/js/argument-graph.js
+  s_e43c3c8adda5d9::t_852278dac23625 321-322
+  s_e43c3c8adda5d9::t_b7975b346dab95 1-7,11,16,23,43,108,236,262,265,277
+_research/schwitzgebel-2013.md
+  s_e43c3c8adda5d9::t_4f6547e7028be6 1-14
+test/argument_graph_test.rb
+  s_e43c3c8adda5d9::t_0b74045f454a63 33-62
+_includes/argument-graph.html
+  s_e43c3c8adda5d9::t_852278dac23625 6
+  s_e43c3c8adda5d9::t_2813dfc094b734 9
+scripts/research_library.rb
+  s_e43c3c8adda5d9::t_289856487b521c 1-20,25-27,29-65,68-76,81,83,86-87
+  s_e43c3c8adda5d9::t_0b74045f454a63 21-24,28,84-85
+  s_e43c3c8adda5d9::t_852278dac23625 66-67,77-80,82
+_research/bostrom-2003.md
+  s_e43c3c8adda5d9::t_4f6547e7028be6 1-13
+index.html
+  s_e43c3c8adda5d9::t_2813dfc094b734 6-25
+_javascript/argument-graph.js
+  s_e43c3c8adda5d9::t_b7975b346dab95 98,156-160,168-175,177-183,195-199,558-565,567-568
+  s_e43c3c8adda5d9::t_852278dac23625 176,536
+Research/Model.lean
+  s_e43c3c8adda5d9::t_82ba2315b98ee7 57-82,84,90-93,100,121,152-157,159-161
+_research/wolpert-2025.md
+  s_e43c3c8adda5d9::t_4f6547e7028be6 1-11
+README.md
+  s_e43c3c8adda5d9::t_0b74045f454a63 52-61
+scripts/build_argument_graphs.rb
+  s_e43c3c8adda5d9::t_289856487b521c 7,62-65,68-70,72-75
+assets/css/style.scss
+  s_e43c3c8adda5d9::t_852278dac23625 67-76
+  s_e43c3c8adda5d9::t_2813dfc094b734 30-66
+_research/bibeau-delisle-brassard-2021.md
+  s_e43c3c8adda5d9::t_4f6547e7028be6 1-8,10-11
+  s_e43c3c8adda5d9::t_0b74045f454a63 9
+_data/library.json
+  s_e43c3c8adda5d9::t_852278dac23625 38-39,55-56,82-84,99-100,141-142,178-179,214-215,247-248,277-278,314-315,319-331
+  s_e43c3c8adda5d9::t_4f6547e7028be6 1,18-37,40-54,57-81,85-98,101-140,143-177,180-213,216-246,249-276,279-313,316-318,332-642
+  s_e43c3c8adda5d9::t_0b74045f454a63 2-17
+Research/Map.lean
+  s_e43c3c8adda5d9::t_82ba2315b98ee7 668,1262
+_research/kipping-2020.md
+  s_e43c3c8adda5d9::t_4f6547e7028be6 1-15
+_research/pieri-2021.md
+  s_e43c3c8adda5d9::t_4f6547e7028be6 1-11
+_research/garriga-vilenkin-2001.md
+  s_e43c3c8adda5d9::t_4f6547e7028be6 1-11
+_research/bostrom-kulczycki-2011.md
+  s_e43c3c8adda5d9::t_4f6547e7028be6 1-12,14-15
+  s_e43c3c8adda5d9::t_0b74045f454a63 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "40efed6cfe4fc8571bfcea8a5edb867de58ebd9a",
+  "prompts": {},
+  "sessions": {
+    "s_e43c3c8adda5d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a080-fec8-73b0-b790-0d1d2d2f2fa7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
