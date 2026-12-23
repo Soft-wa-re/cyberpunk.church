@@ -1,0 +1,108 @@
+_data/library.json
+  s_4c414fbab68540::t_542d71d22f0ebe 3-9,42,103,148,272,413,448,524,663,673-685,899-900,909-920,923,1036,1046,1116,1126-1127,1156,1166,1176,1186,1214-1223,1226-1227,1310,1346,1429,1439
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_542d71d22f0ebe 19,51,66,77,95,357,360,369,647-648,650,684,725,882,887-888,890-892,896,1250,1252,1491,1495,1499,1587,1740,1743-1745,1974,1977-1979,1986-1987,2177,2200,2272-2275,2281,2463,2495,2497,2505,2567,2593,2677,3187-3188,3287-3292,3317-3322
+_posts/2026-08-16-more-copies-are-not-more-probability.md
+  s_4c414fbab68540::t_feb33af8b842f7 14,16,52,54,56,58
+_posts/2026-12-23-how-many-times-did-yesterday-happen.md
+  s_4c414fbab68540::t_37ec8f88389b63 31
+Research/Cosmology.lean
+  s_4c414fbab68540::t_f3cc994059b89b 63-64,94,96-98,150-152,165-167
+  s_4c414fbab68540::t_c8e1b354034f1d 201-202,205
+Research/README.md
+  s_4c414fbab68540::t_e99f36dbc779f8 13,42,54,57-58,67
+Research/Branching.lean
+  s_4c414fbab68540::t_ecc7d1017c5293 34-35,37-39,67-74,76,79-80,82-84,86-87
+  s_4c414fbab68540::t_e99f36dbc779f8 89-90
+  s_4c414fbab68540::t_a736fab2754b93 121
+_posts/2026-08-22-what-is-an-ai-nursery.md
+  s_4c414fbab68540::t_37ec8f88389b63 61,87,91
+_posts/2026-08-14-where-is-everybody.md
+  s_4c414fbab68540::t_feb33af8b842f7 11,13,35,53
+  s_4c414fbab68540::t_e99f36dbc779f8 71
+_posts/2026-12-23-can-observer-measure-survive-optimization.md
+  s_4c414fbab68540::t_37ec8f88389b63 24,28,34
+_posts/2026-08-19-simulation-is-a-relationship.md
+  s_4c414fbab68540::t_feb33af8b842f7 30,36
+Research/Literature.lean
+  s_4c414fbab68540::t_44f90420cf22cb 303
+  s_4c414fbab68540::t_f3cc994059b89b 177,179,182-183
+  s_4c414fbab68540::t_230ec1f4d95f75 275-276
+  s_4c414fbab68540::t_bc40260a9d22e1 88-89
+_research/schwitzgebel-2013.md
+  s_4c414fbab68540::t_e99f36dbc779f8 12
+_posts/2026-08-26-how-would-we-keep-score.md
+  s_4c414fbab68540::t_37ec8f88389b63 13,30,38,53,55,93
+_posts/2026-08-25-is-our-world-nursery-shaped.md
+  s_4c414fbab68540::t_44f90420cf22cb 13,31,35,41
+  s_4c414fbab68540::t_37ec8f88389b63 29,37,39,53,55,57
+_posts/2026-12-23-the-island-universe.md
+  s_4c414fbab68540::t_37ec8f88389b63 27,29
+_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md
+  s_4c414fbab68540::t_feb33af8b842f7 26,28,54
+_posts/2026-12-23-the-price-of-another-world.md
+  s_4c414fbab68540::t_37ec8f88389b63 18,32
+Research/BranchingUniverse.md
+  s_4c414fbab68540::t_e99f36dbc779f8 12,44
+_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md
+  s_4c414fbab68540::t_37ec8f88389b63 47,49
+_posts/2026-08-20-when-worlds-make-worlds.md
+  s_4c414fbab68540::t_feb33af8b842f7 36,57,63,77,89
+_posts/2026-12-23-when-evidence-beats-multiplicity.md
+  s_4c414fbab68540::t_37ec8f88389b63 29,43
+_posts/2026-08-21-the-differential-multiplicity-principle.md
+  s_4c414fbab68540::t_feb33af8b842f7 15,17,19,23,25,27,29,31,33
+  s_4c414fbab68540::t_4537c3aecce269 21
+_posts/2026-12-23-which-observers-count.md
+  s_4c414fbab68540::t_37ec8f88389b63 28,47
+_posts/2026-08-24-are-we-building-ai-nurseries.md
+  s_4c414fbab68540::t_37ec8f88389b63 13,59,79,87
+_posts/2026-08-17-what-receives-measure.md
+  s_4c414fbab68540::t_feb33af8b842f7 24,26,30,54
+_posts/2026-12-23-the-architecture-of-many-worlds.md
+  s_4c414fbab68540::t_37ec8f88389b63 26,30
+Research/Histories.lean
+  s_4c414fbab68540::t_e99f36dbc779f8 23-32
+  s_4c414fbab68540::t_ecc7d1017c5293 5-18,20,35-37,44-61
+  s_4c414fbab68540::t_5650eeb9b487b7 33,62
+Research/Islands.lean
+  s_4c414fbab68540::t_ecc7d1017c5293 16-17,23,29,65-66
+  s_4c414fbab68540::t_f3cc994059b89b 18-22,24-28
+Research/BranchingUniverse.lean
+  s_4c414fbab68540::t_e99f36dbc779f8 131
+test/argument_graph_test.rb
+  s_4c414fbab68540::t_230ec1f4d95f75 62-72
+_posts/2026-08-15-are-you-living-in-a-computer-simulation.md
+  s_4c414fbab68540::t_feb33af8b842f7 11,15,23,49,73,85
+README.md
+  s_4c414fbab68540::t_e99f36dbc779f8 52
+_posts/2026-08-23-why-here-why-now.md
+  s_4c414fbab68540::t_37ec8f88389b63 31,55,77
+outline.md
+  s_4c414fbab68540::t_44f90420cf22cb 25,51,111,213
+Research/Architecture.lean
+  s_4c414fbab68540::t_ecc7d1017c5293 121-123,125-127,129-131,133,206-224
+  s_4c414fbab68540::t_f3cc994059b89b 105-106,116
+Research/Evidence.lean
+  s_4c414fbab68540::t_9e11904775038e 35,39-40,52,67-68
+Research/Map.lean
+  s_4c414fbab68540::t_7b5f9447e996ac 23,25,41,76,170-171,173,175-177,394-395,532-533,536,591,702,704,708,738,752,794,1027,1055,1068,1077,1093
+Research/Multiplicity.lean
+  s_4c414fbab68540::t_747529c70d2f41 24-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9cea9eb696b63766ab455fb2962ea6c9f82eac23",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
