@@ -30,3 +30,33 @@ class ArticleReferencesTest < Minitest::Test
     assert_match(/expected argument_graph/, errors("argument_graph: wrong").first)
   end
 end
+
+class ResearchLibraryTest < Minitest::Test
+  def setup
+    @graph = JSON.parse(File.read("assets/argument-graphs/epistemic-map.json"))
+  end
+
+  def test_authorship_and_proof_extraction
+    library = ResearchLibrary.build(@graph)
+    proof = library["proofs"].fetch("Research.patchCounterexample")
+    assert_equal "publishedCounterexample", proof["kind"]
+    assert_equal "synthesis", library["proofs"].fetch("Research.averagedCounterexample")["kind"]
+    assert_match(/\Atheorem patchCounterexample /, proof["code"])
+    assert_includes proof["code"], "originalCancellation"
+    refute_includes proof["code"], "theorem patchLowerBound"
+    assert_empty library["papers"].fetch("wolpert-2025")["proofs"]
+    original = library["papers"].fetch("bostrom-2003")
+    assert_includes original["article_views"], "simulation-argument"
+    assert_includes original["related"], "bostrom-kulczycki-2011"
+  end
+
+  def test_missing_theorem_is_rejected
+    @graph["nodes"].find { |n| n["proofs"] }["proofs"].first["name"] = "Research.missing"
+    assert_raises(KeyError) { ResearchLibrary.build(@graph) }
+  end
+
+  def test_paper_view_must_contain_its_claims
+    @graph["papers"].first["view"] = "history-and-work"
+    assert_match(/invalid map link/, assert_raises(RuntimeError) { ResearchLibrary.build(@graph) }.message)
+  end
+end

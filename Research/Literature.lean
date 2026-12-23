@@ -1,0 +1,304 @@
+import Research.Model
+import Research.Averaging
+import Research.Histories
+
+namespace Research.Literature
+
+def bostrom : Paper :=
+  { id := "bostrom-2003", title := "Are You Living in a Computer Simulation?",
+    authors := ["Nick Bostrom"], year := 2003,
+    venue := "The Philosophical Quarterly 53(211), 243–255", url := "https://simulation-argument.com/simulation.pdf",
+    note := "§IV, observer fractions. §V discusses the separate sampling premise.",
+    topic := "Simulation and observer selection", view := "population-and-models",
+    question := "How does a civilization count become an observer fraction?",
+    anchors := ["simulation-argument", "mostly-simulated"] }
+
+private def patch : Paper :=
+  { id := "bostrom-kulczycki-2011", title := "A Patch for the Simulation Argument",
+    authors := ["Nick Bostrom", "Marcin Kulczycki"], year := 2011,
+    venue := "Analysis 71(1), 54–61", url := "https://www.simulation-argument.com/patch.pdf",
+    note := "Author PDF p. 2, two civilizations. Appendix pp. 5–7, first patch.",
+    topic := "Simulation and observer selection", view := "population-and-models",
+    question := "What changes when the civilizations making copies are smaller?",
+    anchors := ["simulation-argument", "differential-multiplicity"] }
+
+private def kipping : Paper :=
+  { id := "kipping-2020", title := "A Bayesian Approach to the Simulation Argument",
+    authors := ["David Kipping"], year := 2020,
+    venue := "Universe 6(8), 109", url := "https://arxiv.org/abs/2008.12254v1",
+    note := "Equations 2 and 13–22. Existence evidence alone, equal prior odds.",
+    topic := "Simulation and observer selection", view := "population-and-models",
+    question := "How much weight should the simulation model itself receive?",
+    anchors := ["simulation-argument", "self-location"] }
+
+private def hierarchy : Paper :=
+  { id := "bibeau-delisle-brassard-2021", title := "Probability and consequences of living inside a computer simulation",
+    authors := ["Alexandre Bibeau-Delisle", "Gilles Brassard"], year := 2021,
+    venue := "Proceedings of the Royal Society A 477, 20200658", url := "https://arxiv.org/abs/2008.09275v1",
+    note := "2020 preprint, equations 9, 11–16. Constant population ratio across levels.",
+    topic := "Computation and simulation", view := "population-and-models",
+    question := "How does the cost of a simulated environment limit the population it can support?",
+    anchors := ["abundant-compute", "recursive-observer-reproduction"] }
+
+private def branching : Paper :=
+  { id := "schwitzgebel-2013", title := "Skepticism, Godzilla, and the Artificial Computerized Many-Branching You",
+    authors := ["Eric Schwitzgebel"], year := 2013,
+    venue := "The Splintered Mind · Essay, 15 November", url := "https://schwitzsplinters.blogspot.com/2013/11/skepticism-godzilla-and-artificial.html",
+    note := "15 November, root simulation and snapshot example. The work equations are ours.",
+    topic := "Computation and simulation", view := "history-and-work",
+    question := "When does reusing a snapshot save work?",
+    anchors := ["observer-history-measure", "simulation-relational"] }
+
+private def pieri : Paper :=
+  { id := "pieri-2021", title := "The Simplicity Assumption and Some Implications of the Simulation Argument for our Civilization",
+    authors := ["Lorenzo Pieri"], year := 2021,
+    venue := "Manuscript · 15 May", url := "https://philpapers.org/archive/PIETSA-6.pdf",
+    note := "15 May manuscript, §2, equations 2, 4 and 5. The allocation model is heuristic.",
+    topic := "Computation and simulation", view := "history-and-work",
+    question := "Do cheaper simulations run more often?",
+    anchors := ["description-execution-distinction", "simulation-replication-advantage"] }
+
+private def wolpert : Paper :=
+  { id := "wolpert-2025", title := "What computer science has to say about the simulation hypothesis",
+    authors := ["David H. Wolpert"], year := 2025,
+    venue := "Journal of Physics: Complexity 6, 045010", url := "https://arxiv.org/abs/2404.16050v5",
+    note := "Journal DOI 10.1088/2632-072X/ae1e50. Revised 2026 preprint, Implications of computer science theory for the simulation hypothesis, §4 and Appendix B. No Lean translation here.",
+    topic := "Computation and simulation", view := "history-and-work",
+    question := "Could a universe run a simulation of itself?",
+    anchors := ["simulation-relational", "world-reproduction"] }
+
+private def regions : Paper :=
+  { id := "garriga-vilenkin-2001", title := "Many worlds in one",
+    authors := ["Jaume Garriga", "Alexander Vilenkin"], year := 2001,
+    venue := "Physical Review D 64, 043511", url := "https://arxiv.org/abs/gr-qc/0102010v2",
+    note := "Sections II–IV. We isolate counting consequences from cosmological and probabilistic premises.",
+    topic := "Cosmology and multiplicity", view := "history-and-work",
+    question := "Which histories must repeat across space?",
+    anchors := ["observer-multiplicity", "continued-coherence"] }
+
+def papers : List Paper := [bostrom, patch, kipping, hierarchy, branching, pieri, wolpert, regions]
+
+def nodes : List Node := [
+  { id := "two-class-replication", type := .conclusion,
+    title := "Relative replication determines which share grows",
+    body := "For positive rational masses and multipliers, the first of two classes gains share exactly when its multiplier is larger. Our shareComparison and differentialReplication prove this for fixed per-copy weights. No general independence condition follows.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.uniformReplication, .extension, "Explain why uniform replication preserves a share"⟩,
+      ⟨``Research.shareComparison, .extension, "Compare simulated shares using base populations"⟩,
+      ⟨``Research.differentialReplication, .extension, "Determine which class gains share"⟩],
+    sources? := some [bostrom.cite, patch.cite] },
+
+  { id := "common-population-estimate", type := .claim,
+    title := "Can a common ancestral population stand in for both groups?",
+    body := "Bostrom's original estimate uses the same H in simulated and base counts. With survival fraction p and mean runs N per posthuman civilization, originalCancellation verifies the reduction to pN/(pN+1) for positive H. Its adequacy for unequal populations is disputed.",
+    epistemics := { status := .tentative, confidence := .low },
+    proofs? := some [
+      ⟨``Research.originalCancellation, .translation, "Cancel a common ancestral population"⟩],
+    sources? := some [bostrom.cite] },
+
+  { id := "unequal-ancestors", type := .objection,
+    title := "A small producer can skew the estimate",
+    body := "One civilization of size 3X stops. One of size X runs N copies. For positive X and N, patchCounterexample verifies the authors' strict discrepancy. The actual share N/(N+4) is below N/(N+2).",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.patchCounterexample, .publishedCounterexample, "Show why the original estimate is too high"⟩],
+    sources? := some [patch.cite] },
+
+  { id := "ancestral-disparity", type := .assumption,
+    title := "The first patch limits ancestral population disparity",
+    body := "Let s > 0 producers each run at least N full copies, with N above 9,900. Their mean ancestral size Hs is positive. Others have mean Hn with 1,000,000 Hn ≤ N Hs. Simulated population must reach at least N s Hs. Applicability to actual civilizations is unknown.",
+    epistemics := { status := .unknown, confidence := .low },
+    sources? := some [patch.cite] },
+
+  { id := "patched-fractions", type := .conclusion,
+    title := "A bounded disparity restores a numerical disjunction",
+    body := "In the finite first patch, at most 1% reach posthumanity, at most 1% of those run at least N simulations, or at least 99% of people are simulated. patchLowerBound, patchThreshold and patchedDisjunction verify the arithmetic. patchWitness checks a feasible low-share case.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.patchLowerBound, .translation, "Bound the share from below"⟩,
+      ⟨``Research.patchThreshold, .translation, "Derive the 10,000 to one threshold"⟩,
+      ⟨``Research.patchedDisjunction, .translation, "Prove the corrected three alternatives"⟩,
+      ⟨``Research.patchWitness, .extension, "Check a feasible low-share example"⟩],
+    sources? := some [patch.cite] },
+
+  { id := "equal-reality-weights", type := .assumption,
+    title := "Kipping's existence-only comparison gives each reality equal weight",
+    body := "Within the simulation model, sample N simulated realities and one base reality uniformly. The physical-only alternative has no simulated observers. Give both models equal prior odds and equal positive likelihood for existence. Whether these choices describe our evidence is open.",
+    epistemics := { status := .open, confidence := .low },
+    sources? := some [kipping.cite] },
+
+  { id := "finite-bayesian-ceiling", type := .conclusion,
+    title := "More simulations raise the average toward a fixed ceiling",
+    body := "equalPosterior and kippingBase verify the equal-odds calculation. Base probability is 1/2 + 1/(2(N+1)). kippingGrowth proves the simulated average increases strictly yet stays below half at every finite count. averageCeiling generalizes the bound to any fixed positive posterior model weight.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.equalPosterior, .translation, "Normalize equal prior masses and likelihoods"⟩,
+      ⟨``Research.kippingBase, .translation, "Compute the base probability in equation 22"⟩,
+      ⟨``Research.averageCeiling, .extension, "Bound the average at any positive model weight"⟩,
+      ⟨``Research.kippingGrowth, .extension, "Prove strict growth below one half"⟩],
+    sources? := some [kipping.cite] },
+
+  { id := "averaged-counting-error", type := .conclusion,
+    title := "Model averaging preserves a counting error at fixed positive weight",
+    body := "Our equalWeightBridge identifies the common-population formula with Kipping's algebra after matching units. Our averagedCounterexample proves that multiplying both estimates by the same positive model weight preserves the overestimate from unequal ancestral sizes.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.equalWeightBridge, .synthesis, "Match the two formulas under common weighting"⟩,
+      ⟨``Research.averagedCounterexample, .synthesis, "Preserve the counting error under fixed weighting"⟩],
+    sources? := some [bostrom.cite, patch.cite, kipping.cite] },
+
+  { id := "finite-descendant-share", type := .conclusion,
+    title := "A finite hierarchy bounds the descendant share",
+    body := "At positive base population and constant positive ratio r between adjacent generations, recursiveBound verifies that descendants account for less than r of total population. The ceiling is useful when r is below one. No physical estimate of r is assumed.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.recursiveBound, .translation, "Bound the simulated share at finite depth"⟩,
+      ⟨``Research.efficiencyBound, .translation, "Bound reproduction by execution efficiency"⟩],
+    sources? := some [hierarchy.cite] },
+
+  { id := "weighted-descendant-ceiling", type := .conclusion,
+    title := "Model uncertainty scales the finite population bound",
+    body := "Our recursiveAverage proves an upper bound of w times r for a positive posterior weight w on the finite hierarchy and zero simulated mass in the alternative. This variant samples population within the hierarchy. Kipping's original comparison samples realities.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.recursiveAverage, .synthesis, "Apply model uncertainty to the hierarchy"⟩],
+    sources? := some [hierarchy.cite, kipping.cite] },
+
+  { id := "execution-efficiency-bound", type := .conclusion,
+    title := "Environmental work can tighten the population ceiling",
+    body := "Let L be the positive product of capable fraction, dedicated fraction and relative computing capacity. At environmental overhead C ≥ L and positive efficiency e, efficiencyBound verifies 0 < Le/(1+C) < e. Our averagedEfficiency bounds the finite simulated average below w times e for fixed positive model weight w. No value for e is inferred.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.averagedEfficiency, .synthesis, "Combine the resource and model bounds"⟩],
+    sources? := some [hierarchy.cite, kipping.cite] },
+
+  { id := "checkpoint-savings", type := .conclusion,
+    title := "Checkpoint reuse pays only below an overhead threshold",
+    body := "Our checkpointCriterion compares N independent histories of work P+F with one shared past P, N continuations costing F each and total overhead O. For N ≥ 1, sharing saves work exactly when O < (N−1)P. separatingBudget proves this is exactly when some budget admits only the shared design.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.checkpointCriterion, .abstraction, "Find the break-even overhead"⟩,
+      ⟨``Research.separatingBudget, .abstraction, "Identify when only branching fits the budget"⟩],
+    sources? := some [branching.cite] },
+
+  { id := "cost-frequency-premise", type := .hypothesis,
+    title := "Will cheaper simulations actually run more often?",
+    body := "Pieri's weak heuristic assigns n times as many runs to the cheapest class as to a class costing n times more. weakSimplicity verifies only that common normalization preserves this ratio for positive denominator counts. A budget alone supplies no allocation policy.",
+    epistemics := { status := .open, confidence := .low },
+    proofs? := some [
+      ⟨``Research.weakSimplicity, .restricted, "Preserve the count ratio under normalization"⟩],
+    sources? := some [pieri.cite] },
+
+  { id := "branch-allocation", type := .hypothesis,
+    title := "Does cheaper branching shift observer measure?",
+    body := "Our open conjecture is that checkpoint savings favor histories with many continuations under realistic allocation policies. This needs a distribution over workloads, a reuse policy and a rule for weighting shared prefixes. Counting completed runs alone cannot settle it.",
+    epistemics := { status := .open, confidence := .low,
+                    cruxes? := some ["Would a shared prefix receive mass once per execution or once per completed path?"] },
+    sources? := some [branching.cite, pieri.cite] },
+
+  { id := "repeating-pasts", type := .conclusion,
+    title := "Finitely many pasts force some repetition",
+    body := "repeatedPast gives two distinct regions with the same past when regions outnumber labels. somePastRecurs proves that some label occurs arbitrarily late in any countably infinite sequence over finitely many labels. Both are counting results.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.repeatedPast, .restricted, "Find a repeated past in finitely many regions"⟩,
+      ⟨``Research.somePastRecurs, .restricted, "Show some past recurs arbitrarily late"⟩],
+    sources? := some [regions.cite] },
+
+  { id := "designated-history-limit", type := .objection,
+    title := "Counting cannot pick out our history",
+    body := "Our uniqueFirstPast counterexample assigns one label to the first region and another to every later region. Recurrence of our particular past needs additional physical or probabilistic assumptions.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.uniqueFirstPast, .counterexample, "Give a first history that never repeats"⟩],
+    sources? := some [regions.cite] },
+
+  { id := "alternative-futures", type := .conclusion,
+    title := "Distinct complete histories can share a past",
+    body := "Our divergentContinuations proves that if region count exceeds past labels and complete past–future pairs are distinct, two regions share a past but differ later. Spatial repetition alone implies neither a shared computer nor a cost saving.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.divergentContinuations, .extension, "Force distinct futures under an extra premise"⟩],
+    sources? := some [regions.cite, branching.cite] },
+
+  { id := "self-simulation-prerequisites", type := .question,
+    title := "When can an executing universe simulate itself?",
+    body := "Wolpert studies self-simulation under explicit computability premises. A work estimate already assumes the history can be executed. Formalizing the encoding, evaluation and recursion assumptions remains open here.",
+    epistemics := { status := .open, confidence := .low },
+    sources? := some [wolpert.cite] }
+]
+
+def edges : List Edge := [
+  { id := "efficiency-uses-weighted-bound",
+    «from» := "execution-efficiency-bound", to := "weighted-descendant-ceiling", type := .«depends-on» },
+  { id := "efficiency-explains-resource-cost",
+    «from» := "execution-efficiency-bound", to := "physical-reproduction-cost", type := .explains },
+  { id := "two-class-replication-explains-neutral-multiplicity",
+    «from» := "two-class-replication", to := "neutral-multiplicity", type := .explains },
+  { id := "two-class-replication-explains-differential-multiplicity",
+    «from» := "two-class-replication", to := "differential-multiplicity", type := .explains },
+  { id := "common-population-estimate-explains-simulation-argument",
+    «from» := "common-population-estimate", to := "simulation-argument", type := .explains },
+  { id := "unequal-ancestors-attacks-common-population-estimate",
+    «from» := "unequal-ancestors", to := "common-population-estimate", type := .attacks },
+  { id := "unequal-ancestors-supports-multiplicity-not-probability",
+    «from» := "unequal-ancestors", to := "multiplicity-not-probability", type := .supports },
+  { id := "patched-fractions-assumes-ancestral-disparity",
+    «from» := "patched-fractions", to := "ancestral-disparity", type := .assumes },
+  { id := "patched-fractions-supports-bostrom-disjunction",
+    «from» := "patched-fractions", to := "bostrom-disjunction", type := .supports },
+  { id := "finite-bayesian-ceiling-assumes-equal-reality-weights",
+    «from» := "finite-bayesian-ceiling", to := "equal-reality-weights", type := .assumes },
+  { id := "finite-bayesian-ceiling-supports-bostrom-not-proof",
+    «from» := "finite-bayesian-ceiling", to := "bostrom-not-proof", type := .supports },
+  { id := "averaged-counting-error-depends-on-unequal-ancestors",
+    «from» := "averaged-counting-error", to := "unequal-ancestors", type := .«depends-on» },
+  { id := "averaged-counting-error-explains-bostrom-not-proof",
+    «from» := "averaged-counting-error", to := "bostrom-not-proof", type := .explains },
+  { id := "finite-descendant-share-explains-recursive-observer-reproduction",
+    «from» := "finite-descendant-share", to := "recursive-observer-reproduction", type := .explains },
+  { id := "weighted-descendant-ceiling-depends-on-finite-descendant-share",
+    «from» := "weighted-descendant-ceiling", to := "finite-descendant-share", type := .«depends-on» },
+  { id := "weighted-descendant-ceiling-explains-multiplicity-not-probability",
+    «from» := "weighted-descendant-ceiling", to := "multiplicity-not-probability", type := .explains },
+  { id := "checkpoint-savings-explains-physical-reproduction-cost",
+    «from» := "checkpoint-savings", to := "physical-reproduction-cost", type := .explains },
+  { id := "cost-frequency-premise-explains-simulation-replication-advantage",
+    «from» := "cost-frequency-premise", to := "simulation-replication-advantage", type := .explains },
+  { id := "checkpoint-savings-supports-branch-allocation",
+    «from» := "checkpoint-savings", to := "branch-allocation", type := .supports },
+  { id := "branch-allocation-assumes-cost-frequency-premise",
+    «from» := "branch-allocation", to := "cost-frequency-premise", type := .assumes },
+  { id := "branch-allocation-depends-on-measure-required",
+    «from» := "branch-allocation", to := "measure-required", type := .«depends-on» },
+  { id := "repeating-pasts-supports-observer-multiplicity",
+    «from» := "repeating-pasts", to := "observer-multiplicity", type := .supports },
+  { id := "designated-history-limit-supports-multiplicity-not-probability",
+    «from» := "designated-history-limit", to := "multiplicity-not-probability", type := .supports },
+  { id := "alternative-futures-depends-on-repeating-pasts",
+    «from» := "alternative-futures", to := "repeating-pasts", type := .«depends-on» },
+  { id := "alternative-futures-explains-branch-allocation",
+    «from» := "alternative-futures", to := "branch-allocation", type := .explains },
+  { id := "self-simulation-prerequisites-explains-description-execution-distinction",
+    «from» := "self-simulation-prerequisites", to := "description-execution-distinction", type := .explains }
+]
+
+def views : List View := [
+  { id := "population-and-models", title := "Civilizations, observers and model uncertainty",
+    description := "Which population is sampled, and what changes when the model itself is uncertain?",
+    nodes := ["simulation-argument", "two-class-replication", "neutral-multiplicity",
+      "common-population-estimate", "unequal-ancestors", "ancestral-disparity",
+      "patched-fractions", "bostrom-disjunction", "equal-reality-weights",
+      "finite-bayesian-ceiling", "averaged-counting-error", "bostrom-not-proof",
+      "finite-descendant-share", "weighted-descendant-ceiling", "execution-efficiency-bound",
+      "multiplicity-not-probability"] },
+  { id := "history-and-work", title := "Spatial repetition and computational reuse",
+    description := "When do repeated histories save work, and what else would connect work to measure?",
+    nodes := ["observer-multiplicity", "repeating-pasts", "designated-history-limit",
+      "multiplicity-not-probability", "alternative-futures", "checkpoint-savings",
+      "physical-reproduction-cost", "cost-frequency-premise", "branch-allocation",
+      "measure-required", "self-simulation-prerequisites", "description-execution-distinction"] }
+]
+
+end Research.Literature

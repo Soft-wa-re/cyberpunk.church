@@ -1,4 +1,4 @@
-import Research.Model
+import Research.Literature
 
 namespace Research
 
@@ -665,7 +665,7 @@ private def simulation : List Node := [
     body := "If advanced civilizations can create vast numbers of conscious ancestor simulations, population reasoning pressures the belief that we are among the rare original observers.",
     epistemics := { status := .open, confidence := .medium },
     sources? := some [
-      { title := "Are You Living in a Computer Simulation?", url := "https://simulation-argument.com/simulation/" }] },
+      { Literature.bostrom.cite with url := "https://simulation-argument.com/simulation/" }] },
 
   { id := "posthuman-failure", type := .hypothesis,
     title := "Almost no civilization reaches technological maturity",
@@ -1259,8 +1259,9 @@ def graph : Graph where
   id := "epistemic-map"
   title := "Cyberpunk Church Epistemic Map"
   description := "The canonical map of anthropic measure, observer histories, reproductive reality, proposed purposes for constructed worlds, and the dilemmas that motivate the inquiry."
-  nodes := measure ++ reproduction ++ worlds ++ nurseries ++ evaluation ++ fermi ++ simulation
-  edges := edges
-  views := views
+  papers := Literature.papers
+  nodes := measure ++ reproduction ++ worlds ++ nurseries ++ evaluation ++ fermi ++ simulation ++ Literature.nodes
+  edges := edges ++ Literature.edges
+  views := views ++ Literature.views
 
 end Research

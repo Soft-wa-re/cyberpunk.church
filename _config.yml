@@ -35,6 +35,12 @@ defaults:
         width: 1200
         height: 627
 
+  - scope:
+      path: ""
+      type: research
+    values:
+      layout: research
+
 # Build settings
 markdown: kramdown
 permalink: /:title/
@@ -54,3 +60,8 @@ exclude:
 
 theme: jekyll-theme-hacker
 show_downloads: false
+
+collections:
+  research:
+    output: true
+    permalink: /research/:name/

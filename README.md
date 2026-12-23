@@ -1,6 +1,6 @@
 # cyberpunk.church
 
-Jekyll blog using the Hacker theme. [Research/Map.lean](Research/Map.lean) is the sole author-edited argument graph. Lean exports schema v1 JSON for the existing Cytoscape inspector and deterministic layout. Ruby checks post references and writes or compares the export.
+Jekyll blog using the Hacker theme. [Research/Map.lean](Research/Map.lean) assembles the canonical argument graph, including [literature nodes and views](Research/Literature.lean). Lean exports schema v1 JSON for the existing Cytoscape inspector and deterministic layout. Ruby checks post references and writes or compares the export.
 
 ## Set up and build
 
@@ -49,7 +49,16 @@ Use `.attacks` for a challenge and `.assumes` from a claim to its premise. Suppo
 
 Keep mathematics in separate Lean modules. In [Research/Multiplicity.lean](Research/Multiplicity.lean), `def share` defines a rational ratio. The statement after the theorem's colon is a proposition. The `by` block proves it under the explicit positive-factor hypothesis. For measure shares, use a positive total and a part between zero and the total.
 
-To add a result, write a `def` for each new concept, state the precise proposition with explicit hypotheses, supply its proof and import the module in `Main.lean`. Run `lake build`. For an open conjecture use a named `def ... : Prop` without claiming a proof. Link the node ID and scope in the theorem docstring and mention the theorem beside the node. For example, `Research.uniformReplication` covers only the uniform scaling clause of `neutral-multiplicity`. The broader independence claim remains informal.
+To add a result, write a `def` for each new concept, state the precise proposition with explicit hypotheses, supply its proof and import the module in `Research/Literature.lean`. Run `lake build`. For an open conjecture use a named `def ... : Prop` without claiming a proof. Link the node ID and scope in the theorem docstring and mention the theorem beside the node. For example, `Research.uniformReplication` covers only the uniform scaling clause of `neutral-multiplicity`. The broader independence claim remains informal.
+
+## Add an Existing Research entry
+
+1. Define a `Paper` in [Literature.lean](Research/Literature.lean) and add it to `papers`. Give it a stable kebab-case ID, a graph view and a few relevant claim IDs in `anchors`. Articles whose views include these claims link to the entry and vice versa.
+2. Cite it with `paper.cite` on relevant nodes. For each checked result, add one `ProofRef` to a node in the paper’s view. Use a Lean double-backtick name as in the examples, an attribution and a short description. Every paper cited on that node will display the proof. Put shared work on a joint node and keep paper-specific translations on their own nodes. Leave unproved ideas without proof references.
+3. Add `_research/<id>.md` with empty front matter (two lines of `---`). Write a brief contribution, its relevance, assumptions and an open question. Link a claim in the selected view using the syntax below. The first mapped link selects the initial node.
+4. Run `npm run arguments:build`, `npm test` and `npm run build`. Review `/research/<id>/`. Commit both generated JSON files and any regenerated browser bundle. Never edit `_data/library.json` or the browser graph by hand.
+
+Lean resolves the declaration names. Ruby extracts source for top-level `theorem` declarations in the `Research` namespace under `Research/*.lean`. Keep statement continuations and proofs indented. The collection uses local proof text, so readers can inspect the checked version without a remote source checkout. Related entries share a graph view or a proof. These reading links do not imply historical influence.
 
 ## Publish a post
 
@@ -67,3 +76,5 @@ Link a claim in that view with Kramdown.
 ```
 
 Omit the view for the full map, or both fields for a post without a graph. The standalone map lives at `/argument-map/`. Edit `_config.yml` for the homepage feature and social-card text.
+
+See the [research notes](Research/README.md) for the literature, proof dependencies, scope limits and publication queue.

@@ -1,0 +1,642 @@
+{
+  "topics": {
+    "Simulation and observer selection": [
+      "bostrom-2003",
+      "bostrom-kulczycki-2011",
+      "kipping-2020"
+    ],
+    "Computation and simulation": [
+      "bibeau-delisle-brassard-2021",
+      "schwitzgebel-2013",
+      "pieri-2021",
+      "wolpert-2025"
+    ],
+    "Cosmology and multiplicity": [
+      "garriga-vilenkin-2001"
+    ]
+  },
+  "papers": {
+    "bostrom-2003": {
+      "year": 2003,
+      "view": "population-and-models",
+      "venue": "The Philosophical Quarterly 53(211), 243–255",
+      "url": "https://simulation-argument.com/simulation.pdf",
+      "topic": "Simulation and observer selection",
+      "title": "Are You Living in a Computer Simulation?",
+      "question": "How does a civilization count become an observer fraction?",
+      "note": "§IV, observer fractions. §V discusses the separate sampling premise.",
+      "id": "bostrom-2003",
+      "authors": [
+        "Nick Bostrom"
+      ],
+      "anchors": [
+        "simulation-argument",
+        "mostly-simulated"
+      ],
+      "status": "Partial formalization",
+      "proofs": [
+        "Research.originalCancellation",
+        "Research.uniformReplication",
+        "Research.shareComparison",
+        "Research.differentialReplication",
+        "Research.equalWeightBridge",
+        "Research.averagedCounterexample"
+      ],
+      "article_views": [
+        "more-copies-are-not-more-probability",
+        "when-worlds-make-worlds",
+        "simulation-argument",
+        "population-and-models"
+      ],
+      "related": [
+        "bostrom-kulczycki-2011",
+        "kipping-2020",
+        "bibeau-delisle-brassard-2021"
+      ],
+      "focus": "common-population-estimate"
+    },
+    "bostrom-kulczycki-2011": {
+      "year": 2011,
+      "view": "population-and-models",
+      "venue": "Analysis 71(1), 54–61",
+      "url": "https://www.simulation-argument.com/patch.pdf",
+      "topic": "Simulation and observer selection",
+      "title": "A Patch for the Simulation Argument",
+      "question": "What changes when the civilizations making copies are smaller?",
+      "note": "Author PDF p. 2, two civilizations. Appendix pp. 5–7, first patch.",
+      "id": "bostrom-kulczycki-2011",
+      "authors": [
+        "Nick Bostrom",
+        "Marcin Kulczycki"
+      ],
+      "anchors": [
+        "simulation-argument",
+        "differential-multiplicity"
+      ],
+      "status": "Partial formalization",
+      "proofs": [
+        "Research.patchCounterexample",
+        "Research.patchLowerBound",
+        "Research.patchThreshold",
+        "Research.patchedDisjunction",
+        "Research.uniformReplication",
+        "Research.shareComparison",
+        "Research.differentialReplication",
+        "Research.patchWitness",
+        "Research.equalWeightBridge",
+        "Research.averagedCounterexample"
+      ],
+      "article_views": [
+        "more-copies-are-not-more-probability",
+        "differential-multiplicity",
+        "simulation-argument",
+        "population-and-models"
+      ],
+      "related": [
+        "bostrom-2003",
+        "kipping-2020",
+        "bibeau-delisle-brassard-2021"
+      ],
+      "focus": "unequal-ancestors"
+    },
+    "kipping-2020": {
+      "year": 2020,
+      "view": "population-and-models",
+      "venue": "Universe 6(8), 109",
+      "url": "https://arxiv.org/abs/2008.12254v1",
+      "topic": "Simulation and observer selection",
+      "title": "A Bayesian Approach to the Simulation Argument",
+      "question": "How much weight should the simulation model itself receive?",
+      "note": "Equations 2 and 13–22. Existence evidence alone, equal prior odds.",
+      "id": "kipping-2020",
+      "authors": [
+        "David Kipping"
+      ],
+      "anchors": [
+        "simulation-argument",
+        "self-location"
+      ],
+      "status": "Partial formalization",
+      "proofs": [
+        "Research.equalPosterior",
+        "Research.kippingBase",
+        "Research.averageCeiling",
+        "Research.kippingGrowth",
+        "Research.equalWeightBridge",
+        "Research.averagedCounterexample",
+        "Research.recursiveAverage",
+        "Research.averagedEfficiency"
+      ],
+      "article_views": [
+        "more-copies-are-not-more-probability",
+        "what-receives-measure",
+        "simulation-is-relational",
+        "simulation-argument",
+        "population-and-models"
+      ],
+      "related": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011",
+        "bibeau-delisle-brassard-2021"
+      ],
+      "focus": "finite-bayesian-ceiling"
+    },
+    "bibeau-delisle-brassard-2021": {
+      "year": 2021,
+      "view": "population-and-models",
+      "venue": "Proceedings of the Royal Society A 477, 20200658",
+      "url": "https://arxiv.org/abs/2008.09275v1",
+      "topic": "Computation and simulation",
+      "title": "Probability and consequences of living inside a computer simulation",
+      "question": "How does the cost of a simulated environment limit the population it can support?",
+      "note": "2020 preprint, equations 9, 11–16. Constant population ratio across levels.",
+      "id": "bibeau-delisle-brassard-2021",
+      "authors": [
+        "Alexandre Bibeau-Delisle",
+        "Gilles Brassard"
+      ],
+      "anchors": [
+        "abundant-compute",
+        "recursive-observer-reproduction"
+      ],
+      "status": "Partial formalization",
+      "proofs": [
+        "Research.recursiveBound",
+        "Research.efficiencyBound",
+        "Research.recursiveAverage",
+        "Research.averagedEfficiency"
+      ],
+      "article_views": [
+        "when-worlds-make-worlds",
+        "differential-multiplicity",
+        "simulation-argument"
+      ],
+      "related": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011",
+        "kipping-2020"
+      ],
+      "focus": "finite-descendant-share"
+    },
+    "schwitzgebel-2013": {
+      "year": 2013,
+      "view": "history-and-work",
+      "venue": "The Splintered Mind · Essay, 15 November",
+      "url": "https://schwitzsplinters.blogspot.com/2013/11/skepticism-godzilla-and-artificial.html",
+      "topic": "Computation and simulation",
+      "title": "Skepticism, Godzilla, and the Artificial Computerized Many-Branching You",
+      "question": "When does reusing a snapshot save work?",
+      "note": "15 November, root simulation and snapshot example. The work equations are ours.",
+      "id": "schwitzgebel-2013",
+      "authors": [
+        "Eric Schwitzgebel"
+      ],
+      "anchors": [
+        "observer-history-measure",
+        "simulation-relational"
+      ],
+      "status": "Our mathematical model",
+      "proofs": [
+        "Research.checkpointCriterion",
+        "Research.separatingBudget",
+        "Research.divergentContinuations"
+      ],
+      "article_views": [
+        "what-receives-measure",
+        "continued-coherence",
+        "simulation-is-relational",
+        "when-worlds-make-worlds"
+      ],
+      "related": [
+        "pieri-2021",
+        "wolpert-2025",
+        "garriga-vilenkin-2001"
+      ],
+      "focus": "checkpoint-savings"
+    },
+    "pieri-2021": {
+      "year": 2021,
+      "view": "history-and-work",
+      "venue": "Manuscript · 15 May",
+      "url": "https://philpapers.org/archive/PIETSA-6.pdf",
+      "topic": "Computation and simulation",
+      "title": "The Simplicity Assumption and Some Implications of the Simulation Argument for our Civilization",
+      "question": "Do cheaper simulations run more often?",
+      "note": "15 May manuscript, §2, equations 2, 4 and 5. The allocation model is heuristic.",
+      "id": "pieri-2021",
+      "authors": [
+        "Lorenzo Pieri"
+      ],
+      "anchors": [
+        "description-execution-distinction",
+        "simulation-replication-advantage"
+      ],
+      "status": "Restricted formalization",
+      "proofs": [
+        "Research.weakSimplicity"
+      ],
+      "article_views": [
+        "when-worlds-make-worlds",
+        "world-priors-and-execution",
+        "history-and-work"
+      ],
+      "related": [
+        "schwitzgebel-2013",
+        "wolpert-2025",
+        "garriga-vilenkin-2001"
+      ],
+      "focus": "cost-frequency-premise"
+    },
+    "wolpert-2025": {
+      "year": 2025,
+      "view": "history-and-work",
+      "venue": "Journal of Physics: Complexity 6, 045010",
+      "url": "https://arxiv.org/abs/2404.16050v5",
+      "topic": "Computation and simulation",
+      "title": "What computer science has to say about the simulation hypothesis",
+      "question": "Could a universe run a simulation of itself?",
+      "note": "Journal DOI 10.1088/2632-072X/ae1e50. Revised 2026 preprint, Implications of computer science theory for the simulation hypothesis, §4 and Appendix B. No Lean translation here.",
+      "id": "wolpert-2025",
+      "authors": [
+        "David H. Wolpert"
+      ],
+      "anchors": [
+        "simulation-relational",
+        "world-reproduction"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "simulation-is-relational",
+        "when-worlds-make-worlds"
+      ],
+      "related": [
+        "schwitzgebel-2013",
+        "pieri-2021",
+        "garriga-vilenkin-2001"
+      ],
+      "focus": "self-simulation-prerequisites"
+    },
+    "garriga-vilenkin-2001": {
+      "year": 2001,
+      "view": "history-and-work",
+      "venue": "Physical Review D 64, 043511",
+      "url": "https://arxiv.org/abs/gr-qc/0102010v2",
+      "topic": "Cosmology and multiplicity",
+      "title": "Many worlds in one",
+      "question": "Which histories must repeat across space?",
+      "note": "Sections II–IV. We isolate counting consequences from cosmological and probabilistic premises.",
+      "id": "garriga-vilenkin-2001",
+      "authors": [
+        "Jaume Garriga",
+        "Alexander Vilenkin"
+      ],
+      "anchors": [
+        "observer-multiplicity",
+        "continued-coherence"
+      ],
+      "status": "Restricted formalization",
+      "proofs": [
+        "Research.repeatedPast",
+        "Research.somePastRecurs",
+        "Research.uniqueFirstPast",
+        "Research.divergentContinuations"
+      ],
+      "article_views": [
+        "more-copies-are-not-more-probability",
+        "continued-coherence",
+        "history-and-work"
+      ],
+      "related": [
+        "schwitzgebel-2013",
+        "pieri-2021",
+        "wolpert-2025"
+      ],
+      "focus": "repeating-pasts"
+    }
+  },
+  "proofs": {
+    "Research.uniformReplication": {
+      "file": "Research/Multiplicity.lean",
+      "code": "theorem uniformReplication (part total factor : Rat) (positive : 0 < factor) :\n    share (part * factor) (total * factor) = share part total := by\n  unfold share\n  rw [Rat.div_def, Rat.inv_mul_rev, ← Rat.mul_assoc, Rat.mul_assoc part factor,\n      Rat.mul_inv_cancel factor (Rat.ne_of_gt positive), Rat.mul_one, Rat.div_def]",
+      "summary": "Explain why uniform replication preserves a share",
+      "name": "Research.uniformReplication",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "two-class-replication",
+      "papers": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.shareComparison": {
+      "file": "Research/Multiplicity.lean",
+      "code": "theorem shareComparison (s b t c : Rat) (hs : 0 < s + b) (ht : 0 < t + c) :\n    share s (s + b) < share t (t + c) ↔ s * c < t * b := by\n  unfold share\n  rw [Rat.lt_div_iff ht, Rat.div_def, Rat.mul_assoc, Rat.mul_comm (s + b)⁻¹,\n      ← Rat.mul_assoc, ← Rat.div_def, Rat.div_lt_iff hs]\n  grind",
+      "summary": "Compare simulated shares using base populations",
+      "name": "Research.shareComparison",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "two-class-replication",
+      "papers": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.differentialReplication": {
+      "file": "Research/Multiplicity.lean",
+      "code": "theorem differentialReplication (s b x y : Rat)\n    (hs : 0 < s) (hb : 0 < b) (hx : 0 < x) (hy : 0 < y) :\n    share s (s + b) < share (s*x) (s*x + b*y) ↔ y < x := by\n  have := Rat.mul_pos hs hx\n  have := Rat.mul_pos hb hy\n  rw [shareComparison _ _ _ _ (by grind) (by grind)]\n  rw [← Rat.mul_lt_mul_left (Rat.mul_pos hs hb) (a := y) (b := x)]\n  grind",
+      "summary": "Determine which class gains share",
+      "name": "Research.differentialReplication",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "two-class-replication",
+      "papers": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.originalCancellation": {
+      "file": "Research/Simulation.lean",
+      "code": "theorem originalCancellation (p runs h : Rat) (hh : 0 < h) :\n    originalFraction p runs h = share (p*runs) (p*runs + 1) := by\n  unfold originalFraction\n  simpa only [Rat.add_mul, Rat.one_mul] using uniformReplication (p*runs) (p*runs+1) h hh",
+      "summary": "Cancel a common ancestral population",
+      "name": "Research.originalCancellation",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "common-population-estimate",
+      "papers": [
+        "bostrom-2003"
+      ]
+    },
+    "Research.patchCounterexample": {
+      "file": "Research/Simulation.lean",
+      "code": "theorem patchCounterexample (runs x h : Rat) (hn : 0 < runs) (hx : 0 < x) (hh : 0 < h) :\n    share (runs*x) (runs*x + (3*x + x)) < originalFraction (1/2) runs h := by\n  have twice : (1/2 : Rat)*runs*2 = runs := by\n    rw [Rat.mul_comm _ runs, Rat.mul_assoc, Rat.div_mul_cancel (by decide), Rat.mul_one]\n  rw [originalCancellation _ _ _ hh, ← uniformReplication (1/2*runs) _ 2 (by decide),\n      Rat.add_mul, twice, Rat.one_mul, shareComparison]\n  · have := Rat.mul_pos hn hx\n    grind\n  · have := Rat.mul_pos hn hx\n    grind\n  · grind",
+      "summary": "Show why the original estimate is too high",
+      "name": "Research.patchCounterexample",
+      "kind": "publishedCounterexample",
+      "label": "Authors’ counterexample",
+      "claim": "unequal-ancestors",
+      "papers": [
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.patchLowerBound": {
+      "file": "Research/Simulation.lean",
+      "code": "theorem patchLowerBound (s n N Hs Hn S : Rat)\n    (hs : 0 < s) (hn : 0 ≤ n) (hN : 0 < N) (hp : 0 < Hs) (hq : 0 ≤ Hn)\n    (copies : N*s*Hs ≤ S) :\n    share (N*s*Hs) (N*s*Hs + (n*Hn + s*Hs)) ≤ share S (S + (n*Hn + s*Hs)) := by\n  have := Rat.mul_pos (Rat.mul_pos hN hs) hp\n  have := Rat.mul_nonneg hn hq\n  have := Rat.mul_pos hs hp\n  rw [← Rat.not_lt, shareComparison _ _ _ _ (by grind) (by grind), Rat.not_lt]\n  exact Rat.mul_le_mul_of_nonneg_right copies (by grind)",
+      "summary": "Bound the share from below",
+      "name": "Research.patchLowerBound",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "patched-fractions",
+      "papers": [
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.patchThreshold": {
+      "file": "Research/Simulation.lean",
+      "code": "theorem patchThreshold (s n N Hs Hn S : Rat)\n    (hs : 0 < s) (hn : 0 ≤ n) (hN : 9900 < N) (hp : 0 < Hs) (hq : 0 ≤ Hn)\n    (copies : N*s*Hs ≤ S) (gap : 1000000*Hn ≤ N*Hs)\n    (low : share S (S + (n*Hn + s*Hs)) < 99/100) : 10000*s < n := by\n  have pos : 0 < N := by grind\n  have lower := patchLowerBound s n N Hs Hn S hs hn pos hp hq copies\n  have few : share (N*s*Hs) (N*s*Hs + (n*Hn + s*Hs)) < 99/100 := by grind\n  have := Rat.mul_pos hs hp\n  have := Rat.mul_pos (Rat.mul_pos pos hs) hp\n  have := Rat.mul_nonneg hn hq\n  rw [share, Rat.lt_div_iff (by decide), Rat.div_def, Rat.mul_assoc,\n      Rat.mul_comm _ (100 : Rat), ← Rat.mul_assoc, ← Rat.div_def,\n      Rat.div_lt_iff (by grind)] at few\n  apply Classical.byContradiction\n  intro h\n  have bound := Rat.mul_le_mul_of_nonneg_right (Rat.not_lt.mp h) hq\n  have limit := Rat.mul_le_mul_of_nonneg_left gap (Rat.le_of_lt hs)\n  have large := Rat.mul_lt_mul_of_pos_right hN (Rat.mul_pos hs hp)\n  grind",
+      "summary": "Derive the 10,000 to one threshold",
+      "name": "Research.patchThreshold",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "patched-fractions",
+      "papers": [
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.patchedDisjunction": {
+      "file": "Research/Simulation.lean",
+      "code": "theorem patchedDisjunction (s a b N Hs Hn S : Rat)\n    (hs : 0 < s) (ha : 0 ≤ a) (hb : 0 ≤ b) (hN : 9900 < N)\n    (hp : 0 < Hs) (hq : 0 ≤ Hn) (copies : N*s*Hs ≤ S) (gap : 1000000*Hn ≤ N*Hs) :\n    100*(s+b) ≤ a+b+s ∨ 100*s ≤ s+b ∨\n      99/100 ≤ share S (S + ((a+b)*Hn + s*Hs)) := by\n  have step := patchThreshold s (a+b) N Hs Hn S hs (by grind) hN hp hq copies gap\n  by_cases low : share S (S + ((a+b)*Hn + s*Hs)) < 99/100\n  · have := step low\n    grind\n  · exact .inr (.inr (Rat.not_lt.mp low))",
+      "summary": "Prove the corrected three alternatives",
+      "name": "Research.patchedDisjunction",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "patched-fractions",
+      "papers": [
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.patchWitness": {
+      "file": "Research/Simulation.lean",
+      "code": "theorem patchWitness :\n    let s : Rat := 1\n    let n : Rat := 1000000\n    let N : Rat := 1000000\n    let Hs : Rat := 1\n    let Hn : Rat := 1\n    let S : Rat := 1000000\n    0 < s ∧ 0 ≤ n ∧ 9900 < N ∧ 0 < Hs ∧ 0 ≤ Hn ∧ N*s*Hs ≤ S ∧\n      1000000*Hn ≤ N*Hs ∧ share S (S + (n*Hn + s*Hs)) < 99/100 := by decide +kernel",
+      "summary": "Check a feasible low-share example",
+      "name": "Research.patchWitness",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "patched-fractions",
+      "papers": [
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.equalPosterior": {
+      "file": "Research/Averaging.lean",
+      "code": "theorem equalPosterior (prior likelihood : Rat) (hp : 0 < prior) (hl : 0 < likelihood) :\n    share (prior*likelihood) (prior*likelihood + prior*likelihood) = 1/2 := by\n  have scaled := uniformReplication 1 2 _ (Rat.mul_pos hp hl)\n  rw [Rat.one_mul, show (2 : Rat)*(prior*likelihood) = prior*likelihood + prior*likelihood by grind] at scaled\n  exact scaled",
+      "summary": "Normalize equal prior masses and likelihoods",
+      "name": "Research.equalPosterior",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "finite-bayesian-ceiling",
+      "papers": [
+        "kipping-2020"
+      ]
+    },
+    "Research.kippingBase": {
+      "file": "Research/Averaging.lean",
+      "code": "theorem kippingBase (N : Rat) (hn : 0 ≤ N) :\n    1 - averagedShare (1/2) N 1 = 1/2 + 1/(2*(N+1)) := by\n  have h : 0 < N+1 := by grind\n  have a := Rat.div_mul_cancel (a := N) (Rat.ne_of_gt h)\n  have b := Rat.div_mul_cancel (a := 1) (Rat.ne_of_gt (Rat.mul_pos (by decide : (0:Rat) < 2) h))\n  have c := Rat.div_mul_cancel (a := 1) (by decide : (2:Rat) ≠ 0)\n  unfold averagedShare share\n  suffices eq : (1 - 1/2 * (N/(N+1))) * (N+1) = (1/2 + 1/(2*(N+1))) * (N+1) by\n    simpa only [Rat.mul_div_cancel (Rat.ne_of_gt h)] using congrArg (fun x => x / (N+1)) eq\n  grind",
+      "summary": "Compute the base probability in equation 22",
+      "name": "Research.kippingBase",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "finite-bayesian-ceiling",
+      "papers": [
+        "kipping-2020"
+      ]
+    },
+    "Research.averageCeiling": {
+      "file": "Research/Averaging.lean",
+      "code": "theorem averageCeiling (w s b : Rat) (hw : 0 < w) (hs : 0 ≤ s) (hb : 0 < b) :\n    averagedShare w s b < w := by\n  have h : share s (s+b) < 1 := by\n    rw [share, Rat.div_lt_iff (by grind), Rat.one_mul]\n    grind\n  simpa only [Rat.mul_one] using Rat.mul_lt_mul_of_pos_left h hw",
+      "summary": "Bound the average at any positive model weight",
+      "name": "Research.averageCeiling",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "finite-bayesian-ceiling",
+      "papers": [
+        "kipping-2020"
+      ]
+    },
+    "Research.kippingGrowth": {
+      "file": "Research/Averaging.lean",
+      "code": "theorem kippingGrowth (m n : Rat) (hm : 0 ≤ m) (hmn : m < n) :\n    averagedShare (1/2) m 1 < averagedShare (1/2) n 1 ∧\n    averagedShare (1/2) n 1 < 1/2 := by\n  have half : (0 : Rat) < 1/2 := by decide +kernel\n  refine ⟨Rat.mul_lt_mul_of_pos_left ?_ half, averageCeiling _ _ _ half (by grind) (by decide)⟩\n  rw [shareComparison _ _ _ _ (by grind) (by grind), Rat.mul_one, Rat.mul_one]\n  exact hmn",
+      "summary": "Prove strict growth below one half",
+      "name": "Research.kippingGrowth",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "finite-bayesian-ceiling",
+      "papers": [
+        "kipping-2020"
+      ]
+    },
+    "Research.equalWeightBridge": {
+      "file": "Research/Averaging.lean",
+      "code": "theorem equalWeightBridge (p runs h : Rat) (hh : 0 < h) :\n    (1/2) * originalFraction p runs h = averagedShare (1/2) (p*runs) 1 := by\n  rw [originalCancellation _ _ _ hh]\n  rfl",
+      "summary": "Match the two formulas under common weighting",
+      "name": "Research.equalWeightBridge",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "averaged-counting-error",
+      "papers": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011",
+        "kipping-2020"
+      ]
+    },
+    "Research.averagedCounterexample": {
+      "file": "Research/Averaging.lean",
+      "code": "theorem averagedCounterexample (w runs x h : Rat) (hw : 0 < w)\n    (hn : 0 < runs) (hx : 0 < x) (hh : 0 < h) :\n    averagedShare w (runs*x) (3*x+x) < w * originalFraction (1/2) runs h :=\n  Rat.mul_lt_mul_of_pos_left (patchCounterexample runs x h hn hx hh) hw",
+      "summary": "Preserve the counting error under fixed weighting",
+      "name": "Research.averagedCounterexample",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "averaged-counting-error",
+      "papers": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011",
+        "kipping-2020"
+      ]
+    },
+    "Research.recursiveBound": {
+      "file": "Research/Averaging.lean",
+      "code": "theorem recursiveBound (base r : Rat) (hb : 0 < base) (hr : 0 < r) (d : Nat) :\n    0 ≤ descendants base r d ∧\n    share (descendants base r d) (descendants base r d + base) < r := by\n  induction d with\n  | zero =>\n    simp only [descendants, Rat.zero_add]\n    rw [share, Rat.div_lt_iff hb]\n    exact ⟨by decide, Rat.mul_pos hr hb⟩\n  | succ d ih =>\n    obtain ⟨nonneg, bound⟩ := ih\n    rw [share, Rat.div_lt_iff (by grind)] at bound\n    have next := Rat.mul_pos hr (show 0 < base + descendants base r d by grind)\n    have growth := Rat.mul_lt_mul_of_pos_left bound hr\n    rw [descendants, share, Rat.div_lt_iff (by grind)]\n    grind",
+      "summary": "Bound the simulated share at finite depth",
+      "name": "Research.recursiveBound",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "finite-descendant-share",
+      "papers": [
+        "bibeau-delisle-brassard-2021"
+      ]
+    },
+    "Research.efficiencyBound": {
+      "file": "Research/Averaging.lean",
+      "code": "theorem efficiencyBound (load overhead eff : Rat) (hl : 0 < load)\n    (cost : load ≤ overhead) (he : 0 < eff) :\n    0 < load*eff/(1+overhead) ∧ load*eff/(1+overhead) < eff := by\n  have denom : 0 < 1 + overhead := by grind\n  rw [Rat.lt_div_iff denom, Rat.div_lt_iff denom, Rat.zero_mul]\n  exact ⟨Rat.mul_pos hl he, by\n    rw [Rat.mul_comm load]\n    exact Rat.mul_lt_mul_of_pos_left (by grind) he⟩",
+      "summary": "Bound reproduction by execution efficiency",
+      "name": "Research.efficiencyBound",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "finite-descendant-share",
+      "papers": [
+        "bibeau-delisle-brassard-2021"
+      ]
+    },
+    "Research.recursiveAverage": {
+      "file": "Research/Averaging.lean",
+      "code": "theorem recursiveAverage (base r w : Rat) (hb : 0 < base) (hr : 0 < r)\n    (hw : 0 < w) (d : Nat) :\n    averagedShare w (descendants base r d) base < w*r :=\n  Rat.mul_lt_mul_of_pos_left (recursiveBound base r hb hr d).2 hw",
+      "summary": "Apply model uncertainty to the hierarchy",
+      "name": "Research.recursiveAverage",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "weighted-descendant-ceiling",
+      "papers": [
+        "bibeau-delisle-brassard-2021",
+        "kipping-2020"
+      ]
+    },
+    "Research.averagedEfficiency": {
+      "file": "Research/Averaging.lean",
+      "code": "theorem averagedEfficiency (base load overhead eff w : Rat) (d : Nat)\n    (hb : 0 < base) (hl : 0 < load) (cost : load ≤ overhead)\n    (he : 0 < eff) (hw : 0 < w) :\n    averagedShare w (descendants base (load*eff/(1+overhead)) d) base < w*eff := by\n  obtain ⟨positive, bound⟩ := efficiencyBound load overhead eff hl cost he\n  have population := recursiveAverage base _ w hb positive hw d\n  have efficiency := Rat.mul_lt_mul_of_pos_left bound hw\n  grind",
+      "summary": "Combine the resource and model bounds",
+      "name": "Research.averagedEfficiency",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "execution-efficiency-bound",
+      "papers": [
+        "bibeau-delisle-brassard-2021",
+        "kipping-2020"
+      ]
+    },
+    "Research.checkpointCriterion": {
+      "file": "Research/Histories.lean",
+      "code": "theorem checkpointCriterion (runs past future overhead : Nat) :\n    checkpointCost runs past future overhead < independentCost runs past future ↔\n      overhead < (runs - 1) * past := by\n  unfold checkpointCost independentCost\n  rw [Nat.mul_add, Nat.sub_mul, Nat.one_mul]\n  omega",
+      "summary": "Find the break-even overhead",
+      "name": "Research.checkpointCriterion",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "checkpoint-savings",
+      "papers": [
+        "schwitzgebel-2013"
+      ]
+    },
+    "Research.separatingBudget": {
+      "file": "Research/Histories.lean",
+      "code": "theorem separatingBudget (runs past future overhead : Nat) :\n    (∃ budget, checkpointCost runs past future overhead ≤ budget ∧\n      budget < independentCost runs past future) ↔ overhead < (runs - 1) * past := by\n  rw [← checkpointCriterion]\n  constructor\n  · rintro ⟨_, h, k⟩\n    exact Nat.lt_of_le_of_lt h k\n  · exact fun h => ⟨_, Nat.le_refl _, h⟩",
+      "summary": "Identify when only branching fits the budget",
+      "name": "Research.separatingBudget",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "checkpoint-savings",
+      "papers": [
+        "schwitzgebel-2013"
+      ]
+    },
+    "Research.weakSimplicity": {
+      "file": "Research/Averaging.lean",
+      "code": "theorem weakSimplicity (cheap costly total n : Rat)\n    (hc : 0 < costly) (ht : 0 < total) (ratio : cheap = n * costly) :\n    share cheap total / share costly total = n := by\n  have eq := uniformReplication cheap costly total⁻¹ (Rat.inv_pos.mpr ht)\n  have counts : cheap / costly = n := by rw [ratio, Rat.mul_div_cancel (Rat.ne_of_gt hc)]\n  unfold share at *\n  simpa only [Rat.div_def] using eq.trans counts",
+      "summary": "Preserve the count ratio under normalization",
+      "name": "Research.weakSimplicity",
+      "kind": "restricted",
+      "label": "Restricted model",
+      "claim": "cost-frequency-premise",
+      "papers": [
+        "pieri-2021"
+      ]
+    },
+    "Research.repeatedPast": {
+      "file": "Research/Histories.lean",
+      "code": "theorem repeatedPast {regions labels : Nat} (more : labels < regions)\n    (past : Fin regions → Fin labels) : ∃ i j, i ≠ j ∧ past i = past j := by\n  induction labels generalizing regions with\n  | zero => exact Fin.elim0 (past ⟨0, more⟩)\n  | succ k ih =>\n    cases regions with\n    | zero => omega\n    | succ n =>\n      let last := Fin.last n\n      by_cases hit : ∃ i : Fin n, past i.castSucc = past last\n      · obtain ⟨i, hi⟩ := hit\n        exact ⟨i.castSucc, last, by intro e; exact Nat.ne_of_lt i.isLt (congrArg Fin.val e), hi⟩\n      -- Delete the last region and close the gap left by its label.\n      have avoid (i : Fin n) : past i.castSucc ≠ past last := fun h => hit ⟨i,h⟩\n      let shrink (i : Fin n) : Fin k :=\n        ⟨if past i.castSucc < past last then (past i.castSucc).val\n         else (past i.castSucc).val - 1, by have := avoid i; split <;> omega⟩\n      obtain ⟨i,j,ne,eq⟩ := ih (regions := n) (by omega) shrink\n      refine ⟨i.castSucc, j.castSucc, fun e => ne (Fin.ext (congrArg (@Fin.val (n+1)) e)), ?_⟩\n      have := avoid i\n      have := avoid j\n      have h := congrArg Fin.val eq\n      simp only [shrink] at h\n      split at h <;> split at h <;> omega",
+      "summary": "Find a repeated past in finitely many regions",
+      "name": "Research.repeatedPast",
+      "kind": "restricted",
+      "label": "Restricted model",
+      "claim": "repeating-pasts",
+      "papers": [
+        "garriga-vilenkin-2001"
+      ]
+    },
+    "Research.somePastRecurs": {
+      "file": "Research/Histories.lean",
+      "code": "theorem somePastRecurs {labels : Nat} (past : Nat → Fin labels) :\n    ∃ label, ∀ cutoff, ∃ i, cutoff ≤ i ∧ past i = label := by\n  induction labels with\n  | zero => exact Fin.elim0 (past 0)\n  | succ k ih =>\n    by_cases recurs : ∀ cutoff, ∃ i, cutoff ≤ i ∧ past i = Fin.last k\n    · exact ⟨_, recurs⟩\n    have missing : ∃ cutoff, ¬∃ i, cutoff ≤ i ∧ past i = Fin.last k := by\n      exact Classical.byContradiction fun h => recurs fun c =>\n        Classical.byContradiction fun no => h ⟨c,no⟩\n    obtain ⟨c, missing⟩ := missing\n    let tail (i : Nat) : Fin k := ⟨(past (c+i)).val, by\n      have ne : past (c+i) ≠ Fin.last k := fun h => missing ⟨_, by omega, h⟩\n      have h : (past (c+i)).val ≠ k := fun e => ne (Fin.ext e)\n      omega⟩\n    obtain ⟨label, often⟩ := ih tail\n    refine ⟨label.castSucc, fun cutoff => ?_⟩\n    obtain ⟨i,hi,eq⟩ := often cutoff\n    exact ⟨c+i, by omega, Fin.ext (congrArg (@Fin.val k) eq)⟩",
+      "summary": "Show some past recurs arbitrarily late",
+      "name": "Research.somePastRecurs",
+      "kind": "restricted",
+      "label": "Restricted model",
+      "claim": "repeating-pasts",
+      "papers": [
+        "garriga-vilenkin-2001"
+      ]
+    },
+    "Research.uniqueFirstPast": {
+      "file": "Research/Histories.lean",
+      "code": "theorem uniqueFirstPast :\n    ∃ past : Nat → Fin 2, ∀ i, past i = past 0 ↔ i = 0 := by\n  refine ⟨fun i => if i = 0 then 0 else 1, fun i => ?_⟩\n  by_cases h : i = 0 <;> simp [h]",
+      "summary": "Give a first history that never repeats",
+      "name": "Research.uniqueFirstPast",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "designated-history-limit",
+      "papers": [
+        "garriga-vilenkin-2001"
+      ]
+    },
+    "Research.divergentContinuations": {
+      "file": "Research/Histories.lean",
+      "code": "theorem divergentContinuations {regions labels : Nat} {α : Type}\n    (more : labels < regions) (past : Fin regions → Fin labels) (future : Fin regions → α)\n    (unique : ∀ i j, past i = past j → future i = future j → i = j) :\n    ∃ i j, i ≠ j ∧ past i = past j ∧ future i ≠ future j := by\n  obtain ⟨i,j,ne,eq⟩ := repeatedPast more past\n  exact ⟨i,j,ne,eq,fun same => ne (unique i j eq same)⟩",
+      "summary": "Force distinct futures under an extra premise",
+      "name": "Research.divergentContinuations",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "alternative-futures",
+      "papers": [
+        "garriga-vilenkin-2001",
+        "schwitzgebel-2013"
+      ]
+    }
+  }
+}

@@ -54,11 +54,42 @@ structure Epistemics where
   updates? : Option Updates := none
   deriving ToJson
 
+inductive Attribution where
+  | translation | publishedCounterexample | restricted | abstraction
+  | extension | synthesis | counterexample
+  deriving ToJson
+
+structure ProofRef where
+  name : Lean.Name
+  kind : Attribution
+  summary : String
+  deriving ToJson
+
+structure Paper where
+  id : String
+  title : String
+  authors : List String
+  year : Nat
+  venue : String
+  url : String
+  note : String
+  topic : String
+  question : String
+  view : String
+  -- Existing claims that connect this paper to article views.
+  anchors : List String
+  deriving ToJson
+
 structure Source where
+  paper? : Option String := none
   title : String
   url : String
   note? : Option String := none
   deriving ToJson
+
+def Paper.cite (p : Paper) : Source :=
+  { title := s!"{String.intercalate " and " p.authors} ({p.year}), {p.title}",
+    url := p.url, note? := some p.note, paper? := some p.id }
 
 structure Node where
   id : String
@@ -66,6 +97,7 @@ structure Node where
   title : String
   body : String
   epistemics : Epistemics
+  proofs? : Option (List ProofRef) := none
   sources? : Option (List Source) := none
   deriving ToJson
 
@@ -86,6 +118,7 @@ structure View where
   deriving ToJson
 
 structure Graph where
+  papers : List Paper := []
   version : Nat := 1
   id : String
   title : String
@@ -116,7 +149,16 @@ def Graph.validate (g : Graph) : Except String Unit := do
   checkIds "node" ids
   checkIds "edge" (g.edges.map (·.id))
   checkIds "view" (g.views.map (·.id))
+  let paperIds := g.papers.map (·.id)
+  checkIds "paper" paperIds
+  for p in g.papers do
+    unless g.views.any (·.id == p.view) do throw s!"{p.id}: missing view {p.view}"
+    for anchor in p.anchors do
+      unless ids.contains anchor do throw s!"{p.id}: missing article anchor {anchor}"
   for n in g.nodes do
+    for src in n.sources?.getD [] do
+      if let some id := src.paper? then
+        unless paperIds.contains id do throw s!"{n.id}: missing paper {id}"
     requireText n.id n.title
     if let some (.qualitative q) := n.epistemics.belief? then requireText n.id q
     for c in n.epistemics.cruxes?.getD [] do requireText n.id c

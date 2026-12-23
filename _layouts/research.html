@@ -1,0 +1,59 @@
+---
+layout: default
+---
+{% assign library = site.data.library %}
+{% assign paper = library.papers[page.slug] %}
+<article class="paper">
+  <div class="paper-copy">
+    <nav><a href="{{ '/research/' | relative_url }}">← Existing Research</a> / {{ paper.topic | escape }}</nav>
+    <h1>{{ paper.title | escape }}</h1>
+    <p class="byline">{{ paper.authors | join: " & " | escape }} · {{ paper.year }}<br>{{ paper.venue | escape }}</p>
+    <p><a href="{{ paper.url | escape }}">Read original source ↗</a> · {{ paper.status }}</p>
+    <nav class="paper-jumps" aria-label="On this page">
+      {% if paper.proofs.size > 0 %}<a href="#proofs">Lean proofs</a>{% endif %}
+      <a href="#reading">Related reading</a>
+      <a href="#argument-map">Argument map</a>
+    </nav>
+    {{ content }}
+    <p class="byline">{{ paper.note | escape }}</p>
+    {% if paper.proofs.size > 0 %}
+      <h2 id="proofs">Inspect the mathematics</h2>
+      <p>Lean checks each statement under its stated assumptions. Expand a result to read its complete proof.</p>
+      {% for name in paper.proofs %}
+        {% assign proof = library.proofs[name] %}
+        <details class="proof" id="{{ name }}">
+          <summary><span>{{ proof.label }}</span> {{ proof.summary | escape }}</summary>
+          <p>{{ proof.file }} · <a class="mapped-claim" href="#argument-map?node={{ proof.claim }}">Locate claim in graph</a></p>
+          {% if proof.kind == "synthesis" %}
+            <p>Other entries using this proof
+              {% for other in proof.papers %}
+                {% unless other == paper.id %}
+                  <a href="{{ '/research/' | append: other | append: '/' | relative_url }}#{{ name }}">{{ library.papers[other].authors | join: " & " | escape }} ({{ library.papers[other].year }})</a>
+                {% endunless %}
+              {% endfor %}
+            </p>
+          {% endif %}
+          <pre tabindex="0"><code>{{ proof.code | escape }}</code></pre>
+        </details>
+      {% endfor %}
+    {% endif %}
+    <section id="reading" class="research-links">
+      <h2>Related research</h2>
+      <ul>
+        {% for id in paper.related %}
+          {% assign related = library.papers[id] %}
+          {% include research-link.html paper=related %}
+        {% endfor %}
+      </ul>
+      <h2>Our articles</h2>
+      <ul>
+        {% for post in site.posts reversed %}
+          {% if paper.article_views contains post.argument_graph_view %}
+            <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+    </section>
+  </div>
+  {% include argument-graph.html graph_id="epistemic-map" view_id=paper.view focus=paper.focus heading="Explore the argument" %}
+</article>

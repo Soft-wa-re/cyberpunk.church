@@ -4,6 +4,7 @@ require "fileutils"
 require "json"
 require "open3"
 require "yaml"
+require_relative "research_library"
 
 module ArticleReferences
   LINK = /\[[^\]\n]+\]\(([^)\n]+)\)\{:[^}\n]*\.mapped-claim[^}\n]*\}/
@@ -58,12 +59,20 @@ if $PROGRAM_NAME == __FILE__
   directory = "assets/argument-graphs"
   path = "#{directory}/epistemic-map.json"
   extras = Dir["#{directory}/*.json"] - [path]
+  outputs = {
+    path => json,
+    "_data/library.json" => JSON.pretty_generate(ResearchLibrary.build(graph)) + "\n"
+  }
   if check
     abort "Unexpected graph artifacts: #{extras.join(', ')}" unless extras.empty?
-    abort "#{path} missing or stale. Run npm run arguments:build" unless File.file?(path) && File.read(path) == json
+    outputs.each do |file, content|
+      abort "#{file} missing or stale. Run npm run arguments:build" unless File.file?(file) && File.read(file) == content
+    end
   else
-    FileUtils.mkdir_p(directory)
-    File.write(path, json)
+    outputs.each do |file, content|
+      FileUtils.mkdir_p(File.dirname(file))
+      File.write(file, content)
+    end
     FileUtils.rm_f(extras)
   end
 end
