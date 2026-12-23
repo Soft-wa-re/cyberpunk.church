@@ -7,6 +7,12 @@ layout: default
 {{content}}
 
 {% if page.argument_graph %}
+  {% assign article_proofs = site.data.library.articles[page.argument_graph_view] %}
+  {% if article_proofs %}
+    <div class="paper-copy">
+      {% include proofs.html names=article_proofs %}
+    </div>
+  {% endif %}
   {% capture readings %}
     {% for pair in site.data.library.papers %}
       {% assign paper = pair[1] %}

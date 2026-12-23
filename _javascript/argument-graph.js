@@ -169,11 +169,13 @@ function renderInspector(container, graph, node) {
     const section = element("section", "argument-graph__detail-section");
     section.append(element("h4", "", "Lean proofs"));
     const list = element("ul", "argument-graph__source-list");
-    const paper = node.sources.find(source => source.paper).paper;
+    const destination = node.article
+      ? new URL(`../${node.article}/`, new URL(library, document.baseURI)).href
+      : `${library}${node.sources.find(source => source.paper).paper}/`;
     for (const proof of node.proofs) {
       const item = element("li");
       const link = element("a", "", proof.name.replace(/^Research\./, ""));
-      link.href = document.getElementById(proof.name) ? `#${proof.name}` : `${library}${paper}/#${proof.name}`;
+      link.href = document.getElementById(proof.name) ? `#${proof.name}` : `${destination}#${proof.name}`;
       item.append(link, element("p", "", proof.summary));
       list.append(item);
     }

@@ -16,27 +16,7 @@ layout: default
     </nav>
     {{ content }}
     <p class="byline">{{ paper.note | escape }}</p>
-    {% if paper.proofs.size > 0 %}
-      <h2 id="proofs">Inspect the mathematics</h2>
-      <p>Lean checks each statement under its stated assumptions. Expand a result to read its complete proof.</p>
-      {% for name in paper.proofs %}
-        {% assign proof = library.proofs[name] %}
-        <details class="proof" id="{{ name }}">
-          <summary><span>{{ proof.label }}</span> {{ proof.summary | escape }}</summary>
-          <p>{{ proof.file }} · <a class="mapped-claim" href="#argument-map?node={{ proof.claim }}">Locate claim in graph</a></p>
-          {% if proof.kind == "synthesis" %}
-            <p>Other entries using this proof
-              {% for other in proof.papers %}
-                {% unless other == paper.id %}
-                  <a href="{{ '/research/' | append: other | append: '/' | relative_url }}#{{ name }}">{{ library.papers[other].authors | join: " & " | escape }} ({{ library.papers[other].year }})</a>
-                {% endunless %}
-              {% endfor %}
-            </p>
-          {% endif %}
-          <pre tabindex="0"><code>{{ proof.code | escape }}</code></pre>
-        </details>
-      {% endfor %}
-    {% endif %}
+    {% include proofs.html names=paper.proofs paper=paper.id %}
     <section id="reading" class="research-links">
       <h2>Related research</h2>
       <ul>

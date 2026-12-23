@@ -11,4 +11,6 @@ We asked a narrower question. When would the operator save work? Let *P* be the 
 
 For at least one run, [sharing saves work](#argument-map?node=checkpoint-savings){:.mapped-claim} exactly when *O < (N − 1) × P*. This assumes additive work and equal continuation costs. The calculation is ours.
 
-**Open question.** If a past runs once and has a thousand continuations, how much observer measure belongs to that past?
+Our [branching argument]({{ '/can-observer-measure-survive-optimization/' | relative_url }}) shows what happens if sharing a computation and adding later continuations must both preserve the weight of the past.
+
+**Open question.** When does a shared execution represent two observers?

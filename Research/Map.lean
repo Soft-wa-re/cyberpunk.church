@@ -1,4 +1,5 @@
 import Research.Literature
+import Research.Cosmology
 
 namespace Research
 
@@ -1260,8 +1261,8 @@ def graph : Graph where
   title := "Cyberpunk Church Epistemic Map"
   description := "The canonical map of anthropic measure, observer histories, reproductive reality, proposed purposes for constructed worlds, and the dilemmas that motivate the inquiry."
   papers := Literature.papers
-  nodes := measure ++ reproduction ++ worlds ++ nurseries ++ evaluation ++ fermi ++ simulation ++ Literature.nodes
-  edges := edges ++ Literature.edges
-  views := views ++ Literature.views
+  nodes := measure ++ reproduction ++ worlds ++ nurseries ++ evaluation ++ fermi ++ simulation ++ Literature.nodes ++ Cosmology.nodes
+  edges := edges ++ Literature.edges ++ Cosmology.edges
+  views := views ++ Literature.views ++ Cosmology.views
 
 end Research

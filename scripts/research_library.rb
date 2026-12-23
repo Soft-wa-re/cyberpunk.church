@@ -48,11 +48,23 @@ module ResearchLibrary
     views = graph.fetch("views")
     sources = theorems
     proofs = {}
+    articles = {}
     graph.fetch("nodes").each do |node|
       ids = node.fetch("sources", []).filter_map { |s| s["paper"] }.uniq
+      article = node["article"]
+      if article && !articles.key?(article)
+        paths = Dir["_posts/????-??-??-#{article}.md"]
+        raise "Missing or ambiguous article #{article}" unless paths.one?
+        fields = YAML.safe_load(File.read(paths.first).split(/^---\s*$/, 3).fetch(1))
+        unless fields["argument_graph_view"] == article && !fields.key?("permalink")
+          raise "#{article}: expected matching article view and default permalink"
+        end
+        articles[article] = []
+      end
       node.fetch("proofs", []).each do |proof|
         name = proof.fetch("name")
-        raise "Missing literature citation for #{name}" if ids.empty?
+        raise "Missing proof destination for #{name}" if ids.empty? && !article
+        articles[article] << name if article
         raise "Duplicate proof reference #{name}" if proofs.key?(name)
 
         proofs[name] = sources.fetch(name).merge(proof, "label" => LABELS.fetch(proof.fetch("kind")),
@@ -82,6 +94,6 @@ module ResearchLibrary
       paper["focus"] = nodes.first || results.first&.fetch("claim")
     end
     topics = papers.keys.group_by { |id| papers[id].fetch("topic") }
-    { "topics" => topics, "papers" => papers, "proofs" => proofs }
+    { "articles" => articles, "topics" => topics, "papers" => papers, "proofs" => proofs }
   end
 end

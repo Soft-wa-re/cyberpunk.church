@@ -1,4 +1,5 @@
 import Research.Model
+import Research.Evidence
 
 open Research
 
@@ -43,3 +44,10 @@ private def belief := Lean.toJson (Belief.probability { numerator := 25, places 
 
 #guard_msgs (drop info) in
 #check_failure ({ numerator := 11, places := 1 } : UnitDecimal)
+
+-- Invalid retention and impossible observations differ from a zero share.
+#guard conditionalShare 2 1 (-1) 1 == none
+#guard conditionalShare 2 1 1 2 == none
+#guard conditionalShare 2 1 0 0 == none
+#guard conditionalShare 2 1 0 1 == some 0
+#guard conditionalShare 2 1 (1/2) 1 == some (1/2)

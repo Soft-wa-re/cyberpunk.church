@@ -77,4 +77,6 @@ Link a claim in that view with Kramdown.
 
 Omit the view for the full map, or both fields for a post without a graph. The standalone map lives at `/argument-map/`. Edit `_config.yml` for the homepage feature and social-card text.
 
+For a proof in an original article, set the claim’s `article?` to the post slug in Lean. Include that claim in the view of the same name, use that view as `argument_graph_view` and keep the default post permalink. The library builder resolves the post and the shared proof include renders its declarations. Reserve paper sources for claims you can attribute to the literature.
+
 See the [research notes](Research/README.md) for the literature, proof dependencies, scope limits and publication queue.
