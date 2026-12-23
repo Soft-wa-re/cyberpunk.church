@@ -1,0 +1,5 @@
+<li>
+  <a href="{{ '/research/' | append: include.paper.id | append: '/' | relative_url }}">{{ include.paper.title | escape }}</a>
+  <small>{{ include.paper.authors | join: " & " | escape }} · {{ include.paper.year }}</small>
+  <span>{{ include.paper.question | escape }}</span>
+</li>

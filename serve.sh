@@ -1,3 +1,6 @@
+#!/bin/sh
+set -e
+
 bundle install
 npm install
 npm run arguments:build
@@ -7,16 +10,19 @@ npm run social-card:build
 bundle exec jekyll serve --livereload &
 JEKYLL_PID=$!
 
-# Ensure Jekyll stops when this script exits or is interrupted
-trap "echo 'Stopping Jekyll...'; kill $JEKYLL_PID" INT TERM EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+trap 'kill "$JEKYLL_PID" 2>/dev/null || true' EXIT
 
-# Wait for server to be ready
-while ! nc -z localhost 4000; do
+while kill -0 "$JEKYLL_PID" 2>/dev/null; do
+  if nc -z 127.0.0.1 4000; then
+    open http://127.0.0.1:4000 || echo "Open http://127.0.0.1:4000 manually"
+    break
+  fi
   sleep 0.2
 done
 
-# Open browser
-open http://127.0.0.1:4000
-
-# Wait on Jekyll process so Ctrl-C works correctly
-wait $JEKYLL_PID
+status=0
+wait "$JEKYLL_PID" || status=$?
+trap - EXIT
+exit "$status"

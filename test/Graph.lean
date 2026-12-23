@@ -1,0 +1,45 @@
+import Research.Model
+
+open Research
+
+private def node : Node :=
+  { id := "a", type := .claim, title := "A", body := "Example",
+    epistemics := { status := .tentative, confidence := .low } }
+
+private def edge : Edge := ⟨"e", "a", "b", .supports, none, none⟩
+private def view : View := ⟨"v", "Both", "", ["a", "b"]⟩
+private def sample : Graph :=
+  { id := "test", title := "Test", description := "", views := [view],
+    nodes := [node, { node with id := "b" }], edges := [edge] }
+
+private def valid (g : Graph) : Bool := g.validate.isOk
+
+#guard valid sample
+#guard !valid { sample with id := "bad--id" }
+#guard !valid { sample with nodes := node :: sample.nodes }
+#guard !valid { sample with edges := [edge, edge] }
+#guard !valid { sample with edges := [{ edge with id := "a" }] }
+#guard !valid { sample with edges := [{ edge with «from» := "missing" }] }
+#guard !valid { sample with edges := [{ edge with to := "missing" }] }
+#guard !valid { sample with views := [view, view] }
+#guard !valid { sample with views := [{ view with nodes := ["missing"] }] }
+#guard !valid { sample with views := [{ view with nodes := ["a", "a"] }] }
+#guard !valid { sample with views := [{ view with nodes := [] }] }
+
+private def withUpdates (u : Updates) : Graph :=
+  { sample with nodes := [{ node with epistemics := { node.epistemics with updates? := some u } },
+                          { node with id := "b" }] }
+
+#guard valid (withUpdates { up? := some ["Observation"] })
+#guard !valid (withUpdates {})
+#guard !valid (withUpdates { up? := some [] })
+#guard !valid (withUpdates { down? := some [" "] })
+
+private def belief := Lean.toJson (Belief.probability { numerator := 25, places := 2 })
+#guard (belief.getObjVal? "value").toOption.map Lean.Json.compress == some "0.25"
+#guard (belief.getObjVal? "type").toOption == some (.str "probability")
+#guard (Lean.toJson ({ numerator := 0, places := 0 } : UnitDecimal)).compress == "0"
+#guard (Lean.toJson ({ numerator := 1, places := 0 } : UnitDecimal)).compress == "1"
+
+#guard_msgs (drop info) in
+#check_failure ({ numerator := 11, places := 1 } : UnitDecimal)

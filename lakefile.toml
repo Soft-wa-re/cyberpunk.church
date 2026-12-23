@@ -1,0 +1,10 @@
+name = "church"
+leanOptions = { warningAsError = true }
+defaultTargets = ["graph"]
+
+[[lean_lib]]
+name = "Research"
+
+[[lean_exe]]
+name = "graph"
+root = "Main"

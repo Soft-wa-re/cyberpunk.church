@@ -1,149 +1,62 @@
 # frozen_string_literal: true
 
 require "minitest/autorun"
-require "fileutils"
-require "tmpdir"
-require_relative "../lib/argument_graph"
+require_relative "../scripts/build_argument_graphs"
 
-class ArgumentGraphValidatorTest < Minitest::Test
-  def setup
-    @validator = ArgumentGraph::Validator.new
+class ArticleReferencesTest < Minitest::Test
+  GRAPH = {
+    "id" => "site-map",
+    "views" => [{ "id" => "post-view", "nodes" => ["question"] }],
+    "nodes" => [{ "id" => "question" }, { "id" => "evidence" }]
+  }.freeze
+
+  def errors(fields, *targets)
+    links = targets.map { |target| "[Claim](#{target}){:.mapped-claim}" }
+    ArticleReferences.errors("---\n#{fields}\n---\n#{links.join("\n")}", GRAPH)
   end
 
-  def test_accepts_a_valid_graph
-    assert_empty @validator.validate(valid_graph, path: "valid.yml")
-  end
-
-  def test_rejects_duplicate_node_ids_and_missing_endpoints
-    graph = valid_graph
-    graph["nodes"] << graph["nodes"].first.dup
-    graph["edges"].first["to"] = "missing-node"
-
-    errors = @validator.validate(graph, path: "broken.yml")
-
-    assert errors.any? { |error| error.include?("duplicate node id 'question'") }
-    assert errors.any? { |error| error.include?("nonexistent target node 'missing-node'") }
-  end
-
-  def test_rejects_unknown_node_and_relation_types
-    graph = valid_graph
-    graph["nodes"].first["type"] = "fact"
-    graph["edges"].first["type"] = "maybe-supports"
-
-    errors = @validator.validate(graph, path: "broken.yml")
-
-    assert errors.any? { |error| error.include?("node 'question' type must be one of") }
-    assert errors.any? { |error| error.include?("edge 'evidence-supports-question' type must be one of") }
-  end
-
-  def test_rejects_probability_outside_zero_and_one
-    graph = valid_graph
-    graph["nodes"].first["epistemics"] = {
-      "belief" => { "type" => "probability", "value" => 1.2 }
-    }
-
-    errors = @validator.validate(graph, path: "broken.yml")
-
-    assert errors.any? { |error| error.include?("probability belief value must be a number between 0 and 1") }
-  end
-
-  def test_rejects_duplicate_views_and_missing_view_nodes
-    graph = valid_graph
-    graph["views"] = [
-      { "id" => "post-view", "title" => "Post view", "nodes" => %w[question missing-node] },
-      { "id" => "post-view", "title" => "Duplicate view", "nodes" => %w[question question] }
-    ]
-
-    errors = @validator.validate(graph, path: "broken.yml")
-
-    assert errors.any? { |error| error.include?("refers to nonexistent node 'missing-node'") }
-    assert errors.any? { |error| error.include?("includes duplicate node 'question'") }
-    assert errors.any? { |error| error.include?("duplicate view id 'post-view'") }
-  end
-
-  def test_rejects_invalid_directional_updates
-    graph = valid_graph
-    graph["nodes"].first["epistemics"] = {
-      "updates" => { "up" => [], "sideways" => ["An unsupported direction"] }
-    }
-
-    errors = @validator.validate(graph, path: "broken.yml")
-
-    assert errors.any? { |error| error.include?("updates has unknown field 'sideways'") }
-    assert errors.any? { |error| error.include?("updates up must contain at least one item") }
-  end
-
-  def test_validator_enums_match_the_canonical_schema
-    schema_path = File.expand_path("../_schemas/argument-graph.schema.json", __dir__)
-    definitions = JSON.parse(File.read(schema_path)).fetch("$defs")
-
-    assert_equal ArgumentGraph::NODE_TYPES, definitions.fetch("nodeType").fetch("enum")
-    assert_equal ArgumentGraph::RELATION_TYPES, definitions.fetch("relationType").fetch("enum")
-    assert_equal ArgumentGraph::BELIEF_TYPES,
-                 definitions.fetch("belief").fetch("properties").fetch("type").fetch("enum")
-  end
-
-  private
-
-  def valid_graph
-    {
-      "version" => 1,
-      "id" => "valid-graph",
-      "title" => "A valid graph",
-      "nodes" => [
-        { "id" => "question", "type" => "question", "title" => "What follows?" },
-        { "id" => "evidence", "type" => "evidence", "title" => "An observation" }
-      ],
-      "edges" => [
-        {
-          "id" => "evidence-supports-question",
-          "from" => "evidence",
-          "to" => "question",
-          "type" => "supports"
-        }
-      ]
-    }
+  def test_references
+    graph = "argument_graph: site-map"
+    view = "#{graph}\nargument_graph_view: post-view"
+    evidence = "#argument-map?node=evidence"
+    assert_empty errors(graph, evidence)
+    assert_empty errors(view, "#argument-map?node=question")
+    outside, missing = errors(view, evidence, "#argument-map?node=missing")
+    assert_match(/not included in view/, outside)
+    assert_match(/nonexistent node/, missing)
+    assert_match(/must target/, errors(view, "#other").first)
+    assert_match(/require argument_graph/, errors("title: Post", evidence).first)
+    assert_match(/unknown view/, errors("#{graph}\nargument_graph_view: other").first)
+    assert_match(/expected argument_graph/, errors("argument_graph: wrong").first)
   end
 end
 
-class ArgumentGraphCompilerTest < Minitest::Test
-  def test_rejects_mapped_claims_missing_from_the_graph_or_post_view
-    Dir.mktmpdir do |root|
-      FileUtils.mkdir_p(File.join(root, "_arguments"))
-      FileUtils.mkdir_p(File.join(root, "_posts"))
+class ResearchLibraryTest < Minitest::Test
+  def setup
+    @graph = JSON.parse(File.read("assets/argument-graphs/epistemic-map.json"))
+  end
 
-      graph = {
-        "version" => 1,
-        "id" => "site-map",
-        "title" => "Site map",
-        "views" => [
-          { "id" => "post-view", "title" => "Post view", "nodes" => ["question"] }
-        ],
-        "nodes" => [
-          { "id" => "question", "type" => "question", "title" => "A question" },
-          { "id" => "evidence", "type" => "evidence", "title" => "Some evidence" }
-        ],
-        "edges" => []
-      }
-      File.write(File.join(root, "_arguments", "site-map.yml"), YAML.dump(graph))
-      File.write(
-        File.join(root, "_posts", "2026-01-01-post.md"),
-        <<~MARKDOWN
-          ---
-          argument_graph: site-map
-          argument_graph_view: post-view
-          ---
-          [Outside the view](#argument-map?node=evidence){:.mapped-claim}
-          [Missing entirely](#argument-map?node=missing-node){:.mapped-claim}
-        MARKDOWN
-      )
+  def test_authorship_and_proof_extraction
+    library = ResearchLibrary.build(@graph)
+    proof = library["proofs"].fetch("Research.patchCounterexample")
+    assert_equal "publishedCounterexample", proof["kind"]
+    assert_equal "synthesis", library["proofs"].fetch("Research.averagedCounterexample")["kind"]
+    assert_match(/\Atheorem patchCounterexample /, proof["code"])
+    assert_includes proof["code"], "originalCancellation"
+    refute_includes proof["code"], "theorem patchLowerBound"
+    assert_empty library["papers"].fetch("wolpert-2025")["proofs"]
+    original = library["papers"].fetch("bostrom-2003")
+    assert_includes original["article_views"], "simulation-argument"
+    assert_includes original["related"], "bostrom-kulczycki-2011"
+  end
 
-      error = assert_raises(ArgumentGraph::ValidationError) do
-        ArgumentGraph::Compiler.new(root).compile
-      end
+  def test_missing_theorem_is_rejected
+    @graph["nodes"].find { |n| n["proofs"] }["proofs"].first["name"] = "Research.missing"
+    assert_raises(KeyError) { ResearchLibrary.build(@graph) }
+  end
 
-      assert_includes error.errors, "_posts/2026-01-01-post.md: mapped claim node 'evidence' is not included in view 'post-view'"
-      assert_includes error.errors, "_posts/2026-01-01-post.md: mapped claim refers to nonexistent node 'missing-node' in graph 'site-map'"
-    end
+  def test_paper_view_must_contain_its_claims
+    @graph["papers"].first["view"] = "history-and-work"
+    assert_match(/invalid map link/, assert_raises(RuntimeError) { ResearchLibrary.build(@graph) }.message)
   end
 end

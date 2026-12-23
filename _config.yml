@@ -35,11 +35,22 @@ defaults:
         width: 1200
         height: 627
 
+  - scope:
+      path: ""
+      type: research
+    values:
+      layout: research
+
 # Build settings
 markdown: kramdown
 permalink: /:title/
 exclude:
-  - lib
+  - .lake
+  - Main.lean
+  - Research
+  - lakefile.toml
+  - lake-manifest.json
+  - lean-toolchain
   - node_modules
   - package-lock.json
   - package.json
@@ -49,3 +60,8 @@ exclude:
 
 theme: jekyll-theme-hacker
 show_downloads: false
+
+collections:
+  research:
+    output: true
+    permalink: /research/:name/

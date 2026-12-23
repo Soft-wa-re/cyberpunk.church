@@ -95,6 +95,7 @@ function renderOverview(container, graph) {
 }
 
 function renderInspector(container, graph, node) {
+  const library = container.closest("[data-argument-graph]").dataset.library;
   container.replaceChildren();
   container.append(
     element("p", `argument-graph__inspector-kicker argument-graph__type--${node.type}`, NODE_TYPE_LABELS[node.type]),
@@ -152,9 +153,30 @@ function renderInspector(container, graph, node) {
         item.append(element("span", "", label));
       }
 
+      if (source.paper) {
+        const entry = element("a", "", "Read research entry →");
+        entry.href = `${library}${source.paper}/`;
+        item.append(document.createElement("br"), entry);
+      }
       if (source.note) item.append(element("p", "", source.note));
       list.append(item);
     });
+    section.append(list);
+    container.append(section);
+  }
+
+  if (node.proofs?.length) {
+    const section = element("section", "argument-graph__detail-section");
+    section.append(element("h4", "", "Lean proofs"));
+    const list = element("ul", "argument-graph__source-list");
+    const paper = node.sources.find(source => source.paper).paper;
+    for (const proof of node.proofs) {
+      const item = element("li");
+      const link = element("a", "", proof.name.replace(/^Research\./, ""));
+      link.href = document.getElementById(proof.name) ? `#${proof.name}` : `${library}${paper}/#${proof.name}`;
+      item.append(link, element("p", "", proof.summary));
+      list.append(item);
+    }
     section.append(list);
     container.append(section);
   }
@@ -170,10 +192,11 @@ function renderInspector(container, graph, node) {
       const outgoing = edge.from === node.id;
       const other = nodeById.get(outgoing ? edge.to : edge.from);
       const phrase = RELATION_PHRASES[edge.type] || edge.type;
-      const sentence = outgoing
-        ? `This node ${phrase} “${other.title}”.`
-        : `“${other.title}” ${phrase} this node.`;
-      const item = element("li", `argument-graph__relation--${edge.type}`, sentence);
+      const link = element("a", "", other.title);
+      link.href = `#argument-map?node=${other.id}`;
+      const item = element("li", `argument-graph__relation--${edge.type}`);
+      if (outgoing) item.append(`This node ${phrase} “`, link, "”.");
+      else item.append("“", link, `” ${phrase} this node.`);
       if (edge.note) item.append(element("p", "", edge.note));
       list.append(item);
     });
@@ -510,7 +533,7 @@ async function initializeGraph(root) {
       cy.resize();
       if (!syncTargetFromUrl()) {
         fitGraph();
-        const initialNode = graph.nodes.find((node) => node.type === "question") || graph.nodes[0];
+        const initialNode = nodeById.get(root.dataset.initialNode) || graph.nodes.find((node) => node.type === "question") || graph.nodes[0];
         if (initialNode) selectNode(initialNode.id);
       }
     });
@@ -532,7 +555,17 @@ async function initializeGraph(root) {
   }
 }
 
+function revealProof() {
+  const proof = document.getElementById(window.location.hash.slice(1));
+  if (proof?.matches("details.proof")) {
+    proof.open = true;
+    proof.scrollIntoView({ block: "start" });
+  }
+}
+
 function initializeArgumentGraphs() {
+  revealProof();
+  window.addEventListener("hashchange", revealProof);
   document.querySelectorAll("[data-argument-graph]").forEach(initializeGraph);
 }
 

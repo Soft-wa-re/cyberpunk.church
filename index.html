@@ -3,65 +3,24 @@ layout: default
 ---
 
 <div class="home">
-  {% if site.posts.size > 0 %}
-    {% assign dilemma_posts = site.posts | where: "section", "Dilemmas" | sort: "order" %}
-    <section class="home__section">
-      <h2>Dilemmas</h2>
-      <ol class="post-list">
-        {% for post in dilemma_posts %}
-          <li>
-            <h3>
-              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            </h3>
-          </li>
-        {% endfor %}
-      </ol>
-    </section>
-
-    {% assign foundation_posts = site.posts | where: "section", "Foundations" | sort: "order" %}
-    <section class="home__section">
-      <h2>Foundations</h2>
-      <ol class="post-list">
-        {% for post in foundation_posts %}
-          <li>
-            <h3>
-              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            </h3>
-          </li>
-        {% endfor %}
-      </ol>
-    </section>
-
-    {% assign reproduction_posts = site.posts | where: "section", "Reproductive Reality" | sort: "order" %}
-    <section class="home__section">
-      <h2>Reproductive Reality</h2>
-      <ol class="post-list">
-        {% for post in reproduction_posts %}
-          <li>
-            <h3>
-              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            </h3>
-          </li>
-        {% endfor %}
-      </ol>
-    </section>
-
-    {% assign purpose_posts = site.posts | where: "section", "World Purposes" | sort: "order" %}
-    <section class="home__section">
-      <h2>World Purposes</h2>
-      <ol class="post-list">
-        {% for post in purpose_posts %}
-          <li>
-            <h3>
-              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            </h3>
-          </li>
-        {% endfor %}
-      </ol>
-    </section>
-
-    <p class="home__map-link"><a href="{{ site.argument_map.url | relative_url }}">{{ site.argument_map.text }}</a></p>
-  {% else %}
-    <p>No posts yet.</p>
-  {% endif %}
+  {% assign sections = "Dilemmas|Foundations|Reproductive Reality|World Purposes" | split: "|" %}
+  {% for section in sections %}
+    {% assign posts = site.posts | where: "section", section | sort: "order" %}
+    {% if posts.size > 0 %}
+      <section class="home__section">
+        <h2>{{ section }}</h2>
+        <ol class="post-list">
+          {% for post in posts %}
+            <li><h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a></h3></li>
+          {% endfor %}
+        </ol>
+      </section>
+    {% endif %}
+  {% endfor %}
+  <section class="home__section">
+    <h2>Existing Research</h2>
+    <p>Read the papers behind our articles and inspect the mathematics we’ve checked in Lean.</p>
+    <a href="{{ '/research/' | relative_url }}">Explore the research library →</a>
+  </section>
+  <p class="home__map-link"><a href="{{ site.argument_map.url | relative_url }}">{{ site.argument_map.text }}</a></p>
 </div>
