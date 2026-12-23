@@ -1,0 +1,36 @@
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_284bee1fdd4110 2263-2267,2281-2290
+Research/Identifiability.md
+  s_4c414fbab68540::t_284bee1fdd4110 1-49
+Research/Identifiability.lean
+  s_4c414fbab68540::t_e61eb56f56dc13 1-12,14,16-33,38,52-67,75-76
+  s_4c414fbab68540::t_35b483e7603da0 13,15,39-51,68-74
+  s_4c414fbab68540::t_624efa314c7c6a 34-37
+_data/library.json
+  s_4c414fbab68540::t_284bee1fdd4110 39-40,45-47,1218-1227,1248-1272,1275-1277
+  s_4c414fbab68540::t_1a951335a67d6a 1273-1274
+Research/README.md
+  s_4c414fbab68540::t_284bee1fdd4110 5-8
+Research/Cosmology.lean
+  s_4c414fbab68540::t_c4feba5e68a7be 2,90-92,99-102
+_posts/2026-12-23-the-architecture-of-many-worlds.md
+  s_4c414fbab68540::t_991cee06c54085 34-37
+_posts/2026-12-23-the-island-universe.md
+  s_4c414fbab68540::t_0bcef73257ad98 23-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6bc521edc77eafb41276ae6bbbc18f242ccd50e4",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
