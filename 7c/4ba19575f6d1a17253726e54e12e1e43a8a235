@@ -1,0 +1,19 @@
+serve.sh
+  s_1885573c0c2dab::t_ddea0c0da0fba0 1-3,13-15,17-21,25-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7c4ba19575f6d1a17253726e54e12e1e43a8a235",
+  "prompts": {},
+  "sessions": {
+    "s_1885573c0c2dab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a2a1-460c-74c2-a94c-5ca9001a5d00",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
