@@ -12,4 +12,6 @@ We verified [the authors’ counterexample](#argument-map?node=unequal-ancestors
 
 For a threshold *N* above 9,900 complete copies, the authors [bound the difference in mean ancestral populations](#argument-map?node=ancestral-disparity){:.mapped-claim}. The mean for other civilizations can be at most *N / 1,000,000* times the mean for producers at or above the threshold. Under that bound the [numerical disjunction](#argument-map?node=patched-fractions){:.mapped-claim} follows. At most 1% reach posthumanity, at most 1% of those run at least *N* copies, or at least 99% of people are simulated.
 
-**Open question.** The second repair counts people sharing specific evidence. Which evidence should define that group?
+We work through a [finite version of the second repair]({{ '/which-observers-count/' | relative_url }}) by counting people sharing specific evidence.
+
+**Open question.** Which evidence should define that group?

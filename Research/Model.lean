@@ -97,6 +97,7 @@ structure Node where
   title : String
   body : String
   epistemics : Epistemics
+  article? : Option String := none
   proofs? : Option (List ProofRef) := none
   sources? : Option (List Source) := none
   deriving ToJson
@@ -159,6 +160,9 @@ def Graph.validate (g : Graph) : Except String Unit := do
     for src in n.sources?.getD [] do
       if let some id := src.paper? then
         unless paperIds.contains id do throw s!"{n.id}: missing paper {id}"
+    if let some slug := n.article? then
+      unless g.views.any (fun v => v.id == slug && v.nodes.contains n.id) do
+        throw s!"{n.id}: article view {slug} must include its claim"
     requireText n.id n.title
     if let some (.qualitative q) := n.epistemics.belief? then requireText n.id q
     for c in n.epistemics.cruxes?.getD [] do requireText n.id c
