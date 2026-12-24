@@ -6,6 +6,8 @@ Research checkpoint and proposed series. [Architecture.lean](Architecture.lean) 
 
 Assume unitary dynamics and take Everett seriously. Stable histories would tell us something about correlations, locality and the information that can be ignored in making particular predictions. Identifying a host computer, a purpose or even the cost of a faithful classical simulation takes further evidence. A central test for a proposed implementation is whether two inputs it identifies can give different answers to an allowed later experiment.
 
+[Everettian simulation, resource bounds, and feedback](EverettianSimulation.md) develops that test using joint Bell records, adaptive probes, and a shared resource budget for 1,000 minds.
+
 ### Starting points in the repository
 
 - [Simulation Is a Relationship](../_posts/2026-08-19-simulation-is-a-relationship.md) separates implementation, containment, ancestry, design and control. A local law gives none of these external relations by itself. [When Worlds Make Worlds](../_posts/2026-08-20-when-worlds-make-worlds.md) motivates treating constructed worlds as possible descendants.

@@ -7,7 +7,7 @@ npm run arguments:build
 npm run assets:build
 npm run social-card:build
 
-bundle exec jekyll serve --livereload &
+JEKYLL_NO_BUNDLER_REQUIRE=true bundle exec jekyll serve --livereload &
 JEKYLL_PID=$!
 
 trap 'exit 130' INT

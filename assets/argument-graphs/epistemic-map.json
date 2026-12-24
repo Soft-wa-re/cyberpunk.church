@@ -303,6 +303,16 @@
    "id": "history-and-work",
    "description":
    "When do repeated histories save work, and what else would connect work to measure?"},
+  {"title": "Can a Solar System Simulate a Planet?",
+   "nodes":
+   ["solar-simulation-capacity",
+    "solar-checkpoint-native-comparison",
+    "checkpoint-savings",
+    "physical-reproduction-cost",
+    "uneven-quantum-fidelity"],
+   "id": "can-a-solar-system-simulate-a-planet",
+   "description":
+   "A thousand-year compute projection, explicit planet workloads, and the economics of restarting from a checkpoint."},
   {"title": "Where Does Erased Information Go?",
    "nodes":
    ["visible-reset-memory",
@@ -455,7 +465,10 @@
     "record-cone",
     "emergent-branches",
     "checkpoint-sufficiency",
-    "description-execution-distinction"],
+    "description-execution-distinction",
+    "joint-record-access",
+    "bell-coordination",
+    "feedback-probe-budget"],
    "id": "in-defense-of-simulating-with-quantum-mechanics",
    "description":
    "When can a simulated world approximate one region while keeping its future interactions faithful?"},
@@ -2419,6 +2432,52 @@
    "Wolpert studies self-simulation under explicit computability premises. A work estimate already assumes the history can be executed. Formalizing the encoding, evaluation and recursion assumptions remains open here."},
   {"type": "conclusion",
    "title":
+   "Planet capacity depends on the workload and the resource that runs out first",
+   "proofs":
+   [{"summary":
+     "Combine live-state and throughput limits for identical workloads",
+     "name": "Research.simultaneousWorldsExact",
+     "kind": "abstraction"},
+    {"summary":
+     "Reserve a shared environment's capacity before sizing the resident population",
+     "name": "Research.sharedEnvironmentCapacity",
+     "kind": "extension"},
+    {"summary": "Check the power-limited millennium projection",
+     "name": "Research.solarDecadeProjection",
+     "kind": "extension"},
+    {"summary":
+     "Evaluate the separately priced classical and quantum scenarios",
+     "name": "Research.solarWorkloadExamples",
+     "kind": "synthesis"}],
+   "id": "solar-simulation-capacity",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "Useful operation costs, live-state demands, and device densities are scenario inputs; their physical attainability is open.",
+    "empiricalSupport":
+    "Measured solar luminosity and hardware benchmarks anchor parts of the scenario. No planet simulation at either specified workload has been demonstrated.",
+    "confidence": "high"},
+   "body":
+   "A conditional thousand-year growth projection is capped by useful work per joule and available power. With separately specified live-state budgets the worked coarse model fits, while the worked direct quantum discretization exceeds both budgets. The arithmetic takes workload sizes, efficiency and accessible hardware as premises.",
+   "article": "can-a-solar-system-simulate-a-planet"},
+  {"type": "conclusion",
+   "title": "Reusable checkpoints can pay for a costly simulated setup",
+   "proofs":
+   [{"summary":
+     "Find the strict break-even condition against independent physical trials",
+     "name": "Research.checkpointAgainstNative",
+     "kind": "extension"},
+    {"summary":
+     "Check the switch from native trials to a reusable virtual setup",
+     "name": "Research.nativeCheckpointExample",
+     "kind": "extension"}],
+   "id": "solar-checkpoint-native-comparison",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "When independent native trials supply the same experiment, a reusable simulated prefix wins on work exactly when its cost plus checkpoint overhead is smaller than the accumulated difference between one native trial and one virtual continuation. The comparison assumes the checkpoint can actually be reused.",
+   "article": "can-a-solar-system-simulate-a-planet"},
+  {"type": "conclusion",
+   "title":
    "The overlap of two report laws bounds how much selection can conceal",
    "proofs":
    [{"summary": "Characterize equality after a shared positive report filter",
@@ -2533,14 +2592,52 @@
      "Give indistinguishable local records with perfectly distinguishable joint records",
      "name": "Research.jointRecordComparison",
      "kind": "counterexample"},
+    {"summary":
+     "Check the joint Z law, local X laws and phase-sensitive X parity for two Bell states",
+     "name": "Research.bellRecordLaws",
+     "kind": "synthesis"},
+    {"summary":
+     "Find the best uniform parity error after merging the two phase labels",
+     "name": "Research.phaseBlindParityError",
+     "kind": "extension"},
     {"summary": "Characterize when a receiver can collect both records",
      "name": "Research.jointRecordMeeting",
      "kind": "extension"}],
    "id": "joint-record-access",
-   "epistemics": {"status": "accepted", "confidence": "high"},
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "The parity calculation assumes ideal preparations and identical measurement bases in each test. The collection deadline assumes propagation on an integer line.",
+    "empiricalSupport":
+    "Bell experiments test stronger measurement-setting dependence; these proofs check the ideal record laws and a separate timing model.",
+    "confidence": "high"},
    "body":
-   "Two isolated labs each see one fair bit. Across the pair, the bits can agree in every run or disagree in every run. A receiver with access to both records can distinguish these two models. On an integer line with simultaneous records and unit propagation speed, a collection point exists by time h exactly when the separation is at most 2h.",
+   "Two labs can each see a fair bit while their joint X parity distinguishes two Bell phases. One prediction shared by both phases incurs at least one-half error on the parity event for one phase. On an integer line with simultaneous records and unit propagation speed, a collection point exists by time h exactly when the separation is at most 2h.",
    "article": "when-two-labs-compare-notes"},
+  {"type": "conclusion",
+   "title": "CHSH bounds the fraction of classical trials needing joint access",
+   "sources":
+   [{"url": "https://www.nature.com/articles/nature15759",
+     "title":
+     "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres"}],
+   "proofs":
+   [{"summary": "Check the deterministic CHSH truth-table bound",
+     "name": "Research.chshLocalBound",
+     "kind": "restricted"},
+    {"summary": "Convert an excess CHSH score into a joint-access fraction",
+     "name": "Research.chshCoordinationBound",
+     "kind": "synthesis"}],
+   "id": "bell-coordination",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "Settings are independent of the shared classical state and of the mode. Joint access is priced by trial fraction rather than bits, time, or energy.",
+    "empiricalSupport":
+    "Bell violations are observed. The mixture model is a conditional constraint on a particular host architecture.",
+    "confidence": "high"},
+   "body":
+   "Independent local classical response tables win at most three of four uniformly sampled settings. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4.",
+   "article": "in-defense-of-simulating-with-quantum-mechanics"},
   {"type": "conclusion",
    "title":
    "Joint tests constrain the law only as far as the instruments are calibrated",
@@ -2693,6 +2790,10 @@
      "name": "Research.independentRecordBits",
      "kind": "synthesis"},
     {"summary":
+     "Preserve the storage bound when every query may err with probability below one half",
+     "name": "Research.probabilisticRecordBits",
+     "kind": "extension"},
+    {"summary":
      "Use one bit to support arbitrarily many correlated readout addresses",
      "name": "Research.sharedRecordBit",
      "kind": "counterexample"}],
@@ -2766,12 +2867,31 @@
     {"summary":
      "Preserve responses when each allowed action respects a projection",
      "name": "Research.interventionProjection",
-     "kind": "extension"}],
+     "kind": "extension"},
+    {"summary":
+     "Characterize exact deterministic checkpoints for bounded adaptive policies",
+     "name": "Research.adaptiveCheckpointExact",
+     "kind": "extension"},
+    {"summary":
+     "Show how a new probe invalidates a checkpoint that preserves repeated readouts",
+     "name": "Research.laterProbeBreaksCheckpoint",
+     "kind": "counterexample"}],
    "id": "checkpoint-sufficiency",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "A deterministic replay from labels exists exactly when equal labels have equal required outputs, with a fallback for unused labels. Too few labels and distinct complete pairs violate this criterion.",
+   "A deterministic replay from labels exists exactly when equal labels have equal required outputs. For adaptive probes this means preserving the joint transcript of each allowed policy. A two-bit toy world shows how a checkpoint sufficient for repeated readouts can fail once a policy can probe a hidden bit.",
    "article": "the-architecture-of-many-worlds"},
+  {"type": "conclusion",
+   "title": "Feedback can reduce the number of probes a task needs",
+   "proofs":
+   [{"summary": "Separate adaptive and fixed probe budgets on a selector task",
+     "name": "Research.adaptiveSelectedBit",
+     "kind": "synthesis"}],
+   "id": "feedback-probe-budget",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "In a three-bit task, the first bit selects which other bit to return. Two individual reads suffice when the second depends on the first. Every fixed list of at most two reads leaves two inputs with the same readouts and different answers. This prices probes in a deterministic access model.",
+   "article": "in-defense-of-simulating-with-quantum-mechanics"},
   {"type": "hypothesis",
    "title": "A quantum simulator could vary fidelity across regions",
    "sources":
@@ -2785,6 +2905,10 @@
    "id": "uneven-quantum-fidelity",
    "epistemics":
    {"status": "open",
+    "premises":
+    "Locality and restricted entanglement justify compression only in models that satisfy the relevant bounds. The inhabited-world extrapolation is open.",
+    "empiricalSupport":
+    "Laboratory quantum correlations inform the required observations. No evidence here identifies a simulator or demonstrates savings for a civilization.",
     "cruxes":
     ["Whether a cheaper exterior model can support new joint observations as access expands."],
     "confidence": "low"},
@@ -3272,9 +3396,19 @@
      "kind": "extension"},
     {"summary": "Bound the simulated share among early histories",
      "name": "Research.earlyReplaySimulatedFloor",
-     "kind": "extension"}],
+     "kind": "extension"},
+    {"summary":
+     "Test budget, native-trial savings, and an early majority on the same replay batch",
+     "name": "Research.affordableReplayMajority",
+     "kind": "synthesis"}],
    "id": "early-replay-census",
-   "epistemics": {"status": "accepted", "confidence": "high"},
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "The census is finite, uses one observer-measure rule, and counts replay only in the early group. The mature-to-early ratio and eligible yield are open.",
+    "empiricalSupport":
+    "Available observations do not establish either a population of mature extraterrestrial observers or a count of eligible replay histories.",
+    "confidence": "high"},
    "body":
    "In a finite census with original early mass E, original mature mass M, and replay mass R only in the early group, the early group has a strict majority exactly when R exceeds M − E. If M exceeds positive E and replay achieves that majority, the replay share within the early group exceeds (M − E) / M. A bound on eligible replay mass can rule out the explanation.",
    "article": "why-arent-we-in-the-populated-era"},
@@ -3360,6 +3494,10 @@
    "id": "competitive-forecasting",
    "epistemics":
    {"status": "open",
+    "premises":
+    "The forecast must arrive before commitment, improve a consequential decision, and beat alternatives at its estimated cost. The required fidelity and observer yield are unknown.",
+    "empiricalSupport":
+    "There is no observed extraterrestrial forecast or expansion race. The argument draws on decision theory and conditional expansion models.",
     "cruxes":
     ["Which evidence of a rival is available before commitments become irreversible?",
      "Does additional model fidelity improve decisions enough to beat coarse ensembles, waiting or robust choices?",
@@ -4100,6 +4238,22 @@
    "id":
    "self-simulation-prerequisites-explains-description-execution-distinction",
    "from": "self-simulation-prerequisites"},
+  {"type": "explains",
+   "to": "physical-reproduction-cost",
+   "id": "solar-capacity-informs-reproduction-cost",
+   "from": "solar-simulation-capacity"},
+  {"type": "explains",
+   "to": "uneven-quantum-fidelity",
+   "id": "solar-capacity-informs-uneven-fidelity",
+   "from": "solar-simulation-capacity"},
+  {"type": "explains",
+   "to": "checkpoint-savings",
+   "id": "solar-checkpoint-uses-checkpoint-savings",
+   "from": "solar-checkpoint-native-comparison"},
+  {"type": "depends-on",
+   "to": "solar-simulation-capacity",
+   "id": "solar-checkpoint-constrained-by-capacity",
+   "from": "solar-checkpoint-native-comparison"},
   {"type": "depends-on",
    "to": "finite-recurrence-arrow",
    "id": "periodic-census-depends-on-finite-recurrence",
@@ -4190,6 +4344,12 @@
    "A model matching each local observation can fail a joint comparison once the records can meet.",
    "id": "joint-records-constrain-uneven-fidelity",
    "from": "joint-record-access"},
+  {"type": "explains",
+   "to": "uneven-quantum-fidelity",
+   "note":
+   "Saving local response tables and a shared classical seed cannot by itself reproduce the full CHSH law.",
+   "id": "bell-coordination-informs-uneven-fidelity",
+   "from": "bell-coordination"},
   {"type": "explains",
    "to": "checkpoint-sufficiency",
    "note":
@@ -4326,6 +4486,12 @@
    "A coarse description must retain what the specified later observations need.",
    "id": "checkpoint-sufficiency-explains-uneven-quantum-fidelity",
    "from": "checkpoint-sufficiency"},
+  {"type": "explains",
+   "to": "uneven-quantum-fidelity",
+   "note":
+   "A policy can target the next probe using a record, so the simulator's workload depends on the intervention schedule.",
+   "id": "feedback-probes-inform-uneven-fidelity",
+   "from": "feedback-probe-budget"},
   {"type": "explains",
    "to": "description-execution-distinction",
    "id": "uneven-quantum-fidelity-explains-description-execution-distinction",

@@ -34,6 +34,30 @@ theorem independentRecordBits (records storage : Nat) :
     change (BitVec.ofNat records word.toNat).getLsbD i = word.getLsbD i
     rw [same]
 
+/-- For the independent-record-capacity node. A decoder predicts the
+probability of a true record. If each query succeeds more often than
+not for every admissible word, thresholding gives exact readback. The
+probability law has access only to the saved label and query address. -/
+theorem probabilisticRecordBits (records storage : Nat)
+    (save : BitVec records → BitVec storage)
+    (probTrue : BitVec storage → Nat → Rat)
+    (accurate : ∀ word i, i < records →
+      if word.getLsbD i then (1/2 : Rat) < probTrue (save word) i
+      else probTrue (save word) i < 1/2) :
+    records ≤ storage := by
+  apply (independentRecordBits records storage).1
+  refine ⟨save, fun label i => decide ((1/2 : Rat) < probTrue label i), ?_⟩
+  intro word i valid
+  have accuracy := accurate word i valid
+  cases value : word.getLsbD i with
+  | false =>
+    simp only [value, Bool.false_eq_true, ↓reduceIte] at accuracy
+    apply decide_eq_false
+    grind
+  | true =>
+    simp only [value, ↓reduceIte] at accuracy
+    exact decide_eq_true accuracy
+
 /-- If the only admissible pattern copies one shared bit to all records,
 a single bit suffices for any number of readout addresses. -/
 theorem sharedRecordBit (records : Nat) :

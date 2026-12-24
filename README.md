@@ -16,9 +16,11 @@ npm test
 npm run build
 ```
 
-Elan selects the pinned toolchain in this directory. Lake compiles the exporter and checks the proofs using Lean's standard library. After editing research, run `npm run arguments:build` before `npm test`. Tests check graph integrity, article references, committed JSON freshness, JavaScript syntax, social cards and all layouts. Run `npm run layouts:check` for layouts alone.
+Elan selects the pinned toolchain in this directory. The npm scripts run Ruby under Bundler so the JSON exporter uses the version in `Gemfile.lock`. Lake compiles the exporter and checks the proofs using Lean's standard library. After editing research, run `npm run arguments:build` before `npm test`. Tests check graph integrity, article references, committed JSON freshness, JavaScript syntax, social cards and all layouts. Run `npm run layouts:check` for layouts alone.
 
-`npm run build` regenerates the graph, browser bundle and social card before building `_site/`. Commit the generated assets with source changes. GitHub Pages can serve the checked-in assets through Jekyll without running Lean. For local preview run `bundle exec jekyll serve` after building.
+`npm run build` regenerates the graph, browser bundle and social card before building `_site/`. Commit the generated assets with source changes. GitHub Pages can serve the checked-in assets through Jekyll without running Lean. For local preview run `JEKYLL_NO_BUNDLER_REQUIRE=true bundle exec jekyll serve` after building.
+
+[CI](.github/workflows/verify.yml) runs the pinned Lean build, theorem audit, freshness and layout checks, and a production Jekyll build. It compares the generated JSON, JavaScript, and SVG byte-for-byte. Font rasterization varies by platform, so CI regenerates and checks the social PNG dimensions while the local check compares the PNG byte-for-byte. The atlas shows checked formal results separately from premise assessments, editorial confidence, and empirical support.
 
 ## Extend the map
 
@@ -58,7 +60,7 @@ To add a result, write a `def` for each new concept, state the precise propositi
 3. Add `_research/<id>.md` with empty front matter (two lines of `---`). Write a brief contribution, its relevance, assumptions and an open question. Link a claim in the selected view using the syntax below. The first mapped link selects the initial node.
 4. Run `npm run arguments:build`, `npm test` and `npm run build`. Review `/research/<id>/`. Commit both generated JSON files and any regenerated browser bundle. Never edit `_data/library.json` or the browser graph by hand.
 
-Lean resolves the declaration names. Ruby extracts source for top-level `theorem` declarations in the `Research` namespace under `Research/*.lean`. Keep statement continuations and proofs indented. The collection uses local proof text, so readers can inspect the checked version without a remote source checkout. Related entries share a graph view or a proof. These reading links do not imply historical influence.
+Lean resolves the declaration names and supplies compiler-recorded source ranges for theorem excerpts. The export audits all declarations in the research import graph, including unmapped theorems, and rejects modules outside that graph and dependencies beyond `propext`, `Classical.choice`, and `Quot.sound`. The collection uses local proof text, so readers can inspect the checked version without a remote source checkout. Related entries share a graph view or a proof. These reading links do not imply historical influence.
 
 ## Publish a post
 

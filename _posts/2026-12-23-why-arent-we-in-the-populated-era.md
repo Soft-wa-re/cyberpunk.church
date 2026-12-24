@@ -33,6 +33,8 @@ Suppose mature worlds would contain a thousand qualifying observers for every ea
 
 The same arithmetic can rule the proposal out. If resource limits cap the amount of qualifying replay below the deficit, early observations stay in the minority. Buying more forecasts improves the census only to the extent that they actually execute [histories that qualify](#argument-map?node=matching-histories){:.mapped-claim}. Running a thousand paths from one checkpoint leaves open how many times the shared past is counted.
 
+The same replay batch has to satisfy both tests. [Lean connects the census to the cost of competing with fresh trials.](#argument-map?node=early-replay-census){:.mapped-claim} With fixed start-up cost, work per run, and eligible yield, check the largest batch affordable after reserving resources for other activities. If it fails either test, every smaller batch fails at least that test. This gives the [solar compute budget]({{ '/can-a-solar-system-simulate-a-planet/' | relative_url }}) a precise role while leaving the eligible yield an explicit assumption.
+
 ## Can recursion make up the deficit?
 
 Give the original early group one unit of observer measure and the mature group a thousand. Suppose the first replay generation spends 100 units of work. Later generations use at most four fifths as much work as the preceding one. Even with arbitrarily many generations, the [cumulative work ceiling]({{ '/when-worlds-make-worlds/' | relative_url }}) is 500 units.

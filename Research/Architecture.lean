@@ -23,6 +23,71 @@ theorem phaseWitness :
     (p.1*p.1, p.2*p.2) = (q.1*q.1, q.2*q.2) ∧
     (splitter p).2 = 0 ∧ (splitter q).2 = 24/25 := by decide +kernel
 
+/-- Outcome weights for the two Bell states (|00⟩ ± |11⟩) / √2,
+with both observers using the same basis. In X, sum the two real
+amplitude numerators before squaring; their common denominator is √8. -/
+def bellRecordProbability (negative xBasis left right : Bool) : Rat :=
+  if xBasis then
+    let sign : Rat := if negative then -1 else 1
+    let paritySign : Rat := if left = right then 1 else -1
+    (1 + sign * paritySign)^2 / 8
+  else
+    if left = right then 1/2 else 0
+
+/-- For the joint-record-access node. Z records agree in law, and each
+X marginal is uniform. The joint X parity identifies the relative sign. -/
+theorem bellRecordLaws :
+    (∀ l r : Bool, bellRecordProbability false false l r = bellRecordProbability true false l r) ∧
+    (∀ phase outcome : Bool,
+      bellRecordProbability phase true outcome false + bellRecordProbability phase true outcome true = 1/2 ∧
+      bellRecordProbability phase true false outcome + bellRecordProbability phase true true outcome = 1/2) ∧
+    (∀ phase : Bool, bellRecordProbability phase true false false +
+      bellRecordProbability phase true true true = if phase then 0 else 1) := by
+  decide +kernel
+
+/-- For the joint-record-access node. If both phases share a checkpoint
+label, the decoder has one prediction for the equal-X-record event. The
+least uniform error is 1/2, attained by giving that event probability 1/2. -/
+theorem phaseBlindParityError (error : Rat) :
+    (∃ prediction : Rat, 0 ≤ prediction ∧ prediction ≤ 1 ∧
+      (∀ phase : Bool,
+        let target := bellRecordProbability phase true false false +
+          bellRecordProbability phase true true true
+        target - error ≤ prediction ∧ prediction ≤ target + error)) ↔ (1/2 : Rat) ≤ error := by
+  constructor
+  · rintro ⟨prediction, _, _, correct⟩
+    have pos := (correct false).1
+    have neg := (correct true).2
+    simp [bellRecordLaws.2.2] at pos neg
+    grind
+  · intro enough
+    refine ⟨1/2, by decide +kernel, by decide +kernel, fun phase => ?_⟩
+    cases phase <;> simp [bellRecordLaws.2.2] <;> grind
+
+/-- For the bell-coordination node. A fixed shared seed gives separate
+binary response tables. At least one of the four CHSH inputs must fail. -/
+theorem chshLocalBound (a0 a1 b0 b1 : Bool) :
+    [a0 == b0, a0 == b1, a1 == b0, a1 != b1].count true ≤ 3 := by
+  cases a0 <;> cases a1 <;> cases b0 <;> cases b1 <;> decide
+
+/-- For the bell-coordination node. If the host selects a joint-access
+mode independently of the settings, its trial fraction must cover the
+gap above a local 3/4 win rate, even granting perfect joint play. -/
+theorem chshCoordinationBound (jointFraction localRate jointRate : Rat)
+    (nonnegative : 0 ≤ jointFraction) (atMostOne : jointFraction ≤ 1)
+    (localCap : localRate ≤ 3/4) (jointCap : jointRate ≤ 1) :
+    4 * ((1 - jointFraction) * localRate + jointFraction * jointRate) - 3 ≤ jointFraction := by
+  have hLocal := Rat.mul_le_mul_of_nonneg_left localCap
+    (show 0 ≤ 1 - jointFraction by grind)
+  have hJoint := Rat.mul_le_mul_of_nonneg_left jointCap nonnegative
+  have upper := Rat.le_trans (Rat.add_le_add_right.mpr hLocal) (Rat.add_le_add_left.mpr hJoint)
+  have scaled := Rat.mul_le_mul_of_nonneg_left upper (by decide +kernel : (0 : Rat) ≤ 4)
+  have ceiling : 4 * ((1 - jointFraction) * (3/4) + jointFraction * 1) = 3 + jointFraction := by
+    have quarter : (4 : Rat) * (3/4) = 3 := by decide +kernel
+    grind
+  rw [ceiling] at scaled
+  grind
+
 /-- Two real path contributions to one output. With unit conditional
 environment vectors in product form, their inner product is the product
 of the individual fragment overlaps. This factorization is assumed. -/

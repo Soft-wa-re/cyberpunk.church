@@ -108,8 +108,18 @@ function renderInspector(container, graph, node) {
   const metadata = element("dl", "argument-graph__meta");
   appendMeta(metadata, "Status", capitalize(epistemics.status));
   appendMeta(metadata, "Belief", beliefLabel(epistemics.belief));
-  appendMeta(metadata, "Confidence", capitalize(epistemics.confidence));
+  appendMeta(metadata, "Editorial confidence", capitalize(epistemics.confidence));
   if (metadata.children.length) container.append(metadata);
+
+  for (const [heading, detail] of [
+    ["Premise assessment", epistemics.premises],
+    ["Empirical support", epistemics.empiricalSupport],
+  ]) {
+    if (!detail) continue;
+    const section = element("section", "argument-graph__detail-section");
+    section.append(element("h4", "", heading), element("p", "", detail));
+    container.append(section);
+  }
 
   if (epistemics.cruxes?.length) {
     const section = element("section", "argument-graph__detail-section");
@@ -167,7 +177,8 @@ function renderInspector(container, graph, node) {
 
   if (node.proofs?.length) {
     const section = element("section", "argument-graph__detail-section");
-    section.append(element("h4", "", "Lean proofs"));
+    section.append(element("h4", "", "Formal results checked in Lean"));
+    section.append(element("p", "", "Each proof applies under its stated hypotheses."));
     const list = element("ul", "argument-graph__source-list");
     const destination = node.article
       ? new URL(`../${node.article}/`, new URL(library, document.baseURI)).href

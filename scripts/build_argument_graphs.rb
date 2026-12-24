@@ -59,12 +59,13 @@ if $PROGRAM_NAME == __FILE__
   directory = "assets/argument-graphs"
   path = "#{directory}/epistemic-map.json"
   extras = Dir["#{directory}/*.json"] - [path]
+  abort "Unexpected graph artifacts: #{extras.join(', ')}" unless extras.empty?
+
   outputs = {
     path => json,
     "_data/library.json" => JSON.pretty_generate(ResearchLibrary.build(graph)) + "\n"
   }
   if check
-    abort "Unexpected graph artifacts: #{extras.join(', ')}" unless extras.empty?
     outputs.each do |file, content|
       abort "#{file} missing or stale. Run npm run arguments:build" unless File.file?(file) && File.read(file) == content
     end
@@ -73,6 +74,5 @@ if $PROGRAM_NAME == __FILE__
       FileUtils.mkdir_p(File.dirname(file))
       File.write(file, content)
     end
-    FileUtils.rm_f(extras)
   end
 end
