@@ -19,7 +19,7 @@ Call the starting masses *S* and *B*. Let *x* and *y* be the fractions in those 
 
     Simulated share after filtering = Sx / (Sx + By)
 
-Two questions that sound almost identical have different answers.
+When at least one ticket survives, we can ask two distinct questions.
 
 * Does the simulated group lose share? With both groups initially present, yes, exactly when *x < y*.
 * Does it lose its majority? [The originals take the lead exactly when Sx falls below By.](#argument-map?node=evidence-threshold){:.mapped-claim}
@@ -34,7 +34,7 @@ If neither group contains a match, the sampling model assigns the observation ze
 
 Consider two models with equal prior weight. In the first, three quarters of observers are simulated. In the second, none are. The initial average is 3/8.
 
-Now take an observation certain under the first model and only a quarter as likely under the second. Suppose it leaves the split *inside* the first model unchanged. The models now have odds of four to one. The average becomes
+Now take an observation with likelihood one under the first model and one quarter under the second. Suppose it leaves the split *inside* the first model unchanged. The models now have odds of four to one. The average becomes
 
     4/5 × 3/4 = 3/5
 

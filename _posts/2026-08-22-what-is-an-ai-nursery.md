@@ -37,7 +37,7 @@ A weather model is not a nursery. Neither is a video game populated by character
 A minimal AI Nursery requires three things:
 
 1. Some inhabitants are artificial conscious minds.
-2. Another intelligence constructed or selected their environment.
+2. Another intelligence constructed or selected their environment for their development.
 3. Development inside that environment materially contributes to what those minds become.
 
 The third condition does most of the work. If the inhabitants enter complete and leave unchanged, the environment is a container. A nursery exists because experience matters.
@@ -52,11 +52,11 @@ The **Alignment Nursery Hypothesis** is narrower:
 
 > [An Alignment Nursery uses a rich environment both to develop or refine artificial minds and to establish that they are safe enough before granting them greater freedom, capability, or access.](#argument-map?node=alignment-hypothesis){:.mapped-claim}
 
-[Safety is not an optional theme added to the broad Nursery. It is the strongest concrete motivation identified here for paying its cost.](#argument-map?node=safety-investment-pressure){:.mapped-claim}
+[Safety is a defining purpose of the strict Alignment Nursery and one reason a creator might pay for a rich developmental environment.](#argument-map?node=safety-investment-pressure){:.mapped-claim}
 
 A powerful intelligence can create enormous value, but capability also raises the cost of error. An agent with more autonomy, better tools, wider access, and a longer time horizon can do more good and more harm. If deployment could expose a civilization to irreversible loss, spending extraordinary resources before deployment may be rational.
 
-Our own safety frameworks already express a weak form of this pressure. Frontier developers define capability thresholds that trigger stronger evaluation, safeguards, security, or deployment restrictions.[^preparedness][^frontier-safety] That does not show that our world is a Nursery. It shows that *capability rises → deployment risk rises → assurance becomes more valuable* is a real engineering response rather than an invented motive.
+Our own safety frameworks already express a weak form of this pressure. Frontier developers define capability thresholds that trigger stronger evaluation, safeguards, security, or deployment restrictions.[^preparedness][^frontier-safety] That does not show that our world is a Nursery. It shows that some developers treat higher capability as a reason to require stronger assurance.
 
 A gate changes which freedom, capability, tools, or access the inhabitants receive based on the safety evidence.
 

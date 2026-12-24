@@ -49,7 +49,7 @@ Call that measure `mu`. If `H` is a candidate observer-history and `E` is our ev
 P(H | E, model) ∝ mu_model(H) × P(E | H, model)
 ```
 
-Here `mu_model` supplies the pre-evidence weights. The likelihood controls how much of each weight survives conditioning.
+Here `mu_model` supplies the pre-evidence weights. The likelihood controls how much of each weight survives conditioning. A probability from this formula requires a finite, positive total surviving weight.
 
 ## When copies change the odds
 

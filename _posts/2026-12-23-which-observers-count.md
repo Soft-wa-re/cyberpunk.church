@@ -25,7 +25,7 @@ That last calculation assumes [a replay preserves the witness and the relevant m
 
 ## How much coverage is enough?
 
-Let *P* be the number of producer histories, *f* the fraction containing a match, and *A* the mean number of matches in those that have any. Let *Q* other matching histories average *C* matches each. Give each producer at least *N* faithful copies, each preserving the weights of the matches it contains.
+Let *P* be the number of producer histories, *f* the fraction containing a match, and *A* the mean number of matches in those that have any. Let *Q* other matching histories average *C* matches each. Assume the producer group contains at least one match, so *PfA* is positive. Give each producer at least *N* faithful copies, each preserving the weights of the matches it contains.
 
     Original matches        PfA + QC
     Simulated matches       at least N × PfA
@@ -34,7 +34,7 @@ The simulated group has a strict majority whenever
 
     (N − 1) × PfA > QC
 
-This is our finite sufficient condition. If the inequality fails, extra copies beyond the guaranteed minimum might still be enough.
+This is our finite sufficient condition. When the simulated count equals the guaranteed minimum, the inequality is also necessary. If the inequality fails, extra copies beyond the guaranteed minimum might still be enough.
 
 ## A detail we left out
 

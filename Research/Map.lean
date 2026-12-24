@@ -1,6 +1,7 @@
 import Research.BranchingUniverse
 import Research.Literature
 import Research.Cosmology
+import Research.InterstellarCompetition
 
 namespace Research
 
@@ -74,7 +75,7 @@ private def measure : List Node := [
 
   { id := "coherence-discriminates-snapshots", type := .conclusion,
     title := "Coherence disfavors models that predict weaker continuation",
-    body := "When a snapshot model assigns little probability to the next orderly observation conditioned on the apparent past, every coherent continuation produces evidence against that model relative to persistent-world alternatives.",
+    body := "An orderly continuation favors a persistent-world model over a snapshot model when the persistent-world model assigns it higher conditional likelihood under the same observation protocol.",
     epistemics := { status := .tentative, confidence := .medium,
                     belief? := some (.qualitative "Strong when the snapshot model predicts poor continuation"),
                     cruxes? := some ["Whether the proposed snapshot ensemble already includes correlated successor states or complete encoded histories."] } },
@@ -374,7 +375,7 @@ private def nurseries : List Node := [
 
   { id := "artificial-minds", type := .hypothesis,
     title := "We are artificial conscious minds",
-    body := "The inhabitants are new engineered minds, not biological originals and not necessarily replicas of beings in the creator's history.",
+    body := "The inhabitants are conscious minds implemented by engineered processes. Whether these minds reconstruct historical people is a separate claim.",
     epistemics := { status := .open, confidence := .low,
                     belief? := some (.unknown) } },
 
@@ -1064,6 +1065,8 @@ private def views : List View := [
       "physical-reproduction-cost",
       "recursive-observer-reproduction",
       "reproduction-convergence",
+      "cumulative-reproduction-work",
+      "architecture-budget",
       "description-execution-distinction",
       "multiplicity-not-probability",
       "observer-history-measure",
@@ -1249,9 +1252,11 @@ def graph : Graph where
   id := "epistemic-map"
   title := "Cyberpunk Church Epistemic Map"
   description := "The canonical map of anthropic measure, observer histories, reproductive reality, proposed purposes for constructed worlds, and the dilemmas that motivate the inquiry."
-  papers := Literature.papers ++ BranchingUniverse.papers
-  nodes := measure ++ reproduction ++ worlds ++ nurseries ++ evaluation ++ fermi ++ simulation ++ Literature.nodes ++ Cosmology.nodes ++ BranchingUniverse.nodes
-  edges := edges ++ Literature.edges ++ Cosmology.edges ++ BranchingUniverse.edges
-  views := views ++ Literature.views ++ Cosmology.views ++ [BranchingUniverse.view]
+  papers := Literature.papers ++ BranchingUniverse.papers ++ InterstellarCompetition.papers
+  nodes := measure ++ reproduction ++ worlds ++ nurseries ++ evaluation ++ fermi ++ simulation ++ Literature.nodes ++ Cosmology.nodes ++ BranchingUniverse.nodes ++ InterstellarCompetition.nodes
+  edges := edges ++ Literature.edges ++ Cosmology.edges ++ BranchingUniverse.edges ++ InterstellarCompetition.edges
+  views := views ++ Literature.views ++ Cosmology.views ++ [BranchingUniverse.view, InterstellarCompetition.view,
+    InterstellarCompetition.frontierView, InterstellarCompetition.forecastView,
+    InterstellarCompetition.earlinessView]
 
 end Research

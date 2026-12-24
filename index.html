@@ -3,7 +3,7 @@ layout: default
 ---
 
 <div class="home">
-  {% assign sections = "Dilemmas|Foundations|Reproductive Reality|World Purposes|Computational Cosmology" | split: "|" %}
+  {% assign sections = "Dilemmas|Foundations|Reproductive Reality|World Purposes|Computational Cosmology|Interstellar Competition" | split: "|" %}
   {% for section in sections %}
     {% assign posts = site.posts | where: "section", section | sort: "order" %}
     {% if posts.size > 0 %}
