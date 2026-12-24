@@ -1,0 +1,29 @@
+Research/README.md
+  s_4c414fbab68540::t_1713f07ddaf200 84
+Research/Forecasting.lean
+  s_4c414fbab68540::t_06e77dbf90fa1e 1-28
+Research/InterstellarCompetition.lean
+  s_4c414fbab68540::t_5a46877e2e8989 2,163-165
+_data/library.json
+  s_4c414fbab68540::t_996d816df52c04 1024-1028,2057-2080
+_research/howard-1966.md
+  s_4c414fbab68540::t_76d88f538b6295 8-11
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_b4b4b96fc1dd65 2842-2850
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3c544e43c051b76d3bc1dbe1fd0e00b81f1c608a",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
