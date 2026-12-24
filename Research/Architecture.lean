@@ -23,6 +23,47 @@ theorem phaseWitness :
     (p.1*p.1, p.2*p.2) = (q.1*q.1, q.2*q.2) ∧
     (splitter p).2 = 0 ∧ (splitter q).2 = 24/25 := by decide +kernel
 
+/-- Outcome weights for the two Bell states (|00⟩ ± |11⟩) / √2,
+with both observers using the same basis. In X, sum the two real
+amplitude numerators before squaring; their common denominator is √8. -/
+def bellRecordProbability (negative xBasis left right : Bool) : Rat :=
+  if xBasis then
+    let sign : Rat := if negative then -1 else 1
+    let paritySign : Rat := if left = right then 1 else -1
+    (1 + sign * paritySign)^2 / 8
+  else
+    if left = right then 1/2 else 0
+
+/-- For the joint-record-access node. Z records agree in law, and each
+X marginal is uniform. The joint X parity identifies the relative sign. -/
+theorem bellRecordLaws :
+    (∀ l r : Bool, bellRecordProbability false false l r = bellRecordProbability true false l r) ∧
+    (∀ phase outcome : Bool,
+      bellRecordProbability phase true outcome false + bellRecordProbability phase true outcome true = 1/2 ∧
+      bellRecordProbability phase true false outcome + bellRecordProbability phase true true outcome = 1/2) ∧
+    (∀ phase : Bool, bellRecordProbability phase true false false +
+      bellRecordProbability phase true true true = if phase then 0 else 1) := by
+  decide +kernel
+
+/-- For the joint-record-access node. If both phases share a checkpoint
+label, the decoder has one prediction for the equal-X-record event. The
+least uniform error is 1/2, attained by giving that event probability 1/2. -/
+theorem phaseBlindParityError (error : Rat) :
+    (∃ prediction : Rat, 0 ≤ prediction ∧ prediction ≤ 1 ∧
+      (∀ phase : Bool,
+        let target := bellRecordProbability phase true false false +
+          bellRecordProbability phase true true true
+        target - error ≤ prediction ∧ prediction ≤ target + error)) ↔ (1/2 : Rat) ≤ error := by
+  constructor
+  · rintro ⟨prediction, _, _, correct⟩
+    have pos := (correct false).1
+    have neg := (correct true).2
+    simp [bellRecordLaws.2.2] at pos neg
+    grind
+  · intro enough
+    refine ⟨1/2, by decide +kernel, by decide +kernel, fun phase => ?_⟩
+    cases phase <;> simp [bellRecordLaws.2.2] <;> grind
+
 /-- Two real path contributions to one output. With unit conditional
 environment vectors in product form, their inner product is the product
 of the individual fragment overlaps. This factorization is assumed. -/

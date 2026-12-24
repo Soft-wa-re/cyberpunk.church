@@ -7,6 +7,14 @@
       "Research.cheaperButDisputed",
       "Research.archivedExpansion"
     ],
+    "can-a-solar-system-simulate-a-planet": [
+      "Research.simultaneousWorldsExact",
+      "Research.sharedEnvironmentCapacity",
+      "Research.solarDecadeProjection",
+      "Research.solarWorkloadExamples",
+      "Research.checkpointAgainstNative",
+      "Research.nativeCheckpointExample"
+    ],
     "which-reports-reach-the-observer": [
       "Research.commonReportSelection",
       "Research.commonReportMass"
@@ -32,6 +40,8 @@
     ],
     "when-two-labs-compare-notes": [
       "Research.jointRecordComparison",
+      "Research.bellRecordLaws",
+      "Research.phaseBlindParityError",
       "Research.jointRecordMeeting",
       "Research.independentRecordContrast",
       "Research.recordErrorRange",
@@ -61,6 +71,7 @@
       "Research.prefixRefinement",
       "Research.fixedReferenceRefinement",
       "Research.independentRecordBits",
+      "Research.probabilisticRecordBits",
       "Research.sharedRecordBit",
       "Research.mergeOrDuplicate",
       "Research.positionAmbiguity"
@@ -77,7 +88,12 @@
       "Research.localCheckpoint",
       "Research.shiftCheckpointExact",
       "Research.interventionProjection",
+      "Research.adaptiveCheckpointExact",
+      "Research.laterProbeBreaksCheckpoint",
       "Research.spatialDiversityLimit"
+    ],
+    "in-defense-of-simulating-with-quantum-mechanics": [
+      "Research.adaptiveSelectedBit"
     ],
     "the-reproductive-advantage-of-physical-laws": [
       "Research.selectionCriterion",
@@ -325,6 +341,7 @@
         "when-worlds-make-worlds",
         "differential-multiplicity",
         "simulation-argument",
+        "can-a-solar-system-simulate-a-planet",
         "where-does-erased-information-go",
         "when-two-labs-compare-notes",
         "the-reproductive-advantage-of-physical-laws",
@@ -1121,6 +1138,7 @@
       ],
       "article_views": [
         "worlds-as-history-search",
+        "can-a-solar-system-simulate-a-planet",
         "where-does-erased-information-go",
         "can-you-simulate-a-world-backward",
         "when-two-labs-compare-notes",
@@ -1207,6 +1225,7 @@
       "proofs": [],
       "article_views": [
         "worlds-as-history-search",
+        "can-a-solar-system-simulate-a-planet",
         "where-does-erased-information-go",
         "can-you-simulate-a-world-backward",
         "when-two-labs-compare-notes",
@@ -1668,6 +1687,66 @@
         "schwitzgebel-2013"
       ]
     },
+    "Research.simultaneousWorldsExact": {
+      "file": "Research/SolarCompute.lean",
+      "code": "theorem simultaneousWorldsExact (rate storage worldRate worldStorage worlds : Nat)\n    (ratePositive : 0 < worldRate) (storagePositive : 0 < worldStorage) :\n    worlds ≤ simultaneousWorlds rate storage worldRate worldStorage ↔\n      worlds * worldRate ≤ rate ∧ worlds * worldStorage ≤ storage := by\n  rw [simultaneousWorlds, Nat.le_min, Nat.le_div_iff_mul_le ratePositive,\n    Nat.le_div_iff_mul_le storagePositive]",
+      "summary": "Combine live-state and throughput limits for identical workloads",
+      "name": "Research.simultaneousWorldsExact",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "solar-simulation-capacity",
+      "papers": []
+    },
+    "Research.sharedEnvironmentCapacity": {
+      "file": "Research/SolarCompute.lean",
+      "code": "theorem sharedEnvironmentCapacity (rate storage sharedRate sharedStorage\n    residentRate residentStorage residents : Nat)\n    (ratePositive : 0 < residentRate) (storagePositive : 0 < residentStorage) :\n    (sharedRate + residents * residentRate ≤ rate ∧\n      sharedStorage + residents * residentStorage ≤ storage) ↔\n    (sharedRate ≤ rate ∧ sharedStorage ≤ storage ∧\n      residents ≤ simultaneousWorlds (rate - sharedRate) (storage - sharedStorage)\n        residentRate residentStorage) := by\n  rw [simultaneousWorldsExact _ _ _ _ _ ratePositive storagePositive]\n  omega",
+      "summary": "Reserve a shared environment's capacity before sizing the resident population",
+      "name": "Research.sharedEnvironmentCapacity",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "solar-simulation-capacity",
+      "papers": []
+    },
+    "Research.solarDecadeProjection": {
+      "file": "Research/SolarCompute.lean",
+      "code": "theorem solarDecadeProjection :\n    solarUsefulRate (10^18) 100 (38*10^25) (10^18) = 38*10^43 := by\n  decide +kernel",
+      "summary": "Check the power-limited millennium projection",
+      "name": "Research.solarDecadeProjection",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "solar-simulation-capacity",
+      "papers": []
+    },
+    "Research.solarWorkloadExamples": {
+      "file": "Research/SolarCompute.lean",
+      "code": "theorem solarWorkloadExamples :\n    simultaneousWorlds (38*10^43) (10^30) (10^30) (10^27) = 1000 ∧\n    simultaneousWorlds (38*10^43) (10^45) (10^67) (10^52) = 0 ∧\n    simultaneousWorlds (57*10^52) (18*10^47) (10^67) (10^52) = 0 := by\n  decide +kernel",
+      "summary": "Evaluate the separately priced classical and quantum scenarios",
+      "name": "Research.solarWorkloadExamples",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "solar-simulation-capacity",
+      "papers": []
+    },
+    "Research.checkpointAgainstNative": {
+      "file": "Research/SolarCompute.lean",
+      "code": "theorem checkpointAgainstNative (runs past overhead virtualTail nativeTrial : Nat)\n    (tailFits : virtualTail ≤ nativeTrial) :\n    past + overhead + runs * virtualTail < runs * nativeTrial ↔\n      past + overhead < runs * (nativeTrial - virtualTail) := by\n  rw [Nat.mul_sub_left_distrib]\n  have fits := Nat.mul_le_mul_left runs tailFits\n  omega",
+      "summary": "Find the strict break-even condition against independent physical trials",
+      "name": "Research.checkpointAgainstNative",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "solar-checkpoint-native-comparison",
+      "papers": []
+    },
+    "Research.nativeCheckpointExample": {
+      "file": "Research/SolarCompute.lean",
+      "code": "theorem nativeCheckpointExample :\n    4 * 100 < 200 + 50 + 4 * 40 ∧ 200 + 50 + 5 * 40 < 5 * 100 := by\n  decide +kernel",
+      "summary": "Check the switch from native trials to a reusable virtual setup",
+      "name": "Research.nativeCheckpointExample",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "solar-checkpoint-native-comparison",
+      "papers": []
+    },
     "Research.commonReportSelection": {
       "file": "Research/ReportSelection.lean",
       "code": "theorem commonReportSelection {Report : Type} (left right keep : Report → Rat)\n    (leftTotal rightTotal : Rat) (leftPositive : 0 < leftTotal)\n    (rightPositive : 0 < rightTotal) :\n    (∀ x, 0 < keep x →\n      share (left x * keep x) leftTotal = share (right x * keep x) rightTotal) ↔\n    (∀ x, 0 < keep x → left x * rightTotal = right x * leftTotal) := by\n  have pointwise (x : Report) (positive : 0 < keep x) :\n      share (left x * keep x) leftTotal = share (right x * keep x) rightTotal ↔\n        left x * rightTotal = right x * leftTotal := by\n    have ht : 0 < left x * keep x + (leftTotal - left x * keep x) := by grind\n    have hu : 0 < right x * keep x + (rightTotal - right x * keep x) := by grind\n    have comparison := shareEquality (left x * keep x) (leftTotal - left x * keep x)\n      (right x * keep x) (rightTotal - right x * keep x) ht hu\n    have leftEq : left x * keep x + (leftTotal - left x * keep x) = leftTotal := by grind\n    have rightEq : right x * keep x + (rightTotal - right x * keep x) = rightTotal := by grind\n    rw [leftEq, rightEq] at comparison\n    have cancelUp := Rat.mul_lt_mul_right (a := left x * rightTotal)\n      (b := right x * leftTotal) positive\n    have cancelDown := Rat.mul_lt_mul_right (a := right x * leftTotal)\n      (b := left x * rightTotal) positive\n    grind\n  exact ⟨fun equal x positive => (pointwise x positive).mp (equal x positive),\n    fun proportional x positive => (pointwise x positive).mpr (proportional x positive)⟩",
@@ -1845,6 +1924,26 @@
       "name": "Research.jointRecordComparison",
       "kind": "counterexample",
       "label": "Our counterexample",
+      "claim": "joint-record-access",
+      "papers": []
+    },
+    "Research.bellRecordLaws": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem bellRecordLaws :\n    (∀ l r : Bool, bellRecordProbability false false l r = bellRecordProbability true false l r) ∧\n    (∀ phase outcome : Bool,\n      bellRecordProbability phase true outcome false + bellRecordProbability phase true outcome true = 1/2 ∧\n      bellRecordProbability phase true false outcome + bellRecordProbability phase true true outcome = 1/2) ∧\n    (∀ phase : Bool, bellRecordProbability phase true false false +\n      bellRecordProbability phase true true true = if phase then 0 else 1) := by\n  decide +kernel",
+      "summary": "Check the joint Z law, local X laws and phase-sensitive X parity for two Bell states",
+      "name": "Research.bellRecordLaws",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "joint-record-access",
+      "papers": []
+    },
+    "Research.phaseBlindParityError": {
+      "file": "Research/Architecture.lean",
+      "code": "theorem phaseBlindParityError (error : Rat) :\n    (∃ prediction : Rat, 0 ≤ prediction ∧ prediction ≤ 1 ∧\n      (∀ phase : Bool,\n        let target := bellRecordProbability phase true false false +\n          bellRecordProbability phase true true true\n        target - error ≤ prediction ∧ prediction ≤ target + error)) ↔ (1/2 : Rat) ≤ error := by\n  constructor\n  · rintro ⟨prediction, _, _, correct⟩\n    have pos := (correct false).1\n    have neg := (correct true).2\n    simp [bellRecordLaws.2.2] at pos neg\n    grind\n  · intro enough\n    refine ⟨1/2, by decide +kernel, by decide +kernel, fun phase => ?_⟩\n    cases phase <;> simp [bellRecordLaws.2.2] <;> grind",
+      "summary": "Find the best uniform parity error after merging the two phase labels",
+      "name": "Research.phaseBlindParityError",
+      "kind": "extension",
+      "label": "Our extension",
       "claim": "joint-record-access",
       "papers": []
     },
@@ -2068,6 +2167,16 @@
       "claim": "independent-record-capacity",
       "papers": []
     },
+    "Research.probabilisticRecordBits": {
+      "file": "Research/IndependentRecords.lean",
+      "code": "theorem probabilisticRecordBits (records storage : Nat)\n    (save : BitVec records → BitVec storage)\n    (probTrue : BitVec storage → Nat → Rat)\n    (accurate : ∀ word i, i < records →\n      if word.getLsbD i then (1/2 : Rat) < probTrue (save word) i\n      else probTrue (save word) i < 1/2) :\n    records ≤ storage := by\n  apply (independentRecordBits records storage).1\n  refine ⟨save, fun label i => decide ((1/2 : Rat) < probTrue label i), ?_⟩\n  intro word i valid\n  have accuracy := accurate word i valid\n  cases value : word.getLsbD i with\n  | false =>\n    simp only [value, Bool.false_eq_true, ↓reduceIte] at accuracy\n    apply decide_eq_false\n    grind\n  | true =>\n    simp only [value, ↓reduceIte] at accuracy\n    exact decide_eq_true accuracy",
+      "summary": "Preserve the storage bound when every query may err with probability below one half",
+      "name": "Research.probabilisticRecordBits",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "independent-record-capacity",
+      "papers": []
+    },
     "Research.sharedRecordBit": {
       "file": "Research/IndependentRecords.lean",
       "code": "theorem sharedRecordBit (records : Nat) :\n    ∃ save : Bool → BitVec 1, ∃ read : BitVec 1 → Nat → Bool,\n      ∀ bit i, i < records → read (save bit) i = bit := by\n  refine ⟨fun b => if b then 1 else 0, fun saved _ => saved.getLsbD 0, ?_⟩\n  intro b i _\n  cases b <;> rfl",
@@ -2186,6 +2295,36 @@
       "kind": "extension",
       "label": "Our extension",
       "claim": "checkpoint-sufficiency",
+      "papers": []
+    },
+    "Research.adaptiveCheckpointExact": {
+      "file": "Research/AdaptiveCheckpoint.lean",
+      "code": "theorem adaptiveCheckpointExact {State Action Record Label : Type}\n    (step : State → Action → State × Record) (save : State → Label) (budget : Nat) :\n    AdaptiveCheckpoint step save budget ↔\n      ∀ x y, save x = save y → ∀ policy : ProbePolicy Action Record budget,\n        policy.transcript step x = policy.transcript step y := by\n  unfold AdaptiveCheckpoint\n  simpa only [funext_iff] using\n    (labelFactorization save (fun state (policy : ProbePolicy Action Record budget) => policy.transcript step state)\n      (fun _ => [])).symm",
+      "summary": "Characterize exact deterministic checkpoints for bounded adaptive policies",
+      "name": "Research.adaptiveCheckpointExact",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "checkpoint-sufficiency",
+      "papers": []
+    },
+    "Research.laterProbeBreaksCheckpoint": {
+      "file": "Research/AdaptiveCheckpoint.lean",
+      "code": "theorem laterProbeBreaksCheckpoint :\n    (∀ budget, AdaptiveCheckpoint\n      (fun (state : Bool × Bool) (_ : Unit) => checkpointProbeStep state .readRecord)\n      Prod.fst budget) ∧\n    ¬ AdaptiveCheckpoint checkpointProbeStep Prod.fst 1 := by\n  constructor\n  · intro budget\n    apply (adaptiveCheckpointExact _ _ _).2\n    intro x y same policy\n    induction policy with\n    | stop => rfl\n    | probe action next ih =>\n      change x.1 :: (next x.1).transcript _ x = y.1 :: (next y.1).transcript _ y\n      rw [← same, ih x.1]\n  · intro sufficient\n    have same := (adaptiveCheckpointExact _ _ _).1 sufficient\n      (true, false) (true, true) rfl (.probe .readHiddenBit (fun _ => .stop))\n    exact (by decide : [false] ≠ [true]) same",
+      "summary": "Show how a new probe invalidates a checkpoint that preserves repeated readouts",
+      "name": "Research.laterProbeBreaksCheckpoint",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "checkpoint-sufficiency",
+      "papers": []
+    },
+    "Research.adaptiveSelectedBit": {
+      "file": "Research/AdaptiveCheckpoint.lean",
+      "code": "theorem adaptiveSelectedBit :\n    (∃ policy : ProbePolicy (Fin 3) Bool 2,\n      ∀ bits, ((policy.transcript (fun state i => (state, state i)) bits).getLastD false) =\n        selectedBit bits) ∧\n    (∀ reads : List (Fin 3), reads.length ≤ 2 →\n      ¬ ∃ decode : List Bool → Bool, ∀ bits, decode (reads.map bits) = selectedBit bits) := by\n  constructor\n  · exact ⟨readSelectedBit, fun _ => rfl⟩\n  · intro reads short\n    rintro ⟨decode, correct⟩\n    obtain ⟨bit, missing⟩ := missingBit reads short\n    -- For either missing data bit, set the selector to choose that bit.\n    -- For a missing selector, set the two data bits to different values.\n    let baseline (i : Fin 3) : Bool := selectorWitness bit i\n    let flipped (i : Fin 3) : Bool := if i = bit then !baseline i else baseline i\n    have same : reads.map baseline = reads.map flipped := by\n      apply List.map_congr_left\n      intro i present\n      have different : i ≠ bit := fun eq => missing (eq ▸ present)\n      simp [flipped, different]\n    have changes : ∀ bit : Fin 3,\n        selectedBit (selectorWitness bit) ≠\n        selectedBit (fun i => if i = bit then !selectorWitness bit i\n          else selectorWitness bit i) := by decide\n    exact changes bit ((correct baseline).symm.trans ((congrArg decode same).trans (correct flipped)))",
+      "summary": "Separate adaptive and fixed probe budgets on a selector task",
+      "name": "Research.adaptiveSelectedBit",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "feedback-probe-budget",
       "papers": []
     },
     "Research.selectionCriterion": {

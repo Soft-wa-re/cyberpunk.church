@@ -1,4 +1,5 @@
 import Research.Model
+import Research.AdaptiveCheckpoint
 import Research.Identifiability
 import Research.RecordNoise
 import Research.Endpoint
@@ -6,10 +7,29 @@ import Research.EndpointSampling
 import Research.ReportSelection
 import Research.VisibleReset
 import Research.PeriodicCensus
+import Research.SolarCompute
 
 namespace Research.Cosmology
 
 def nodes : List Node := [
+  { id := "solar-simulation-capacity", type := .conclusion,
+    article? := some "can-a-solar-system-simulate-a-planet",
+    title := "Planet capacity depends on the workload and the resource that runs out first",
+    body := "A conditional thousand-year growth projection is capped by useful work per joule and available power. With separately specified live-state budgets the worked coarse model fits, while the worked direct quantum discretization exceeds both budgets. The arithmetic takes workload sizes, efficiency and accessible hardware as premises.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.simultaneousWorldsExact, .abstraction, "Combine live-state and throughput limits for identical workloads"⟩,
+      ⟨``Research.sharedEnvironmentCapacity, .extension, "Reserve a shared environment's capacity before sizing the resident population"⟩,
+      ⟨``Research.solarDecadeProjection, .extension, "Check the power-limited millennium projection"⟩,
+      ⟨``Research.solarWorkloadExamples, .synthesis, "Evaluate the separately priced classical and quantum scenarios"⟩] },
+  { id := "solar-checkpoint-native-comparison", type := .conclusion,
+    article? := some "can-a-solar-system-simulate-a-planet",
+    title := "Reusable checkpoints can pay for a costly simulated setup",
+    body := "When independent native trials supply the same experiment, a reusable simulated prefix wins on work exactly when its cost plus checkpoint overhead is smaller than the accumulated difference between one native trial and one virtual continuation. The comparison assumes the checkpoint can actually be reused.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.checkpointAgainstNative, .extension, "Find the strict break-even condition against independent physical trials"⟩,
+      ⟨``Research.nativeCheckpointExample, .extension, "Check the switch from native trials to a reusable virtual setup"⟩] },
   { id := "report-selection-overlap", type := .conclusion, article? := some "which-reports-reach-the-observer",
     title := "The overlap of two report laws bounds how much selection can conceal",
     body := "With a common selection rule positive on a report class, equality of the selected laws requires proportional weights on the surviving reports. If the two models may discard different reports and retain equal mass, the greatest amount they can retain in common is the sum of their smaller weights in each category. This is a finite deletion-only model.",
@@ -59,10 +79,12 @@ def nodes : List Node := [
       ⟨``Research.endpointProposalBreakEven, .extension, "Combine exact correction and the forward work budget"⟩] },
   { id := "joint-record-access", type := .conclusion, article? := some "when-two-labs-compare-notes",
     title := "Identical local records can conceal different joint laws",
-    body := "Two isolated labs each see one fair bit. Across the pair, the bits can agree in every run or disagree in every run. A receiver with access to both records can distinguish these two models. On an integer line with simultaneous records and unit propagation speed, a collection point exists by time h exactly when the separation is at most 2h.",
+    body := "Two labs can each see a fair bit while their joint X parity distinguishes two Bell phases. One prediction shared by both phases incurs at least one-half error on the parity event for one phase. On an integer line with simultaneous records and unit propagation speed, a collection point exists by time h exactly when the separation is at most 2h.",
     epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.jointRecordComparison, .counterexample, "Give indistinguishable local records with perfectly distinguishable joint records"⟩,
+      ⟨``Research.bellRecordLaws, .synthesis, "Check the joint Z law, local X laws and phase-sensitive X parity for two Bell states"⟩,
+      ⟨``Research.phaseBlindParityError, .extension, "Find the best uniform parity error after merging the two phase labels"⟩,
       ⟨``Research.jointRecordMeeting, .extension, "Characterize when a receiver can collect both records"⟩] },
   { id := "joint-record-noise", type := .conclusion, article? := some "when-two-labs-compare-notes",
     title := "Joint tests constrain the law only as far as the instruments are calibrated",
@@ -143,6 +165,7 @@ def nodes : List Node := [
     epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.independentRecordBits, .synthesis, "Find the exact storage required for independently variable bit records"⟩,
+      ⟨``Research.probabilisticRecordBits, .extension, "Preserve the storage bound when every query may err with probability below one half"⟩,
       ⟨``Research.sharedRecordBit, .counterexample, "Use one bit to support arbitrarily many correlated readout addresses"⟩] },
   { id := "represented-positions", type := .hypothesis, article? := some "can-observer-measure-survive-optimization",
     title := "Logical positions could supply a missing input",
@@ -168,14 +191,23 @@ def nodes : List Node := [
       ⟨``Research.remotePulseComparison, .synthesis, "Find the first endpoint observation that distinguishes a stationary system from a relay"⟩] },
   { id := "checkpoint-sufficiency", type := .conclusion, article? := some "the-architecture-of-many-worlds",
     title := "Repeated labels may be insufficient to resume a world",
-    body := "A deterministic replay from labels exists exactly when equal labels have equal required outputs, with a fallback for unused labels. Too few labels and distinct complete pairs violate this criterion.",
+    body := "A deterministic replay from labels exists exactly when equal labels have equal required outputs. For adaptive probes this means preserving the joint transcript of each allowed policy. A two-bit toy world shows how a checkpoint sufficient for repeated readouts can fail once a policy can probe a hidden bit.",
     epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.labelFactorization, .abstraction, "Characterize when a label suffices for a deterministic output"⟩,
       ⟨``Research.insufficientCheckpoint, .extension, "Apply the criterion to repeated past labels"⟩,
       ⟨``Research.localCheckpoint, .synthesis, "Replay an endpoint transcript from its backward cone"⟩,
       ⟨``Research.shiftCheckpointExact, .synthesis, "Characterize every exact endpoint checkpoint for a shift"⟩,
-      ⟨``Research.interventionProjection, .extension, "Preserve responses when each allowed action respects a projection"⟩] },
+      ⟨``Research.interventionProjection, .extension, "Preserve responses when each allowed action respects a projection"⟩,
+      ⟨``Research.adaptiveCheckpointExact, .extension, "Characterize exact deterministic checkpoints for bounded adaptive policies"⟩,
+      ⟨``Research.laterProbeBreaksCheckpoint, .counterexample, "Show how a new probe invalidates a checkpoint that preserves repeated readouts"⟩] },
+  { id := "feedback-probe-budget", type := .conclusion,
+    article? := some "in-defense-of-simulating-with-quantum-mechanics",
+    title := "Feedback can reduce the number of probes a task needs",
+    body := "In a three-bit task, the first bit selects which other bit to return. Two individual reads suffice when the second depends on the first. Every fixed list of at most two reads leaves two inputs with the same readouts and different answers. This prices probes in a deterministic access model.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.adaptiveSelectedBit, .synthesis, "Separate adaptive and fixed probe budgets on a selector task"⟩] },
   { id := "uneven-quantum-fidelity", type := .hypothesis,
     title := "A quantum simulator could vary fidelity across regions",
     body := "A regional approximation would be adequate if it preserved the responses that inhabitants can access through the stated horizon and accuracy. Enlarging the detailed region may require earlier records and correlations. The cost depends on the host and workload.",
@@ -199,6 +231,14 @@ def nodes : List Node := [
 ]
 
 def edges : List Edge := [
+  { id := "solar-capacity-informs-reproduction-cost",
+    «from» := "solar-simulation-capacity", to := "physical-reproduction-cost", type := .explains },
+  { id := "solar-capacity-informs-uneven-fidelity",
+    «from» := "solar-simulation-capacity", to := "uneven-quantum-fidelity", type := .explains },
+  { id := "solar-checkpoint-uses-checkpoint-savings",
+    «from» := "solar-checkpoint-native-comparison", to := "checkpoint-savings", type := .explains },
+  { id := "solar-checkpoint-constrained-by-capacity",
+    «from» := "solar-checkpoint-native-comparison", to := "solar-simulation-capacity", type := .«depends-on» },
   { id := "periodic-census-depends-on-finite-recurrence",
     «from» := "periodic-observer-census", to := "finite-recurrence-arrow", type := .«depends-on» },
   { id := "periodic-census-informs-observer-measure",
@@ -312,6 +352,9 @@ def edges : List Edge := [
   { id := "checkpoint-sufficiency-explains-uneven-quantum-fidelity",
     «from» := "checkpoint-sufficiency", to := "uneven-quantum-fidelity", type := .explains,
     note? := some "A coarse description must retain what the specified later observations need." },
+  { id := "feedback-probes-inform-uneven-fidelity",
+    «from» := "feedback-probe-budget", to := "uneven-quantum-fidelity", type := .explains,
+    note? := some "A policy can target the next probe using a record, so the simulator's workload depends on the intervention schedule." },
   { id := "uneven-quantum-fidelity-explains-description-execution-distinction",
     «from» := "uneven-quantum-fidelity", to := "description-execution-distinction", type := .explains },
   { id := "type-selection-depends-on-reproduction-kernel",
@@ -325,6 +368,10 @@ def edges : List Edge := [
 ]
 
 def views : List View := [
+  { id := "can-a-solar-system-simulate-a-planet", title := "Can a Solar System Simulate a Planet?",
+    description := "A thousand-year compute projection, explicit planet workloads, and the economics of restarting from a checkpoint.",
+    nodes := ["solar-simulation-capacity", "solar-checkpoint-native-comparison", "checkpoint-savings",
+      "physical-reproduction-cost", "uneven-quantum-fidelity"] },
   { id := "where-does-erased-information-go", title := "Where Does Erased Information Go?",
     description := "Where reversible dynamics leave information that a visible reset appears to discard.",
     nodes := ["visible-reset-memory", "finite-recurrence-arrow", "periodic-observer-census",
@@ -383,7 +430,8 @@ def views : List View := [
     title := "In Defense of Simulating with Quantum Mechanics",
     description := "When can a simulated world approximate one region while keeping its future interactions faithful?",
     nodes := ["uneven-quantum-fidelity", "phase-memory", "fragment-records", "coefficient-sign",
-      "record-cone", "emergent-branches", "checkpoint-sufficiency", "description-execution-distinction"] }
+      "record-cone", "emergent-branches", "checkpoint-sufficiency", "description-execution-distinction",
+      "joint-record-access", "feedback-probe-budget"] }
 ]
 
 end Research.Cosmology
