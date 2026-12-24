@@ -7,6 +7,36 @@
       "Research.cheaperButDisputed",
       "Research.archivedExpansion"
     ],
+    "which-reports-reach-the-observer": [
+      "Research.commonReportSelection",
+      "Research.commonReportMass"
+    ],
+    "where-does-erased-information-go": [
+      "Research.finitePeriodicReadout",
+      "Research.periodicCensusBlocks",
+      "Research.periodicCensusError",
+      "Research.finiteReadoutCensus",
+      "Research.finiteReversibleReturn",
+      "Research.risingScoreMustFall",
+      "Research.projectedLawSurjective",
+      "Research.reversibleResetMemory",
+      "Research.swapResetAttains"
+    ],
+    "can-you-simulate-a-world-backward": [
+      "Research.reverseBoundaryWeight",
+      "Research.endpointWeightFactorization",
+      "Research.reversibleEndpointBias",
+      "Research.exactAcceptanceRate",
+      "Research.endpointSamplingBreakEven",
+      "Research.endpointProposalBreakEven"
+    ],
+    "when-two-labs-compare-notes": [
+      "Research.jointRecordComparison",
+      "Research.jointRecordMeeting",
+      "Research.independentRecordContrast",
+      "Research.recordErrorRange",
+      "Research.recordNoiseCanErase"
+    ],
     "which-observers-count": [
       "Research.matchingHistoryBound",
       "Research.matchingMajority",
@@ -30,6 +60,8 @@
       "Research.pathCharacterization",
       "Research.prefixRefinement",
       "Research.fixedReferenceRefinement",
+      "Research.independentRecordBits",
+      "Research.sharedRecordBit",
       "Research.mergeOrDuplicate",
       "Research.positionAmbiguity"
     ],
@@ -53,7 +85,40 @@
       "Research.equalFertilitySwitch",
       "Research.crossoverThreshold",
       "Research.threeGenerations",
-      "Research.generationBudget"
+      "Research.generationBudget",
+      "Research.mutualReproductionBudget",
+      "Research.mutualGenerationBudget",
+      "Research.oneWayCriticalBudget",
+      "Research.oneWayCriticalGrowth"
+    ],
+    "when-worlds-make-worlds": [
+      "Research.cumulativeDemandBound",
+      "Research.cumulativeReproductionBudget",
+      "Research.mutualReproductionContraction",
+      "Research.constantDemandAccumulation"
+    ],
+    "what-would-a-fast-frontier-look-like": [
+      "Research.launchSeenBeforeMeeting",
+      "Research.frontierLaunchWarning",
+      "Research.homePlanBeforeMeeting",
+      "Research.frontDeadline",
+      "Research.replyBeforeFront"
+    ],
+    "how-much-of-a-civilization-must-we-simulate": [
+      "Research.frontierWarningDuration",
+      "Research.frontierForecastWorthwhile",
+      "Research.cellRefinementGain_eq",
+      "Research.cellRefinementPositive"
+    ],
+    "why-arent-we-in-the-populated-era": [
+      "Research.earlyReplayThreshold",
+      "Research.earlyReplayBudgetLimit",
+      "Research.earlyReplaySimulatedFloor",
+      "Research.growingCensusAgeBound",
+      "Research.delayedReportCutoff",
+      "Research.delayedReportReversal",
+      "Research.cumulativeReplayYield",
+      "Research.contractingReplayCannotDominate"
     ]
   },
   "topics": {
@@ -79,6 +144,21 @@
       "vidal-2003",
       "arrighi-dowek-2011",
       "carroll-nellenback-2019"
+    ],
+    "Interstellar competition and simulation": [
+      "hanson-1998",
+      "hanson-et-al-2021",
+      "olson-2015",
+      "armstrong-sandberg-2013",
+      "sandberg-2018",
+      "fischer-avrashi-2024",
+      "tan-2026",
+      "naude-2023",
+      "howard-1966",
+      "lempert-popper-bankes-2003",
+      "peherstorfer-willcox-gunzburger-2018",
+      "barta-2024",
+      "saad-2025"
     ]
   },
   "papers": {
@@ -231,7 +311,8 @@
       ],
       "anchors": [
         "abundant-compute",
-        "recursive-observer-reproduction"
+        "recursive-observer-reproduction",
+        "uneven-quantum-fidelity"
       ],
       "status": "Partial formalization",
       "proofs": [
@@ -244,7 +325,11 @@
         "when-worlds-make-worlds",
         "differential-multiplicity",
         "simulation-argument",
-        "the-reproductive-advantage-of-physical-laws"
+        "where-does-erased-information-go",
+        "when-two-labs-compare-notes",
+        "the-reproductive-advantage-of-physical-laws",
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "interstellar-competition"
       ],
       "related": [
         "bostrom-2003",
@@ -282,6 +367,7 @@
         "continued-coherence",
         "simulation-is-relational",
         "when-worlds-make-worlds",
+        "where-does-erased-information-go",
         "how-many-times-did-yesterday-happen",
         "can-observer-measure-survive-optimization"
       ],
@@ -415,6 +501,10 @@
       "status": "Reviewed · No Lean proof",
       "proofs": [],
       "article_views": [
+        "where-does-erased-information-go",
+        "can-you-simulate-a-world-backward",
+        "when-two-labs-compare-notes",
+        "can-observer-measure-survive-optimization",
         "the-island-universe",
         "the-architecture-of-many-worlds",
         "in-defense-of-simulating-with-quantum-mechanics"
@@ -451,6 +541,10 @@
       "status": "Reviewed · No Lean proof",
       "proofs": [],
       "article_views": [
+        "where-does-erased-information-go",
+        "can-you-simulate-a-world-backward",
+        "when-two-labs-compare-notes",
+        "can-observer-measure-survive-optimization",
         "the-island-universe",
         "the-architecture-of-many-worlds",
         "in-defense-of-simulating-with-quantum-mechanics"
@@ -528,6 +622,10 @@
         "Research.survivingRecord"
       ],
       "article_views": [
+        "where-does-erased-information-go",
+        "can-you-simulate-a-world-backward",
+        "when-two-labs-compare-notes",
+        "can-observer-measure-survive-optimization",
         "the-island-universe",
         "the-architecture-of-many-worlds",
         "in-defense-of-simulating-with-quantum-mechanics"
@@ -638,7 +736,9 @@
       "proofs": [],
       "article_views": [
         "where-is-everybody",
-        "branching-universe"
+        "branching-universe",
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
       ],
       "related": [
         "wallace-2012",
@@ -649,6 +749,575 @@
         "arrighi-dowek-2011"
       ],
       "focus": "historical-substitution"
+    },
+    "hanson-1998": {
+      "year": 1998,
+      "view": "interstellar-competition",
+      "venue": "Working paper · 1 July",
+      "url": "https://hanson.gmu.edu/filluniv.pdf",
+      "topic": "Interstellar competition and simulation",
+      "title": "Burning the Cosmic Commons: Evolutionary Strategies for Interstellar Colonization",
+      "question": "Which strategies propagate at a frontier with delayed coordination?",
+      "note": "The model selects for strategies that propagate along a frontier of resource sites under specific travel and resource assumptions.",
+      "id": "hanson-1998",
+      "authors": [
+        "Robin Hanson"
+      ],
+      "anchors": [
+        "fermi-question",
+        "historical-substitution"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "branching-universe",
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
+      ],
+      "related": [
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "frontier-selection"
+    },
+    "hanson-et-al-2021": {
+      "year": 2021,
+      "view": "interstellar-competition",
+      "venue": "The Astrophysical Journal 922(2), 182",
+      "url": "https://arxiv.org/abs/2102.01522",
+      "topic": "Interstellar competition and simulation",
+      "title": "If Loud Aliens Explain Human Earliness, Quiet Aliens Are Also Rare",
+      "question": "How could expanding domains set a deadline for independent origins?",
+      "note": "A hard-steps birth model and a visible expanding frontier condition where and when independent civilizations emerge.",
+      "id": "hanson-et-al-2021",
+      "authors": [
+        "Robin D. Hanson",
+        "Daniel Martin",
+        "Calvin McCarter",
+        "Jonathan Paulson"
+      ],
+      "anchors": [
+        "fermi-question",
+        "historical-substitution",
+        "matching-histories"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "can-you-simulate-a-world-backward",
+        "which-observers-count",
+        "when-evidence-beats-multiplicity",
+        "branching-universe",
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like",
+        "why-arent-we-in-the-populated-era"
+      ],
+      "related": [
+        "hanson-1998",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "grabby-origin-deadline"
+    },
+    "olson-2015": {
+      "year": 2015,
+      "view": "interstellar-competition",
+      "venue": "Classical and Quantum Gravity 32, 215025",
+      "url": "https://arxiv.org/abs/1411.4359",
+      "topic": "Interstellar competition and simulation",
+      "title": "Homogeneous cosmology with aggressively expanding civilizations",
+      "question": "How do competing fronts change the unoccupied volume?",
+      "note": "The phase-transition analogy gives domain coverage, competition and visibility within a homogeneous cosmology.",
+      "id": "olson-2015",
+      "authors": [
+        "S. Jay Olson"
+      ],
+      "anchors": [
+        "fermi-question",
+        "historical-substitution"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "branching-universe",
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "cosmic-expansion-fronts"
+    },
+    "armstrong-sandberg-2013": {
+      "year": 2013,
+      "view": "interstellar-competition",
+      "venue": "Acta Astronautica 89, 1–13",
+      "url": "https://doi.org/10.1016/j.actaastro.2013.04.002",
+      "topic": "Interstellar competition and simulation",
+      "title": "Eternity in six hours: Intergalactic spreading of intelligent life and sharpening the Fermi paradox",
+      "question": "What would autonomous off-world industry change about the scale of expansion?",
+      "note": "An exploratory engineering study of intergalactic expansion if probes can bootstrap local industry.",
+      "id": "armstrong-sandberg-2013",
+      "authors": [
+        "Stuart Armstrong",
+        "Anders Sandberg"
+      ],
+      "anchors": [
+        "fermi-question",
+        "historical-substitution"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "branching-universe",
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "autonomous-expansion"
+    },
+    "sandberg-2018": {
+      "year": 2018,
+      "view": "interstellar-competition",
+      "venue": "Future of Humanity Institute · Technical report",
+      "url": "https://www.fhi.ox.ac.uk/wp-content/uploads/space-races-settling.pdf",
+      "topic": "Interstellar competition and simulation",
+      "title": "Space races: settling the universe fast",
+      "question": "When can waiting for resources improve a group's eventual reach?",
+      "note": "The resource model includes a transparent race between groups and a tradeoff between early departure and resource accumulation.",
+      "id": "sandberg-2018",
+      "authors": [
+        "Anders Sandberg"
+      ],
+      "anchors": [
+        "fermi-question",
+        "historical-substitution"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "branching-universe",
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "expansion-race-resources"
+    },
+    "fischer-avrashi-2024": {
+      "year": 2024,
+      "view": "interstellar-competition",
+      "venue": "International Journal of Astrobiology 23, e21",
+      "url": "https://doi.org/10.1017/S1473550424000144",
+      "topic": "Interstellar competition and simulation",
+      "title": "Identifying optimal decision-making strategies and determining effective messaging to maximize the expected outcomes of potential human–extraterrestrial encounters",
+      "question": "How much can a small game say about an uncertain encounter?",
+      "note": "The authors compare decision rules in two-by-two games with assumptions about strategic similarity.",
+      "id": "fischer-avrashi-2024",
+      "authors": [
+        "Ilan Fischer",
+        "Shacked Avrashi"
+      ],
+      "anchors": [
+        "fermi-question",
+        "worlds-as-history-search"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "worlds-as-history-search",
+        "where-is-everybody",
+        "can-you-simulate-a-world-backward",
+        "branching-universe",
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "contact-game-models"
+    },
+    "tan-2026": {
+      "year": 2026,
+      "view": "interstellar-competition",
+      "venue": "Zenodo · Preprint, 19 September",
+      "url": "https://zenodo.org/records/22843502",
+      "topic": "Interstellar competition and simulation",
+      "title": "Strategic Temporal Opacity in Interstellar Interaction: Light-Speed Delay, Outdated Beliefs and Asynchronous Action in a Bayesian Game",
+      "question": "How much can a light-delayed signal still tell us about the sender?",
+      "note": "A two-state Markov model derives how predictive information about an interlocutor decays with the age of a signal.",
+      "id": "tan-2026",
+      "authors": [
+        "Kwan Hong Tan"
+      ],
+      "anchors": [
+        "fermi-question",
+        "worlds-as-history-search"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "worlds-as-history-search",
+        "where-is-everybody",
+        "can-you-simulate-a-world-backward",
+        "branching-universe",
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "stale-contact-evidence"
+    },
+    "naude-2023": {
+      "year": 2023,
+      "view": "interstellar-competition",
+      "venue": "IZA Discussion Paper No. 15924",
+      "url": "https://docs.iza.org/dp15924.pdf",
+      "topic": "Interstellar competition and simulation",
+      "title": "Extraterrestrial Artificial Intelligence: The Final Existential Risk?",
+      "question": "What changes if interacting with an expansionist civilization has existential stakes?",
+      "note": "A speculative working paper linking postbiological expansion to existential stakes in possible encounters.",
+      "id": "naude-2023",
+      "authors": [
+        "Wim Naudé"
+      ],
+      "anchors": [
+        "capability-risk",
+        "fermi-question"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "what-is-an-ai-nursery",
+        "why-here-why-now",
+        "are-we-building-ai-nurseries",
+        "is-our-world-nursery-shaped",
+        "how-would-we-keep-score",
+        "branching-universe",
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "extraterrestrial-ai-stakes"
+    },
+    "howard-1966": {
+      "year": 1966,
+      "view": "interstellar-competition",
+      "venue": "IEEE Transactions on Systems Science and Cybernetics 2(1), 22–26",
+      "url": "https://doi.org/10.1109/TSSC.1966.300074",
+      "topic": "Interstellar competition and simulation",
+      "title": "Information Value Theory",
+      "question": "When would a decision maker pay for a better forecast?",
+      "note": "Information is valued by its effect on decisions and their consequences under uncertainty.",
+      "id": "howard-1966",
+      "authors": [
+        "Ronald A. Howard"
+      ],
+      "anchors": [
+        "worlds-as-history-search",
+        "uneven-quantum-fidelity"
+      ],
+      "status": "Our mathematical model",
+      "proofs": [
+        "Research.binaryRefinementGain_eq",
+        "Research.binaryRefinementWorthwhile"
+      ],
+      "article_views": [
+        "worlds-as-history-search",
+        "where-does-erased-information-go",
+        "can-you-simulate-a-world-backward",
+        "when-two-labs-compare-notes",
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "forecast-decision-value"
+    },
+    "lempert-popper-bankes-2003": {
+      "year": 2003,
+      "view": "interstellar-competition",
+      "venue": "RAND · MR-1626-RPC",
+      "url": "https://www.rand.org/pubs/monograph_reports/MR1626.html",
+      "topic": "Interstellar competition and simulation",
+      "title": "Shaping the Next One Hundred Years: New Methods for Quantitative, Long-Term Policy Analysis",
+      "question": "Can an ensemble guide a decision without identifying the actual future?",
+      "note": "Robust decision making compares strategies across plausible futures under deep uncertainty.",
+      "id": "lempert-popper-bankes-2003",
+      "authors": [
+        "Robert J. Lempert",
+        "Steven W. Popper",
+        "Steven C. Bankes"
+      ],
+      "anchors": [
+        "worlds-as-history-search"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "worlds-as-history-search",
+        "can-you-simulate-a-world-backward",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "robust-policy-comparisons"
+    },
+    "peherstorfer-willcox-gunzburger-2018": {
+      "year": 2018,
+      "view": "interstellar-competition",
+      "venue": "SIAM Review 60(3), 550–591",
+      "url": "https://doi.org/10.1137/16M1082469",
+      "topic": "Interstellar competition and simulation",
+      "title": "Survey of Multifidelity Methods in Uncertainty Propagation, Inference, and Optimization",
+      "question": "When can inexpensive surrogates carry most of the modeling work?",
+      "note": "The surveyed methods combine models of differing cost and fidelity for a specified output.",
+      "id": "peherstorfer-willcox-gunzburger-2018",
+      "authors": [
+        "Benjamin Peherstorfer",
+        "Karen Willcox",
+        "Max Gunzburger"
+      ],
+      "anchors": [
+        "worlds-as-history-search",
+        "uneven-quantum-fidelity"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "worlds-as-history-search",
+        "where-does-erased-information-go",
+        "can-you-simulate-a-world-backward",
+        "when-two-labs-compare-notes",
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "forecast-fidelity"
+    },
+    "barta-2024": {
+      "year": 2024,
+      "view": "interstellar-competition",
+      "venue": "Manuscript · PhilPapers",
+      "url": "https://philpapers.org/rec/BARTGA-19",
+      "topic": "Interstellar competition and simulation",
+      "title": "The Grabby Alien Observer Paradox: An Anthropic Dilemma regarding the Grabby Alien Hypothesis",
+      "question": "Does a universe dominated by expanding domains also have to be dominated by observers who see them?",
+      "note": "The observer paradox and its proposed simulation response depend on how observers are counted and sampled.",
+      "id": "barta-2024",
+      "authors": [
+        "Walter Barta"
+      ],
+      "anchors": [
+        "fermi-question",
+        "matching-histories"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "can-you-simulate-a-world-backward",
+        "which-observers-count",
+        "when-evidence-beats-multiplicity",
+        "branching-universe",
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like",
+        "why-arent-we-in-the-populated-era"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "saad-2025"
+      ],
+      "focus": "competition-observer-gap"
+    },
+    "saad-2025": {
+      "year": 2025,
+      "view": "interstellar-competition",
+      "venue": "Draft first posted in 2025 · Forthcoming in The Blackwell Companion to Philosophy and the Multiverse",
+      "url": "https://philarchive.org/rec/SAACEA",
+      "topic": "Interstellar competition and simulation",
+      "title": "Cosmic Earliness and Large-World Hypotheses",
+      "question": "Could an expansionist civilization's replays explain apparent earliness?",
+      "note": "Section 4.3 considers ancestor simulations run by a grabby civilization as a possible explanation for apparent cosmic earliness.",
+      "id": "saad-2025",
+      "authors": [
+        "Bradford Saad"
+      ],
+      "anchors": [
+        "fermi-question",
+        "matching-histories"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "can-you-simulate-a-world-backward",
+        "which-observers-count",
+        "when-evidence-beats-multiplicity",
+        "branching-universe",
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like",
+        "why-arent-we-in-the-populated-era"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024"
+      ],
+      "focus": "earliness-and-replay"
     }
   },
   "proofs": {
@@ -999,6 +1668,226 @@
         "schwitzgebel-2013"
       ]
     },
+    "Research.commonReportSelection": {
+      "file": "Research/ReportSelection.lean",
+      "code": "theorem commonReportSelection {Report : Type} (left right keep : Report → Rat)\n    (leftTotal rightTotal : Rat) (leftPositive : 0 < leftTotal)\n    (rightPositive : 0 < rightTotal) :\n    (∀ x, 0 < keep x →\n      share (left x * keep x) leftTotal = share (right x * keep x) rightTotal) ↔\n    (∀ x, 0 < keep x → left x * rightTotal = right x * leftTotal) := by\n  have pointwise (x : Report) (positive : 0 < keep x) :\n      share (left x * keep x) leftTotal = share (right x * keep x) rightTotal ↔\n        left x * rightTotal = right x * leftTotal := by\n    have ht : 0 < left x * keep x + (leftTotal - left x * keep x) := by grind\n    have hu : 0 < right x * keep x + (rightTotal - right x * keep x) := by grind\n    have comparison := shareEquality (left x * keep x) (leftTotal - left x * keep x)\n      (right x * keep x) (rightTotal - right x * keep x) ht hu\n    have leftEq : left x * keep x + (leftTotal - left x * keep x) = leftTotal := by grind\n    have rightEq : right x * keep x + (rightTotal - right x * keep x) = rightTotal := by grind\n    rw [leftEq, rightEq] at comparison\n    have cancelUp := Rat.mul_lt_mul_right (a := left x * rightTotal)\n      (b := right x * leftTotal) positive\n    have cancelDown := Rat.mul_lt_mul_right (a := right x * leftTotal)\n      (b := left x * rightTotal) positive\n    grind\n  exact ⟨fun equal x positive => (pointwise x positive).mp (equal x positive),\n    fun proportional x positive => (pointwise x positive).mpr (proportional x positive)⟩",
+      "summary": "Characterize equality after a shared positive report filter",
+      "name": "Research.commonReportSelection",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "report-selection-overlap",
+      "papers": []
+    },
+    "Research.commonReportMass": {
+      "file": "Research/ReportSelection.lean",
+      "code": "theorem commonReportMass {Report : Type} (reports : List Report)\n    (left right : Report → Rat) (threshold : Rat)\n    (leftNonnegative : ∀ x, 0 ≤ left x) (rightNonnegative : ∀ x, 0 ≤ right x) :\n    (∃ kept : Report → Rat, (∀ x, 0 ≤ kept x ∧ kept x ≤ left x ∧ kept x ≤ right x) ∧\n      threshold ≤ (reports.map kept).sum) ↔\n      threshold ≤ (reports.map (fun x => if left x ≤ right x then left x else right x)).sum := by\n  constructor\n  · rintro ⟨kept, bounds, enough⟩\n    have totalBound (xs : List Report) :\n        (xs.map kept).sum ≤ (xs.map (fun x => if left x ≤ right x then left x else right x)).sum := by\n      induction xs with\n      | nil => exact Rat.le_refl\n      | cons x xs ih =>\n        simp only [List.map_cons, List.sum_cons]\n        obtain ⟨_, hl, hr⟩ := bounds x\n        by_cases order : left x ≤ right x <;> simp only [order, if_true, if_false] <;> grind\n    exact Rat.le_trans enough (totalBound reports)\n  · intro enough\n    exact ⟨fun x => if left x ≤ right x then left x else right x,\n      fun x => by\n        have := leftNonnegative x\n        have := rightNonnegative x\n        by_cases order : left x ≤ right x <;> simp only [order, if_true, if_false] <;> grind, enough⟩",
+      "summary": "Find the largest common mass that deletion can leave",
+      "name": "Research.commonReportMass",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "report-selection-overlap",
+      "papers": []
+    },
+    "Research.finitePeriodicReadout": {
+      "file": "Research/FiniteRecurrence.lean",
+      "code": "theorem finitePeriodicReadout {states : Nat} {View : Type}\n    (step : Fin states → Fin states) (reversible : Function.Injective step)\n    (start : Fin states) (read : Fin states → View) :\n    ∃ period, 0 < period ∧ period ≤ states ∧\n      ∀ t, read (evolve step start (period+t)) = read (evolve step start t) := by\n  obtain ⟨p, positive, bound, returns⟩ := finiteReversibleReturn step reversible start\n  exact ⟨p, positive, bound, fun t => by rw [advanceAdd, returns]⟩",
+      "summary": "Lift recurrence of a complete state to a periodic observation sequence",
+      "name": "Research.finitePeriodicReadout",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "periodic-observer-census",
+      "papers": []
+    },
+    "Research.periodicCensusBlocks": {
+      "file": "Research/PeriodicCensus.lean",
+      "code": "theorem periodicCensusBlocks (weight : Nat → Rat) (period blocks tail : Nat)\n    (cycles : ∀ t, weight (period+t) = weight t) :\n    cumulativeDemand weight (blocks*period+tail) =\n      (blocks : Rat) * cumulativeDemand weight period + cumulativeDemand weight tail := by\n  have oneCycle (n : Nat) : cumulativeDemand weight (period+n) =\n      cumulativeDemand weight period + cumulativeDemand weight n := by\n    induction n with\n    | zero => simp only [Nat.add_zero, cumulativeDemand, Rat.add_zero]\n    | succ n ih =>\n      change cumulativeDemand weight (period+n) + weight (period+n) =\n        cumulativeDemand weight period + (cumulativeDemand weight n + weight n)\n      rw [ih, cycles, Rat.add_assoc]\n  induction blocks with\n  | zero =>\n    rw [Nat.zero_mul, Nat.zero_add]\n    change cumulativeDemand weight tail = 0 * cumulativeDemand weight period + cumulativeDemand weight tail\n    rw [Rat.zero_mul, Rat.zero_add]\n  | succ k ih =>\n    have time : (k+1)*period+tail = period+(k*period+tail) := by\n      rw [Nat.add_mul, Nat.one_mul]\n      omega\n    rw [time, oneCycle, ih, Rat.natCast_add]\n    grind",
+      "summary": "Decompose the census into complete cycles and a partial cycle",
+      "name": "Research.periodicCensusBlocks",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "periodic-observer-census",
+      "papers": []
+    },
+    "Research.periodicCensusError": {
+      "file": "Research/PeriodicCensus.lean",
+      "code": "theorem periodicCensusError (weight : Nat → Rat) (period blocks tail : Nat)\n    (cycles : ∀ t, weight (period+t) = weight t)\n    (range : ∀ t, 0 ≤ weight t ∧ weight t ≤ 1)\n    (positive : 0 < period) :\n    let steps := blocks*period+tail\n    let mean := cumulativeDemand weight period / (period : Rat)\n    (-(tail : Rat) ≤ cumulativeDemand weight steps - (steps : Rat)*mean ∧\n      cumulativeDemand weight steps - (steps : Rat)*mean ≤ (tail : Rat)) := by\n  let mean := cumulativeDemand weight period / (period : Rat)\n  have periodPositive : (0 : Rat) < period := Rat.natCast_pos.mpr positive\n  have total (n : Nat) : 0 ≤ cumulativeDemand weight n ∧ cumulativeDemand weight n ≤ (n : Rat) := by\n    induction n with\n    | zero => exact ⟨Rat.le_refl, Rat.le_refl⟩\n    | succ n ih =>\n      have w := range n\n      simp only [cumulativeDemand, Rat.natCast_add]\n      change 0 ≤ cumulativeDemand weight n + weight n ∧\n        cumulativeDemand weight n + weight n ≤ (n : Rat) + 1\n      grind\n  have meanNonnegative : 0 ≤ mean := by\n    unfold mean\n    rw [Rat.div_def]\n    exact Rat.mul_nonneg (total period).1 (Rat.le_of_lt (Rat.inv_pos.mpr periodPositive))\n  have meanCap : mean ≤ 1 := by\n    unfold mean\n    rw [← Rat.not_lt, Rat.lt_div_iff periodPositive, Rat.one_mul, Rat.not_lt]\n    exact (total period).2\n  have restoring : (period : Rat) * mean = cumulativeDemand weight period := by\n    unfold mean\n    rw [Rat.mul_comm, Rat.div_mul_cancel (Rat.ne_of_gt periodPositive)]\n  have tailNonnegative : (0 : Rat) ≤ tail := Rat.natCast_nonneg\n  have boundedMean := Rat.mul_le_mul_of_nonneg_left meanCap tailNonnegative\n  have positiveMean := Rat.mul_nonneg tailNonnegative meanNonnegative\n  have boundedTail := total tail\n  change -(tail : Rat) ≤ cumulativeDemand weight (blocks*period+tail) -\n    ((blocks*period+tail : Nat) : Rat)*mean ∧\n      cumulativeDemand weight (blocks*period+tail) -\n        ((blocks*period+tail : Nat) : Rat)*mean ≤ (tail : Rat)\n  rw [periodicCensusBlocks _ _ _ _ cycles, Rat.natCast_add, Rat.natCast_mul,\n    Rat.add_mul, Rat.mul_assoc, restoring]\n  grind",
+      "summary": "Bound the discrepancy caused by stopping partway through a cycle",
+      "name": "Research.periodicCensusError",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "periodic-observer-census",
+      "papers": []
+    },
+    "Research.finiteReadoutCensus": {
+      "file": "Research/PeriodicCensus.lean",
+      "code": "theorem finiteReadoutCensus {states : Nat}\n    (step : Fin states → Fin states) (reversible : Function.Injective step)\n    (start : Fin states) (observe : Fin states → Rat)\n    (range : ∀ x, 0 ≤ observe x ∧ observe x ≤ 1) :\n    let weight := fun t => observe (evolve step start t)\n    ∃ period, 0 < period ∧ period ≤ states ∧\n      ∀ n, let mean := cumulativeDemand weight period / (period : Rat)\n        (-((n % period : Nat) : Rat) ≤ cumulativeDemand weight n - (n : Rat)*mean ∧\n          cumulativeDemand weight n - (n : Rat)*mean ≤ ((n % period : Nat) : Rat)) := by\n  obtain ⟨period,positive,bound,cycles⟩ := finitePeriodicReadout step reversible start observe\n  refine ⟨period,positive,bound,fun n => ?_⟩\n  have h := periodicCensusError (fun t => observe (evolve step start t)) period\n    (n/period) (n%period) cycles (fun t => range (evolve step start t)) positive\n  have time : n / period * period + n % period = n := by\n    rw [Nat.mul_comm]\n    exact Nat.div_add_mod n period\n  simpa only [time] using h",
+      "summary": "Bound cutoff error for readouts of any finite reversible system",
+      "name": "Research.finiteReadoutCensus",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "periodic-observer-census",
+      "papers": []
+    },
+    "Research.finiteReversibleReturn": {
+      "file": "Research/FiniteRecurrence.lean",
+      "code": "theorem finiteReversibleReturn {states : Nat} (step : Fin states → Fin states)\n    (reversible : Function.Injective step) (start : Fin states) :\n    ∃ period, 0 < period ∧ period ≤ states ∧ evolve step start period = start := by\n  obtain ⟨i,j,distinct,same⟩ := repeatedPast (regions := states+1) (by omega)\n    (fun t => evolve step start t.val)\n  have cancel (a b : Fin states) (k : Nat) :\n      evolve step a k = evolve step b k → a = b := by\n    induction k with\n    | zero => exact id\n    | succ k ih => intro same; exact ih (reversible same)\n  have finish (a b : Fin (states+1)) (earlier : a.val < b.val)\n      (same : evolve step start a.val = evolve step start b.val) :\n      ∃ period, 0 < period ∧ period ≤ states ∧ evolve step start period = start := by\n    refine ⟨b.val-a.val, by omega, by have := b.isLt; omega, ?_⟩\n    have time : b.val = b.val-a.val+a.val := by omega\n    rw [time, advanceAdd] at same\n    exact (cancel _ _ _ same).symm\n  by_cases before : i.val < j.val\n  · exact finish i j before same\n  · have ne : i.val ≠ j.val := fun h => distinct (Fin.ext h)\n    exact finish j i (by omega) same.symm",
+      "summary": "Bound the first exact return in a finite reversible state space",
+      "name": "Research.finiteReversibleReturn",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "finite-recurrence-arrow",
+      "papers": []
+    },
+    "Research.risingScoreMustFall": {
+      "file": "Research/FiniteRecurrence.lean",
+      "code": "theorem risingScoreMustFall {states : Nat} (step : Fin states → Fin states)\n    (reversible : Function.Injective step) (start : Fin states) (score : Fin states → Nat)\n    (rises : score start < score (step start)) :\n    ∃ t, 0 < t ∧ t < states ∧\n      score (evolve step start (t+1)) < score (evolve step start t) := by\n  obtain ⟨period,positive,limit,returns⟩ := finiteReversibleReturn step reversible start\n  apply Classical.byContradiction\n  intro noFall\n  have increasing (t : Nat) (lower : 0 < t) (upper : t ≤ period) :\n      score (step start) ≤ score (evolve step start t) := by\n    induction t with\n    | zero => omega\n    | succ t ih =>\n      by_cases first : t = 0\n      · subst t\n        exact Nat.le_refl _\n      · have stepBound : score (evolve step start t) ≤ score (evolve step start (t+1)) :=\n          Nat.le_of_not_gt fun fall => noFall ⟨t, by omega, by omega, fall⟩\n        exact Nat.le_trans (ih (by omega) (by omega)) stepBound\n  have contradiction := increasing period positive (Nat.le_refl _)\n  rw [returns] at contradiction\n  omega",
+      "summary": "Show that a score increase must be followed by a decrease",
+      "name": "Research.risingScoreMustFall",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "finite-recurrence-arrow",
+      "papers": []
+    },
+    "Research.projectedLawSurjective": {
+      "file": "Research/VisibleReset.lean",
+      "code": "theorem projectedLawSurjective {State View : Type} (project : State → View)\n    (step : State → State) (visible : View → View)\n    (allStates : Function.Surjective project) (onto : Function.Surjective step)\n    (commutes : ∀ s, project (step s) = visible (project s)) :\n    Function.Surjective visible := by\n  intro observed\n  obtain ⟨state, viewEq⟩ := allStates observed\n  obtain ⟨before, stepEq⟩ := onto state\n  exact ⟨project before, by rw [← commutes before, stepEq, viewEq]⟩",
+      "summary": "Preserve surjectivity under an exact projection",
+      "name": "Research.projectedLawSurjective",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "visible-reset-memory",
+      "papers": []
+    },
+    "Research.reversibleResetMemory": {
+      "file": "Research/VisibleReset.lean",
+      "code": "theorem reversibleResetMemory (input memory : Nat)\n    (step undo : BitVec input × BitVec memory → BitVec input × BitVec memory)\n    (inverse : Function.LeftInverse undo step)\n    (resets : ∀ x : BitVec input, (step (x,0)).1 = 0) :\n    input ≤ memory := by\n  apply (independentRecordBits input memory).mp\n  refine ⟨fun word => (step (word,0)).2,\n    fun saved i => (undo (0,saved)).1.getLsbD i, ?_⟩\n  intro word i _\n  have output : (0, (step (word,0)).2) = step (word,0) :=\n    Prod.ext (resets word).symm rfl\n  dsimp only\n  rw [output, inverse (word,0)]",
+      "summary": "Charge a reversible visible reset for its hidden record",
+      "name": "Research.reversibleResetMemory",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "visible-reset-memory",
+      "papers": []
+    },
+    "Research.swapResetAttains": {
+      "file": "Research/VisibleReset.lean",
+      "code": "theorem swapResetAttains (width : Nat) :\n    (∀ p : BitVec width × BitVec width, Prod.swap (Prod.swap p) = p) ∧\n      (∀ x : BitVec width, Prod.swap (x, (0 : BitVec width)) = (0,x)) := by\n  exact ⟨fun _ => rfl, fun _ => rfl⟩",
+      "summary": "Attain the memory bound by swapping with a blank word",
+      "name": "Research.swapResetAttains",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "visible-reset-memory",
+      "papers": []
+    },
+    "Research.reverseBoundaryWeight": {
+      "file": "Research/Endpoint.lean",
+      "code": "theorem reverseBoundaryWeight {S : Type} (forward backward : S → S)\n    (undo : Function.RightInverse backward forward)\n    (prior past future : S → Rat) (finish : S) :\n    boundaryWeight forward prior past future (backward finish) =\n      prior (backward finish) * past (backward finish) * future finish := by\n  unfold boundaryWeight\n  rw [undo finish]",
+      "summary": "Carry the reference weight to a complete endpoint",
+      "name": "Research.reverseBoundaryWeight",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "endpoint-weights",
+      "papers": []
+    },
+    "Research.endpointWeightFactorization": {
+      "file": "Research/Endpoint.lean",
+      "code": "theorem endpointWeightFactorization {S Label : Type} (forward backward : S → S)\n    (undo : Function.RightInverse backward forward) (label : S → Label)\n    (prior past future : S → Rat) :\n    (∃ score : Label → Rat, ∀ y,\n      score (label y) = boundaryWeight forward prior past future (backward y)) ↔\n    (∀ x y, label x = label y →\n      prior (backward x) * past (backward x) * future x =\n        prior (backward y) * past (backward y) * future y) := by\n  simp only [reverseBoundaryWeight forward backward undo]\n  exact (labelFactorization label _ 0).symm",
+      "summary": "Characterize when a coarse endpoint can supply the exact candidate weight",
+      "name": "Research.endpointWeightFactorization",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "endpoint-weights",
+      "papers": []
+    },
+    "Research.reversibleEndpointBias": {
+      "file": "Research/Endpoint.lean",
+      "code": "theorem reversibleEndpointBias :\n    let goal : Bool → Unit := fun _ => ()\n    let prior : Bool → Rat := fun x => if x then 1 else 9\n    let weight := boundaryWeight Bool.not prior (fun _ => 1) (fun _ => 1)\n    (∀ x : Bool, !(!x) = x) ∧ goal false = goal true ∧\n      share (weight (!true)) (weight (!true) + weight (!false)) = 9/10 ∧\n      share 1 (1+1) = 1/2 := by\n  decide +kernel",
+      "summary": "Show that matching the endpoint can preserve the wrong frequencies",
+      "name": "Research.reversibleEndpointBias",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "endpoint-weights",
+      "papers": []
+    },
+    "Research.exactAcceptanceRate": {
+      "file": "Research/EndpointSampling.lean",
+      "code": "theorem exactAcceptanceRate {S : Type} (proposal target : S → Rat) (r : Rat)\n    (proposalNonnegative : ∀ x, 0 ≤ proposal x)\n    (targetNonnegative : ∀ x, 0 ≤ target x) (rateNonnegative : 0 ≤ r) :\n    (∃ accept : S → Rat, ∀ x,\n      0 ≤ accept x ∧ accept x ≤ 1 ∧ proposal x * accept x = r * target x) ↔\n      ∀ x, r * target x ≤ proposal x := by\n  constructor\n  · rintro ⟨accept, valid⟩ x\n    obtain ⟨_, upper, mass⟩ := valid x\n    rw [← mass, ← Rat.mul_one (proposal x)]\n    simpa only [Rat.mul_one] using Rat.mul_le_mul_of_nonneg_left upper (proposalNonnegative x)\n  · intro envelope\n    refine ⟨fun x => if proposal x = 0 then 0 else (r * target x) / proposal x, ?_⟩\n    intro x\n    dsimp only\n    have nonnegative := Rat.mul_nonneg rateNonnegative (targetNonnegative x)\n    by_cases absent : proposal x = 0\n    · have cap := envelope x\n      simp [absent]\n      grind\n    · have positive : 0 < proposal x := by have := proposalNonnegative x; grind\n      rw [if_neg absent]\n      refine ⟨by\n        rw [Rat.div_def]\n        exact Rat.mul_nonneg nonnegative (Rat.le_of_lt (Rat.inv_pos.mpr positive)), ?_, ?_⟩\n      · rw [← Rat.not_lt, Rat.lt_div_iff positive, Rat.one_mul, Rat.not_lt]\n        exact envelope x\n      · rw [Rat.mul_comm, Rat.div_mul_cancel absent]",
+      "summary": "Characterize attainable acceptance rates for a fixed proposal",
+      "name": "Research.exactAcceptanceRate",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "endpoint-sampling-cost",
+      "papers": []
+    },
+    "Research.endpointSamplingBreakEven": {
+      "file": "Research/EndpointSampling.lean",
+      "code": "theorem endpointSamplingBreakEven (reverseWork forwardWork rate hit : Rat)\n    (ratePositive : 0 < rate) (hitPositive : 0 < hit) :\n    reverseWork / rate ≤ forwardWork / hit ↔ reverseWork * hit ≤ forwardWork * rate := by\n  rw [← Rat.not_lt, ← Rat.not_lt, Rat.lt_div_iff ratePositive, Rat.div_def, Rat.mul_assoc,\n    Rat.mul_comm hit⁻¹ rate, ← Rat.mul_assoc, ← Rat.div_def, Rat.div_lt_iff hitPositive]",
+      "summary": "Compare work per accepted draw at fixed attempt costs",
+      "name": "Research.endpointSamplingBreakEven",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "endpoint-sampling-cost",
+      "papers": []
+    },
+    "Research.endpointProposalBreakEven": {
+      "file": "Research/EndpointSampling.lean",
+      "code": "theorem endpointProposalBreakEven {S : Type} (proposal target : S → Rat)\n    (proposalNonnegative : ∀ x, 0 ≤ proposal x) (targetNonnegative : ∀ x, 0 ≤ target x)\n    (reverseWork forwardWork hit : Rat)\n    (reversePositive : 0 < reverseWork) (forwardPositive : 0 < forwardWork)\n    (hitPositive : 0 < hit) :\n    (∃ rate : Rat, 0 < rate ∧ reverseWork / rate ≤ forwardWork / hit ∧\n      ∃ accept : S → Rat, ∀ x,\n        0 ≤ accept x ∧ accept x ≤ 1 ∧ proposal x * accept x = rate * target x) ↔\n      ∀ x, (reverseWork * hit / forwardWork) * target x ≤ proposal x := by\n  let required := reverseWork * hit / forwardWork\n  have requiredPositive : 0 < required := by\n    rw [Rat.lt_div_iff forwardPositive, Rat.zero_mul]\n    exact Rat.mul_pos reversePositive hitPositive\n  constructor\n  · rintro ⟨rate, positive, faster, rule⟩ x\n    have enough := (endpointSamplingBreakEven _ _ _ _ positive hitPositive).mp faster\n    have lower : required ≤ rate := by\n      rw [← Rat.not_lt, Rat.lt_div_iff forwardPositive]\n      exact Rat.not_lt.mpr (by simpa only [Rat.mul_comm rate forwardWork] using enough)\n    exact Rat.le_trans (Rat.mul_le_mul_of_nonneg_right lower (targetNonnegative x))\n      ((exactAcceptanceRate proposal target rate proposalNonnegative targetNonnegative\n        (Rat.le_of_lt positive)).mp rule x)\n  · intro envelope\n    have rule := (exactAcceptanceRate proposal target required proposalNonnegative targetNonnegative\n      (Rat.le_of_lt requiredPositive)).mpr envelope\n    have tie : forwardWork * required = reverseWork * hit := by\n      unfold required\n      rw [Rat.mul_comm, Rat.div_mul_cancel (Rat.ne_of_gt forwardPositive)]\n    exact ⟨required, requiredPositive,\n      (endpointSamplingBreakEven _ _ _ _ requiredPositive hitPositive).mpr (by rw [tie]; exact Rat.le_refl), rule⟩",
+      "summary": "Combine exact correction and the forward work budget",
+      "name": "Research.endpointProposalBreakEven",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "endpoint-sampling-cost",
+      "papers": []
+    },
+    "Research.jointRecordComparison": {
+      "file": "Research/Identifiability.lean",
+      "code": "theorem jointRecordComparison :\n    let aligned (seed : Bool) := (seed, seed)\n    let opposed (seed : Bool) := (seed, !seed)\n    (∀ score : Bool → Nat,\n      score (aligned false).1 + score (aligned true).1 =\n        score (opposed false).1 + score (opposed true).1) ∧\n    (∀ score : Bool → Nat,\n      score (aligned false).2 + score (aligned true).2 =\n        score (opposed false).2 + score (opposed true).2) ∧\n    (∀ seed, (aligned seed).1 = (aligned seed).2) ∧\n    (∀ seed, (opposed seed).1 ≠ (opposed seed).2) := by\n  dsimp\n  refine ⟨fun _ => rfl, fun _ => Nat.add_comm _ _, fun _ => rfl, ?_⟩\n  intro seed\n  cases seed <;> decide",
+      "summary": "Give indistinguishable local records with perfectly distinguishable joint records",
+      "name": "Research.jointRecordComparison",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "joint-record-access",
+      "papers": []
+    },
+    "Research.jointRecordMeeting": {
+      "file": "Research/Identifiability.lean",
+      "code": "theorem jointRecordMeeting (distance horizon : Nat) :\n    (∃ site : Nat, site ≤ distance ∧ site ≤ horizon ∧ distance - site ≤ horizon) ↔\n      distance ≤ 2 * horizon := by\n  constructor\n  · rintro ⟨site, between, left, right⟩\n    omega\n  · intro fits\n    exact ⟨distance - horizon, by omega, by omega, by omega⟩",
+      "summary": "Characterize when a receiver can collect both records",
+      "name": "Research.jointRecordMeeting",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "joint-record-access",
+      "papers": []
+    },
+    "Research.independentRecordContrast": {
+      "file": "Research/RecordNoise.lean",
+      "code": "theorem independentRecordContrast (left right : Rat) :\n    ((1 - left) * (1 - right) + left * right) -\n        (left * (1 - right) + (1 - left) * right) =\n      (1 - 2 * left) * (1 - 2 * right) := by\n  grind",
+      "summary": "Compute contrast under independent readout errors",
+      "name": "Research.independentRecordContrast",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "joint-record-noise",
+      "papers": []
+    },
+    "Research.recordErrorRange": {
+      "file": "Research/RecordNoise.lean",
+      "code": "theorem recordErrorRange (left right single : Rat) :\n    (∃ both : Rat, 0 ≤ both ∧ 0 ≤ left - both ∧ 0 ≤ right - both ∧\n      0 ≤ 1 - left - right + both ∧ single = left + right - 2 * both) ↔\n      left - right ≤ single ∧ right - left ≤ single ∧\n      single ≤ left + right ∧ single ≤ 2 - left - right := by\n  constructor\n  · rintro ⟨both, nonnegative, leftOnly, rightOnly, neither, parity⟩\n    grind\n  · rintro ⟨leftGap, rightGap, upper, complement⟩\n    let both := (left + right - single) / 2\n    have twice : 2 * both = left + right - single := by\n      unfold both\n      rw [Rat.mul_comm, Rat.div_mul_cancel (by decide)]\n    refine ⟨both, ?_, ?_, ?_, ?_, by grind⟩ <;>\n      rw [← Rat.not_lt, ← Rat.mul_lt_mul_left (by decide : (0 : Rat) < 2)] <;> grind",
+      "summary": "Translate the Fréchet bounds to exactly one error",
+      "name": "Research.recordErrorRange",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "joint-record-noise",
+      "papers": []
+    },
+    "Research.recordNoiseCanErase": {
+      "file": "Research/RecordNoise.lean",
+      "code": "theorem recordNoiseCanErase (left right : Rat)\n    (leftHalf : left ≤ 1 / 2) (rightHalf : right ≤ 1 / 2) :\n    (∃ both : Rat, 0 ≤ both ∧ 0 ≤ left - both ∧ 0 ≤ right - both ∧\n      0 ≤ 1 - left - right + both ∧ 1 / 2 = left + right - 2 * both) ↔\n      1 / 2 ≤ left + right := by\n  rw [recordErrorRange]\n  have half : (1 : Rat) / 2 + 1 / 2 = 1 := by decide +kernel\n  grind",
+      "summary": "Find when uncalibrated dependence can erase the distinction",
+      "name": "Research.recordNoiseCanErase",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "joint-record-noise",
+      "papers": []
+    },
     "Research.matchingHistoryBound": {
       "file": "Research/Evidence.lean",
       "code": "theorem matchingHistoryBound (P f A Q C N S : Rat)\n    (hp : 0 < P) (hf : 0 < f) (ha : 0 < A) (hq : 0 ≤ Q) (hc : 0 ≤ C)\n    (hn : 0 < N) (copies : N*(P*f)*A ≤ S) :\n    share (N*(P*f)*A) (N*(P*f)*A + (Q*C + P*f*A)) ≤\n      share S (S + (Q*C + P*f*A)) :=\n  patchLowerBound (P*f) Q N A C S (Rat.mul_pos hp hf) hq hn ha hc copies",
@@ -1167,6 +2056,26 @@
       "kind": "extension",
       "label": "Our extension",
       "claim": "prefix-refinement",
+      "papers": []
+    },
+    "Research.independentRecordBits": {
+      "file": "Research/IndependentRecords.lean",
+      "code": "theorem independentRecordBits (records storage : Nat) :\n    (∃ save : BitVec records → BitVec storage, ∃ read : BitVec storage → Nat → Bool,\n      ∀ word i, i < records → read (save word) i = word.getLsbD i) ↔ records ≤ storage := by\n  constructor\n  · rintro ⟨save, read, correct⟩\n    have injective : Function.Injective save := by\n      intro a b same\n      apply BitVec.eq_of_getLsbD_eq\n      intro i valid\n      rw [← correct a i valid, ← correct b i valid, same]\n    have writer : Function.Injective (fun t : Fin (2^records) => (save (BitVec.ofFin t)).toFin) := by\n      intro a b same\n      exact congrArg BitVec.toFin (injective (BitVec.eq_of_toFin_eq same))\n    apply Nat.le_of_not_lt\n    intro greater\n    obtain ⟨a,b,different,same⟩ := repeatedPast\n      (Nat.pow_lt_pow_right (by decide : 1 < 2) greater)\n      (fun t : Fin (2^records) => (save (BitVec.ofFin t)).toFin)\n    exact different (writer same)\n  · intro room\n    have slots : 2^records ≤ 2^storage := Nat.pow_le_pow_right (by decide) room\n    refine ⟨fun word => BitVec.ofFin (word.toFin.castLE slots),\n      fun saved i => (BitVec.ofNat records saved.toNat).getLsbD i, ?_⟩\n    intro word i _\n    have same : BitVec.ofNat records word.toNat = word := by simp\n    change (BitVec.ofNat records word.toNat).getLsbD i = word.getLsbD i\n    rw [same]",
+      "summary": "Find the exact storage required for independently variable bit records",
+      "name": "Research.independentRecordBits",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "independent-record-capacity",
+      "papers": []
+    },
+    "Research.sharedRecordBit": {
+      "file": "Research/IndependentRecords.lean",
+      "code": "theorem sharedRecordBit (records : Nat) :\n    ∃ save : Bool → BitVec 1, ∃ read : BitVec 1 → Nat → Bool,\n      ∀ bit i, i < records → read (save bit) i = bit := by\n  refine ⟨fun b => if b then 1 else 0, fun saved _ => saved.getLsbD 0, ?_⟩\n  intro b i _\n  cases b <;> rfl",
+      "summary": "Use one bit to support arbitrarily many correlated readout addresses",
+      "name": "Research.sharedRecordBit",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "independent-record-capacity",
       "papers": []
     },
     "Research.mergeOrDuplicate": {
@@ -1490,6 +2399,280 @@
       "kind": "extension",
       "label": "Our extension",
       "claim": "architecture-budget",
+      "papers": []
+    },
+    "Research.cumulativeDemandBound": {
+      "file": "Research/CumulativeBudget.lean",
+      "code": "theorem cumulativeDemandBound (demand : Nat → Rat) (q : Rat) (strict : q < 1)\n    (nonnegative : ∀ n, 0 ≤ demand n)\n    (contracts : ∀ n, demand (n+1) ≤ q * demand n) (n : Nat) :\n    cumulativeDemand demand n ≤ demand 0 / (1-q) := by\n  have telescope (k : Nat) :\n      (1-q) * cumulativeDemand demand k + demand k ≤ demand 0 := by\n    induction k with\n    | zero => simpa only [cumulativeDemand, Rat.mul_zero, Rat.zero_add] using (Rat.le_refl : demand 0 ≤ demand 0)\n    | succ k ih =>\n      have next := contracts k\n      simp only [cumulativeDemand]\n      grind\n  rw [← Rat.not_lt, Rat.div_lt_iff (by grind : 0 < 1-q), Rat.mul_comm _ (1-q)]\n  have := telescope n\n  have := nonnegative n\n  grind",
+      "summary": "Bound all finite cumulative costs by telescoping the decrease in demand",
+      "name": "Research.cumulativeDemandBound",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "cumulative-reproduction-work",
+      "papers": []
+    },
+    "Research.cumulativeReproductionBudget": {
+      "file": "Research/CumulativeBudget.lean",
+      "code": "theorem cumulativeReproductionBudget (aa ab ba bb u v q a b : Rat)\n    (haa : 0 ≤ aa) (hab : 0 ≤ ab) (hba : 0 ≤ ba) (hbb : 0 ≤ bb)\n    (hu : 0 ≤ u) (hv : 0 ≤ v) (ha : 0 ≤ a) (hb : 0 ≤ b) (strict : q < 1)\n    (rowA : aa*u + ab*v ≤ q*u) (rowB : ba*u + bb*v ≤ q*v) (n : Nat) :\n    let demand (k : Nat) :=\n      let p := evolve (offspring aa ab ba bb) (a,b) k\n      p.1*u + p.2*v\n    cumulativeDemand demand n ≤ (a*u + b*v)/(1-q) := by\n  let p (k : Nat) := evolve (offspring aa ab ba bb) (a,b) k\n  have nonnegative (k : Nat) : 0 ≤ (p k).1 ∧ 0 ≤ (p k).2 := by\n    induction k with\n    | zero => exact ⟨ha, hb⟩\n    | succ k ih =>\n      change 0 ≤ (p k).1*aa + (p k).2*ba ∧ 0 ≤ (p k).1*ab + (p k).2*bb\n      exact ⟨Rat.add_nonneg (Rat.mul_nonneg ih.1 haa) (Rat.mul_nonneg ih.2 hba),\n        Rat.add_nonneg (Rat.mul_nonneg ih.1 hab) (Rat.mul_nonneg ih.2 hbb)⟩\n  let demand (k : Nat) := (p k).1*u + (p k).2*v\n  apply cumulativeDemandBound demand q strict _ _ n\n  · intro k\n    exact Rat.add_nonneg (Rat.mul_nonneg (nonnegative k).1 hu)\n      (Rat.mul_nonneg (nonnegative k).2 hv)\n  · intro k\n    have first := Rat.mul_le_mul_of_nonneg_left rowA (nonnegative k).1\n    have second := Rat.mul_le_mul_of_nonneg_left rowB (nonnegative k).2\n    change ((p k).1*aa + (p k).2*ba)*u + ((p k).1*ab + (p k).2*bb)*v ≤\n      q * ((p k).1*u + (p k).2*v)\n    grind",
+      "summary": "Apply the bound using the two parent budgets",
+      "name": "Research.cumulativeReproductionBudget",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "cumulative-reproduction-work",
+      "papers": []
+    },
+    "Research.mutualReproductionContraction": {
+      "file": "Research/CumulativeBudget.lean",
+      "code": "theorem mutualReproductionContraction (aa ab ba bb : Rat)\n    (hab : 0 < ab) (hba : 0 < ba) (aaSmall : aa < 1) (bbSmall : bb < 1)\n    (strict : ab*ba < (1-aa)*(1-bb)) :\n    ∃ u v q : Rat, 0 < u ∧ 0 < v ∧ q < 1 ∧\n      aa*u + ab*v ≤ q*u ∧ ba*u + bb*v ≤ q*v := by\n  let u := 2 * ab * (1-bb)\n  let v := (1-aa)*(1-bb) + ab*ba\n  have aSlack : 0 < 1-aa := by grind\n  have bSlack : 0 < 1-bb := by grind\n  have hu : 0 < u := Rat.mul_pos (Rat.mul_pos (by decide) hab) bSlack\n  have hv : 0 < v := by\n    have := Rat.mul_pos aSlack bSlack\n    have := Rat.mul_pos hab hba\n    unfold v\n    grind\n  have fromA := Rat.mul_lt_mul_of_pos_left strict hab\n  have fromB := Rat.mul_lt_mul_of_pos_right strict bSlack\n  have rowA : aa*u + ab*v < u := by unfold u v; grind\n  have rowB : ba*u + bb*v < v := by unfold u v; grind\n  let rateA := (aa*u + ab*v)/u\n  let rateB := (ba*u + bb*v)/v\n  have belowA : rateA < 1 := by\n    unfold rateA\n    rwa [Rat.div_lt_iff hu, Rat.one_mul]\n  have belowB : rateB < 1 := by\n    unfold rateB\n    rwa [Rat.div_lt_iff hv, Rat.one_mul]\n  let q := if rateA ≤ rateB then rateB else rateA\n  have bounds : rateA ≤ q ∧ rateB ≤ q ∧ q < 1 := by\n    unfold q\n    split <;> grind\n  have scaledA := Rat.mul_le_mul_of_nonneg_right bounds.1 (Rat.le_of_lt hu)\n  have scaledB := Rat.mul_le_mul_of_nonneg_right bounds.2.1 (Rat.le_of_lt hv)\n  unfold rateA at scaledA\n  unfold rateB at scaledB\n  rw [Rat.div_mul_cancel (Rat.ne_of_gt hu)] at scaledA\n  rw [Rat.div_mul_cancel (Rat.ne_of_gt hv)] at scaledB\n  exact ⟨u, v, q, hu, hv, bounds.2.2, scaledA, scaledB⟩",
+      "summary": "Construct rational contraction weights under strict cross-type slack",
+      "name": "Research.mutualReproductionContraction",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "cumulative-reproduction-work",
+      "papers": []
+    },
+    "Research.constantDemandAccumulation": {
+      "file": "Research/CumulativeBudget.lean",
+      "code": "theorem constantDemandAccumulation (n : Nat) : cumulativeDemand (fun _ => 1) n = (n : Rat) := by\n  induction n with\n  | zero => rfl\n  | succ n ih => simp only [cumulativeDemand, ih, Rat.natCast_add]; rfl",
+      "summary": "Exhibit unbounded cumulative demand under a constant concurrent cap",
+      "name": "Research.constantDemandAccumulation",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "cumulative-reproduction-work",
+      "papers": []
+    },
+    "Research.mutualReproductionBudget": {
+      "file": "Research/ReproductionBudget.lean",
+      "code": "theorem mutualReproductionBudget (aa ab ba bb : Rat) (hab : 0 < ab) (hba : 0 < ba) :\n    (∃ u v : Rat, 0 < u ∧ 0 < v ∧ aa*u + ab*v ≤ u ∧ ba*u + bb*v ≤ v) ↔\n      aa < 1 ∧ bb < 1 ∧ ab*ba ≤ (1-aa)*(1-bb) := by\n  constructor\n  · rintro ⟨u,v,hu,hv,rowA,rowB⟩\n    have abv := Rat.mul_pos hab hv\n    have bau := Rat.mul_pos hba hu\n    have au : ab*v ≤ (1-aa)*u := by grind\n    have bv : ba*u ≤ (1-bb)*v := by grind\n    have aaSmall : aa < 1 := by\n      apply (Rat.mul_lt_mul_right hu).mp\n      grind\n    have bbSmall : bb < 1 := by\n      apply (Rat.mul_lt_mul_right hv).mp\n      grind\n    have cross := Rat.le_trans\n      (Rat.mul_le_mul_of_nonneg_right au (Rat.le_of_lt bau))\n      (Rat.mul_le_mul_of_nonneg_left bv (Rat.le_trans (Rat.le_of_lt abv) au))\n    refine ⟨aaSmall, bbSmall, ?_⟩\n    have scale := Rat.mul_pos hu hv\n    have rearranged : (ab*ba)*(u*v) ≤ ((1-aa)*(1-bb))*(u*v) := by grind\n    rw [← Rat.not_lt, ← Rat.mul_lt_mul_right scale, Rat.not_lt]\n    exact rearranged\n  · rintro ⟨aaSmall, bbSmall, cross⟩\n    exact ⟨ab, 1-aa, hab, by grind, by grind, by grind⟩",
+      "summary": "Characterize when both parent budgets admit positive weights",
+      "name": "Research.mutualReproductionBudget",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "mutual-reproduction-capacity",
+      "papers": []
+    },
+    "Research.mutualGenerationBudget": {
+      "file": "Research/ReproductionBudget.lean",
+      "code": "theorem mutualGenerationBudget (aa ab ba bb : Rat)\n    (haa : 0 ≤ aa) (hab : 0 < ab) (hba : 0 < ba) (hbb : 0 ≤ bb) :\n    (∃ u v : Rat, 0 < u ∧ 0 < v ∧ ∀ a b : Rat, 0 ≤ a → 0 ≤ b → ∀ n : Nat,\n      let p := evolve (offspring aa ab ba bb) (a,b) n\n      p.1*u + p.2*v ≤ a*u + b*v) ↔\n      aa < 1 ∧ bb < 1 ∧ ab*ba ≤ (1-aa)*(1-bb) := by\n  rw [← mutualReproductionBudget aa ab ba bb hab hba]\n  simp only [generationBudget aa ab ba bb _ _ haa\n    (Rat.le_of_lt hab) (Rat.le_of_lt hba) hbb]",
+      "summary": "Compose the weight criterion with the finite generation bound",
+      "name": "Research.mutualGenerationBudget",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "mutual-reproduction-capacity",
+      "papers": []
+    },
+    "Research.oneWayCriticalBudget": {
+      "file": "Research/ReproductionBudget.lean",
+      "code": "theorem oneWayCriticalBudget (ab : Rat) (hab : 0 < ab) :\n    ¬ ∃ u v : Rat, 0 < u ∧ 0 < v ∧ 1*u + ab*v ≤ u ∧ 0*u + 1*v ≤ v := by\n  rintro ⟨u,v,_,hv,rowA,_⟩\n  have extra := Rat.mul_pos hab hv\n  grind",
+      "summary": "Show a critical one-way flow defeats positive capacity weights",
+      "name": "Research.oneWayCriticalBudget",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "mutual-reproduction-capacity",
+      "papers": []
+    },
+    "Research.oneWayCriticalGrowth": {
+      "file": "Research/ReproductionBudget.lean",
+      "code": "theorem oneWayCriticalGrowth (ab : Rat) (n : Nat) :\n    evolve (offspring 1 ab 0 1) (1,0) n = (1, (n : Rat)*ab) := by\n  induction n with\n  | zero => simp [evolve]\n  | succ n ih =>\n    simp only [evolve, ih, offspring, Rat.natCast_add]\n    congr 1 <;> grind",
+      "summary": "Compute the resulting linear growth at every finite generation",
+      "name": "Research.oneWayCriticalGrowth",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "mutual-reproduction-capacity",
+      "papers": []
+    },
+    "Research.launchSeenBeforeMeeting": {
+      "file": "Research/Expansion.lean",
+      "code": "theorem launchSeenBeforeMeeting (distance a b : Rat) (far : 0 < distance)\n    (closing : 0 < a+b) :\n    distance < distance / (a+b) ↔ a+b < 1 := by\n  rw [Rat.lt_div_iff closing, ← Rat.mul_one (a := distance)]\n  simpa only [Rat.mul_one] using\n    (Rat.mul_lt_mul_left far (a := a+b) (b := 1))",
+      "summary": "Find when launch signals reach the origins before the fronts meet",
+      "name": "Research.launchSeenBeforeMeeting",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "two-front-computation-window",
+      "papers": []
+    },
+    "Research.frontierLaunchWarning": {
+      "file": "Research/Expansion.lean",
+      "code": "theorem frontierLaunchWarning (distance a b : Rat) (far : 0 < distance)\n    (closing : 0 < a+b) (lightClosing : 0 < 1+a) :\n    distance / (1+a) < distance / (a+b) ↔ b < 1 := by\n  rw [Rat.lt_div_iff closing, Rat.div_def, Rat.mul_assoc,\n    Rat.mul_comm (1+a)⁻¹, ← Rat.mul_assoc, ← Rat.div_def, Rat.div_lt_iff lightClosing]\n  have cancel := Rat.mul_lt_mul_left far (a := a+b) (b := 1+a)\n  grind",
+      "summary": "Find when the moving frontier receives warning",
+      "name": "Research.frontierLaunchWarning",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "two-front-computation-window",
+      "papers": []
+    },
+    "Research.homePlanBeforeMeeting": {
+      "file": "Research/Expansion.lean",
+      "code": "theorem homePlanBeforeMeeting (distance a b : Rat) (far : 0 < distance)\n    (closing : 0 < a+b) :\n    distance + a * (distance/(a+b)) < distance/(a+b) ↔ 2*a+b < 1 := by\n  have meeting : (distance/(a+b))*(a+b) = distance :=\n    Rat.div_mul_cancel (Rat.ne_of_gt closing)\n  rw [Rat.lt_div_iff closing, Rat.add_mul, Rat.mul_assoc, meeting]\n  have cancel := Rat.mul_lt_mul_left far (a := 2*a+b) (b := 1)\n  grind",
+      "summary": "Test whether an origin can send a fresh plan to the meeting point",
+      "name": "Research.homePlanBeforeMeeting",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "two-front-computation-window",
+      "papers": []
+    },
+    "Research.frontDeadline": {
+      "file": "Research/Expansion.lean",
+      "code": "theorem frontDeadline (distance speed delay : Rat) (positive : 0 < speed) :\n    distance + delay < distance / speed ↔ speed * (distance + delay) < distance := by\n  rw [Rat.lt_div_iff positive, Rat.mul_comm (distance + delay) speed]",
+      "summary": "Compare an elapsed delay with the front's arrival time",
+      "name": "Research.frontDeadline",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "front-warning-window",
+      "papers": []
+    },
+    "Research.replyBeforeFront": {
+      "file": "Research/Expansion.lean",
+      "code": "theorem replyBeforeFront (distance speed : Rat) (far : 0 < distance)\n    (positive : 0 < speed) :\n    3 * distance < distance / speed ↔ speed < 1 / 3 := by\n  have elapsed : 3 * distance = distance + 2 * distance := by grind\n  rw [elapsed, frontDeadline _ _ _ positive, ← elapsed]\n  rw [← Rat.mul_assoc]\n  calc\n    (speed * 3) * distance < distance ↔ speed * 3 < 1 := by\n      simpa only [Rat.one_mul] using\n        (Rat.mul_lt_mul_right far (a := speed * 3) (b := 1))\n    _ ↔ speed < 1 / 3 := (Rat.lt_div_iff (by decide : (0 : Rat) < 3)).symm",
+      "summary": "Characterize when a full exchange fits before arrival",
+      "name": "Research.replyBeforeFront",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "front-warning-window",
+      "papers": []
+    },
+    "Research.binaryRefinementGain_eq": {
+      "file": "Research/Forecasting.lean",
+      "code": "theorem binaryRefinementGain_eq (first second : Int) :\n    binaryRefinementGain first second =\n      min (max 0 first + max 0 second) (max 0 (-first) + max 0 (-second)) := by\n  unfold binaryRefinementGain\n  omega",
+      "summary": "Compute the value of resolving a coarse forecast into two outcomes",
+      "name": "Research.binaryRefinementGain_eq",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "forecast-decision-value",
+      "papers": [
+        "howard-1966"
+      ]
+    },
+    "Research.binaryRefinementWorthwhile": {
+      "file": "Research/Forecasting.lean",
+      "code": "theorem binaryRefinementWorthwhile (first second cost : Int)\n    (finish deadline : Nat) (nonnegativeCost : 0 ≤ cost) :\n    (finish ≤ deadline ∧ cost < binaryRefinementGain first second) ↔\n      finish ≤ deadline ∧\n        ((cost < first ∧ cost < -second) ∨ (cost < second ∧ cost < -first)) := by\n  rw [binaryRefinementGain_eq]\n  omega",
+      "summary": "Characterize when a binary refinement pays for itself before the deadline",
+      "name": "Research.binaryRefinementWorthwhile",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "forecast-decision-value",
+      "papers": [
+        "howard-1966"
+      ]
+    },
+    "Research.frontierWarningDuration": {
+      "file": "Research/FrontierForecast.lean",
+      "code": "theorem frontierWarningDuration (distance a b : Rat)\n    (closing : 0 < a+b) (lightClosing : 0 < 1+a) :\n    distance/(a+b) - distance/(1+a) =\n      distance*(1-b)/((a+b)*(1+a)) := by\n  have combined := Rat.mul_pos closing lightClosing\n  have first : distance / (a+b) * (a+b) = distance :=\n    Rat.div_mul_cancel (Rat.ne_of_gt closing)\n  have second : distance / (1+a) * (1+a) = distance :=\n    Rat.div_mul_cancel (Rat.ne_of_gt lightClosing)\n  have common : (distance/(a+b) - distance/(1+a)) * ((a+b)*(1+a)) =\n      distance*(1-b) := by\n    have distributes : (distance/(a+b) - distance/(1+a)) * ((a+b)*(1+a)) =\n        (distance/(a+b)) * ((a+b)*(1+a)) - (distance/(1+a)) * ((a+b)*(1+a)) := by grind\n    rw [distributes, ← Rat.mul_assoc, first, Rat.mul_comm (a+b) (1+a),\n      ← Rat.mul_assoc, second]\n    grind\n  calc\n    distance/(a+b) - distance/(1+a) =\n        ((distance/(a+b) - distance/(1+a)) * ((a+b)*(1+a))) / ((a+b)*(1+a)) :=\n      (Rat.mul_div_cancel (Rat.ne_of_gt combined)).symm\n    _ = distance*(1-b)/((a+b)*(1+a)) := by rw [common]",
+      "summary": "Compute the time between local warning and front contact",
+      "name": "Research.frontierWarningDuration",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "frontier-forecast-budget",
+      "papers": []
+    },
+    "Research.frontierForecastWorthwhile": {
+      "file": "Research/FrontierForecast.lean",
+      "code": "theorem frontierForecastWorthwhile (distance a b rate work : Rat) (first second cost : Int)\n    (closing : 0 < a+b) (lightClosing : 0 < 1+a) (ratePositive : 0 < rate)\n    (nonnegativeCost : 0 ≤ cost) :\n    (distance/(1+a) + work/rate < distance/(a+b) ∧\n      cost < binaryRefinementGain first second) ↔\n    (work < rate * (distance*(1-b)/((a+b)*(1+a))) ∧\n      ((cost < first ∧ cost < -second) ∨ (cost < second ∧ cost < -first))) := by\n  have timing : distance/(1+a) + work/rate < distance/(a+b) ↔\n      work < rate * (distance*(1-b)/((a+b)*(1+a))) := by\n    rw [← frontierWarningDuration distance a b closing lightClosing, Rat.mul_comm rate,\n      ← Rat.div_lt_iff ratePositive]\n    grind\n  have economic :\n      cost < binaryRefinementGain first second ↔\n        (cost < first ∧ cost < -second) ∨ (cost < second ∧ cost < -first) := by\n    rw [binaryRefinementGain_eq]\n    omega\n  rw [timing, economic]",
+      "summary": "Combine the frontier deadline with the two-output forecast value test",
+      "name": "Research.frontierForecastWorthwhile",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "frontier-forecast-budget",
+      "papers": []
+    },
+    "Research.cellRefinementGain_eq": {
+      "file": "Research/Forecasting.lean",
+      "code": "theorem cellRefinementGain_eq (gains : List Int) :\n    cellRefinementGain gains =\n      min (gains.map (max 0)).sum (gains.map (fun g => max 0 (-g))).sum := by\n  have sides (gs : List Int) :\n      gs.sum = (gs.map (max 0)).sum - (gs.map (fun g => max 0 (-g))).sum := by\n    induction gs with\n    | nil => decide\n    | cons g gs ih =>\n      simp only [List.map_cons, List.sum_cons]\n      omega\n  unfold cellRefinementGain\n  rw [sides gains]\n  omega",
+      "summary": "Compute the value of splitting a coarse outcome",
+      "name": "Research.cellRefinementGain_eq",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "decision-sufficient-forecast",
+      "papers": []
+    },
+    "Research.cellRefinementPositive": {
+      "file": "Research/Forecasting.lean",
+      "code": "theorem cellRefinementPositive (gains : List Int) :\n    0 < cellRefinementGain gains ↔\n      (∃ g ∈ gains, 0 < g) ∧ (∃ g ∈ gains, g < 0) := by\n  rw [cellRefinementGain_eq]\n  have positiveMin (a b : Int) : 0 < min a b ↔ 0 < a ∧ 0 < b := by omega\n  rw [positiveMin, positiveTotal_iff]\n  rw [show (gains.map (fun g => max 0 (-g))).sum =\n      ((gains.map (fun g : Int => -g)).map (max 0)).sum by simp [List.map_map, Function.comp_def]]\n  rw [positiveTotal_iff]\n  simp only [List.mem_map]\n  constructor\n  · rintro ⟨positive, _, ⟨g, member, rfl⟩, negative⟩\n    exact ⟨positive, g, member, by omega⟩\n  · rintro ⟨positive, g, member, negative⟩\n    exact ⟨positive, -g, ⟨g, member, rfl⟩, by omega⟩",
+      "summary": "Characterize when the split has positive decision value",
+      "name": "Research.cellRefinementPositive",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "decision-sufficient-forecast",
+      "papers": []
+    },
+    "Research.earlyReplayThreshold": {
+      "file": "Research/Earliness.lean",
+      "code": "theorem earlyReplayThreshold (early replay mature : Rat)\n    (positiveTotal : 0 < early + replay + mature) :\n    share 1 2 < share (early + replay) (early + replay + mature) ↔\n      mature - early < replay := by\n  rw [show (2 : Rat) = 1 + 1 by decide +kernel, shareComparison _ _ _ _ (by decide +kernel) positiveTotal]\n  grind",
+      "summary": "Find the replay mass needed for an early majority",
+      "name": "Research.earlyReplayThreshold",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "early-replay-census",
+      "papers": []
+    },
+    "Research.earlyReplayBudgetLimit": {
+      "file": "Research/Earliness.lean",
+      "code": "theorem earlyReplayBudgetLimit (early replay mature budget yield : Rat)\n    (positiveTotal : 0 < early + replay + mature)\n    (replayCap : replay ≤ budget * yield)\n    (insufficient : budget * yield ≤ mature - early) :\n    share (early + replay) (early + replay + mature) ≤ share 1 2 := by\n  apply Rat.not_lt.mp\n  intro majority\n  have exceeds := (earlyReplayThreshold early replay mature positiveTotal).mp majority\n  exact (Rat.not_lt.mpr (Rat.le_trans replayCap insufficient)) exceeds",
+      "summary": "Rule out a replay majority with a binding resource ceiling",
+      "name": "Research.earlyReplayBudgetLimit",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "early-replay-census",
+      "papers": []
+    },
+    "Research.earlyReplaySimulatedFloor": {
+      "file": "Research/Earliness.lean",
+      "code": "theorem earlyReplaySimulatedFloor (early replay mature : Rat)\n    (earlyPositive : 0 < early) (matureLarger : early < mature)\n    (positiveTotal : 0 < early + replay + mature)\n    (majority : share 1 2 < share (early + replay) (early + replay + mature)) :\n    share (mature - early) mature < share replay (replay + early) := by\n  have exceeds := (earlyReplayThreshold early replay mature positiveTotal).mp majority\n  have sumEq : mature = (mature - early) + early := by grind\n  have lowerTotal : 0 < (mature - early) + early := by grind\n  have upperTotal : 0 < replay + early := by grind\n  calc\n    share (mature - early) mature = share (mature - early) ((mature - early) + early) :=\n      congrArg (share (mature - early)) sumEq\n    _ < share replay (replay + early) :=\n      (shareComparison _ _ _ _ lowerTotal upperTotal).mpr\n        (Rat.mul_lt_mul_of_pos_right exceeds earlyPositive)",
+      "summary": "Bound the simulated share among early histories",
+      "name": "Research.earlyReplaySimulatedFloor",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "early-replay-census",
+      "papers": []
+    },
+    "Research.growingCensusAgeBound": {
+      "file": "Research/GrowingCensus.lean",
+      "code": "theorem growingCensusAgeBound (population : Nat → Rat) (g : Rat)\n    (gPositive : 0 < g) (positive : ∀ t, 0 < population t)\n    (growth : ∀ t, g * population t ≤ population (t+1)) (now age : Nat) :\n    share (population now) (population (now+age)) ≤ 1 / g^age := by\n  have gp : 0 < g^age := Rat.pow_pos gPositive\n  have size (n : Nat) : g^n * population now ≤ population (now+n) := by\n    induction n with\n    | zero => simp only [Rat.pow_zero, Rat.one_mul, Nat.add_zero]; exact Rat.le_refl\n    | succ n ih =>\n      have step := growth (now+n)\n      have scale := Rat.mul_le_mul_of_nonneg_left ih (Rat.le_of_lt gPositive)\n      rw [Rat.pow_succ]\n      grind\n  rw [share, ← Rat.not_lt, Rat.lt_div_iff (positive _), Rat.div_def, Rat.mul_assoc,\n    Rat.mul_comm (g^age)⁻¹ (population (now+age)), ← Rat.mul_assoc, ← Rat.div_def,\n    Rat.div_lt_iff gp, Rat.one_mul, Rat.not_lt]\n  simpa only [Rat.mul_comm] using size age",
+      "summary": "Bound the old-site fraction under sustained growth",
+      "name": "Research.growingCensusAgeBound",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "growing-census-youngness",
+      "papers": []
+    },
+    "Research.delayedReportCutoff": {
+      "file": "Research/GrowingCensus.lean",
+      "code": "theorem delayedReportCutoff (p q cohort g : Rat) (cohortPositive : 0 < cohort) :\n    share (p*cohort) (p*cohort + q*(g*cohort)) = share p (p+q*g) := by\n  simpa only [Rat.add_mul, Rat.mul_assoc] using uniformReplication p (p+q*g) cohort cohortPositive",
+      "summary": "Compute the effect of differing reporting delays",
+      "name": "Research.delayedReportCutoff",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "growing-census-youngness",
+      "papers": []
+    },
+    "Research.delayedReportReversal": {
+      "file": "Research/GrowingCensus.lean",
+      "code": "theorem delayedReportReversal (p q cohort g : Rat)\n    (pPositive : 0 < p) (qPositive : 0 < q) (cohortPositive : 0 < cohort)\n    (moreLikely : q < p) (delayPenalty : p < q*g) :\n    share (p*cohort) (p*cohort + q*(g*cohort)) < share 1 2 ∧\n      share 1 2 < share p (p+q) := by\n  rw [delayedReportCutoff p q cohort g cohortPositive, show (2 : Rat) = 1+1 by decide +kernel]\n  refine ⟨?_, ?_⟩\n  · rw [shareComparison _ _ _ _ (by grind) (by decide +kernel)]\n    grind\n  · rw [shareComparison _ _ _ _ (by decide +kernel) (by grind)]\n    grind",
+      "summary": "Show when delay reverses a per-trial majority",
+      "name": "Research.delayedReportReversal",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "growing-census-youngness",
+      "papers": []
+    },
+    "Research.cumulativeReplayYield": {
+      "file": "Research/ReplayYield.lean",
+      "code": "theorem cumulativeReplayYield (work eligible : Nat → Rat) (q yield : Rat)\n    (strict : q < 1) (workNonnegative : ∀ k, 0 ≤ work k)\n    (contracts : ∀ k, work (k+1) ≤ q * work k)\n    (yieldNonnegative : 0 ≤ yield) (yieldCap : ∀ k, eligible k ≤ work k * yield)\n    (n : Nat) :\n    cumulativeDemand eligible n ≤ (work 0 / (1-q)) * yield := by\n  have totals (k : Nat) : cumulativeDemand eligible k ≤ cumulativeDemand work k * yield := by\n    induction k with\n    | zero => simp only [cumulativeDemand, Rat.zero_mul]; exact Rat.le_refl\n    | succ k ih =>\n      have cap := yieldCap k\n      simp only [cumulativeDemand]\n      grind\n  exact Rat.le_trans (totals n)\n    (Rat.mul_le_mul_of_nonneg_right\n      (cumulativeDemandBound work q strict workNonnegative contracts n) yieldNonnegative)",
+      "summary": "Convert a cumulative work ceiling to an eligible replay ceiling",
+      "name": "Research.cumulativeReplayYield",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "replay-yield-ceiling",
+      "papers": []
+    },
+    "Research.contractingReplayCannotDominate": {
+      "file": "Research/ReplayYield.lean",
+      "code": "theorem contractingReplayCannotDominate (work eligible : Nat → Rat)\n    (q yield early mature : Rat) (strict : q < 1)\n    (workNonnegative : ∀ k, 0 ≤ work k)\n    (contracts : ∀ k, work (k+1) ≤ q * work k)\n    (yieldNonnegative : 0 ≤ yield) (yieldCap : ∀ k, eligible k ≤ work k * yield)\n    (insufficient : (work 0 / (1-q)) * yield ≤ mature - early)\n    (n : Nat) (positiveTotal : 0 < early + cumulativeDemand eligible n + mature) :\n    share (early + cumulativeDemand eligible n) (early + cumulativeDemand eligible n + mature)\n      ≤ share 1 2 :=\n  earlyReplayBudgetLimit early (cumulativeDemand eligible n) mature\n    (work 0 / (1-q)) yield positiveTotal\n    (cumulativeReplayYield work eligible q yield strict workNonnegative contracts\n      yieldNonnegative yieldCap n) insufficient",
+      "summary": "Rule out a strict early majority with a replay yield cap",
+      "name": "Research.contractingReplayCannotDominate",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "replay-yield-ceiling",
       "papers": []
     }
   }

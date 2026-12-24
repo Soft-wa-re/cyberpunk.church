@@ -28,7 +28,7 @@ Suppose there is also one observer elsewhere watching an indistinguishable storm
 
 ## Can better evidence settle it?
 
-Evidence equally common in both groups [leaves each answer unchanged]({{ '/when-evidence-beats-multiplicity/' | relative_url }}). More detail about the weather cannot help if both counts retain the same fraction in each group.
+Evidence equally common in both groups [leaves each answer unchanged]({{ '/when-evidence-beats-multiplicity/' | relative_url }}). More detail about the weather cannot help if the same positive fraction survives in both groups under each counting rule.
 
 There is a further wrinkle. If the researchers decide tomorrow to add a fourth experiment, path counting assigns yesterday another unit. Execution counting leaves yesterday alone.
 

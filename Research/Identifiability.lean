@@ -73,4 +73,35 @@ theorem remotePulseComparison (distance : Nat) (remote : 0 < distance) :
   · rw [shiftBoundary, Nat.zero_add]
     simp
 
+/-- Both models use one equally weighted binary seed. One copies the
+seed and one flips the second record. Every one-record score has the same
+expected value, while equality of the two records distinguishes the laws. -/
+theorem jointRecordComparison :
+    let aligned (seed : Bool) := (seed, seed)
+    let opposed (seed : Bool) := (seed, !seed)
+    (∀ score : Bool → Nat,
+      score (aligned false).1 + score (aligned true).1 =
+        score (opposed false).1 + score (opposed true).1) ∧
+    (∀ score : Bool → Nat,
+      score (aligned false).2 + score (aligned true).2 =
+        score (opposed false).2 + score (opposed true).2) ∧
+    (∀ seed, (aligned seed).1 = (aligned seed).2) ∧
+    (∀ seed, (opposed seed).1 ≠ (opposed seed).2) := by
+  dsimp
+  refine ⟨fun _ => rfl, fun _ => Nat.add_comm _ _, fun _ => rfl, ?_⟩
+  intro seed
+  cases seed <;> decide
+
+/-- Two records are made simultaneously at sites 0 and distance. With unit
+propagation speed on an integer line, some receiver between the sites can
+collect both by horizon exactly when the two forward cones overlap. -/
+theorem jointRecordMeeting (distance horizon : Nat) :
+    (∃ site : Nat, site ≤ distance ∧ site ≤ horizon ∧ distance - site ≤ horizon) ↔
+      distance ≤ 2 * horizon := by
+  constructor
+  · rintro ⟨site, between, left, right⟩
+    omega
+  · intro fits
+    exact ⟨distance - horizon, by omega, by omega, by omega⟩
+
 end Research

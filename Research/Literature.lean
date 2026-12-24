@@ -31,14 +31,14 @@ private def kipping : Paper :=
     question := "How much weight should the simulation model itself receive?",
     anchors := ["simulation-argument", "self-location"] }
 
-private def hierarchy : Paper :=
+def hierarchy : Paper :=
   { id := "bibeau-delisle-brassard-2021", title := "Probability and consequences of living inside a computer simulation",
     authors := ["Alexandre Bibeau-Delisle", "Gilles Brassard"], year := 2021,
     venue := "Proceedings of the Royal Society A 477, 20200658", url := "https://arxiv.org/abs/2008.09275v1",
     note := "2020 preprint, equations 9, 11–16. Constant population ratio across levels.",
     topic := "Computation and simulation", view := "population-and-models",
     question := "How does the cost of a simulated environment limit the population it can support?",
-    anchors := ["abundant-compute", "recursive-observer-reproduction"] }
+    anchors := ["abundant-compute", "recursive-observer-reproduction", "uneven-quantum-fidelity"] }
 
 private def branching : Paper :=
   { id := "schwitzgebel-2013", title := "Skepticism, Godzilla, and the Artificial Computerized Many-Branching You",

@@ -38,7 +38,7 @@ This is not a conclusion of the Simulation Argument. It is imported from the phi
 
 Bostrom uses *posthuman* to describe a civilization with capabilities far beyond ours. Such a civilization might convert planetary or astronomical resources into computation. It would not need to simulate every particle in the universe, only the minds of its inhabitants and enough of their environment to make their experiences coherent.[^simulation-faq]
 
-The argument depends on a vast gap between the computation available to a mature civilization and the cost of reproducing one human history. If conscious minds cannot be cheaply reproduced, environments are much more demanding than expected, or physical limits prevent civilizations from accumulating the necessary machinery, the trilemma loses its pressure.
+The argument depends on a vast gap between the computation available to a mature civilization and the cost of reproducing one human history. If conscious minds are costly to reproduce or mature civilizations cannot accumulate the necessary machinery, we have reason to expect fewer large populations of simulated observers. Which alternative follows depends on how much qualifying simulated population civilizations can actually produce.
 
 ### Someone must choose to run them
 

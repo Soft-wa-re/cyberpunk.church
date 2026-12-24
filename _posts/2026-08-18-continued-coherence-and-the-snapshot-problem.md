@@ -25,7 +25,7 @@ Let `E<=t` be everything observed through today, and let `E(t+1)` be another ord
 
 [A coherent continuation favors the model that made it more likely](#argument-map?node=coherence-discriminates-snapshots){:.mapped-claim}. Compare the two models' conditional probabilities for `E(t+1)` given `E<=t`, under the same observation and selection protocol. A snapshot model can lose by predicting little continuation. A model that also produces orderly successors may fare differently.
 
-The successive likelihood ratios multiply. Each is conditioned on the evidence so far, so this update needs no assumption that different days are independent.
+While both models give the observed sequence positive likelihood, the successive likelihood ratios multiply. Each is conditioned on the evidence so far, so this update needs no assumption that different days are independent.
 
 ## What coherence does not tell us
 

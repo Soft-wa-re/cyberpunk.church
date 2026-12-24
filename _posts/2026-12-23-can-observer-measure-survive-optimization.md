@@ -53,4 +53,12 @@ We can [carry an extra count of distinct positions](#argument-map?node=represent
 
 The hard part has moved. **What makes a position distinct before anyone writes a number on it?** Two output addresses are easy to manufacture. We still need an independent account of when they stand for two experiences.
 
+## What a shared archive must keep
+
+Imagine eight laboratories each leave a one-bit result for a later reader. We require the archive to answer a query at any of the eight addresses with no access to the original runs or to other records. Suppose all 256 joint result patterns are possible. Any two patterns that differ at one address must give different saved states, since the reader could ask for exactly that address. [Lean checks that eight storage bits are necessary in this example and sufficient in the general model with one bit per independent result.](#argument-map?node=independent-record-capacity){:.mapped-claim}
+
+If every laboratory always reports the same shared bit, the eight addresses can all read one saved bit. Even physically separate laboratory runs could produce perfectly correlated results. The count of admissible joint patterns, rather than the number of places that can read one, sets the bound here. This is the elementary counting interpretation of bits in information theory. [Shannon](https://www.princeton.edu/~wbialek/rome/refs/shannon_48.pdf)
+
+This gives a conditional route from an [observer census to a resource constraint]({{ '/why-arent-we-in-the-populated-era/' | relative_url }}). If each counted history needs one additional, independently variable record and all those records must remain available at once, a fixed memory budget limits how many such histories the archive can support. We would still need to show that the records are required for those histories, and price their duration or the work of producing them before applying a lifetime yield ceiling.
+
 [Next — The Island Universe →]({{ '/the-island-universe/' | relative_url }})

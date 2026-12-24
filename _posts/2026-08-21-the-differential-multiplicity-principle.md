@@ -18,7 +18,7 @@ Copy every world a thousand times and its class retains the same share. Preferen
 
 Start with a finite distribution `q` after conditioning on the chosen evidence. Let `M` be a nonnegative multiplier with positive overall mean. Reweight each case by `M` and normalize.
 
-For an event `A` with positive mass and positive complement mass, the new probability of `A` is its old probability times `mean(M | A) / mean(M)`. [Its share is unchanged exactly when both classes have the same mean multiplier](#argument-map?node=neutral-multiplicity){:.mapped-claim}. It grows when the multiplier is larger on average inside `A`. The [two-class comparison in Lean]({{ '/research/bostrom-2003/' | relative_url }}#Research.shareEquality) gives the underlying equality and ordering tests.
+For an event `A` with positive mass and positive complement mass, the new probability of `A` is its old probability times `mean(M | A) / mean(M)`. [Its share is unchanged exactly when both classes have the same mean multiplier](#argument-map?node=neutral-multiplicity){:.mapped-claim}. It grows exactly when the average multiplier inside `A` exceeds the average outside it. The [two-class comparison in Lean]({{ '/research/bostrom-2003/' | relative_url }}#Research.shareEquality) gives the underlying cross-product equality and ordering tests. The formulas using conditional means and covariance express this reweighting in probabilistic terms.
 
 **Differential Multiplicity Principle.** [Multiplicity matters when it changes the relative weights relevant to the inference.](#argument-map?node=differential-multiplicity){:.mapped-claim}
 

@@ -40,13 +40,23 @@ B leads in the next generation exactly when **a < 4b**. Starting from 100 units 
 | 2 | 66.76 | 47.02 |
 | 3 | 62.812 | 147.736 |
 
-B gains share well before it takes the lead. The proof distinguishes those two events.
+B gains share well before it takes the lead. The general share criterion compares B’s next share with its current share. The threshold above compares B’s next mass with A’s next mass.
 
 ## Can the children fit?
 
 For a capacity calculation, take the same coefficients as a separate example mapping active units to active units. Price one active A unit at four and one B unit at one. A parent of type B would need 0.2 × 4 + 3 = 3.8 units for output where it had one before. Its row fails the per-parent budget test.
 
 For a fixed nonnegative matrix, [checking both pure parent types is necessary and sufficient to bound every generation by its starting capacity for every mixture](#argument-map?node=architecture-budget){:.mapped-claim}. This assumes parents release their capacity. With expected active counts the bound is on expected demand. Applying it to observer-history weights requires a justified cost per unit of that measure.
+
+## Can any capacity weights work?
+
+Give each type 0.8 same-type children per parent. Let A produce 0.1 B children and B produce 0.5 A children. Each type replaces less than one unit of itself. Could a suitable choice of costs keep the combined process within a fixed budget?
+
+Write *u* for the cost of an active A unit and *v* for the cost of an active B unit. An A parent reserves 0.8*u* for its own type, so 0.1*v* must fit in the remaining 0.2*u*. This requires *v* to cost at most twice *u*. A B parent has 0.2*v* left to pay for 0.5*u*, so *v* must cost at least two and a half times *u*. No positive costs satisfy both demands. Reduce the B-to-A coefficient to 0.4 and the two bounds meet at *v* = 2*u*.
+
+[Lean checks the general criterion for two types that each produce the other.](#argument-map?node=mutual-reproduction-capacity){:.mapped-claim} Both direct coefficients must be below one. The product of the two cross-type coefficients must fit within the product of the two remaining fractions. This tests whether **any** positive linear capacity accounting can work. If a weighting exists, a physical application still needs the actual costs to satisfy the test. If none exists, changing the relative price of the two types cannot make the assumed reproduction schedule feasible for every starting mixture.
+
+At the boundary, even a one-way flow can matter. If both types exactly replace themselves and A also produces any B, the A budget already goes entirely to A replacement. Each generation creates an additional B burden. The matrix is triangular with unit diagonal, so its spectral radius is one, yet its powers grow in the off-diagonal entry. A spectral radius of one can also describe a process with constant capacity, such as exact replacement with no cross-type flow. The difference is whether one persistent type keeps feeding another. [Swart on multitype branching processes](https://staff.utia.cas.cz/swart/lecture_notes/chain23_10_30.pdf#page=92)
 
 ## Which generation are we sampling?
 

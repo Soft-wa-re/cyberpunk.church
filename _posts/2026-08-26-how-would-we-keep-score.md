@@ -18,7 +18,7 @@ We can track ten propositions:
 
 - **C — Engineered consciousness:** A creator can deliberately instantiate a conscious mind.
 - **D — Development:** Experience inside an environment materially contributes to what an artificial mind becomes.
-- **A — Artificial inhabitants:** We are artificial minds rather than biological originals or historical reconstructions.
+- **A — Artificial inhabitants:** We are artificially implemented minds. Whether they reconstruct historical people is a separate question.
 - **N — Nursery:** Our environment was constructed or selected for our development.
 - **S — Safety pressure:** Greater capability and access increase the cost of unsafe deployment enough to justify extraordinary assurance.
 - **J — Joint production:** One rich environment can economically combine development or refinement with safety evaluation.
@@ -64,7 +64,7 @@ A conversion to candidate observer-time might look like:
 
 `active duration × consciousness probability × relative experience rate × reference-class weight`
 
-Only part of that expression is empirical. Consciousness probability and reference-class membership are judgments. Experience rate may not be a coherent scalar across radically different minds.
+Only part of that expression is empirical. Consciousness probability and reference-class membership also require modeling judgments. If consciousness and experience rate vary together, use the rate conditional on consciousness. Experience rate may not be a coherent scalar across radically different minds.
 
 Keep the raw quantities separate. Then vary the uncertain conversions and locate where the conclusion changes.
 

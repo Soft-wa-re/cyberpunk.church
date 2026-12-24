@@ -1,5 +1,5 @@
 import Research.Model
-import Research.Architecture
+import Research.CumulativeBudget
 
 namespace Research.BranchingUniverse
 
@@ -131,6 +131,24 @@ def nodes : List Node := [
     body := "For a fixed nonnegative matrix on active units, the two pure-parent tests characterize preservation of starting capacity in every mixture and finite generation. Expected counts bound expected demand. Observer measure needs a separate cost conversion.",
     epistemics := { status := .accepted, confidence := .high },
     proofs? := some [⟨``Research.generationBudget, .extension, "Characterize bounded concurrent demand"⟩] },
+  { id := "cumulative-reproduction-work", type := .conclusion, article? := some "when-worlds-make-worlds",
+    title := "A concurrent capacity bound can coexist with unbounded total work",
+    body := "If each generation consumes a fresh work budget and demand contracts by at least a fixed factor q below one, total work through any finite depth is at most initial demand divided by one minus q. For two types with mutual reproduction, strict slack gives rational capacity weights and a common contraction factor. Constant per-generation work fits a concurrent cap and still adds up without bound.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.cumulativeDemandBound, .abstraction, "Bound all finite cumulative costs by telescoping the decrease in demand"⟩,
+      ⟨``Research.cumulativeReproductionBudget, .extension, "Apply the bound using the two parent budgets"⟩,
+      ⟨``Research.mutualReproductionContraction, .extension, "Construct rational contraction weights under strict cross-type slack"⟩,
+      ⟨``Research.constantDemandAccumulation, .counterexample, "Exhibit unbounded cumulative demand under a constant concurrent cap"⟩] },
+  { id := "mutual-reproduction-capacity", type := .conclusion, article? := some "the-reproductive-advantage-of-physical-laws",
+    title := "Cross-type reproduction can exhaust every positive capacity weighting",
+    body := "When each type produces the other and the reproduction matrix is nonnegative, some positive capacity weighting bounds every generation exactly when direct reproduction is below replacement in both types and the product of the cross-type coefficients is at most the product of the two direct-reproduction slacks. A one-way flow between types that both replace themselves already defeats such a bound.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.mutualReproductionBudget, .abstraction, "Characterize when both parent budgets admit positive weights"⟩,
+      ⟨``Research.mutualGenerationBudget, .extension, "Compose the weight criterion with the finite generation bound"⟩,
+      ⟨``Research.oneWayCriticalBudget, .counterexample, "Show a critical one-way flow defeats positive capacity weights"⟩,
+      ⟨``Research.oneWayCriticalGrowth, .extension, "Compute the resulting linear growth at every finite generation"⟩] },
   { id := "historical-substitution", type := .hypothesis,
     title := "Could alternative histories substitute for other sites?",
     body := "Substitution requires equivalent outcomes for the objective, sufficient variation and access to the results. Explaining silence also requires a tradeoff suppressing detectable activity here. Partial settlement offers a separate explanation.",
@@ -139,6 +157,15 @@ def nodes : List Node := [
 ]
 
 def edges : List Edge := [
+  { id := "cumulative-work-uses-generation-budget",
+    «from» := "cumulative-reproduction-work", to := "architecture-budget", type := .explains },
+  { id := "cumulative-work-informs-reproduction-convergence",
+    «from» := "cumulative-reproduction-work", to := "reproduction-convergence", type := .explains,
+    note? := some "Finite partial sums of work are uniformly bounded under strict contraction. This is separate from a census of observer histories." },
+  { id := "cumulative-work-uses-mutual-capacity",
+    «from» := "cumulative-reproduction-work", to := "mutual-reproduction-capacity", type := .explains },
+  { id := "mutual-budget-depends-on-generation-budget",
+    «from» := "mutual-reproduction-capacity", to := "architecture-budget", type := .«depends-on» },
   { id := "redundancy-front-depends-on-record-cone",
     «from» := "redundancy-front", to := "record-cone", type := .«depends-on» },
   { id := "redundancy-front-explains-fragment-records",

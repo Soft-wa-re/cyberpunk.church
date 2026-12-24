@@ -9,3 +9,7 @@ Suppose each level has a fixed positive fraction *r* of the previous population.
 The authors assume the [environmental overhead](#argument-map?node=execution-efficiency-bound){:.mapped-claim} covers at least the computing load devoted to further simulations. With positive load and efficiency this places *r* below execution efficiency *e*. Our synthesis with Kipping gives a ceiling of *w × e* if this hierarchy has positive model weight *w* and the alternative contains no simulated people.
 
 **Open question.** Can shared computation change the overhead assumption? The proof supplies no estimate of hardware efficiency.
+
+## Strategic forecasts
+
+The published paper lists strategic planning as a possible use of simulation and considers environments whose resolution varies with local needs. These are motivations and design possibilities. [Published paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC8300600/)
