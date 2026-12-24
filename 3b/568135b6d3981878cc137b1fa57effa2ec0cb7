@@ -1,0 +1,58 @@
+_research/naude-2023.md
+  s_4c414fbab68540::t_4c0326ef3cadf1 1-7
+_research/bibeau-delisle-brassard-2021.md
+  s_4c414fbab68540::t_80ad94c22bdac4 12-14
+  s_4c414fbab68540::t_f2e78f9949f511 15
+Research/InterstellarCompetition.lean
+  s_4c414fbab68540::t_508a9af1c5a6a6 160,215,227,231-233,235,237,240,242
+  s_4c414fbab68540::t_4de012de58495b 187-190
+  s_4c414fbab68540::t_e875cb79bfd847 1-159,161-186,191-214,216-226,228-230,234,236,238-239,241,243-252
+_research/barta-2024.md
+  s_4c414fbab68540::t_4c0326ef3cadf1 1-7
+_research/hanson-1998.md
+  s_4c414fbab68540::t_4c0326ef3cadf1 1-7
+_research/saad-2025.md
+  s_4c414fbab68540::t_4c0326ef3cadf1 1-7
+_research/hanson-et-al-2021.md
+  s_4c414fbab68540::t_4c0326ef3cadf1 1-9
+_research/armstrong-sandberg-2013.md
+  s_4c414fbab68540::t_4c0326ef3cadf1 1-7
+_research/fischer-avrashi-2024.md
+  s_4c414fbab68540::t_4c0326ef3cadf1 1-7
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_d7bb7fac865c9c 432-457,508-511,658-837,2729-2940,3891-3987
+_research/sandberg-2018.md
+  s_4c414fbab68540::t_4c0326ef3cadf1 1-7
+_research/howard-1966.md
+  s_4c414fbab68540::t_4c0326ef3cadf1 1-7
+_research/olson-2015.md
+  s_4c414fbab68540::t_4c0326ef3cadf1 1-7
+Research/Literature.lean
+  s_4c414fbab68540::t_80ad94c22bdac4 34,41
+_research/lempert-popper-bankes-2003.md
+  s_4c414fbab68540::t_4c0326ef3cadf1 1-7
+_research/peherstorfer-willcox-gunzburger-2018.md
+  s_4c414fbab68540::t_4c0326ef3cadf1 1-7
+_research/tan-2026.md
+  s_4c414fbab68540::t_4c0326ef3cadf1 1-7
+_data/library.json
+  s_4c414fbab68540::t_d7bb7fac865c9c 82-96,249-250,263-265,659-660,671-1211
+Research/Map.lean
+  s_4c414fbab68540::t_80ad94c22bdac4 4,1253-1256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3b568135b6d3981878cc137b1fa57effa2ec0cb7",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
