@@ -1,0 +1,35 @@
+_data/library.json
+  s_4c414fbab68540::t_ed31d0d4dbfbf6 14-15,1703,1716-1725,1730
+  s_4c414fbab68540::t_156045a64e2ca2 10-13,16,335,1132,1219,1681-1702,1704-1715,1726-1729
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_ed31d0d4dbfbf6 2456-2459
+  s_4c414fbab68540::t_156045a64e2ca2 306-315,2430-2455,2460-2465,4149-4164
+Research/SolarCompute.lean
+  s_4c414fbab68540::t_7e13cc2460ab28 1-33,36-41,43,46-48,55-56
+  s_4c414fbab68540::t_15cc963fe1ca6d 42,44-45
+  s_4c414fbab68540::t_ed31d0d4dbfbf6 34-35,49-54
+Research/README.md
+  s_4c414fbab68540::t_066e8f76aae77a 58-59,86
+_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md
+  s_4c414fbab68540::t_ed31d0d4dbfbf6 17,21-24,26,30,32,36,38,40,42
+  s_4c414fbab68540::t_156045a64e2ca2 1-16,18-20,25,27-29,31,33-35,37,39,41,43-54
+Research/Cosmology.lean
+  s_4c414fbab68540::t_ed31d0d4dbfbf6 29-30
+  s_4c414fbab68540::t_156045a64e2ca2 9,14-28,220-227,354-357
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ca816dab67ae83dde1401d9e75eea4a14d0aac65",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
