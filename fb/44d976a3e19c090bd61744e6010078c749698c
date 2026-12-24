@@ -1,0 +1,27 @@
+_data/library.json
+  s_4c414fbab68540::t_4ee31d9f95ca4a 321-322,419-420,455-456,532-533
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_4ee31d9f95ca4a 399-411,2310-2327,3368-3389
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_4c414fbab68540::t_a9bb09428d283c 1-27,29-37,40-53,55-56
+  s_4c414fbab68540::t_4ee31d9f95ca4a 28,38-39,54
+Research/Cosmology.lean
+  s_4c414fbab68540::t_4ee31d9f95ca4a 107
+  s_4c414fbab68540::t_a9bb09428d283c 103-106,108-112,182-192,241-246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fb44d976a3e19c090bd61744e6010078c749698c",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
