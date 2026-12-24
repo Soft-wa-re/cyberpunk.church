@@ -1,0 +1,52 @@
+_posts/2026-12-23-which-observers-count.md
+  s_4c414fbab68540::t_36c967674b902a 28,37
+_posts/2026-08-15-are-you-living-in-a-computer-simulation.md
+  s_4c414fbab68540::t_ec97878498ac00 41
+_posts/2026-12-23-the-price-of-another-world.md
+  s_4c414fbab68540::t_36c967674b902a 18,30
+Research/Map.lean
+  s_4c414fbab68540::t_3a50aa0b2a92f9 78,378
+_posts/2026-12-23-when-evidence-beats-multiplicity.md
+  s_4c414fbab68540::t_36c967674b902a 22,37
+_posts/2026-12-23-how-many-times-did-yesterday-happen.md
+  s_4c414fbab68540::t_36c967674b902a 31
+_posts/2026-08-26-how-would-we-keep-score.md
+  s_4c414fbab68540::t_ec97878498ac00 21,67
+_posts/2026-08-14-where-is-everybody.md
+  s_4c414fbab68540::t_ec97878498ac00 23,65
+  s_4c414fbab68540::t_3a50aa0b2a92f9 19,21,96
+_posts/2026-08-22-what-is-an-ai-nursery.md
+  s_4c414fbab68540::t_ec97878498ac00 40,55,59
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_3a50aa0b2a92f9 956,1452
+_posts/2026-08-25-is-our-world-nursery-shaped.md
+  s_4c414fbab68540::t_ec97878498ac00 25,51,57
+_posts/2026-08-16-more-copies-are-not-more-probability.md
+  s_4c414fbab68540::t_08bdcdc1b3ce3a 52
+_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md
+  s_4c414fbab68540::t_cf0d6e13a086a9 28
+_posts/2026-08-20-when-worlds-make-worlds.md
+  s_4c414fbab68540::t_1c5b6aff5a141b 65
+_posts/2026-08-21-the-differential-multiplicity-principle.md
+  s_4c414fbab68540::t_040fddd68a1478 21
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_4c414fbab68540::t_9032bf5b34267f 24,32
+_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md
+  s_4c414fbab68540::t_600a3cab9103f8 43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6eeb560ebc2fe013c7497d3312a30d546ee756a8",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
