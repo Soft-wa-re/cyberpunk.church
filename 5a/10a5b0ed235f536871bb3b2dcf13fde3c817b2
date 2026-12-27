@@ -1,0 +1,49 @@
+Research/AdaptiveCheckpoint.lean
+  s_4c414fbab68540::t_8d8429da28aafd 38
+  s_4c414fbab68540::t_ea698dd75de8d2 1-37,39-51,55-56,60-70,126-127
+  s_4c414fbab68540::t_bcfde6041ab22d 80-82,114,122-124
+  s_4c414fbab68540::t_e9c3c4719153ee 52-54,57-59,71-79,83-113,115-121,125
+Research/SolarCompute.lean
+  s_4c414fbab68540::t_7772ef2c53a7b0 22-35
+Research/README.md
+  s_4c414fbab68540::t_eb6c7c0b19819d 11-12
+  s_4c414fbab68540::t_c8cad939ed2335 13,88
+_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md
+  s_4c414fbab68540::t_b92ee2e6ee9ed4 46-51
+Research/BranchingUniverse.md
+  s_4c414fbab68540::t_4f536070cc9915 9-10
+Research/IndependentRecords.lean
+  s_4c414fbab68540::t_5444ce15ed7dc0 37-54,57-60
+  s_4c414fbab68540::t_ea5900cd174c7f 55-56
+_data/library.json
+  s_4c414fbab68540::t_16b3c16ad5e9cd 12,43-44,74,91-92,95-97,1700-1709,1930-1949,2170-2179,2300-2329
+Research/Architecture.lean
+  s_4c414fbab68540::t_dadfbf86d0a751 61,64-65
+  s_4c414fbab68540::t_5444ce15ed7dc0 26-60,62-63,66
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_16b3c16ad5e9cd 468-470,2440-2443,2588-2595,2602,2755-2758,2833-2841,2845,2847-2857,4428-4433
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_4c414fbab68540::t_62161d5f8d0fb1 46-51
+Research/Cosmology.lean
+  s_4c414fbab68540::t_ca44ffd6fb7cd6 22,82,86-87,168,204-210,355-357,433-434
+  s_4c414fbab68540::t_b6713a1a319329 2,194,201-203
+Research/EverettianSimulation.md
+  s_4c414fbab68540::t_eb6c7c0b19819d 1-2,4,6,8,11,13-14,25,27,29,31,36,40,43,45,47,49,54-59,61,63
+  s_4c414fbab68540::t_06c85a6c0e5943 3,5,7,9-10,12,15-24,26,28,30,32-35,37-39,41-42,44,46,48,50-53,60,62,64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5a10a5b0ed235f536871bb3b2dcf13fde3c817b2",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
