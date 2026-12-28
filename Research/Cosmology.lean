@@ -438,7 +438,7 @@ def views : List View := [
       "observer-history-measure", "measure-rule-unsettled", "branch-allocation"] },
   { id := "the-island-universe", title := "The Island Universe",
     description := "Whether our reachable world could be the whole island, with more distant places supplied as scenery.",
-    nodes := ["reachable-world-scenery", "uneven-quantum-fidelity", "island-factorization", "correlated-islands", "checkpoint-sufficiency", "description-execution-distinction",
+    nodes := ["reachable-world-scenery", "baxter-planetarium", "uneven-quantum-fidelity", "island-factorization", "correlated-islands", "checkpoint-sufficiency", "description-execution-distinction",
       "self-simulation-prerequisites", "spatial-seed-limit", "repeating-pasts"] },
   { id := "the-architecture-of-many-worlds", title := "The Architecture of Many Worlds",
     description := "What observers could detect if only selected quantum histories were ever run.",

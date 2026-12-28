@@ -148,7 +148,8 @@
       "bibeau-delisle-brassard-2021",
       "schwitzgebel-2013",
       "pieri-2021",
-      "wolpert-2025"
+      "wolpert-2025",
+      "baxter-2001"
     ],
     "Cosmology and multiplicity": [
       "garriga-vilenkin-2001"
@@ -303,6 +304,7 @@
         "what-receives-measure",
         "simulation-is-relational",
         "simulation-argument",
+        "where-should-we-expect-to-be",
         "population-and-models",
         "which-observers-count",
         "when-evidence-beats-multiplicity"
@@ -503,6 +505,31 @@
         "wolpert-2025"
       ],
       "focus": "repeating-pasts"
+    },
+    "baxter-2001": {
+      "year": 2001,
+      "view": "the-island-universe",
+      "venue": "Journal of the British Interplanetary Society 54, 210–216",
+      "url": "https://bis-space.com/shop/product/the-planetarium-hypothesis-a-resolution-of-the-fermi-paradox/",
+      "topic": "Computation and simulation",
+      "title": "The Planetarium Hypothesis: A Resolution of the Fermi Paradox",
+      "question": "Could spreading out strain a simulation that makes the sky look empty?",
+      "note": "Review based on the publisher’s abstract.",
+      "id": "baxter-2001",
+      "authors": [
+        "Stephen Baxter"
+      ],
+      "anchors": [
+        "baxter-planetarium"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "the-island-universe"
+      ],
+      "related": [],
+      "focus": "baxter-planetarium"
     },
     "wallace-2012": {
       "year": 2012,
@@ -825,6 +852,7 @@
       "proofs": [],
       "article_views": [
         "where-is-everybody",
+        "where-should-we-expect-to-be",
         "can-you-simulate-a-world-backward",
         "which-observers-count",
         "when-evidence-beats-multiplicity",
@@ -996,6 +1024,7 @@
       "article_views": [
         "worlds-as-history-search",
         "where-is-everybody",
+        "where-should-we-expect-to-be",
         "can-you-simulate-a-world-backward",
         "the-architecture-of-many-worlds",
         "branching-universe",
@@ -1040,6 +1069,7 @@
       "article_views": [
         "worlds-as-history-search",
         "where-is-everybody",
+        "where-should-we-expect-to-be",
         "can-you-simulate-a-world-backward",
         "the-architecture-of-many-worlds",
         "branching-universe",
@@ -1132,6 +1162,7 @@
       ],
       "article_views": [
         "worlds-as-history-search",
+        "where-should-we-expect-to-be",
         "can-a-solar-system-simulate-a-planet",
         "where-does-erased-information-go",
         "can-you-simulate-a-world-backward",
@@ -1179,6 +1210,7 @@
       "proofs": [],
       "article_views": [
         "worlds-as-history-search",
+        "where-should-we-expect-to-be",
         "can-you-simulate-a-world-backward",
         "the-architecture-of-many-worlds",
         "interstellar-competition"
@@ -1222,6 +1254,7 @@
       "proofs": [],
       "article_views": [
         "worlds-as-history-search",
+        "where-should-we-expect-to-be",
         "can-a-solar-system-simulate-a-planet",
         "where-does-erased-information-go",
         "can-you-simulate-a-world-backward",
@@ -1268,6 +1301,7 @@
       "proofs": [],
       "article_views": [
         "where-is-everybody",
+        "where-should-we-expect-to-be",
         "can-you-simulate-a-world-backward",
         "which-observers-count",
         "when-evidence-beats-multiplicity",
@@ -1313,6 +1347,7 @@
       "proofs": [],
       "article_views": [
         "where-is-everybody",
+        "where-should-we-expect-to-be",
         "can-you-simulate-a-world-backward",
         "which-observers-count",
         "when-evidence-beats-multiplicity",

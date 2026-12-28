@@ -36,4 +36,5 @@ Confidence reflects the AI review’s assessment of the evidence for the intende
 | 28 | Why Here? Why Now? | Created | High | Making minds could be a Nursery milestone, but we have yet to show that our timing favors it over ordinary AI development. |
 | 29 | Why Wouldn’t They Tell Us? | Created | Medium | Our ignorance bears on our origins only if a specific account of concealment says which records would disappear and which could show it was wrong. |
 | 30 | Is Our World Nursery-Shaped? | Created | High | Our world’s familiar features do not favor a Nursery over its rivals, and its unexplained scale counts against one. |
+| 31 | Where Should We Expect to Be? | Created | Medium | Our records put some origin models under pressure and leave others indistinguishable. Placing ourselves among them takes a census and predictions for observers with our evidence. |
 | Reference | How Would We Keep Score? | Architecture | High | An observation counts as evidence only if one account expects it more than its reasonable rivals do. |

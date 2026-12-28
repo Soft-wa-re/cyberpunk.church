@@ -2,7 +2,7 @@
 
 An evolving book using Jekyll and the Hacker theme. [Research/Map.lean](Research/Map.lean) assembles the canonical argument graph, including [literature nodes and views](Research/Literature.lean). Lean exports schema v1 JSON for the existing Cytoscape inspector and deterministic layout. Ruby checks article references and writes or compares the export.
 
-The book asks what could have produced our world, what kind of reality we inhabit, and what worlds could emerge from ours. [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) and [The Architecture of Many Worlds](_posts/2026-12-23-the-architecture-of-many-worlds.md) are its foundations. The homepage gives the book order and shorter routes through the two perspectives. The [outline](outline.md) and [research notes](Research/README.md) explain how the chapters and mathematics fit together.
+The book starts with a question about the Created. What could have produced our world, and what could we tell from inside it? The Creators take up the same relationship from the other side by asking what worlds could emerge from ours. [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) opens the book, and [Where Should We Expect to Be?](_posts/2026-12-28-where-should-we-expect-to-be.md) closes it by comparing what different origins would lead us to see. The homepage gives the book order and shorter reading routes. The [outline](outline.md) and [research notes](Research/README.md) explain how the chapters and mathematics fit together.
 
 ## Set up and build
 

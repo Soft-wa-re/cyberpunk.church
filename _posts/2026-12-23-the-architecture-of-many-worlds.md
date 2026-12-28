@@ -8,7 +8,7 @@ argument_graph: epistemic-map
 argument_graph_view: the-architecture-of-many-worlds
 ---
 
-Imagine a photon approaching two paths through a balanced interferometer. Each path would be equally likely if we measured which one it took. Leave the paths coherent and bring them back together, and changing the relative phase can send the photon to a different detector. The list of paths stayed the same. What changed was how their contributions combined.
+An interferometer sends light along two routes and brings them together. A balanced device gives either route equal odds when we measure a photon’s path. Let the routes interfere, and shifting the waves against each other (changing their relative phase) can send the photon to a different detector. The routes stayed the same. How the waves combined changed.
 
 If quantum probabilities are a catalogue of possible next histories and only some are ever pursued, could our measurements tell us from inside?
 

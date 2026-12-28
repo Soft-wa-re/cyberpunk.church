@@ -12,7 +12,7 @@ The [published contents](https://cyberpunk.church/#contents) are generated from 
 
 ## The Architecture of Reality
 
-[The Architecture of Many Worlds](_posts/2026-12-23-the-architecture-of-many-worlds.md) starts from observed quantum structure and asks which parts might be shared by realities with different laws and histories. Locality and joint records then supply examples of what an inhabitant can infer under specified limits on access. The [technical notes](Research/Identifiability.md) trace the results on projected dynamics and distinguishability.
+[The Architecture of Many Worlds](_posts/2026-12-23-the-architecture-of-many-worlds.md) starts from observed quantum structure and asks what we could detect if only selected histories were ever run. [The Island Universe](_posts/2026-12-23-the-island-universe.md) asks whether a new journey could expose a world supplied only as far as we can reach. The experiments in [When Two Labs Compare Notes](_posts/2026-12-23-when-two-labs-compare-notes.md) show what comparing records can reveal. The [technical notes](Research/Identifiability.md) trace the results on projected dynamics and distinguishability.
 
 ## Existence, Measure and Evidence
 
@@ -33,6 +33,8 @@ The [published contents](https://cyberpunk.church/#contents) are generated from 
 ## The Purpose of Worlds
 
 [What Is an AI Nursery?](_posts/2026-08-22-what-is-an-ai-nursery.md) defines one possible purpose for an intentionally selected or constructed world. The chapter compares its engineering rationale with the claims about timing, hiddenness, and apparent scale that would bear on our own origins. Historical replay and research are other possible purposes. The [argument map's history-search branch](https://cyberpunk.church/argument-map/#argument-map?node=worlds-as-history-search) records the separate idea of sampling histories for an endpoint.
+
+[Where Should We Expect to Be?](_posts/2026-12-28-where-should-we-expect-to-be.md) closes the book by comparing what six accounts would lead observers like us to see. It separates results that put particular models under pressure from the missing predictions and census needed to say where we should expect to find ourselves.
 
 ## Research apparatus
 

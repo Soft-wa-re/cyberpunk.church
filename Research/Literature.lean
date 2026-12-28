@@ -76,9 +76,24 @@ private def regions : Paper :=
     question := "Which histories must repeat across space?",
     anchors := ["observer-multiplicity", "continued-coherence"] }
 
-def papers : List Paper := [bostrom, patch, kipping, hierarchy, branching, pieri, wolpert, regions]
+private def baxter : Paper :=
+  { id := "baxter-2001", title := "The Planetarium Hypothesis: A Resolution of the Fermi Paradox",
+    authors := ["Stephen Baxter"], year := 2001,
+    venue := "Journal of the British Interplanetary Society 54, 210–216",
+    url := "https://bis-space.com/shop/product/the-planetarium-hypothesis-a-resolution-of-the-fermi-paradox/",
+    note := "Review based on the publisher’s abstract.",
+    topic := "Computation and simulation", view := "the-island-universe",
+    question := "Could spreading out strain a simulation that makes the sky look empty?",
+    anchors := ["baxter-planetarium"] }
+
+def papers : List Paper := [bostrom, patch, kipping, hierarchy, branching, pieri, wolpert, regions, baxter]
 
 def nodes : List Node := [
+  { id := "baxter-planetarium", type := .hypothesis,
+    title := "An artificial universe could explain an apparently empty sky",
+    body := "Baxter proposes an artificial universe designed to appear empty. In the publisher’s abstract he estimates that a perfect simulation of a coherent human culture spanning about 100 light-years would exceed any generator’s capacity.",
+    epistemics := { status := .open, confidence := .low },
+    sources? := some [baxter.cite] },
   { id := "two-class-replication", type := .conclusion,
     title := "Relative replication determines which share grows",
     body := "For positive rational masses and multipliers, the first of two classes gains share exactly when its multiplier is larger. Our shareComparison and differentialReplication prove this for fixed per-copy weights. No general independence condition follows.",

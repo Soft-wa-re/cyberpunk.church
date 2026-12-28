@@ -7,13 +7,13 @@ layout: default
   {% assign chapters = book | group_by: "section" %}
   {% assign first = book | first %}
   <section class="home__section">
-    <h2>Where could a world come from?</h2>
-    <p>Where could we have come from? What kind of reality do we inhabit? What realities could emerge from ours? These questions belong together. The laws we observe constrain what we can bring into existence. They also constrain what any account of our origins has to explain.</p>
-    <p><strong>The Created</strong> asks what inhabitants can infer from inside their world. <strong>The Creators</strong> asks what a civilization could bring into existence. A world could have an upstream origin and still give rise to worlds of its own.</p>
-    <p>Start with <a href="{{ first.url | relative_url }}">{{ first.title | escape }}</a>. These two shorter routes follow a single question across chapters.</p>
+    <h2>What could have produced our world?</h2>
+    <p>We can look at the sky, compare records and try new experiments. How much can what we find tell us about where we came from? That is the question of <strong>the Created</strong>, and it is where this book begins.</p>
+    <p>The question of <strong>the Creators</strong> starts from the other side. What worlds could a civilization like ours bring into existence, and what would it take to build them? A world can have an origin of its own and still give rise to other worlds.</p>
+    <p>Start with <a href="{{ first.url | relative_url }}">{{ first.title | escape }}</a>, or take one of these shorter routes.</p>
     <ul>
-      <li>Explore origins through <a href="{{ '/the-architecture-of-many-worlds/' | relative_url }}">quantum structure</a>, then <a href="{{ '/when-evidence-beats-multiplicity/' | relative_url }}">what changes the odds</a>.</li>
-      <li>Explore creation through <a href="{{ '/when-worlds-make-worlds/' | relative_url }}">how worlds reproduce</a>, then <a href="{{ '/the-price-of-another-world/' | relative_url }}">what it costs to run another history</a>.</li>
+      <li>For origins, start with <a href="{{ '/the-island-universe/' | relative_url }}">The Island Universe</a>, follow the catalogue of histories in <a href="{{ '/the-architecture-of-many-worlds/' | relative_url }}">The Architecture of Many Worlds</a>, and finish with <a href="{{ '/where-should-we-expect-to-be/' | relative_url }}">Where Should We Expect to Be?</a></li>
+      <li>For creation, read <a href="{{ '/when-worlds-make-worlds/' | relative_url }}">When Worlds Make Worlds</a>, <a href="{{ '/the-price-of-another-world/' | relative_url }}">The Price of Another World</a>, and <a href="{{ '/are-we-building-ai-nurseries/' | relative_url }}">Are We Building AI Nurseries?</a></li>
     </ul>
     <p><a href="{{ '/research/' | relative_url }}">Research library</a> · <a href="{{ site.argument_map.url | relative_url }}">Argument map</a> · <a href="{{ '/how-would-we-keep-score/' | relative_url }}">How Would We Keep Score?</a></p>
   </section>

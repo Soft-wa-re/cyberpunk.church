@@ -13,11 +13,11 @@ Two labs open boxes at the same time. Each finds a black or white card. After en
 
 A simulation that ran each lab separately, sharing only a script, would be caught.
 
-The boxes could be prepared to match every time or to hold opposite colors every time. A fair coin decides the color in the first box. Either notebook looks the same under both preparations. [Once the labs can bring the records together](#argument-map?node=joint-record-access){:.mapped-claim}, one pair tells them which preparation they had.
+Suppose a coin decides the first color. The second box can always match it or always show the opposite. Either notebook looks the same under both rules. [Once the labs compare records](#argument-map?node=joint-record-access){:.mapped-claim}, one pair tells them which rule they had.
 
 ## What the labs found in Delft
 
-In 2015, Bas Hensen and colleagues ran a Bell test on entangled electron spins 1.3 kilometres apart. Each lab randomly chose one of two ways to measure its spin and recorded the setting and result. The labs measured too quickly for a signal from either setting choice to reach the other measurement during that trial. [Hensen et al.](https://arxiv.org/abs/1508.05949)
+In 2015, Bas Hensen and colleagues ran a Bell test on electron spins 1.3 kilometres apart. The spins were entangled, with a shared quantum state that could not be described by treating each spin on its own. Each lab randomly chose one of two settings and recorded the result before any signal about the other lab’s setting could arrive. [Hensen et al.](https://arxiv.org/abs/1508.05949)
 
 The test scores agreement for three pairs of settings and disagreement for the fourth. If each lab follows an advance instruction sheet telling it how to answer its own settings, satisfying the first three rules forces the answers to agree for the fourth pair too. Even if the sheets share information, [the average win rate is at most three quarters](#argument-map?node=bell-coordination){:.mapped-claim} when the four setting pairs are equally likely and chosen independently of the instructions.
 

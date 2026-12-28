@@ -17,4 +17,4 @@ Give every matching witness one ticket and two thirds of the tickets belong to r
 
 The escape is our example of the second correction Nick Bostrom and Marcin Kulczycki made to the Simulation Argument. They ask what happens when we count people with particular evidence about their place in history. [A Patch for the Simulation Argument]({{ '/research/bostrom-kulczycki-2011/' | relative_url }})
 
-A replay count can only bear on our origins once we ask how many people in those replays would remember what we remember. Even then, [one more detail about the escape]({{ '/when-evidence-beats-multiplicity/' | relative_url }}) can change which group we should expect to be in.
+A count of replays can bear on our origins only once we know how often they produce someone who remembers what we remember. Our evidence sets which witnesses enter the comparison.
