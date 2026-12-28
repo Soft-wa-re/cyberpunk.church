@@ -1,0 +1,46 @@
+Research/Map.lean
+  s_4c414fbab68540::t_84d375cb675b9e 237
+_posts/2026-12-23-when-two-labs-compare-notes.md
+  s_4c414fbab68540::t_b9d2cc56b4c26e 26
+  s_4c414fbab68540::t_7af6ac549713e7 14,24
+_posts/2026-12-23-the-island-universe.md
+  s_4c414fbab68540::t_375748bb7bbbfa 4,11,13,17,19,23,25,27,29,31,33
+  s_4c414fbab68540::t_fdc9261a4f4e4b 21
+  s_4c414fbab68540::t_b9d2cc56b4c26e 15
+otherQuestions.md
+  s_4c414fbab68540::t_fdc9261a4f4e4b 59
+Research/Identifiability.md
+  s_4c414fbab68540::t_fdc9261a4f4e4b 19-26,33-35
+  s_4c414fbab68540::t_24a943503a831d 36
+Research/Cosmology.lean
+  s_4c414fbab68540::t_84d375cb675b9e 367-369,396,440-441,444,447
+  s_4c414fbab68540::t_5964cff9a22446 203-207
+missions.md
+  s_4c414fbab68540::t_7af6ac549713e7 11-13
+Research/ChoosingQuantumHistories.md
+  s_4c414fbab68540::t_fdc9261a4f4e4b 10-11
+_posts/2026-08-17-what-receives-measure.md
+  s_4c414fbab68540::t_7af6ac549713e7 14
+_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md
+  s_4c414fbab68540::t_7af6ac549713e7 4,37
+_posts/2026-12-23-the-architecture-of-many-worlds.md
+  s_4c414fbab68540::t_375748bb7bbbfa 4,13,17,19,21,23,25,27,31,33
+  s_4c414fbab68540::t_fdc9261a4f4e4b 15
+  s_4c414fbab68540::t_b9d2cc56b4c26e 29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6a059958c23d96fc2f87e33203623c583e84b9b2",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
