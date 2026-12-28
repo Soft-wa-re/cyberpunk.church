@@ -62,7 +62,7 @@ m_(n+1) = m_n K
 
 [Descendants may produce further descendants, so a census across depths adds the mass of each generation.](#argument-map?node=recursive-observer-reproduction){:.mapped-claim}
 
-In a finite, stationary toy model, the standard spectral-radius test gives a dividing line for the full matrix series. Our results checked in Lean cover finite generations and finite-depth bounds. See [what Lean checks]({{ '/research/' | relative_url }}#what-lean-checks).
+In a finite, stationary toy model, the standard spectral-radius test gives a dividing line for the full matrix series. Our results checked in Lean cover finite generations and finite-depth bounds.
 
 ```text
 spectral radius(K) < 1  -> I + K + K^2 + ... converges

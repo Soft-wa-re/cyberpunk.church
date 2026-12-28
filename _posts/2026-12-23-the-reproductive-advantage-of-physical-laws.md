@@ -64,6 +64,4 @@ Each row counts just one generation. A census that includes parents and grandpar
 
 These numbers are chosen examples. We have no measured transition rates for universes. The useful result is a constraint on what we would need to learn. Total fertility alone cannot tell us which laws we should expect to see when parents can produce worlds unlike themselves.
 
-[Return to the sampling question →]({{ '/which-observers-count/' | relative_url }})
-
 [Next — In Defense of Simulating with Quantum Mechanics →]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }})

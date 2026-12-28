@@ -34,7 +34,7 @@ The simulated group has a strict majority whenever
 
     (N − 1) × PfA > QC
 
-This is our finite sufficient condition. When the simulated count equals the guaranteed minimum, the inequality is also necessary. If the inequality fails, extra copies beyond the guaranteed minimum might still be enough. The library explains [what Lean checks]({{ '/research/' | relative_url }}#what-lean-checks) in a counting argument like this one.
+This is our finite sufficient condition. When the simulated count equals the guaranteed minimum, the inequality is also necessary. If the inequality fails, extra copies beyond the guaranteed minimum might still be enough.
 
 ## A detail we left out
 
@@ -44,6 +44,6 @@ If every replay preserves the side of the door too, each archived witness contri
 
 Suppose one of the twenty simulated witnesses was inside, compared with five of the ten originals. Among everyone who remembers the escape, two thirds are simulated. Among those who remember it **from inside**, only one sixth are.
 
-For a reader with the finer evidence, the coarse majority has reversed. Bostrom and Kulczycki’s patch assumes that we have no further evidence that would let us tell we are original. They call this the no-defeater premise. In our example, remembering which side of the door we stood on gives us just such a reason to favor the original group.
+For a reader with the finer evidence, the coarse majority has reversed. Bostrom and Kulczycki’s patch assumes that we have no further evidence that would let us tell we are original. They call this the no-defeater premise. Here, remembering that we stood inside favors the original group. Remembering that we stood outside favors the simulated group, which has 19 of the 24 witnesses on that side.
 
 [Next — When Evidence Beats Multiplicity →]({{ '/when-evidence-beats-multiplicity/' | relative_url }})

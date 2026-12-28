@@ -23,7 +23,7 @@ Measure distance *D* in light-years and speed *v* as a fraction of light speed. 
 
 The query and reply take two further light crossings. Even with instantaneous responses, [the reply arrives strictly before the front exactly when the front travels below one third of light speed](#argument-map?node=front-warning-window){:.mapped-claim}. At one third, they arrive together. Doubling the distance doubles all three times and leaves their order unchanged.
 
-The cutoff is about this particular exchange. A message sent before launch could give more notice. A front that only becomes recognizable late could give less. A changing speed, moving endpoints, or cosmological expansion needs a different calculation. The timing result is for this stationary model. See [what Lean checks]({{ '/research/' | relative_url }}#what-lean-checks).
+The cutoff is about this particular exchange. A message sent before launch could give more notice. A front that only becomes recognizable late could give less. A changing speed, moving endpoints, or cosmological expansion needs a different calculation. The timing result is for this stationary model.
 
 ## What a quiet sky can tell us
 

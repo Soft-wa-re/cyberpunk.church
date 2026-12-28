@@ -78,7 +78,7 @@ The argument graph should make the causal boundaries visible:
 
 - which conclusions depend on which claims;
 - where observations enter;
-- which edges are logical, evidential, or merely explanatory (see [what Lean checks]({{ '/research/' | relative_url }}#what-lean-checks) when a formal result is attached);
+- which edges are logical, evidential, or merely explanatory;
 - which specific result would raise or lower each node;
 - which claims concern rational Nursery design and which concern our own origin.
 
