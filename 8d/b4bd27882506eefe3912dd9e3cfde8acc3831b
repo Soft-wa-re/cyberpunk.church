@@ -1,0 +1,23 @@
+_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md
+  s_4c414fbab68540::t_ccf875bb4e15ce 34-58,61,85
+Research/Cosmology.lean
+  s_4c414fbab68540::t_fb2b9eb53332c6 18,20
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_c7ead2390a6da9 2456,2461
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8db4bd27882506eefe3912dd9e3cfde8acc3831b",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
