@@ -1439,7 +1439,7 @@
    "body":
    "Given a suitable preparation procedure and a way to recognize successful outcomes, amplitude amplification can provide a quadratic improvement over repeated independent sampling. It does not make exponentially rare histories free or supply the success criterion by itself."},
   {"type": "claim",
-   "title": "Free postselection would be extraordinarily powerful",
+   "title": "Quantum computation with free postselection has the power of PP",
    "sources":
    [{"url": "https://arxiv.org/abs/quant-ph/0412187",
      "title":
@@ -1454,7 +1454,7 @@
     {"value": "Useful limit, not a proposed physical resource",
      "type": "qualitative"}},
    "body":
-   "Postselection formalizes conditioning on a chosen measurement outcome, but treating arbitrary postselection as a free operation yields computational power beyond ordinary quantum computation. It is a boundary case, not an available history-search mechanism."},
+   "Free postselection lets a quantum computer condition on a chosen measurement outcome of nonzero probability at no cost. That model has the power of PP. PP contains ordinary bounded-error quantum computation (BQP), and the containment is widely believed to be strict. Whether it is strict remains open. Free postselection is an idealized resource for history search."},
   {"type": "objection",
    "title":
    "Representing many histories does not make rare-history search cheap",
@@ -1867,10 +1867,10 @@
    "title": "Artificial cognitive activity is growing rapidly",
    "sources":
    [{"url":
-     "https://blog.google/intl/fr-fr/nouvelles-de-lentreprise/technologie/sundar-pichai-io-2026/",
-     "title": "Google I/O 2026",
+     "https://blog.google/intl/en-africa/products/explore-get-answers/sundar-pichai-io-2026/",
+     "title": "Google I/O 2026 opening keynote",
      "note":
-     "Google reported more than 3.2 quadrillion tokens processed across its AI surfaces in May 2026."},
+     "In May 2026, Google reported that it was processing more than 3.2 quadrillion tokens a month across its platforms."},
     {"url": "https://openai.com/global-affairs/new-economic-analysis/",
      "title": "OpenAI economic analysis",
      "note":
