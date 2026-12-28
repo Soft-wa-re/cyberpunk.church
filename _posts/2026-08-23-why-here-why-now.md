@@ -2,17 +2,15 @@
 layout: post
 title: "Why Here? Why Now?"
 date: "2026-08-23"
-section: "World Purposes"
-order: 2
+section: "The Purpose of Worlds"
+order: 28
 argument_graph: epistemic-map
 argument_graph_view: why-here-why-now
 tags:
   - AI Nursery
 ---
 
-A good hypothesis should constrain the observer who proposes it.
-
-It is easy to imagine that we inhabit an artificial world. It is harder to explain why inhabitants like us should appear at this point in its history: within decades of the first serious attempts to create broadly capable artificial agents and decide when they are safe to deploy.
+We find ourselves within decades of the first serious attempts to create broadly capable artificial agents and decide when they are safe to deploy. To use that timing as evidence about our origins, a model should say when observers with evidence like ours would expect to find themselves.
 
 Perhaps that timing means nothing. Every generation experiences itself as the present, and technological observers naturally find themselves near some technological frontier.
 
@@ -26,7 +24,7 @@ Its authors define a narrow class of civilization—expanding, persistent, and v
 
 The powerful move is to treat our position as data.
 
-We should do the same with the Nursery. Define the strict mechanism, locate ourselves within it, and say what observations should change it.
+A Nursery origin model would need the same ingredients. First specify the mechanism. Then ask what it and its alternatives predict about where in history observers would find themselves.
 
 The Alignment Nursery mechanism is:
 
@@ -40,13 +38,13 @@ Our timing gives us a chance to observe the [proposed engineering mechanism]({{ 
 
 ## Why don't we know?
 
-Our epistemic position contains another fact: no external operator has made itself unmistakable.
+In the world we observe, there has been no unmistakable announcement by an upstream agent. Even a constructed world could have no one in a position to make one.
 
 There are at least three broad explanations:
 
-1. There is no external operator.
-2. There is one, but our knowledge is irrelevant to the environment's purpose.
-3. There is one, and some ignorance preserves the value of the process.
+1. There is no agent able to communicate with the inhabitants.
+2. An agent could communicate, but the purpose provides no reason to announce itself.
+3. An agent keeps the inhabitants unaware because that preserves some value of the process.
 
 The third possibility is tempting for an Alignment Nursery, but it needs a causal ladder.
 
@@ -56,11 +54,9 @@ Second, it may hide the **test boundary**. An agent that distinguishes evaluatio
 
 Third, it may hide the **purpose** of a long developmental process when knowing that purpose would reorganize behavior around pleasing the evaluator.
 
-Only then do we reach the strongest claim: hiding the **nature of the environment itself**. That step follows only if knowing the world is artificial would materially contaminate the safety evidence and if cheaper forms of blinding would not work.
+Only then do we reach the strongest claim: hiding the **nature of the environment itself**. That step needs two premises. Knowing the world's origin would have to alter the safety evidence, and the narrower forms of blinding available to that evaluator would have to be insufficient.
 
-Current evidence supports the lower rungs, not the final one. OpenAI reports that models are increasingly able to recognize evaluations and that deployment-like simulations reduce this effect.[^deployment-simulation] Anthropic has demonstrated, in controlled settings, behavior that changed when a model believed its responses affected training.[^alignment-faking]
-
-[These studies support the case for less recognizable tests](#argument-map?node=evaluation-realism-pressure){:.mapped-claim} in their settings. Extending that case to a lifetime, a civilization, or ignorance of reality would require further evidence.
+[Current evaluations support the case for less recognizable tests in particular settings](#argument-map?node=evaluation-realism-pressure){:.mapped-claim}. They show why cues about a test or about training can matter.[^deployment-simulation][^alignment-faking] The [engineering examples]({{ '/are-we-building-ai-nurseries/' | relative_url }}) concern recognizable evaluations. Extending them to a lifetime, a civilization, or ignorance of the world's origin requires further evidence.
 
 ## Preventing a self-sealing hypothesis
 
@@ -74,15 +70,7 @@ To prevent that, each layer of hiddenness needs its own possible failure:
 - Hidden purpose weakens if knowing the purpose does not change safety-relevant behavior.
 - A hidden artificial world weakens if the lower-cost forms of blinding are sufficient.
 
-The order matters. Evidence for one rung should not leak upward into all the others.
-
-## Why now is useful
-
-Our historical position is not proof that we are near the output of a Nursery.
-
-It is useful because we are beginning to generate a time series.
-
-[The evidence ledger]({{ '/how-would-we-keep-score/' | relative_url }}) records which engineering observations would strengthen or weaken each link.
+Our historical position lets us watch one civilization confront the engineering problem. A model that uses our ignorance as evidence about origins still needs to specify which layer is hidden, why it matters, and what evidence could count against it.
 
 ## Notes
 

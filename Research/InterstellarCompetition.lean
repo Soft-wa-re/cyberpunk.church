@@ -216,7 +216,7 @@ def nodes : List Node := [
     sources? := some [paradox.cite] },
   { id := "early-replay-census", type := .conclusion, article? := some "why-arent-we-in-the-populated-era",
     title := "Replay can make early observations typical only by covering the census deficit",
-    body := "In a finite census with original early mass E, original mature mass M, and replay mass R only in the early group, the early group has a strict majority exactly when R exceeds M − E. If M exceeds positive E and replay achieves that majority, the replay share within the early group exceeds (M − E) / M. A bound on eligible replay mass can rule out the explanation.",
+    body := "In a finite census with original early mass E, original mature mass M, and replay mass R only in the early group, the early group has a strict majority exactly when R exceeds M − E. Originals are the compared source histories outside the replays. If M exceeds positive E and replay achieves that majority, the replay share within the early group exceeds (M − E) / M. A bound on eligible replay mass can rule out a replay majority in that census.",
     epistemics := { status := .accepted, confidence := .high,
                     premises? := some "The census is finite, uses one observer-measure rule, and counts replay only in the early group. The mature-to-early ratio and eligible yield are open.",
                     empiricalSupport? := some "Available observations do not establish either a population of mature extraterrestrial observers or a count of eligible replay histories." },
@@ -242,7 +242,7 @@ def nodes : List Node := [
       ⟨``Research.contractingReplayCannotDominate, .synthesis, "Rule out a strict early majority with a replay yield cap"⟩] },
   { id := "earliness-and-replay", type := .hypothesis,
     title := "An expansionist civilization could replay its pre-expansion era",
-    body := "Saad considers an early grabby civilization that replays parts of its ancestry. Such replays could help explain why simulated inhabitants see cosmic earliness and no grabby phase. The motive for replay and the census of matching observers are additional premises.",
+    body := "Saad considers an early grabby civilization that replays parts of its ancestry. Such replays could help explain why simulated inhabitants see cosmic earliness and no grabby phase. Using this as an origin explanation requires an allocation policy that runs the replays, conscious observers whose evidence matches ours, and a census comparing them with competing sources of the same evidence.",
     epistemics := { status := .open, confidence := .low },
     sources? := some [earliness.cite, paradox.cite] },
   { id := "competitive-forecasting", type := .hypothesis,
@@ -281,7 +281,7 @@ def edges : List Edge := [
     «from» := "expansion-race-resources", to := "competitive-forecasting", type := .supports,
     note? := some "Forecasts and industrial investment can draw on the same scarce resources." },
   { id := "grabby-deadline-informs-competitive-forecasting",
-    «from» := "grabby-origin-deadline", to := "competitive-forecasting", type := .supports,
+    «from» := "grabby-origin-deadline", to := "competitive-forecasting", type := .explains,
     note? := some "Expansion supplies a reason for urgency. The benefit from forecasting another civilization is a separate conjecture." },
   { id := "stale-evidence-informs-competitive-forecasting",
     «from» := "stale-contact-evidence", to := "competitive-forecasting", type := .explains,
@@ -311,7 +311,7 @@ def edges : List Edge := [
     «from» := "forecast-fidelity", to := "uneven-quantum-fidelity", type := .explains,
     note? := some "A forecast target and an inhabitant's accessible responses are distinct requirements on fidelity." },
   { id := "competitive-forecasting-alternates-with-historical-substitution",
-    «from» := "competitive-forecasting", to := "historical-substitution", type := .«alternative-to»,
+    «from» := "competitive-forecasting", to := "historical-substitution", type := .explains,
     note? := some "Forecasting may improve expansion decisions and still compete with expansion for resources." },
   { id := "competitive-forecasting-explains-history-search",
     «from» := "competitive-forecasting", to := "worlds-as-history-search", type := .explains },
@@ -339,7 +339,8 @@ def edges : List Edge := [
   { id := "earliness-replay-depends-on-observer-gap",
     «from» := "earliness-and-replay", to := "competition-observer-gap", type := .«depends-on» },
   { id := "earliness-replay-depends-on-grabby-deadline",
-    «from» := "earliness-and-replay", to := "grabby-origin-deadline", type := .«depends-on» }
+    «from» := "earliness-and-replay", to := "grabby-origin-deadline", type := .explains,
+    note? := some "An independent-origin deadline constrains when sources arise. An earliness comparison also depends on how many mature observers and replay inhabitants enter the census." }
 ]
 
 def view : View :=
@@ -357,7 +358,7 @@ def frontierView : View :=
 
 def forecastView : View :=
   { id := "how-much-of-a-civilization-must-we-simulate",
-    title := "How Much of a Civilization Must We Simulate?",
+    title := "How Much of a Rival Must We Simulate?",
     description := "An exact test for when refining a forecast can improve a decision.",
     nodes := ["front-warning-window", "two-front-computation-window", "frontier-forecast-budget",
       "competitive-forecasting", "forecast-decision-value",

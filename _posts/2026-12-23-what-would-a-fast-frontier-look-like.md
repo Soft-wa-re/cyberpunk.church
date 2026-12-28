@@ -1,13 +1,13 @@
 ---
 layout: post
 title: "What Would a Fast Frontier Look Like?"
-section: "Interstellar Competition"
-order: 1
+section: "Civilization and Cosmic Silence"
+order: 23
 argument_graph: epistemic-map
 argument_graph_view: what-would-a-fast-frontier-look-like
 ---
 
-A civilization 50 light-years away begins to expand. At the same moment it emits a signal we can recognize. The signal takes 50 years to reach us. If the expansion front travels at nine tenths the speed of light, it reaches us about five and a half years after the signal.
+Imagine that a civilization 50 light-years from Earth begins to expand. At the same moment it emits a signal our astronomers can recognize. The signal takes 50 years to reach Earth. If the expansion front travels at nine tenths the speed of light, it reaches Earth about five and a half years after the signal.
 
 We would have time to see it coming. Would we have time to get an answer?
 
@@ -27,7 +27,7 @@ The cutoff is about this particular exchange. A message sent before launch could
 
 ## What a quiet sky can tell us
 
-[Hanson and colleagues' grabby-aliens model](https://arxiv.org/abs/2102.01522) asks what the universe would look like if some civilizations spread rapidly, visibly altered their territories, and prevented new independent civilizations from arising inside them. A world like ours then has to arise before the [local deadline imposed by expansion](#argument-map?node=grabby-origin-deadline){:.mapped-claim}. Light from a distant origin can still be on its way even when much of the surrounding universe has changed. Faster fronts can give independent observers less time to see one coming.
+[Hanson and colleagues' grabby-aliens model](https://arxiv.org/abs/2102.01522) asks what the sky would look like if some civilizations spread rapidly, visibly altered their territories, and prevented new independent civilizations from arising inside them. In that model an independently emerging civilization has to arise before the [local deadline imposed by expansion](#argument-map?node=grabby-origin-deadline){:.mapped-claim}. Light from a distant origin can still be on its way even when much of the surrounding universe has changed. Faster fronts can give independent observers less time to see one coming.
 
 That is a selection effect within a model. It takes assumptions about how often expansionists arise, how their presence becomes visible, and how our own arrival was sampled to turn it into a prediction about the sky. [Olson's cosmological work](https://arxiv.org/abs/1411.4359) studies how such fronts compete and become visible in an expanding universe. His [study of observing an expanding civilization](https://arxiv.org/abs/1608.07522) asks what the resulting head start could mean for a younger civilization.
 
@@ -45,10 +45,8 @@ This gives the location of computing a role in the explanation. A large installa
 
 ## What would a forecast buy?
 
-From the incumbent's side, the same light delay makes a potential rival's observed stage an old fact. A report of early space industry may leave open whether the rival now runs autonomous factories off its home world. If the next observation arrives after an investment decision is due, [a forecast could help the incumbent choose with the evidence it has](#argument-map?node=competitive-forecasting){:.mapped-claim}.
+Now take the perspective of an expanding civilization deciding how to respond to a potential rival. The stage it observes is already in the past. A report of early space industry may leave open whether the rival now runs autonomous factories off its home world. If the next observation arrives after an investment decision is due, [a forecast could help the incumbent choose with the evidence it has](#argument-map?node=competitive-forecasting){:.mapped-claim}.
 
 A short deadline creates an incentive for a forecast that can improve the choice in time. Start with a coarse model of industry and growth. Ask which decisions would actually change if the model became more detailed. A forecast that gives the same choice across every plausible path can be useful and inexpensive. If the choice hinges on how institutions adopt or constrain autonomous machines, a model may need to resolve more of what happens inside the civilization.
 
-That is the next question. **How much of another civilization must a forecast reproduce before it can change a real decision?**
-
-[Next — How Much of a Civilization Must We Simulate? →]({{ '/how-much-of-a-civilization-must-we-simulate/' | relative_url }})
+The deadline tells the incumbent how long it has to calculate. The decision tells it what the forecast must resolve.

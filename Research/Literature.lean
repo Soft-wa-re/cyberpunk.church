@@ -92,7 +92,7 @@ def nodes : List Node := [
 
   { id := "common-population-estimate", type := .claim,
     title := "Can a common ancestral population stand in for both groups?",
-    body := "Bostrom's original estimate uses the same H in simulated and base counts. With survival fraction p and mean runs N per posthuman civilization, originalCancellation verifies the reduction to pN/(pN+1) for positive H. Its adequacy for unequal populations is disputed.",
+    body := "Bostrom's original estimate uses the same H in replayed and source populations. With survival fraction p and mean runs N per posthuman civilization, originalCancellation verifies the reduction to pN/(pN+1) for positive H. Its adequacy for unequal populations is disputed.",
     epistemics := { status := .tentative, confidence := .low },
     proofs? := some [
       ⟨``Research.originalCancellation, .translation, "Cancel a common ancestral population"⟩],
@@ -125,7 +125,7 @@ def nodes : List Node := [
 
   { id := "equal-reality-weights", type := .assumption,
     title := "Kipping's existence-only comparison gives each reality equal weight",
-    body := "Within the simulation model, sample N simulated realities and one base reality uniformly. The physical-only alternative has no simulated observers. Give both models equal prior odds and equal positive likelihood for existence. Whether these choices describe our evidence is open.",
+    body := "Within Kipping’s simulation model, sample N simulated realities and one unsimulated root uniformly. The alternative includes only the unsimulated reality. Give both models equal prior odds and equal positive likelihood for existence. Whether these choices describe our evidence is open.",
     epistemics := { status := .open, confidence := .low },
     sources? := some [kipping.cite] },
 
@@ -151,7 +151,7 @@ def nodes : List Node := [
 
   { id := "finite-descendant-share", type := .conclusion,
     title := "A finite hierarchy bounds the descendant share",
-    body := "At positive base population and constant positive ratio r between adjacent generations, recursiveBound verifies that descendants account for less than r of total population. The ceiling is useful when r is below one. No physical estimate of r is assumed.",
+    body := "At positive starting population and constant positive ratio r between adjacent generations, recursiveBound verifies that descendants account for less than r of total population. The ceiling is useful when r is below one. No physical estimate of r is assumed.",
     epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.recursiveBound, .translation, "Bound the simulated share at finite depth"⟩,
@@ -186,7 +186,7 @@ def nodes : List Node := [
 
   { id := "cost-frequency-premise", type := .hypothesis,
     title := "Will cheaper simulations actually run more often?",
-    body := "Pieri's weak heuristic assigns n times as many runs to the cheapest class as to a class costing n times more. weakSimplicity verifies only that common normalization preserves this ratio for positive denominator counts. A budget alone supplies no allocation policy.",
+    body := "Pieri's weak heuristic assigns n times as many runs to the cheapest class as to a class costing n times more. weakSimplicity verifies only that common normalization preserves this ratio for positive denominator counts. Inferring how often observers find themselves in either class additionally requires an allocation policy and a rule for which conscious histories count.",
     epistemics := { status := .open, confidence := .low },
     proofs? := some [
       ⟨``Research.weakSimplicity, .restricted, "Preserve the count ratio under normalization"⟩],
@@ -269,13 +269,15 @@ def edges : List Edge := [
   { id := "cost-frequency-premise-explains-simulation-replication-advantage",
     «from» := "cost-frequency-premise", to := "simulation-replication-advantage", type := .explains },
   { id := "checkpoint-savings-supports-branch-allocation",
-    «from» := "checkpoint-savings", to := "branch-allocation", type := .supports },
+    «from» := "checkpoint-savings", to := "branch-allocation", type := .explains,
+    note? := some "Saving work changes what a builder can afford. Inferring a shift in observer measure requires an allocation policy and a rule for shared histories." },
   { id := "branch-allocation-assumes-cost-frequency-premise",
     «from» := "branch-allocation", to := "cost-frequency-premise", type := .assumes },
   { id := "branch-allocation-depends-on-multiplicity-not-probability",
     «from» := "branch-allocation", to := "multiplicity-not-probability", type := .«depends-on» },
   { id := "repeating-pasts-supports-observer-multiplicity",
-    «from» := "repeating-pasts", to := "observer-multiplicity", type := .supports },
+    «from» := "repeating-pasts", to := "observer-multiplicity", type := .explains,
+    note? := some "The counting proof guarantees a repeated label. Whether that label captures an observer and the observer’s evidence depends on the model." },
   { id := "designated-history-limit-supports-multiplicity-not-probability",
     «from» := "designated-history-limit", to := "multiplicity-not-probability", type := .supports },
   { id := "alternative-futures-depends-on-repeating-pasts",

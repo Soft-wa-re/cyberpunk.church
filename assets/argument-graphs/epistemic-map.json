@@ -39,7 +39,7 @@
     "boltzmann-snapshot-problem"],
    "id": "continued-coherence",
    "description":
-   "How sequentially coherent evidence can reject ephemeral observer models without distinguishing a faithful persistent simulation from a persistent base world."},
+   "What continued coherence tells an observer about persistence, and when that evidence leaves upstream implementation open."},
   {"title": "Simulation Is a Relationship",
    "nodes":
    ["simulation-relational",
@@ -53,7 +53,7 @@
     "research-simulation"],
    "id": "simulation-is-relational",
    "description":
-   "The distinctions among causal ancestry, implementation, construction, control, and base status—and why upstream position supplies no automatic anthropic weight."},
+   "The shared foundation for what worlds can produce and what inhabitants can infer about their origins."},
   {"title": "When Worlds Make Worlds",
    "nodes":
    ["world-reproduction",
@@ -236,6 +236,7 @@
     "hidden-purpose",
     "hiddenness-self-sealing",
     "excess-world",
+    "host-child-laws",
     "compatibility-not-evidence",
     "current-verdict"],
    "id": "is-our-world-nursery-shaped",
@@ -243,7 +244,11 @@
    "A comparison of the strict Alignment Nursery's safety mechanism with natural development, other simulations, and observations that could raise or lower it."},
   {"title": "How Would We Keep Score?",
    "nodes":
-   ["nursery-question",
+   ["evidence-ledger",
+    "coherence-discriminates-snapshots",
+    "checkpoint-savings",
+    "fermi-constraint",
+    "nursery-question",
     "alignment-question",
     "engineered-consciousness",
     "development-matters",
@@ -261,11 +266,10 @@
     "observer-census",
     "incommensurable-counts",
     "reference-class",
-    "evidence-ledger",
     "current-verdict"],
    "id": "how-would-we-keep-score",
    "description":
-   "The separable Nursery and alignment-safety claims, directional updates, observer census, and evidence discipline needed before attempting a single probability."},
+   "A shared method for recording observations, model assumptions, evidence, and revisions, with the Alignment Nursery as a worked example."},
   {"title": "Civilizations, observers and model uncertainty",
    "nodes":
    ["simulation-argument",
@@ -357,7 +361,7 @@
    "id": "when-two-labs-compare-notes",
    "description":
    "How bringing records together can expose a law that each observer alone cannot see."},
-  {"title": "Which Observers Count?",
+  {"title": "Who Counts as a Witness?",
    "nodes":
    ["matching-histories",
     "faithful-evidence",
@@ -397,12 +401,15 @@
     "archive-budget",
     "past-counts",
     "checkpoint-savings",
+    "checkpoint-sufficiency",
+    "alternative-futures",
     "cost-frequency-premise",
     "physical-reproduction-cost",
     "branch-allocation",
     "description-execution-distinction"],
    "id": "the-price-of-another-world",
-   "description": "Compare execution budgets with proposed observer weights."},
+   "description":
+   "What a saved state must retain, what sharing can save, and why cost alone does not determine observer weight."},
   {"title": "Can Observer Measure Survive Optimization?",
    "nodes":
    ["branching-conflict",
@@ -427,22 +434,26 @@
     "correlated-islands",
     "checkpoint-sufficiency",
     "description-execution-distinction",
-    "self-simulation-prerequisites"],
+    "self-simulation-prerequisites",
+    "spatial-seed-limit",
+    "repeating-pasts"],
    "id": "the-island-universe",
    "description":
-   "Local dynamics, shared inputs and the limits of observed agreement."},
+   "Local dynamics, repeated trajectories, and the limits of observed agreement."},
   {"title": "The Architecture of Many Worlds",
    "nodes":
-   ["checkpoint-sufficiency",
-    "spatial-seed-limit",
-    "alternative-futures",
-    "repeating-pasts",
-    "island-factorization",
-    "checkpoint-savings",
-    "observer-multiplicity",
-    "physical-reproduction-cost"],
+   ["quantum-architecture-conjecture",
+    "quantum-history-space",
+    "path-integral-history-weighting",
+    "phase-memory",
+    "emergent-branches",
+    "fragment-records",
+    "formal-machinery-not-design-evidence",
+    "simulation-relational",
+    "host-child-laws"],
    "id": "the-architecture-of-many-worlds",
-   "description": "When does a shared past suffice to produce the future?"},
+   "description":
+   "What quantum experiments reveal about alternatives, and what structure worlds with different dynamics might share."},
   {"title": "The Reproductive Advantage of Physical Laws",
    "nodes":
    ["type-selection",
@@ -539,7 +550,7 @@
    "id": "what-would-a-fast-frontier-look-like",
    "description":
    "Visibility, arrival and the window for a conversation before a front reaches us."},
-  {"title": "How Much of a Civilization Must We Simulate?",
+  {"title": "How Much of a Rival Must We Simulate?",
    "nodes":
    ["front-warning-window",
     "two-front-computation-window",
@@ -685,7 +696,7 @@
    "note": "Chapter 2, publisher’s synopsis. Interpretive framework.",
    "id": "wallace-2012",
    "authors": ["David Wallace"],
-   "anchors": ["checkpoint-sufficiency"]},
+   "anchors": ["emergent-branches"]},
   {"year": 2024,
    "view": "branching-universe",
    "venue": "Quantum 8, 1494 · 10 October",
@@ -699,7 +710,7 @@
    "id": "touil-2024",
    "authors":
    ["Akram Touil", "Fabio Anza", "Sebastian Deffner", "James P. Crutchfield"],
-   "anchors": ["checkpoint-sufficiency"]},
+   "anchors": ["emergent-branches"]},
   {"year": 2006,
    "view": "branching-universe",
    "venue": "Physical Review A 73, 062310",
@@ -712,7 +723,7 @@
    "The random and singly branching ensembles. Our decoder requires perfect recovery.",
    "id": "blume-kohout-zurek-2006",
    "authors": ["Robin Blume-Kohout", "Wojciech H. Zurek"],
-   "anchors": ["island-factorization"]},
+   "anchors": ["fragment-records"]},
   {"year": 1998,
    "view": "branching-universe",
    "venue": "Fourth Drexel Conference proceedings · preprint 1995",
@@ -725,7 +736,7 @@
    "Conditions (1) and (2) in the abstract concern allowable extensions and persistence of records.",
    "id": "gell-mann-hartle-1998",
    "authors": ["Murray Gell-Mann", "James B. Hartle"],
-   "anchors": ["checkpoint-sufficiency"]},
+   "anchors": ["phase-memory"]},
   {"year": 2003,
    "view": "branching-universe",
    "venue": "Physical Review Letters 91, 147902",
@@ -1047,7 +1058,7 @@
    "id": "persistent-simulation",
    "epistemics": {"status": "open", "confidence": "low"},
    "body":
-   "A faithful implementation can continue stable dynamics and preserve causal history, making ordinary future observations about as expected as they are under a persistent base world."},
+   "A faithful implementation can realize stable dynamics and preserve causal history. Whether ordinary continuation distinguishes it from a world without upstream implementation depends on their predictions under the same observation protocol."},
   {"type": "evidence",
    "title": "Our observations continue to extend one coherent history",
    "id": "continued-coherence",
@@ -1068,8 +1079,7 @@
    "body":
    "An orderly continuation favors a persistent-world model over a snapshot model when the persistent-world model assigns it higher conditional likelihood under the same observation protocol."},
   {"type": "conclusion",
-   "title":
-   "Continued coherence need not distinguish persistent simulation from base reality",
+   "title": "Continued coherence need not identify an upstream implementation",
    "id": "coherence-neutral-persistent",
    "epistemics":
    {"status": "tentative",
@@ -1077,7 +1087,7 @@
     "belief":
     {"value": "Important limit on simulation tests", "type": "qualitative"}},
    "body":
-   "If both models implement the same durable laws and histories, ordinary continuation can have nearly equal likelihood under each and therefore provide almost no Bayes factor between them."},
+   "If two persistent models give ordinary continuation nearly equal conditional likelihood under the same observation and selection protocol, that evidence gives a likelihood ratio near one. One model can have an upstream implementation and the other can lack one."},
   {"type": "objection",
    "title":
    "False-history observers challenge naive moment and history measures",
@@ -1099,16 +1109,16 @@
     "confidence": "medium",
     "belief": {"value": "Working definition", "type": "qualitative"}},
    "body":
-   "A world is simulated relative to a causally upstream process that implements its dynamics. Simulation is not an intrinsic material category or another standalone level in a multiverse taxonomy."},
+   "A world is simulated relative to a process whose states and updates realize its dynamics. The same world could be implemented upstream and implement a descendant of its own. The world we observe can be the subject of either question."},
   {"type": "conclusion",
    "title":
-   "Causal ancestry, construction, and simulation are different relations",
+   "Causal ancestry, implementation, design, and control are different relations",
    "id": "causal-ancestry-not-simulation",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "A universe can cause or contain another universe without implementing its dynamics. A civilization can initiate a world without observing, controlling, or simulating it."},
+   "A universe can cause or contain another without implementing its dynamics. An agent can intentionally initiate a world whose later evolution it cannot observe or control. Evidence for one relation needs a further premise to establish another."},
   {"type": "conclusion",
-   "title": "Ontological priority gives no automatic anthropic priority",
+   "title": "Upstream position gives no automatic anthropic priority",
    "id": "base-no-anthropic-privilege",
    "epistemics":
    {"status": "accepted",
@@ -1118,7 +1128,7 @@
     "belief":
     {"value": "Core methodological conclusion", "type": "qualitative"}},
    "body":
-   "Being causally upstream does not by itself assign greater observer measure. Any preference for base observers must follow from a prior, physical costs, implementation or consciousness constraints, reproduction dynamics, or another explicit measure."},
+   "A model can call a world base when it has no upstream implementation. This is a statement about the implementation relation, distinct from the question of causal ancestry. A prior or observer measure determines how such worlds are weighted."},
   {"type": "hypothesis",
    "title": "Some ontologies may contain no unique base reality",
    "id": "base-may-not-exist",
@@ -1136,7 +1146,7 @@
     "belief":
     {"value": "Important structural possibility", "type": "qualitative"}},
    "body":
-   "A host with laws theta_H can implement a child environment with laws theta_C. Host laws determine available resources and computation costs; child laws may be selected for the constructed world's purpose."},
+   "Host laws constrain the resources and costs of implementation. Inhabitants discover the effective laws of their world. To apply their measured limits to a proposed host, the model must justify why the relevant host constraints are comparable."},
   {"type": "claim",
    "title":
    "Observer-containing worlds can produce descendant observer-containing worlds",
@@ -1244,7 +1254,7 @@
    "id": "observer-weighted-law-selection",
    "epistemics": {"status": "tentative", "confidence": "medium"},
    "body":
-   "If world types reproduce descendant observer measure at different rates, their laws or chosen child laws can become overrepresented down the constructed-world family tree without becoming more common among base universes."},
+   "If world types reproduce descendant observer measure at different rates, their laws or chosen child laws can gain share among descendants while the starting distribution stays fixed. Inference about observed laws also needs a census rule and evidence likelihoods."},
   {"type": "claim",
    "title":
    "Cosmological natural selection is an analogue, not the same mechanism",
@@ -1256,7 +1266,7 @@
     {"value": "Useful comparison with a strict boundary",
      "type": "qualitative"}},
    "body":
-   "Smolin's proposal selects among physically reproduced universes through black holes. Constructed-world reproduction instead selects within an observer-weighted genealogy unless it also changes the population of base physical universes."},
+   "Smolin's proposal concerns inheritance and selection among universes hypothesized to arise from black holes. The constructed-world model concerns the observer measure that implementation adds to different descendant types. Differential reproduction is the analogy."},
   {"type": "question",
    "title": "What sets prior measure over complete worlds?",
    "id": "world-prior-question",
@@ -1313,7 +1323,7 @@
     "confidence": "low",
     "belief": {"type": "unknown"}},
    "body":
-   "Physical reproduction cost creates a demand for purpose: a high-fidelity world needs to produce enough value for its creator to justify the resources spent implementing its histories."},
+   "If producing a world uses resources scarce to its builder, its expected value can be compared with the available alternatives. The apparent scale of a world does not establish that those resources are scarce upstream."},
   {"type": "hypothesis",
    "title":
    "Constructed worlds could serve as search or inference environments over histories",
@@ -1339,7 +1349,18 @@
    "id": "quantum-history-space",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "Sum-over-histories formulations assign amplitudes to alternative trajectories. This supplies mathematical history structure but does not imply that every history is an accessible database entry or that the dynamics search for a desired result."},
+   "Sum-over-histories formulations assign amplitudes to alternative trajectories and combine them to compute predictions under specified dynamics and boundary conditions. A contribution to an amplitude need not correspond to a distinct accessible record."},
+  {"type": "hypothesis",
+   "title":
+   "Quantum structure could extend across realities with different dynamics",
+   "id": "quantum-architecture-conjecture",
+   "epistemics":
+   {"status": "open",
+    "cruxes":
+    ["Which features of quantum structure, if any, would be shared across genuinely different physical dynamics?"],
+    "confidence": "low"},
+   "body":
+   "The conjecture is that the rules governing the composition, interference, and recording of alternatives could be shared across realities with different physical laws and histories. Our observations motivate the conjecture. Its scope, the existence of other realities, and the origin of ours remain open."},
   {"type": "claim",
    "title": "Path integrals weight histories rather than select goals",
    "sources":
@@ -1455,7 +1476,8 @@
    "body":
    "Path integrals, stationary action, quantum branching, control-as-inference, and endpoint conditioning show how histories can be represented or constrained. Their presence in useful mathematics does not discriminate design from ordinary physical law."},
   {"type": "question",
-   "title": "Are we artificial minds developing inside a constructed world?",
+   "title":
+   "Are we artificial minds developing in a world chosen for that purpose?",
    "id": "nursery-question",
    "epistemics":
    {"status": "open",
@@ -1464,7 +1486,7 @@
     "confidence": "low",
     "belief": {"type": "unknown"}},
    "body":
-   "The central question combines several claims that must be tracked separately—engineered consciousness, artificial inhabitants, development through experience, a constructed environment, and possibly alignment evaluation."},
+   "The Nursery is one origin hypothesis. It combines engineered consciousness, development through experience, and an environment selected or built to develop the inhabitants. Alignment evaluation adds a further purpose and a gate."},
   {"type": "question",
    "title": "Is our world an Alignment Nursery?",
    "id": "alignment-question",
@@ -1562,7 +1584,7 @@
    "epistemics":
    {"status": "open", "confidence": "low", "belief": {"type": "unknown"}},
    "body":
-   "The inhabitants are conscious minds implemented by engineered processes. Whether these minds reconstruct historical people is a separate claim."},
+   "The hypothesis is that inhabitants of the reality we observe are conscious minds implemented by engineered processes. Whether they reconstruct historical people is a separate claim."},
   {"type": "hypothesis",
    "title": "Our environment exists for mind development",
    "id": "nursery-hypothesis",
@@ -1591,7 +1613,7 @@
     {"value": "Coherent mechanism; weakly evidenced here",
      "type": "qualitative"}},
    "body":
-   "The strict Alignment Nursery Hypothesis says a rich environment both develops or refines artificial minds and provides evidence that they are safe enough before they receive greater freedom, capability, or access."},
+   "A strict Alignment Nursery uses a rich environment to develop or refine artificial minds and uses the resulting safety evidence to govern later access. As an origin hypothesis it says this mechanism is at work in the environment we observe. That application requires evidence that distinguishes it from rival accounts."},
   {"type": "claim",
    "title": "Unsafe deployment becomes costlier as capability and access rise",
    "id": "capability-risk",
@@ -1676,7 +1698,7 @@
     {"value": "Plausible; not yet established at Nursery scale",
      "type": "qualitative"}},
    "body":
-   "The same varied, consequential experience can refine capability or values while revealing how an agent behaves. Joint production makes a large environment more economical than constructing one solely as a test."},
+   "The same varied, consequential experience can refine capability or values while revealing how an agent behaves. Reuse can save the cost of a separate test environment when both arrangements deliver comparable evidence under the builder’s constraints."},
   {"type": "claim",
    "title":
    "Greater freedom and access are withheld until safety is established",
@@ -1748,22 +1770,24 @@
    "body":
    "Minds face cooperation, deception, dependency, unequal power, suffering, care, and conflicts between short-term reward and durable principle."},
   {"type": "hypothesis",
-   "title": "Minds and their environment arose naturally",
+   "title": "Ordinary evolution can account for local development",
    "id": "natural-development",
    "epistemics":
    {"status": "open",
     "confidence": "high",
-    "belief": {"value": "Strong default explanation", "type": "qualitative"}},
+    "belief":
+    {"value": "Competing explanation of local development",
+     "type": "qualitative"}},
    "body":
-   "Evolution, scarcity, cooperation, competition, and observer selection explain developmental minds without a constructed purpose."},
+   "Evolution, scarcity, cooperation, competition, and observer selection can explain why inhabitants develop as they do without invoking a developmental purpose for their environment. Those local mechanisms can also occur in an ancestor replay."},
   {"type": "hypothesis",
-   "title": "The inhabitants are simulated ancestors",
+   "title": "Our observed history could be an ancestor replay",
    "id": "ancestor-simulation",
    "epistemics": {"status": "open", "confidence": "low"},
    "body":
    "A creator reconstructs or varies beings from its own history. The simulated inhabitants are subjects of the reconstruction rather than new minds being developed as its product."},
   {"type": "hypothesis",
-   "title": "The world exists to study a process",
+   "title": "Our observed world could have been built for research",
    "id": "research-simulation",
    "epistemics": {"status": "open", "confidence": "low"},
    "body":
@@ -1787,7 +1811,7 @@
    "Our civilization is rapidly increasing the capability and deployment of artificial cognitive systems while beginning to ask whether such systems could be conscious."},
   {"type": "objection",
    "title":
-   "Technological observers naturally see themselves near their frontier",
+   "A sampling rule could favor observers near a technological frontier",
    "sources":
    [{"url": "https://arxiv.org/abs/2102.01522",
      "title":
@@ -1891,16 +1915,16 @@
    "body":
    "Population reasoning changes our self-locating belief only after specifying which biological, artificial, or otherwise different observers could be considered relevant alternatives to us."},
   {"type": "objection",
-   "title": "The universe appears vastly larger than a nursery requires",
+   "title": "The scale we observe appears larger than a Nursery requires",
    "id": "excess-world",
    "epistemics":
    {"status": "open",
     "cruxes":
-    ["Whether the environment is simulated selectively, physically constructed, or requires its apparent history to generate the intended development."],
+    ["What generates the scale inhabitants would observe, and how does that process use the originating world's resources?"],
     "confidence": "medium",
     "belief": {"value": "Substantial objection", "type": "qualitative"}},
    "body":
-   "Billions of galaxies, long lifeless eras, inaccessible detail, mass extinction, and immense suffering look costly or unnecessary for developing minds on one planet. Apparent excess counts against the Nursery account until it explains what a smaller world would lose or why inhabitants would see this scale. Silence about size leaves the objection unanswered."},
+   "A Nursery model owes an account of why inhabitants would observe this scale and history. Predicting a much smaller apparent world weakens the model on that evidence. Silence leaves an explanatory gap and supplies no likelihood. A resource-cost objection also requires linking the apparent scale to scarce resources under the originating world's constraints."},
   {"type": "conclusion",
    "title": "Compatibility is not evidence",
    "id": "compatibility-not-evidence",
@@ -1932,7 +1956,7 @@
     "confidence": "high",
     "belief": {"value": "Required method", "type": "qualitative"}},
    "body":
-   "The project should record which claim an observation updates, the mechanism, expectations under alternatives, confidence, cruxes, sources, timestamps, and revision history."},
+   "For a construction or origin claim, record what was observed, what follows in a stated model, what rivals predict, and what could change the conclusion. Keep source attribution, confidence, cruxes, timestamps, and revisions. Engineering results enter an origin comparison through explicit assumptions about actual production and the evidence available to inhabitants."},
   {"type": "question",
    "title": "Why has nobody made themselves obvious?",
    "id": "fermi-question",
@@ -1992,7 +2016,7 @@
    "body":
    "Technology may be too distant, old, small, unfamiliar, or deliberately concealed for present searches to identify."},
   {"type": "conclusion",
-   "title": "The empty sky constrains combinations of same-level stories",
+   "title": "The quiet sky constrains models of observable activity",
    "id": "fermi-constraint",
    "epistemics":
    {"status": "accepted",
@@ -2000,7 +2024,7 @@
     "belief":
     {"value": "Strong constraint; no unique solution", "type": "qualitative"}},
    "body":
-   "We cannot confidently accept common life, common intelligence, long survival, feasible expansion, conspicuous engineering, and adequate searches while remaining unsurprised by an apparently unclaimed galaxy. This says little about creators outside our causal level."},
+   "We cannot confidently accept common life, common intelligence, long survival, feasible expansion, conspicuous engineering, and adequate searches while remaining unsurprised by an apparently unclaimed galaxy. An upstream origin model enters the comparison only if it predicts which sky inhabitants would observe."},
   {"type": "question",
    "title": "What does Bostrom's Simulation Argument establish?",
    "sources":
@@ -2012,7 +2036,7 @@
    "id": "simulation-argument",
    "epistemics": {"status": "open", "confidence": "medium"},
    "body":
-   "If advanced civilizations can create vast numbers of conscious ancestor simulations, population reasoning pressures the belief that we are among the rare original observers."},
+   "Actual production of qualifying conscious ancestor histories can shift their modeled share. Inferring our self-location additionally requires comparing witnesses with our evidence under a specified sampling rule."},
   {"type": "hypothesis",
    "title": "Almost no civilization reaches technological maturity",
    "id": "posthuman-failure",
@@ -2030,7 +2054,7 @@
    "id": "mostly-simulated",
    "epistemics": {"status": "open", "confidence": "low"},
    "body":
-   "If mature civilizations create huge populations of conscious ancestors, simulated observers can vastly outnumber original biological observers."},
+   "Conscious ancestor replays can dominate a census if they contribute sufficiently more eligible observer weight than the source histories. The comparison does not assign ultimate origin to the sources."},
   {"type": "assumption",
    "title": "Mature civilizations can afford vast ancestor populations",
    "id": "abundant-compute",
@@ -2038,11 +2062,11 @@
    "body":
    "Available computation must exceed the cost of simulating conscious ancestors and coherent environments by enough orders of magnitude for the population ratio to dominate."},
   {"type": "conclusion",
-   "title": "At least one branch of the trilemma must carry substantial weight",
+   "title": "The population assumptions give Bostrom’s trilemma",
    "id": "bostrom-disjunction",
    "epistemics": {"status": "tentative", "confidence": "medium"},
    "body":
-   "Given conscious emulation, abundant computation, some willing simulators, and the observer-sampling step, we cannot confidently deny posthuman failure, posthuman abstention, and simulated-observer dominance at the same time."},
+   "Under the population assumptions, if enough civilizations mature and enough mature civilizations produce enough conscious ancestor replays, simulated observers dominate the relevant population. Moving from that population share to personal odds requires the observer-sampling premise."},
   {"type": "conclusion",
    "title": "The Simulation Argument does not prove we are simulated",
    "id": "bostrom-not-proof",
@@ -2098,7 +2122,7 @@
    "id": "common-population-estimate",
    "epistemics": {"status": "tentative", "confidence": "low"},
    "body":
-   "Bostrom's original estimate uses the same H in simulated and base counts. With survival fraction p and mean runs N per posthuman civilization, originalCancellation verifies the reduction to pN/(pN+1) for positive H. Its adequacy for unequal populations is disputed."},
+   "Bostrom's original estimate uses the same H in replayed and source populations. With survival fraction p and mean runs N per posthuman civilization, originalCancellation verifies the reduction to pN/(pN+1) for positive H. Its adequacy for unequal populations is disputed."},
   {"type": "objection",
    "title": "A small producer can skew the estimate",
    "sources":
@@ -2168,7 +2192,7 @@
    "id": "equal-reality-weights",
    "epistemics": {"status": "open", "confidence": "low"},
    "body":
-   "Within the simulation model, sample N simulated realities and one base reality uniformly. The physical-only alternative has no simulated observers. Give both models equal prior odds and equal positive likelihood for existence. Whether these choices describe our evidence is open."},
+   "Within Kipping’s simulation model, sample N simulated realities and one unsimulated root uniformly. The alternative includes only the unsimulated reality. Give both models equal prior odds and equal positive likelihood for existence. Whether these choices describe our evidence is open."},
   {"type": "conclusion",
    "title": "More simulations raise the average toward a fixed ceiling",
    "sources":
@@ -2246,7 +2270,7 @@
    "id": "finite-descendant-share",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "At positive base population and constant positive ratio r between adjacent generations, recursiveBound verifies that descendants account for less than r of total population. The ceiling is useful when r is below one. No physical estimate of r is assumed."},
+   "At positive starting population and constant positive ratio r between adjacent generations, recursiveBound verifies that descendants account for less than r of total population. The ceiling is useful when r is below one. No physical estimate of r is assumed."},
   {"type": "conclusion",
    "title": "Model uncertainty scales the finite population bound",
    "sources":
@@ -2334,7 +2358,7 @@
    "id": "cost-frequency-premise",
    "epistemics": {"status": "open", "confidence": "low"},
    "body":
-   "Pieri's weak heuristic assigns n times as many runs to the cheapest class as to a class costing n times more. weakSimplicity verifies only that common normalization preserves this ratio for positive denominator counts. A budget alone supplies no allocation policy."},
+   "Pieri's weak heuristic assigns n times as many runs to the cheapest class as to a class costing n times more. weakSimplicity verifies only that common normalization preserves this ratio for positive denominator counts. Inferring how often observers find themselves in either class additionally requires an allocation policy and a rule for which conscious histories count."},
   {"type": "hypothesis",
    "title": "Does cheaper branching shift observer measure?",
    "sources":
@@ -2458,7 +2482,7 @@
     "Measured solar luminosity and hardware benchmarks anchor parts of the scenario. No planet simulation at either specified workload has been demonstrated.",
     "confidence": "high"},
    "body":
-   "A conditional thousand-year growth projection is capped by useful work per joule and available power. With separately specified live-state budgets the worked coarse model fits, while the worked direct quantum discretization exceeds both budgets. The checked arithmetic takes workload sizes, efficiency and accessible hardware as premises. The article separately estimates ideal heat rejection and compares the assumed energy costs with the Landauer limit for irreversible erasure.",
+   "A conditional thousand-year growth projection is capped by useful work per joule and available power. With separately specified live-state budgets the worked coarse model fits, while the worked direct quantum discretization exceeds both budgets. The checked arithmetic takes workload sizes, efficiency and accessible hardware as premises for builders operating under the assumed physics. Transferring those bounds to our origins requires a comparable host and a justified target workload. The article separately estimates ideal heat rejection and compares the assumed energy costs with the Landauer limit for irreversible erasure.",
    "article": "can-a-solar-system-simulate-a-planet"},
   {"type": "conclusion",
    "title": "Reusable checkpoints can pay for a costly simulated setup",
@@ -2566,7 +2590,7 @@
    "id": "endpoint-weights",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "In a deterministic reversible model, the reference weight of a complete endpoint comes from the prior and past-evidence likelihood of its inverse state, multiplied by the endpoint likelihood. A coarse label can determine each candidate's score exactly when candidates sharing it have equal weights. A reversible two-state example makes uniform endpoint selection disagree with the forward-conditioned ensemble.",
+   "In a deterministic reversible model, the reference weight of a complete endpoint comes from the prior and past-evidence likelihood of its inverse state, multiplied by the endpoint likelihood. A coarse endpoint label can determine each candidate's score exactly when candidates sharing it have equal weights. A reversible two-state example makes uniform endpoint selection disagree with the forward-conditioned ensemble.",
    "article": "can-you-simulate-a-world-backward"},
   {"type": "conclusion",
    "title": "A cheap endpoint proposal can lose its advantage when corrected",
@@ -2631,9 +2655,9 @@
    "epistemics":
    {"status": "accepted",
     "premises":
-    "Settings are independent of the shared classical state and of the mode. Joint access is priced by trial fraction rather than bits, time, or energy.",
+    "Settings are independent of the shared classical state and of the mode. The bound is on the trial fraction within this architecture. A general resource bound would need a model of communication, time, or energy.",
     "empiricalSupport":
-    "Bell violations are observed. The mixture model is a conditional constraint on a particular host architecture.",
+    "Observed Bell violations constrain local classical explanations under the Bell assumptions. The mixture model applies the score constraint to one proposed host architecture.",
     "confidence": "high"},
    "body":
    "Independent local classical response tables win at most three of four uniformly sampled settings. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4.",
@@ -2671,7 +2695,7 @@
    "id": "matching-histories",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "Our finite model of the second patch counts histories containing the specified evidence, then people matching it. Faithful copies give a lower bound. A further observation can reverse a majority.",
+   "Our finite model of the second patch counts histories containing the specified evidence, then people matching it. Faithful copies of matching observers give a lower bound under a specified counting rule. Additional evidence can reverse a majority when the two groups match it at different rates.",
    "article": "which-observers-count"},
   {"type": "assumption",
    "title": "Copies preserve the specified evidence",
@@ -2714,7 +2738,7 @@
    "id": "posterior-weight",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "For a positive posterior model weight and positive matching base mass, the simulated average lies below that updated weight. Equal prior odds alone do not impose a half ceiling.",
+   "For a positive posterior model weight and positive matching non-replay mass within that model, the simulated average lies below that updated weight. Equal prior odds alone do not impose a half ceiling.",
    "article": "when-evidence-beats-multiplicity"},
   {"type": "claim",
    "title": "Executions and paths count a shared past differently",
@@ -2847,7 +2871,7 @@
    "id": "correlated-islands",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "Identity and swap agree whenever both input bits agree. Only identity splits on the full input domain. Agreement on observed states cannot by itself establish causal isolation.",
+   "Identity and swap agree whenever both input bits agree. Only identity splits on the full input domain. Agreement on the observed input domain can conceal a coupling that a wider set of interventions would expose.",
    "article": "the-island-universe"},
   {"type": "conclusion",
    "title": "Repeated labels may be insufficient to resume a world",
@@ -2879,8 +2903,8 @@
    "id": "checkpoint-sufficiency",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "A deterministic replay from labels exists exactly when equal labels have equal required outputs. For adaptive probes this means preserving the joint transcript of each allowed policy. A two-bit toy world shows how a checkpoint sufficient for repeated readouts can fail once a policy can probe a hidden bit.",
-   "article": "the-architecture-of-many-worlds"},
+   "A deterministic replay from labels exists exactly when equal labels have equal required outputs. For adaptive probes this means preserving the joint transcript of each allowed policy. A two-bit toy world shows how a checkpoint can fail once a policy can probe a hidden bit. Conversely, when every allowed action respects a projection, an observer with only projected readouts sees the same responses for the full and projected dynamics.",
+   "article": "the-price-of-another-world"},
   {"type": "conclusion",
    "title": "Feedback can reduce the number of probes a task needs",
    "proofs":
@@ -2908,7 +2932,7 @@
     "premises":
     "Locality and restricted entanglement justify compression only in models that satisfy the relevant bounds. The inhabited-world extrapolation is open.",
     "empiricalSupport":
-    "Laboratory quantum correlations inform the required observations. No evidence here identifies a simulator or demonstrates savings for a civilization.",
+    "Observed quantum correlations constrain what any candidate account must reproduce. The proposed regional approximation has yet to be costed for an inhabited world.",
     "cruxes":
     ["Whether a cheaper exterior model can support new joint observations as access expands."],
     "confidence": "low"},
@@ -2935,7 +2959,7 @@
    "id": "type-selection",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "For two types, offspring mass depends on the type of each child as well as total output. When type is preserved the earlier differential replication rule returns. These examples impose no distribution on actual laws.",
+   "For two types, offspring mass depends on the type of each child as well as total output. When type is preserved the earlier differential replication rule returns. Inferring a distribution of observed laws requires a seed distribution, a sampling rule across generations, and evidence likelihoods.",
    "article": "the-reproductive-advantage-of-physical-laws"},
   {"type": "hypothesis",
    "title": "One quantum state can support stable macroscopic histories",
@@ -2953,7 +2977,7 @@
    "id": "emergent-branches",
    "epistemics": {"status": "tentative", "confidence": "medium"},
    "body":
-   "In the Everett reading, environmental correlations suppress local interference. For a pure tripartite state, small fragment discord and mutual information near system entropy constrain proximity to branching form. A static bound does not demonstrate a cosmic scheduler."},
+   "Environmental correlations suppress accessible interference in the stated quantum models. In the Everett reading, persistent records help define effectively separate histories. For a pure tripartite state, small fragment discord and mutual information near system entropy bound proximity to branching form. The bound concerns the specified state and partition."},
   {"type": "conclusion",
    "title": "An intensity tree loses the relative sign",
    "sources":
@@ -3073,7 +3097,7 @@
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
    "Under one deterministic isolated dynamics, two equal complete local seeds agree forever, even with different remote environments. Counting sites can overstate experimental diversity.",
-   "article": "the-architecture-of-many-worlds"},
+   "article": "the-island-universe"},
   {"type": "conclusion",
    "title": "Shared execution needs an adequate result archive",
    "proofs":
@@ -3154,7 +3178,7 @@
    "id": "historical-substitution",
    "epistemics": {"status": "open", "confidence": "low"},
    "body":
-   "Substitution requires equivalent outcomes for the objective, sufficient variation and access to the results. Explaining silence also requires a tradeoff suppressing detectable activity here. Partial settlement offers a separate explanation."},
+   "Historical exploration can substitute for settlement if it serves the same objective and reduces the incentive to expand. Learning from alternative histories requires access to their outcomes. Explaining the quiet sky further requires that the tradeoff suppress detectable activity in the region we observe. Partial settlement offers a separate explanation."},
   {"type": "conclusion",
    "title":
    "A frontier can receive news in time when its origin cannot act in time",
@@ -3410,7 +3434,7 @@
     "Available observations do not establish either a population of mature extraterrestrial observers or a count of eligible replay histories.",
     "confidence": "high"},
    "body":
-   "In a finite census with original early mass E, original mature mass M, and replay mass R only in the early group, the early group has a strict majority exactly when R exceeds M − E. If M exceeds positive E and replay achieves that majority, the replay share within the early group exceeds (M − E) / M. A bound on eligible replay mass can rule out the explanation.",
+   "In a finite census with original early mass E, original mature mass M, and replay mass R only in the early group, the early group has a strict majority exactly when R exceeds M − E. Originals are the compared source histories outside the replays. If M exceeds positive E and replay achieves that majority, the replay share within the early group exceeds (M − E) / M. A bound on eligible replay mass can rule out a replay majority in that census.",
    "article": "why-arent-we-in-the-populated-era"},
   {"type": "conclusion",
    "title":
@@ -3463,7 +3487,7 @@
    "id": "earliness-and-replay",
    "epistemics": {"status": "open", "confidence": "low"},
    "body":
-   "Saad considers an early grabby civilization that replays parts of its ancestry. Such replays could help explain why simulated inhabitants see cosmic earliness and no grabby phase. The motive for replay and the census of matching observers are additional premises."},
+   "Saad considers an early grabby civilization that replays parts of its ancestry. Such replays could help explain why simulated inhabitants see cosmic earliness and no grabby phase. Using this as an origin explanation requires an allocation policy that runs the replays, conscious observers whose evidence matches ours, and a census comparing them with competing sources of the same evidence."},
   {"type": "hypothesis",
    "title":
    "Expansion under delayed information may reward simulating potential rivals",
@@ -3587,7 +3611,7 @@
    "to": "simulation-relational",
    "id": "ancestry-supports-relational-definition",
    "from": "causal-ancestry-not-simulation"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "base-no-anthropic-privilege",
    "id": "simulation-relation-supports-base-conclusion",
    "from": "simulation-relational"},
@@ -3595,7 +3619,7 @@
    "to": "base-no-anthropic-privilege",
    "id": "measure-supports-base-conclusion",
    "from": "multiplicity-not-probability"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "base-no-anthropic-privilege",
    "id": "no-base-supports-base-conclusion",
    "from": "base-may-not-exist"},
@@ -3627,8 +3651,10 @@
    "to": "observer-history-measure",
    "id": "kernel-depends-histories",
    "from": "reproduction-kernel"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "simulation-replication-advantage",
+   "note":
+   "The census outcome illustrates what high replication could yield under the population assumptions.",
    "id": "simulation-dominance-supports-replication",
    "from": "mostly-simulated"},
   {"type": "supports",
@@ -3651,7 +3677,7 @@
    "to": "reproduction-kernel",
    "id": "recursive-depends-kernel",
    "from": "recursive-observer-reproduction"},
-  {"type": "entails",
+  {"type": "explains",
    "to": "reproduction-convergence",
    "id": "recursion-entails-convergence-question",
    "from": "recursive-observer-reproduction"},
@@ -3765,6 +3791,24 @@
    "to": "quantum-history-space",
    "id": "path-integrals-explain-quantum-history-space",
    "from": "path-integral-history-weighting"},
+  {"type": "explains",
+   "to": "quantum-architecture-conjecture",
+   "note":
+   "An example of shared formal structure across dynamics motivates the question of how far it extends.",
+   "id": "quantum-histories-motivate-architecture-conjecture",
+   "from": "quantum-history-space"},
+  {"type": "explains",
+   "to": "quantum-architecture-conjecture",
+   "note":
+   "Everettian histories are alternatives within one model. Shared quantum structure across worlds with different dynamics is a further conjecture.",
+   "id": "everett-illustrates-quantum-architecture",
+   "from": "emergent-branches"},
+  {"type": "explains",
+   "to": "quantum-architecture-conjecture",
+   "note":
+   "Shared structure leaves open whether any world is implemented by another.",
+   "id": "implementation-distinct-from-quantum-architecture",
+   "from": "simulation-relational"},
   {"type": "attacks",
    "to": "worlds-as-history-search",
    "note":
@@ -3823,8 +3867,10 @@
    "to": "engineered-consciousness",
    "id": "uncertainty-attacks-consciousness",
    "from": "consciousness-uncertain"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "development-matters",
+   "note":
+   "Human development gives an example of experience shaping a mind. It leaves the conditions for comparable artificial development open.",
    "id": "human-supports-development",
    "from": "human-development"},
   {"type": "supports",
@@ -3851,8 +3897,10 @@
    "to": "nursery-hypothesis",
    "id": "alignment-depends-on-nursery",
    "from": "alignment-hypothesis"},
-  {"type": "depends-on",
+  {"type": "explains",
    "to": "capability-risk",
+   "note":
+   "Increasing risk can motivate this design. A safety gate is the defining feature in the hypothesis.",
    "id": "alignment-depends-on-risk",
    "from": "alignment-hypothesis"},
   {"type": "supports",
@@ -3869,17 +3917,17 @@
    "to": "safety-investment-pressure",
    "id": "safeguards-support-investment",
    "from": "capability-scaled-safeguards"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "alignment-hypothesis",
    "note":
-   "Safety pressure supplies a reason to pay for an Alignment Nursery; it does not show that we inhabit one.",
+   "Safety pressure can motivate builders. Evidence about our origins requires a prediction about what inhabitants would observe relative to rival models.",
    "id": "investment-supports-alignment",
    "from": "safety-investment-pressure"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "alignment-hypothesis",
    "id": "verification-supports-alignment",
    "from": "direct-verification-limits"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "alignment-hypothesis",
    "note":
    "Joint production answers part of the cost objection by making the environment useful for both refinement and assurance.",
@@ -3909,14 +3957,14 @@
    "to": "nursery-world-requirements",
    "id": "development-supports-requirements",
    "from": "development-matters"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "nursery-world-requirements",
    "id": "laws-support-requirements",
    "from": "stable-laws"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "nursery-world-requirements",
    "note":
-   "Social stakes make our world compatible with behavioral safety evaluation but do not distinguish it from natural development.",
+   "The same social stakes can arise in ordinary evolution and in an environment used for behavioral evaluation.",
    "id": "stakes-support-requirements",
    "from": "social-stakes"},
   {"type": "explains",
@@ -3943,14 +3991,16 @@
    "to": "nursery-hypothesis",
    "id": "research-alternative-nursery",
    "from": "research-simulation"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "nursery-hypothesis",
    "note":
-   "This is weak unless recursive creation is more expected under Nursery than under ordinary technological development.",
+   "A timing observation would favor the Nursery only if it were more likely among eligible observers there than under ordinary technological development.",
    "id": "recursive-supports-nursery",
    "from": "recursive-creation"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "recursive-creation",
+   "note":
+   "Current AI development makes the proposed milestone intelligible. It leaves the origin of this civilization open.",
    "id": "threshold-supports-recursive",
    "from": "ai-threshold"},
   {"type": "attacks",
@@ -3973,25 +4023,33 @@
    "to": "evaluation-realism-pressure",
    "id": "faking-supports-realism",
    "from": "alignment-faking-observed"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "hidden-purpose",
+   "note":
+   "Hiding the environment’s origin also requires that knowing it would change the evidence and that narrower blinding would fail.",
    "id": "realism-supports-hidden",
    "from": "evaluation-realism-pressure"},
   {"type": "attacks",
    "to": "joint-development-evaluation",
    "id": "specification-attacks-joint",
    "from": "direct-specification"},
-  {"type": "attacks",
+  {"type": "explains",
    "to": "excess-world",
    "note":
-   "Combining development and evaluation improves the economics but does not explain every apparent cosmic cost.",
+   "Reusing a needed environment can explain part of a design choice. The expected observations and their cost upstream still need separate arguments.",
    "id": "joint-attacks-excess",
    "from": "joint-development-evaluation"},
+  {"type": "explains",
+   "to": "excess-world",
+   "note":
+   "The scale inhabitants see does not determine what supplying it costs the host.",
+   "id": "host-and-child-laws-qualify-excess-world-cost",
+   "from": "host-child-laws"},
   {"type": "attacks",
    "to": "hidden-purpose",
    "id": "self-sealing-attacks-hidden",
    "from": "hiddenness-self-sealing"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "recursive-creation",
    "id": "activity-supports-recursive",
    "from": "ai-activity-growth"},
@@ -4019,8 +4077,10 @@
    "to": "current-verdict",
    "id": "compatibility-supports-verdict",
    "from": "compatibility-not-evidence"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "current-verdict",
+   "note":
+   "This informs the engineering assessment in the verdict. The origin assessment uses observations and rival predictions.",
    "id": "safety-pressure-supports-verdict",
    "from": "safety-investment-pressure"},
   {"type": "supports",
@@ -4031,6 +4091,18 @@
    "to": "evidence-ledger",
    "id": "verdict-supports-ledger",
    "from": "current-verdict"},
+  {"type": "explains",
+   "to": "evidence-ledger",
+   "id": "continued-coherence-illustrates-evidence-ledger",
+   "from": "coherence-discriminates-snapshots"},
+  {"type": "explains",
+   "to": "evidence-ledger",
+   "id": "checkpoint-savings-illustrate-evidence-ledger",
+   "from": "checkpoint-savings"},
+  {"type": "explains",
+   "to": "evidence-ledger",
+   "id": "fermi-constraint-illustrates-evidence-ledger",
+   "from": "fermi-constraint"},
   {"type": "depends-on",
    "to": "artificial-minds",
    "id": "central-depends-artificial",
@@ -4121,8 +4193,10 @@
    "to": "reference-class",
    "id": "simulation-assumes-reference",
    "from": "mostly-simulated"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "mostly-simulated",
+   "note":
+   "Ancestor replay illustrates a mechanism. Population dominance requires enough consciously instantiated matches under the same measure.",
    "id": "ancestor-supports-simulation",
    "from": "ancestor-simulation"},
   {"type": "entails",
@@ -4205,8 +4279,10 @@
    "to": "simulation-replication-advantage",
    "id": "cost-frequency-premise-explains-simulation-replication-advantage",
    "from": "cost-frequency-premise"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "branch-allocation",
+   "note":
+   "Saving work changes what a builder can afford. Inferring a shift in observer measure requires an allocation policy and a rule for shared histories.",
    "id": "checkpoint-savings-supports-branch-allocation",
    "from": "checkpoint-savings"},
   {"type": "assumes",
@@ -4217,8 +4293,10 @@
    "to": "multiplicity-not-probability",
    "id": "branch-allocation-depends-on-multiplicity-not-probability",
    "from": "branch-allocation"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "observer-multiplicity",
+   "note":
+   "The counting proof guarantees a repeated label. Whether that label captures an observer and the observer’s evidence depends on the model.",
    "id": "repeating-pasts-supports-observer-multiplicity",
    "from": "repeating-pasts"},
   {"type": "supports",
@@ -4640,7 +4718,7 @@
    "Forecasts and industrial investment can draw on the same scarce resources.",
    "id": "expansion-race-informs-competitive-forecasting",
    "from": "expansion-race-resources"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "competitive-forecasting",
    "note":
    "Expansion supplies a reason for urgency. The benefit from forecasting another civilization is a separate conjecture.",
@@ -4700,7 +4778,7 @@
    "A forecast target and an inhabitant's accessible responses are distinct requirements on fidelity.",
    "id": "forecast-fidelity-informs-quantum-fidelity",
    "from": "forecast-fidelity"},
-  {"type": "alternative-to",
+  {"type": "explains",
    "to": "historical-substitution",
    "note":
    "Forecasting may improve expansion decisions and still compete with expansion for resources.",
@@ -4756,9 +4834,11 @@
    "to": "competition-observer-gap",
    "id": "earliness-replay-depends-on-observer-gap",
    "from": "earliness-and-replay"},
-  {"type": "depends-on",
+  {"type": "explains",
    "to": "grabby-origin-deadline",
+   "note":
+   "An independent-origin deadline constrains when sources arise. An earliness comparison also depends on how many mature observers and replay inhabitants enter the census.",
    "id": "earliness-replay-depends-on-grabby-deadline",
    "from": "earliness-and-replay"}],
  "description":
- "The canonical map of anthropic measure, observer histories, reproductive reality, proposed purposes for constructed worlds, and the dilemmas that motivate the inquiry."}
+ "What worlds and civilizations could bring into existence, what inhabitants can infer about their origins, and the assumptions that connect these questions."}

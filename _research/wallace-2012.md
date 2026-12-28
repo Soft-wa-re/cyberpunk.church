@@ -1,6 +1,6 @@
 ---
 ---
-Wallace asks how worlds can emerge when the microscopic law evolves a single quantum state. In his Everettian account, the [branching pattern appears at the macroscopic level](#argument-map?node=emergent-branches){:.mapped-claim}. There is no instruction in the law that allocates a new computer for each outcome.
+Wallace asks how the interference and records described by quantum theory fit into a picture with a single evolving state. In his Everettian account, the [branching pattern appears at the macroscopic level](#argument-map?node=emergent-branches){:.mapped-claim}. This is an interpretation of the dynamics inhabitants observe. The question of what might realize those dynamics upstream is separate.
 
 ## What an implementation would have to reproduce
 

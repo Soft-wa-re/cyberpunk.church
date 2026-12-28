@@ -5,6 +5,13 @@
       "Research.checkpointBudget",
       "Research.separatingBudget",
       "Research.cheaperButDisputed",
+      "Research.labelFactorization",
+      "Research.insufficientCheckpoint",
+      "Research.localCheckpoint",
+      "Research.shiftCheckpointExact",
+      "Research.interventionProjection",
+      "Research.adaptiveCheckpointExact",
+      "Research.laterProbeBreaksCheckpoint",
       "Research.archivedExpansion"
     ],
     "can-a-solar-system-simulate-a-planet": [
@@ -85,16 +92,7 @@
       "Research.islandFactorization",
       "Research.islandEvolution",
       "Research.diagonalBlindSpot",
-      "Research.remotePulseComparison"
-    ],
-    "the-architecture-of-many-worlds": [
-      "Research.labelFactorization",
-      "Research.insufficientCheckpoint",
-      "Research.localCheckpoint",
-      "Research.shiftCheckpointExact",
-      "Research.interventionProjection",
-      "Research.adaptiveCheckpointExact",
-      "Research.laterProbeBreaksCheckpoint",
+      "Research.remotePulseComparison",
       "Research.spatialDiversityLimit"
     ],
     "the-reproductive-advantage-of-physical-laws": [
@@ -389,7 +387,8 @@
         "when-worlds-make-worlds",
         "where-does-erased-information-go",
         "how-many-times-did-yesterday-happen",
-        "can-observer-measure-survive-optimization"
+        "can-observer-measure-survive-optimization",
+        "the-architecture-of-many-worlds"
       ],
       "related": [
         "pieri-2021",
@@ -455,7 +454,8 @@
       "proofs": [],
       "article_views": [
         "simulation-is-relational",
-        "when-worlds-make-worlds"
+        "when-worlds-make-worlds",
+        "the-architecture-of-many-worlds"
       ],
       "related": [
         "schwitzgebel-2013",
@@ -492,8 +492,7 @@
       "article_views": [
         "more-copies-are-not-more-probability",
         "continued-coherence",
-        "history-and-work",
-        "the-architecture-of-many-worlds"
+        "history-and-work"
       ],
       "related": [
         "schwitzgebel-2013",
@@ -516,18 +515,14 @@
         "David Wallace"
       ],
       "anchors": [
-        "checkpoint-sufficiency"
+        "emergent-branches"
       ],
       "status": "Reviewed · No Lean proof",
       "proofs": [],
       "article_views": [
-        "where-does-erased-information-go",
-        "can-you-simulate-a-world-backward",
-        "when-two-labs-compare-notes",
-        "can-observer-measure-survive-optimization",
-        "the-island-universe",
         "the-architecture-of-many-worlds",
-        "in-defense-of-simulating-with-quantum-mechanics"
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "branching-universe"
       ],
       "related": [
         "touil-2024",
@@ -556,18 +551,14 @@
         "James P. Crutchfield"
       ],
       "anchors": [
-        "checkpoint-sufficiency"
+        "emergent-branches"
       ],
       "status": "Reviewed · No Lean proof",
       "proofs": [],
       "article_views": [
-        "where-does-erased-information-go",
-        "can-you-simulate-a-world-backward",
-        "when-two-labs-compare-notes",
-        "can-observer-measure-survive-optimization",
-        "the-island-universe",
         "the-architecture-of-many-worlds",
-        "in-defense-of-simulating-with-quantum-mechanics"
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "branching-universe"
       ],
       "related": [
         "wallace-2012",
@@ -594,7 +585,7 @@
         "Wojciech H. Zurek"
       ],
       "anchors": [
-        "island-factorization"
+        "fragment-records"
       ],
       "status": "Our mathematical model",
       "proofs": [
@@ -604,8 +595,8 @@
         "Research.redundancyFront"
       ],
       "article_views": [
-        "the-island-universe",
         "the-architecture-of-many-worlds",
+        "in-defense-of-simulating-with-quantum-mechanics",
         "branching-universe"
       ],
       "related": [
@@ -633,7 +624,7 @@
         "James B. Hartle"
       ],
       "anchors": [
-        "checkpoint-sufficiency"
+        "phase-memory"
       ],
       "status": "Our mathematical model",
       "proofs": [
@@ -642,13 +633,9 @@
         "Research.survivingRecord"
       ],
       "article_views": [
-        "where-does-erased-information-go",
-        "can-you-simulate-a-world-backward",
-        "when-two-labs-compare-notes",
-        "can-observer-measure-survive-optimization",
-        "the-island-universe",
         "the-architecture-of-many-worlds",
-        "in-defense-of-simulating-with-quantum-mechanics"
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "branching-universe"
       ],
       "related": [
         "wallace-2012",
@@ -720,7 +707,6 @@
       ],
       "article_views": [
         "the-island-universe",
-        "the-architecture-of-many-worlds",
         "branching-universe"
       ],
       "related": [
@@ -1357,7 +1343,7 @@
       ]
     },
     "Research.shareComparison": {
-      "code": "/-- Compare two simulated shares by cross multiplying against base mass only. -/\ntheorem shareComparison (s b t c : Rat) (hs : 0 < s + b) (ht : 0 < t + c) :\n    share s (s + b) < share t (t + c) ↔ s * c < t * b := by\n  unfold share\n  rw [Rat.lt_div_iff ht, Rat.div_def, Rat.mul_assoc, Rat.mul_comm (s + b)⁻¹,\n      ← Rat.mul_assoc, ← Rat.div_def, Rat.div_lt_iff hs]\n  grind",
+      "code": "/-- Compare two shares by cross multiplying their parts and complements. -/\ntheorem shareComparison (s b t c : Rat) (hs : 0 < s + b) (ht : 0 < t + c) :\n    share s (s + b) < share t (t + c) ↔ s * c < t * b := by\n  unfold share\n  rw [Rat.lt_div_iff ht, Rat.div_def, Rat.mul_assoc, Rat.mul_comm (s + b)⁻¹,\n      ← Rat.mul_assoc, ← Rat.div_def, Rat.div_lt_iff hs]\n  grind",
       "file": "Research/Multiplicity.lean",
       "summary": "Compare shares using each class and its complement",
       "name": "Research.shareComparison",
@@ -1480,7 +1466,7 @@
       ]
     },
     "Research.kippingBase": {
-      "code": "/-- Kipping eq. 22, CES only. N equally weighted simulated realities,\none base reality. The left side is the complement of the simulation average. -/\ntheorem kippingBase (N : Rat) (hn : 0 ≤ N) :\n    1 - averagedShare (1/2) N 1 = 1/2 + 1/(2*(N+1)) := by\n  have h : 0 < N+1 := by grind\n  have a := Rat.div_mul_cancel (a := N) (Rat.ne_of_gt h)\n  have b := Rat.div_mul_cancel (a := 1) (Rat.ne_of_gt (Rat.mul_pos (by decide : (0:Rat) < 2) h))\n  have c := Rat.div_mul_cancel (a := 1) (by decide : (2:Rat) ≠ 0)\n  unfold averagedShare share\n  suffices eq : (1 - 1/2 * (N/(N+1))) * (N+1) = (1/2 + 1/(2*(N+1))) * (N+1) by\n    simpa only [Rat.mul_div_cancel (Rat.ne_of_gt h)] using congrArg (fun x => x / (N+1)) eq\n  grind",
+      "code": "/-- Kipping eq. 22, CES only. N equally weighted simulated realities and\none unsimulated root within the model that permits simulations. The left\nside is the complement of the simulation average across the two models. -/\ntheorem kippingBase (N : Rat) (hn : 0 ≤ N) :\n    1 - averagedShare (1/2) N 1 = 1/2 + 1/(2*(N+1)) := by\n  have h : 0 < N+1 := by grind\n  have a := Rat.div_mul_cancel (a := N) (Rat.ne_of_gt h)\n  have b := Rat.div_mul_cancel (a := 1) (Rat.ne_of_gt (Rat.mul_pos (by decide : (0:Rat) < 2) h))\n  have c := Rat.div_mul_cancel (a := 1) (by decide : (2:Rat) ≠ 0)\n  unfold averagedShare share\n  suffices eq : (1 - 1/2 * (N/(N+1))) * (N+1) = (1/2 + 1/(2*(N+1))) * (N+1) by\n    simpa only [Rat.mul_div_cancel (Rat.ne_of_gt h)] using congrArg (fun x => x / (N+1)) eq\n  grind",
       "file": "Research/Averaging.lean",
       "summary": "Compute the base probability in equation 22",
       "name": "Research.kippingBase",
@@ -2311,7 +2297,7 @@
       "papers": []
     },
     "Research.interventionProjection": {
-      "code": "/-- If every available action respects a projection, an implementation\nand its projected state agree after every sequence of available actions. -/\ntheorem interventionProjection {State View Action : Type}\n    (project : State → View) (step : State → Action → State)\n    (viewStep : View → Action → View)\n    (commutes : ∀ s a, project (step s a) = viewStep (project s) a)\n    (initial : State) (actions : List Action) :\n    project (actions.foldl step initial) = actions.foldl viewStep (project initial) := by\n  induction actions generalizing initial with\n  | nil => rfl\n  | cons action rest ih =>\n    simp only [List.foldl_cons, ih, commutes]",
+      "code": "/-- From the projected initial state, deterministic visible dynamics match\nthe projection of full dynamics after each available action sequence. The\npremise quantifies over the given action set. It gives a condition for equal\nprojected observations, leaving the causal origin of the full state open. -/\ntheorem interventionProjection {State View Action : Type}\n    (project : State → View) (step : State → Action → State)\n    (viewStep : View → Action → View)\n    (commutes : ∀ s a, project (step s a) = viewStep (project s) a)\n    (initial : State) (actions : List Action) :\n    project (actions.foldl step initial) = actions.foldl viewStep (project initial) := by\n  induction actions generalizing initial with\n  | nil => rfl\n  | cons action rest ih =>\n    simp only [List.foldl_cons, ih, commutes]",
       "file": "Research/Identifiability.lean",
       "summary": "Preserve responses when each allowed action respects a projection",
       "name": "Research.interventionProjection",

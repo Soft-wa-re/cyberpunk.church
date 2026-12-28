@@ -10,7 +10,7 @@ private def wallace : Paper :=
     note := "Chapter 2, publisher’s synopsis. Interpretive framework.",
     topic := "The branching universe", view := "branching-universe",
     question := "Can large-scale histories emerge from a single dynamical law?",
-    anchors := ["checkpoint-sufficiency"] }
+    anchors := ["emergent-branches"] }
 
 private def touil : Paper :=
   { id := "touil-2024", title := "Branching States as The Emergent Structure of a Quantum Universe",
@@ -20,7 +20,7 @@ private def touil : Paper :=
     note := "Theorem around Eq. (11), arXiv:2208.05497. The global state is pure.",
     topic := "The branching universe", view := "branching-universe",
     question := "Which correlations constrain a state to lie near branching form?",
-    anchors := ["checkpoint-sufficiency"] }
+    anchors := ["emergent-branches"] }
 
 private def darwin : Paper :=
   { id := "blume-kohout-zurek-2006",
@@ -30,7 +30,7 @@ private def darwin : Paper :=
     note := "The random and singly branching ensembles. Our decoder requires perfect recovery.",
     topic := "The branching universe", view := "branching-universe",
     question := "How many fragments independently carry the same information?",
-    anchors := ["island-factorization"] }
+    anchors := ["fragment-records"] }
 
 private def histories : Paper :=
   { id := "gell-mann-hartle-1998", title := "Strong Decoherence",
@@ -40,7 +40,7 @@ private def histories : Paper :=
     note := "Conditions (1) and (2) in the abstract concern allowable extensions and persistence of records.",
     topic := "The branching universe", view := "branching-universe",
     question := "When does a later description preserve records of an earlier alternative?",
-    anchors := ["checkpoint-sufficiency"] }
+    anchors := ["phase-memory"] }
 
 private def vidal : Paper :=
   { id := "vidal-2003", title := "Efficient Classical Simulation of Slightly Entangled Quantum Computations",
@@ -74,7 +74,7 @@ def papers := [wallace, touil, darwin, histories, vidal, arrighi, aurora]
 def nodes : List Node := [
   { id := "emergent-branches", type := .hypothesis,
     title := "One quantum state can support stable macroscopic histories",
-    body := "In the Everett reading, environmental correlations suppress local interference. For a pure tripartite state, small fragment discord and mutual information near system entropy constrain proximity to branching form. A static bound does not demonstrate a cosmic scheduler.",
+    body := "Environmental correlations suppress accessible interference in the stated quantum models. In the Everett reading, persistent records help define effectively separate histories. For a pure tripartite state, small fragment discord and mutual information near system entropy bound proximity to branching form. The bound concerns the specified state and partition.",
     epistemics := { status := .tentative, confidence := .medium },
     sources? := some [wallace.cite, touil.cite] },
   { id := "phase-memory", type := .conclusion,
@@ -116,7 +116,7 @@ def nodes : List Node := [
     epistemics := { status := .accepted, confidence := .high },
     sources? := some [arrighi.cite, darwin.cite],
     proofs? := some [⟨``Research.redundancyFront, .synthesis, "Combine a local cone with a count of distinct record locations"⟩] },
-  { id := "spatial-seed-limit", type := .conclusion, article? := some "the-architecture-of-many-worlds",
+  { id := "spatial-seed-limit", type := .conclusion, article? := some "the-island-universe",
     title := "More isolated regions can repeat the same trajectory",
     body := "Under one deterministic isolated dynamics, two equal complete local seeds agree forever, even with different remote environments. Counting sites can overstate experimental diversity.",
     epistemics := { status := .accepted, confidence := .high },
@@ -151,7 +151,7 @@ def nodes : List Node := [
       ⟨``Research.oneWayCriticalGrowth, .extension, "Compute the resulting linear growth at every finite generation"⟩] },
   { id := "historical-substitution", type := .hypothesis,
     title := "Could alternative histories substitute for other sites?",
-    body := "Substitution requires equivalent outcomes for the objective, sufficient variation and access to the results. Explaining silence also requires a tradeoff suppressing detectable activity here. Partial settlement offers a separate explanation.",
+    body := "Historical exploration can substitute for settlement if it serves the same objective and reduces the incentive to expand. Learning from alternative histories requires access to their outcomes. Explaining the quiet sky further requires that the tradeoff suppress detectable activity in the region we observe. Partial settlement offers a separate explanation.",
     epistemics := { status := .open, confidence := .low },
     sources? := some [aurora.cite] }
 ]

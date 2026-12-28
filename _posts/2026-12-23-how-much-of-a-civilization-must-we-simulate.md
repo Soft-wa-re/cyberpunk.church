@@ -1,10 +1,12 @@
 ---
 layout: post
-title: "How Much of a Civilization Must We Simulate?"
-section: "Interstellar Competition"
-order: 2
+title: "How Much of a Rival Must We Simulate?"
+section: "Civilization and Cosmic Silence"
+order: 24
 argument_graph: epistemic-map
 argument_graph_view: how-much-of-a-civilization-must-we-simulate
+tags:
+  - Worked model
 ---
 
 An observatory receives a 50-year-old signal from a civilization building factories in orbit. The people reading it have to decide whether to fund a shared research station far from home or develop the facilities locally. A reply to a new query could take another century.
@@ -15,7 +17,7 @@ A coarse forecast separates civilizations that will have autonomous industry by 
 
 Suppose the extra detail distinguishes two possible trajectories within the same coarse forecast. In one, building the shared station is preferable. In the other, local investment is preferable. After weighting the payoff differences by the probabilities, say the first trajectory contributes a gain of 30 from choosing the station and the second a loss of 10.
 
-If we must choose the same action for both, we build the station and expect a net gain of 20 relative to investing locally. If the detailed forecast lets us choose by output, we build the station in the first case and invest locally in the second. The expected gain rises to 30. Resolving this distinction is worth at most 10 units before we pay for it.
+If the planners must choose the same action for both, they build the station and expect a net gain of 20 relative to investing locally. If a detailed forecast lets them choose by output, they build the station in the first case and invest locally in the second. The expected gain rises to 30. Resolving this distinction is worth at most 10 units before they pay for it.
 
 For any finite list of finer outputs within a coarse forecast, add the weighted gains where switching helps. Separately add the weighted losses where switching hurts. [The value of refinement is the smaller of those two sums.](#argument-map?node=decision-sufficient-forecast){:.mapped-claim} It is positive exactly when the finer outputs favor opposite actions somewhere within the same coarse output. This is a restricted application of the decision-theoretic idea that information matters through what it lets a person choose. [Howard](https://doi.org/10.1109/TSSC.1966.300074) · [Blackwell](https://doi.org/10.1214/aoms/1177729032)
 
@@ -37,6 +39,4 @@ The example assumes fixed throughput, immediate use of the output, and no other 
 
 These calculations give value to a forecast output only insofar as it is actually available before we commit and its estimated payoff differences are calibrated. Running many scenarios from the same observations can clarify a model's implications. It cannot tell us which scenario occurred merely by generating it. If even a perfect forecast would pay less than the cost of further analysis, a weaker one cannot recover the difference under the same decision model.
 
-The open problem is to find a setting where the decision depends on internal events and there is no comparably useful shortcut for predicting their effects. Until we have such a case, [the incentive to forecast another civilization](#argument-map?node=competitive-forecasting){:.mapped-claim} leaves [the number of observers produced by the forecast](#argument-map?node=competition-observer-gap){:.mapped-claim} open. A planner could get substantial value from thousands of coarse scenarios while creating no histories like ours.
-
-[Next — Why Aren’t We in the Populated Era? →]({{ '/why-arent-we-in-the-populated-era/' | relative_url }})
+The open question is whether a real decision depends on internal events that a cheaper model cannot predict well enough. [The incentive to forecast another civilization](#argument-map?node=competitive-forecasting){:.mapped-claim} can be strong even when the useful forecast [produces no observers like us](#argument-map?node=competition-observer-gap){:.mapped-claim}. A forecast-based account of our origins would have to explain why planners run richer models and how their conscious inhabitants enter the census.

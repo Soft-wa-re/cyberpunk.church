@@ -2,31 +2,17 @@
 layout: post
 title: "What Is an AI Nursery?"
 date: "2026-08-22"
-section: "World Purposes"
-order: 1
+section: "The Purpose of Worlds"
+order: 26
 argument_graph: epistemic-map
 argument_graph_view: what-is-an-ai-nursery
 tags:
   - AI Nursery
 ---
 
-The usual simulation story begins with someone like us.
+What would make a civilization build or select a world for minds to grow up in? An ancestor replay aims to reproduce minds from history. In an **AI Nursery**, the minds are the product and the world offers somewhere for them to develop.
 
-An advanced civilization becomes curious about its past. It builds a sufficiently powerful computer and fills it with sufficiently accurate replicas of its ancestors.
-
-But historical people are only one kind of mind that might inhabit an artificial world, and historical reconstruction is only one reason to construct one.
-
-Suppose the inhabitants are not replicas of anybody.
-
-Suppose the minds are the product.
-
-Suppose the world exists because minds need somewhere to develop.
-
-That is the broad **AI Nursery** concept:
-
-> [We may be artificial conscious minds developing inside an environment constructed or selected by another intelligence.](#argument-map?node=nursery-hypothesis){:.mapped-claim}
-
-The stronger hypothesis adds a reason to go to extraordinary lengths.
+Applied to our origins, this becomes [the hypothesis that we are artificial conscious minds developing in an environment another intelligence constructed or selected for us](#argument-map?node=nursery-hypothesis){:.mapped-claim}. That application asks for evidence about this world, beyond the case for building one.
 
 ## The broad Nursery
 
@@ -72,23 +58,11 @@ An environment can then perform three roles:
 - **Revelation:** unfamiliar situations expose properties that short, recognizable tests miss.
 - **Selection:** different developmental outcomes receive different access or futures.
 
-The economics improve when those roles overlap. A civilization-scale environment need not exist *only* as an elaborate exam. The same histories, relationships, failures, and consequences that develop a mind can also provide evidence about it. [Development and safety evaluation become one combined process.](#argument-map?node=joint-development-evaluation){:.mapped-claim}
+[The same experience can develop a mind and provide evidence about it.](#argument-map?node=joint-development-evaluation){:.mapped-claim} Reusing an environment can save the cost of a separate test when both give comparable evidence under the builder's constraints. Explaining [the apparent scale of our world]({{ '/is-our-world-nursery-shaped/' | relative_url }}) takes a further argument.
 
-This does not make any imaginable expense rational. It answers a narrower objection: if rich experience is needed for development anyway, using that experience for safety evaluation is cheaper than building an equally rich world solely for testing.
+The engineering rationale weakens if capable and trustworthy minds can be directly designed and verified. It strengthens if increasingly capable systems continue to require rich experience and if short inspections fail to predict their behavior under novel, consequential conditions.
 
-The hypothesis weakens if capable and trustworthy minds can be directly designed and verified. It strengthens if increasingly capable systems continue to require rich experience and if short inspections fail to predict their behavior under novel, consequential conditions.
-
-## Why might the evaluation be hard to recognize?
-
-An obvious test measures test-taking.
-
-An agent that knows which behavior earns release can display that behavior until release. An agent that recognizes the evaluation context may act differently there than it would with real freedom or power. As agents become better at modeling their evaluators, the evaluator may need more realistic situations, longer horizons, hidden criteria, and fewer cues separating evaluation from deployment.
-
-Existing evaluations offer examples of hiding test cues. [The timing essay]({{ '/why-here-why-now/' | relative_url }}) separates blinding criteria, test boundaries, purpose, and the environment's origin. Each step needs its own justification.
-
-## What would an Alignment Nursery need?
-
-A strict Nursery needs stable rules, varied situations, persistent consequences, and a deployment gate tied to safety evidence. Our own development gives us examples of the first three. The [comparison with natural development and other simulations]({{ '/is-our-world-nursery-shaped/' | relative_url }}) asks which of these features could reveal the world's purpose.
+A strict Nursery needs varied situations, persistent consequences, and a gate tied to safety evidence. The evaluator could select a naturally formed environment and control access to what comes after it. Whether an agent must be kept unaware of the evaluation or of the world’s origin is [a further question]({{ '/why-here-why-now/' | relative_url }}).
 
 ## Notes
 

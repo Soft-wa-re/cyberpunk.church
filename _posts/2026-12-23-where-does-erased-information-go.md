@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Where Does Erased Information Go?"
-section: "Computational Cosmology"
-order: 13
+section: "The Physics of Creation"
+order: 19
 argument_graph: epistemic-map
 argument_graph_view: where-does-erased-information-go
+tags:
+  - Worked model
 ---
 
 Put a bit on a screen and press reset. A zero becomes zero. A one also becomes zero. Can the same operation exist in a world whose complete state evolves reversibly?
@@ -27,9 +29,9 @@ This is a statement about distinguishable states. It gives no numerical heat, en
 
 ## Reversing the world you can see
 
-Seen from inside, an apparently irreversible process can hide the variables needed to reverse it. The history could be stored in inaccessible surroundings or in degrees of freedom the observer did not track. A simulator following a reversible law has the same accounting problem. If it discards those variables while later interventions can still reveal them, it risks giving answers inconsistent with the earlier evolution.
+Seen from inside, an apparently irreversible process can hide the variables needed to reverse it. The history could be stored in inaccessible surroundings or in degrees of freedom the observer did not track. A proposed simulator of those visible dynamics faces the same constraint when the task includes later interventions that recover the information. A visible reset can support an inference about hidden state under reversible dynamics without identifying where that state resides or how the world came to exist.
 
-This is also a limit on working backward from a visible endpoint. Seeing the screen at zero cannot distinguish a world that started at zero from one that started at one. The information needed to recover the past is in the full endpoint. When an observer or a simulator sees only part of that endpoint, it has to supply a model for the missing variables and their weights.
+Seeing the screen at zero leaves both initial values possible. This is the problem with [starting from a visible endpoint]({{ '/can-you-simulate-a-world-backward/' | relative_url }}). Reversibility recovers the past from the full endpoint. Inference from the screen alone also needs a model of the missing state.
 
 
 ## Can the records keep accumulating forever?
@@ -47,5 +49,3 @@ Suppose an external census gives one ticket to each time step. A visible result 
 With a bounded, state-based report weight, if a period has *P* steps and the census stops after *T* steps, [the difference between the observed fraction and the cycle average is less than *P/T* for positive *T*.](#argument-map?node=periodic-observer-census){:.mapped-claim} Each full cycle contributes its exact average. The partial cycle has fewer than *P* steps and contributes at most one unit per step.
 
 An infinite total count thus admits a stable frequency in this model. The result uses equal steps as the sampling unit and a fixed rule for which states match. A census that weights some intervals by longer experienced duration, counts only distinct histories, or lets eligibility depend on an external clock needs an additional rule. The reversible update supplies the repeated sequence. The census convention supplies the odds.
-
-[Next — Can a Solar System Simulate a Planet? →]({{ '/can-a-solar-system-simulate-a-planet/' | relative_url }})

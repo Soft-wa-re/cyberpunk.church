@@ -1,13 +1,15 @@
 ---
 layout: post
 title: "Which Reports Reach the Observer?"
-section: "Computational Cosmology"
+section: "Existence, Measure and Evidence"
 order: 11
 argument_graph: epistemic-map
 argument_graph_view: which-reports-reach-the-observer
+tags:
+  - Worked model
 ---
 
-Two explanations of a pair of laboratories predict different proportions of matching readings. One predicts a match on 90% of trials. The other predicts a match on 10%. Given the complete records, we would expect to tell them apart.
+In [the two-lab comparison]({{ '/when-two-labs-compare-notes/' | relative_url }}), pooling the records exposes a difference neither lab could see alone. Consider a less clean version. One explanation predicts matching readings on 90% of trials and the other on 10%. Given complete records and enough trials, we would expect to tell them apart.
 
 Now suppose the observer sees only reports that made it into an archive. Can both worlds predict that exactly half the archived records are matches?
 
@@ -29,6 +31,4 @@ In the general finite case, take the smaller original weight in each report cate
 
 If both worlds must retain at least 30% of their trials, their archives in this example cannot agree. Knowing how complete the record is makes the experiment more informative. Taking another sample from an equally incomplete archive may refine our estimate of the archived proportions while leaving both models viable.
 
-For an observer inside a world, a missing report could mean a lost record, a selection rule for which observers see it, or a decision by a simulator to continue some histories. These are different mechanisms. The comparison here assumes that reports can be omitted but cannot be rewritten. It gives a way to ask how selective a mechanism would have to be to hide a particular difference. In a cosmological application, that constraint must come from an explicit account of which observers could have supplied the evidence. [Srednicki and Hartle on self-location and evidence](https://arxiv.org/abs/0906.0042)
-
-[Next — Can You Simulate a World Backward? →]({{ '/can-you-simulate-a-world-backward/' | relative_url }})
+For an observer inside a world, a missing report could mean a lost local record or a selection rule for which observers see it. In a model with an operator who chooses which histories continue, that choice could also change the distribution of reports. These are different mechanisms. The comparison here assumes that reports can be omitted but cannot be rewritten. It gives a way to ask how selective a mechanism would have to be to hide a particular difference. In a cosmological application, that constraint must come from an explicit account of which observers could have supplied the evidence. [Srednicki and Hartle on self-location and evidence](https://arxiv.org/abs/0906.0042)

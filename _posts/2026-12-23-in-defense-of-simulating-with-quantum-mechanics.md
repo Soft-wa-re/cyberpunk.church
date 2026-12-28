@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "In Defense of Simulating with Quantum Mechanics"
-description: "How a simulator could run the same physics everywhere while spending its resources on the parts of the world that can still affect its inhabitants."
-section: "Computational Cosmology"
-order: 9
+description: "What observed quantum physics would require of a simulation, and where an implementation might be able to save work."
+section: "The Physics of Creation"
+order: 18
 argument_graph: epistemic-map
 argument_graph_view: in-defense-of-simulating-with-quantum-mechanics
 tags:
@@ -11,17 +11,17 @@ tags:
   - Simulation
 ---
 
-An island civilization has looked at a planet through telescopes for centuries. Now it sends a probe. The probe drills into a rock, brings home a sample, and lets two laboratories date its crystals.
+Interference, quantum correlations, and stable records are features of the world we observe. [The Architecture of Many Worlds]({{ '/the-architecture-of-many-worlds/' | relative_url }}) asks what they tell us about reality. Here the question is what a builder could afford to approximate while preserving what inhabitants can observe.
 
-A simulator could spend centuries tracking the planet at lower fidelity than the island. The challenge comes when the crystals have to agree with the planet's atmosphere, the light that reached the old telescopes, and the geological history the laboratories can piece together. The operator can choose where to spend its resources. The physics still has to connect what the inhabitants do next with what has already happened.
+Suppose an island civilization has looked at a planet through telescopes for centuries. Now it sends a probe. The probe drills into a rock, brings home a sample, and lets two laboratories date its crystals.
 
-There's a plausible architecture here. [Use the same physics throughout the world, and represent distant or weakly coupled regions only as precisely as their influence requires.](#argument-map?node=uneven-quantum-fidelity){:.mapped-claim} Quantum mechanics makes this idea more interesting than a policy of filling in detail when someone looks. It gives a simulator a way to preserve the *capacity* for different outcomes, including outcomes that depend on experiments no one has chosen yet.
+In one proposed implementation, the host spends centuries tracking the planet at lower fidelity than the island. The challenge comes when the crystals have to agree with the planet's atmosphere, the light that reached the old telescopes, and the geological history the laboratories can piece together. The operator can choose where to spend its resources. The physics still has to connect what the inhabitants do next with what has already happened.
+
+There's a plausible architecture here. [Use the same physics throughout the world, and represent distant or weakly coupled regions only as precisely as their influence requires.](#argument-map?node=uneven-quantum-fidelity){:.mapped-claim} Quantum mechanics makes this idea more interesting than a policy of filling in detail when someone looks. A quantum implementation can carry phase and correlations forward, including those that matter to experiments the inhabitants have yet to choose.
 
 ## What do two paths cost?
 
-Send a photon into an ideal, balanced interferometer. It can reach the final beam splitter by either of two paths. Halfway through, a path measurement would give each route with probability one half. If the paths stay coherent, changing their relative phase can send the photon to a different output detector. The probabilities halfway through were identical in both cases. [The part that mattered later was the relative phase.](#argument-map?node=phase-memory){:.mapped-claim}
-
-Now let a small quantum memory record which route the photon took. For a perfect record, the two paths become correlated with orthogonal memory states. Leave that record in place and the photon alone loses its interference. A partial record can leave some interference intact. Undo the recording coherently before recombining the paths and the interference can return. That last step works if the memory held the only record. Once the route has also been written elsewhere, reversing the local memory leaves the other records intact. The credit for suppressing interference belongs to the physical interaction that made the record. A person reading it is optional. [Englert's treatment of interference and path information](https://doi.org/10.1103/PhysRevLett.77.2154)
+In a two-path interferometer, [relative phase changes the result when the paths recombine](#argument-map?node=phase-memory){:.mapped-claim}. Now give the apparatus a quantum memory that records which route the photon took. A perfect record correlates the paths with orthogonal memory states, so interference disappears in a measurement of the photon alone. A partial record can leave some interference intact. Undo the recording coherently before recombination and the interference can return if the memory held the only record. Reversing it leaves any other records intact. The physical interaction makes the record whether anyone reads it or not. [Englert's treatment of interference and path information](https://doi.org/10.1103/PhysRevLett.77.2154)
 
 | What the experiment allows | What the simulator must reproduce |
 | --- | --- |
@@ -49,18 +49,16 @@ Take two Bell states that differ only by a relative sign. Each lab sees the same
 
 There is a stronger test for separate processors. [In CHSH, two classical labs sharing a seed win at most three quarters of uniformly chosen setting pairs unless they get further access.](#argument-map?node=bell-coordination){:.mapped-claim} If a classical host grants itself joint access on a fraction of trials chosen independently of the settings, it needs at least about 41% of trials in that mode to reproduce the ideal score. This is a bound on one architecture. Shared entanglement provides a different resource with no live messages between the labs. [Experimental Bell violation](https://www.nature.com/articles/nature15759) · [Toner and Bacon on communication cost](https://arxiv.org/abs/quant-ph/0304076)
 
-Feedback changes which probes are used. Imagine three readable bits. The first selects which of the other two you need. [Reading the selector first lets you finish in two reads, while a fixed schedule needs all three.](#argument-map?node=feedback-probe-budget){:.mapped-claim} A particular run uses fewer probes, even though a checkpoint that must serve every later query may have to retain both possible answers. In an [AI nursery]({{ '/what-is-an-ai-nursery/' | relative_url }}), experiments are chosen by inhabitants who remember earlier results and can build better instruments. That is why a [budget for the minds]({{ '/can-a-solar-system-simulate-a-planet/#a-thousand-minds-and-a-shared-world' | relative_url }}) needs a separate budget for their access to the world.
+Feedback changes which probes are used. Imagine three readable bits. The first selects which of the other two you need. [Reading the selector first lets you finish in two reads, while a fixed schedule needs all three.](#argument-map?node=feedback-probe-budget){:.mapped-claim} A particular run uses fewer probes, even though a checkpoint that must serve every later query may have to retain both possible answers. In any world these inhabitants can investigate, they can remember earlier results and use them to choose later experiments or build better instruments. That is why a [budget for the minds]({{ '/can-a-solar-system-simulate-a-planet/#a-thousand-minds-and-a-shared-world' | relative_url }}) needs a separate budget for their access to the world.
 
 ## Can the operator choose which history to follow?
 
-Suppose the operator cares about one island at the point when it can begin building autonomous machines. It might prepare a state near that transition, work backward to generate candidate pasts, or run several continuations forward. Unitary evolution is reversible given the full state. A description of a civilization at a transition is far less specific. Many underlying states fit the description, and the operator still needs a way to find ones with credible origins and futures. [Conditioning trajectories on an endpoint]({{ '/can-you-simulate-a-world-backward/' | relative_url }}) is a useful mathematical analogy. It leaves the cost of generating and checking a faithful history open. [Léonard on endpoint-conditioned histories](https://arxiv.org/abs/1308.0215)
+An operator studying one island's industrial transition could run forward from many starting points or propose full states that match a desired endpoint. Unitary evolution can be reversed from a full state. A description of the transition leaves many such states possible. Finding and checking good proposals is part of the cost of [working backward]({{ '/can-you-simulate-a-world-backward/' | relative_url }}). [Léonard on endpoint-conditioned histories](https://arxiv.org/abs/1308.0215)
 
-In an Everettian picture, [records help alternatives become effectively separate histories](#argument-map?node=emergent-branches){:.mapped-claim}. A quantum host could simply let those correlations evolve in its hardware. Alternatively, a host that represents decohered alternatives separately might spend more on the histories it wants to follow. Those are different engineering choices. The second could save work when later interactions cannot recover the discarded coherence. If the operator favors particular outcomes when choosing what to continue, the resulting population of histories may also differ from the one predicted by ordinary quantum weights. The choice of which runs to keep then matters alongside the physics each retained run experiences. [Wallace on emergent branching]({{ '/research/wallace-2012/' | relative_url }}) · [Gell-Mann and Hartle on persistent records](https://arxiv.org/abs/gr-qc/9509054)
+An implementation can carry the full coherent evolution or approximate alternatives separately when available experiments cannot recover the discarded interference. Choosing only favored outcomes to continue can also change how often inhabitants encounter each kind of record. [Wallace on emergent branching]({{ '/research/wallace-2012/' | relative_url }}) · [Gell-Mann and Hartle on persistent records](https://arxiv.org/abs/gr-qc/9509054)
 
-## What the defense buys
+## What a builder could use
 
-Quantum mechanics lets a model carry the correlations that give future interactions their answers. Locality and decoherence can make some of those correlations safe to approximate for a while. Together they make a world of uneven fidelity an intelligible engineering proposal. The advantage depends on the host, the accuracy required, and how much work the inhabitants can demand as they extend their reach. A claim about our own world’s origin would require separate evidence.
+Quantum mechanics lets a model carry the correlations that give future interactions their answers. Locality and decoherence can make some of those correlations safe to approximate for a while. Together they make a world of uneven fidelity an intelligible engineering proposal. The advantage depends on the host, the accuracy required, and how much work the inhabitants can demand as they extend their reach. In the other direction, a specific implementation could fail if it loses a correlation inhabitants can test. An implementation and an unimplemented world that agree on the available joint experiments cannot be distinguished by those experiments alone.
 
 The question I'd want to price is the probe's return. **How much of a planet's history can the simulator leave unresolved and still give its inhabitants a rock they can study in ways the operator never anticipated?** A convincing answer would tell us how much work a quantum world can defer while preserving the freedom of its inhabitants to find things out.
-
-[Next — When Two Labs Compare Notes →]({{ '/when-two-labs-compare-notes/' | relative_url }})

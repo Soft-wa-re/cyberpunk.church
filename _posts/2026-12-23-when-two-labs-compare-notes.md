@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "When Two Labs Compare Notes"
-section: "Computational Cosmology"
-order: 10
+section: "The Architecture of Reality"
+order: 5
 argument_graph: epistemic-map
 argument_graph_view: when-two-labs-compare-notes
+tags:
+  - Worked model
 ---
 
 Two laboratories each open a box at the same time. Each finds a black or white card. They can repeat the experiment and discover that black and white are equally likely in either lab.
@@ -35,6 +37,4 @@ Suppose a world model gets each lab right by choosing each card color independen
 
 Preserving the joint law here is cheap. A model can keep one shared random bit and a rule about whether to flip the second card. The need to retain a correlation can sometimes amount to retaining a small description. In a larger system, the question is which correlations can still be tested, how long the relevant records have to survive, and what it costs to preserve them. [The proposal for uneven simulation fidelity](#argument-map?node=uneven-quantum-fidelity){:.mapped-claim} depends on those costs. Detectable memory under a specified set of interventions is also a central issue in quantum process models. [Pollock and colleagues](https://arxiv.org/abs/1801.09811)
 
-Combining the records reveals a property of their joint law. The cards alone leave open whether that law came from a common preparation, a register maintained by a simulator, or another mechanism producing the same outcomes. Each observer's apparent boundary can move when more records become accessible. How much that boundary reveals about the underlying world depends on which explanations make different predictions beyond it.
-
-[Continue — Which Reports Reach the Observer? →]({{ '/which-reports-reach-the-observer/' | relative_url }})
+Combining the records reveals a property of their joint law. A common preparation and a register maintained by a hypothetical host could give the same joint law. A reader comparing the cards can distinguish the two stated preparations, while those two origins of the same joint law would require another accessible test. Each additional record matters only if the competing explanations predict different responses when it becomes available.

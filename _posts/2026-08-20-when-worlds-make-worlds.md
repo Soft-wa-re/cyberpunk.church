@@ -3,7 +3,7 @@ layout: post
 title: "When Worlds Make Worlds"
 date: "2026-08-20"
 section: "Reproductive Reality"
-order: 1
+order: 14
 argument_graph: epistemic-map
 argument_graph_view: when-worlds-make-worlds
 tags:
@@ -11,7 +11,7 @@ tags:
   - Measure
 ---
 
-Bostrom's Simulation Argument contains an intuition that survives every complication: once minds can be constructed, a civilization might produce many more observer-histories than biology produced on the way to that civilization.
+Suppose a civilization can construct conscious minds. It might produce many more observer-histories than biology produced on the way to that civilization. Its own origin can be left open while we ask what it can build.
 
 Call this the **replication advantage**.
 
@@ -33,7 +33,7 @@ R_sim = descendant observer-history measure
 
 [Cheap replication can give constructed observers a numerical advantage.](#argument-map?node=simulation-replication-advantage){:.mapped-claim} But [finite resources can keep that advantage small or drive it below replacement.](#argument-map?node=physical-reproduction-cost){:.mapped-claim}
 
-The numerator and denominator use the same stipulated observer measure. Raw simulation counts and active-world counts are separate quantities.
+The numerator counts the direct output of the parent, using the same stipulated observer measure as the denominator. Raw simulation counts and active-world counts are separate quantities.
 
 ## Worlds can produce different kinds of worlds
 
@@ -94,4 +94,4 @@ One earlier intuition was that deeper simulations should receive lower prior pro
 
 Algorithmic priors may tell us how much prior weight to give a compact generative rule. Resource accounting tells us whether that rule can actually produce the observer histories it describes. Neither substitutes for the other.
 
-A kernel can also change which laws dominate descendants. The [two-type examples]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}) show why total output alone misses that change.
+A kernel can also change which laws dominate descendants. To use that output to infer something about our own origins, we would need a starting distribution, a census across specified generations, and a rule for weighting histories compatible with our evidence. The [Differential Multiplicity Principle]({{ '/the-differential-multiplicity-principle/' | relative_url }}) shows how reweighting changes a share once those choices are made. The [two-type examples]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}) show why total output alone misses changes in the mix of laws.

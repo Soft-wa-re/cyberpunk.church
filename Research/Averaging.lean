@@ -2,8 +2,10 @@ import Research.Simulation
 
 namespace Research
 
-/-- Simulated component of a two-model average. w is the posterior weight
-of the simulation model. The physical-only alternative contributes zero. -/
+/-- Simulated component of a two-model average. `w` is the posterior weight
+of the model with simulations. `s` and `b` are its two within-model masses.
+The other model contributes zero simulated mass. The expression supplies
+neither the model likelihoods nor a rule for choosing the sampling unit. -/
 def averagedShare (w s b : Rat) := w * share s (s+b)
 
 /-- Kipping (2020), eqs. 13 and 18–21. With equal positive prior masses
@@ -14,8 +16,9 @@ theorem equalPosterior (prior likelihood : Rat) (hp : 0 < prior) (hl : 0 < likel
   rw [Rat.one_mul, show (2 : Rat)*(prior*likelihood) = prior*likelihood + prior*likelihood by grind] at scaled
   exact scaled
 
-/-- Kipping eq. 22, CES only. N equally weighted simulated realities,
-one base reality. The left side is the complement of the simulation average. -/
+/-- Kipping eq. 22, CES only. N equally weighted simulated realities and
+one unsimulated root within the model that permits simulations. The left
+side is the complement of the simulation average across the two models. -/
 theorem kippingBase (N : Rat) (hn : 0 ≤ N) :
     1 - averagedShare (1/2) N 1 = 1/2 + 1/(2*(N+1)) := by
   have h : 0 < N+1 := by grind

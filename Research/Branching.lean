@@ -5,7 +5,9 @@ namespace Research
 
 /-- Mass assigned to the common past in integer units. First input counts
 prefix executions, second counts delivered continuations. Compare only
-positive configurations where every execution serves at least one path. -/
+positive configurations where every execution serves at least one path.
+The inputs describe a schedule. Treating this weight as observer measure
+requires an independent interpretation of what each execution realizes. -/
 abbrev PastMeasure := Nat → Nat → Nat
 
 def executionMass : PastMeasure := fun e _ => e

@@ -13,7 +13,7 @@ theorem uniformReplication (part total factor : Rat) (positive : 0 < factor) :
   rw [Rat.div_def, Rat.inv_mul_rev, ← Rat.mul_assoc, Rat.mul_assoc part factor,
       Rat.mul_inv_cancel factor (Rat.ne_of_gt positive), Rat.mul_one, Rat.div_def]
 
-/-- Compare two simulated shares by cross multiplying against base mass only. -/
+/-- Compare two shares by cross multiplying their parts and complements. -/
 theorem shareComparison (s b t c : Rat) (hs : 0 < s + b) (ht : 0 < t + c) :
     share s (s + b) < share t (t + c) ↔ s * c < t * b := by
   unfold share

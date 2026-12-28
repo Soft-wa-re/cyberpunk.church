@@ -5,7 +5,9 @@ namespace Research
 /-- Work to run each continuation from scratch, paying for the prefix each time. -/
 def independentCost (past : Nat) (costs : List Nat) := costs.length * past + costs.sum
 
-/-- Work to run the prefix once and pay the total overhead of reusing it. -/
+/-- Work to run the prefix once and pay the total overhead of reusing it.
+The modeled schedule assumes a reusable state, or that a suitable state can
+be restored at the charged cost. This definition only accounts for work. -/
 def checkpointCost (past overhead : Nat) (costs : List Nat) := past + costs.sum + overhead
 
 /-- With at least one job, the same accounting prices extra work without

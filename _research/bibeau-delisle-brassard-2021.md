@@ -4,9 +4,9 @@ Bibeau-Delisle and Brassard ask what happens when simulated civilizations spend 
 
 ## A limit at every finite depth
 
-Suppose each level has a fixed positive fraction *r* of the previous population. With a positive base population, [the share of all people living below the base](#argument-map?node=finite-descendant-share){:.mapped-claim} stays below *r* at every finite depth. Our proof uses induction.
+Suppose each level has a fixed positive fraction *r* of the previous population. With a positive starting population, [the share of all people in its simulated descendants](#argument-map?node=finite-descendant-share){:.mapped-claim} stays below *r* at every finite depth. Our proof uses induction.
 
-The authors assume the [environmental overhead](#argument-map?node=execution-efficiency-bound){:.mapped-claim} covers at least the computing load devoted to further simulations. With positive load and efficiency this places *r* below execution efficiency *e*. Our synthesis with Kipping gives a ceiling of *w × e* if this hierarchy has positive model weight *w* and the alternative contains no simulated people.
+The authors assume the [environmental overhead](#argument-map?node=execution-efficiency-bound){:.mapped-claim} covers at least the computing load devoted to further simulations. With positive load and efficiency this places *r* below execution efficiency *e*. Our synthesis with Kipping changes the sampling unit to people. It gives a ceiling of *w × e* if this hierarchy has positive posterior weight *w* and the alternative contains no simulated people.
 
 **Open question.** Can shared computation change the overhead assumption? The proof supplies no estimate of hardware efficiency.
 

@@ -1,13 +1,13 @@
 ---
 layout: post
 title: "When Evidence Beats Multiplicity"
-section: "Computational Cosmology"
-order: 2
+section: "Existence, Measure and Evidence"
+order: 10
 argument_graph: epistemic-map
 argument_graph_view: when-evidence-beats-multiplicity
 ---
 
-A trillion simulated observers. A billion originals. If every observer gets one ticket, the simulated group holds about 99.9% of them.
+Consider an origin model with a trillion simulated observers and a billion in the source histories. Call the latter originals relative to this set of simulations. If every observer gets one ticket, the simulated group holds about 99.9% of them.
 
 Now suppose you know something about yourself that is true of every original and just one in ten thousand simulated observers.
 
@@ -40,6 +40,4 @@ Now take an observation with likelihood one under the first model and one quarte
 
 Only the first model contains simulated observers. Even if every observer in it were simulated, the overall share could reach only that model’s weight. [That upper limit, or ceiling, rose from one half to four fifths when the evidence changed the model weights.](#argument-map?node=posterior-weight){:.mapped-claim} This is our example with different likelihoods. Kipping's existence-only comparison uses equal likelihoods.
 
-The example supplies both likelihoods and the within-model weights. For an application, derive both from the same observation protocol so each piece of evidence enters the update once.
-
-[Next — How Many Times Did Yesterday Happen? →]({{ '/how-many-times-did-yesterday-happen/' | relative_url }})
+Evidence can change who remains in the draw within a model and how much weight that model gets overall. Derive both changes from the same observation protocol so each piece of evidence enters the update once. The distinction matters when [the process that selects reports]({{ '/which-reports-reach-the-observer/' | relative_url }}) is part of what the models disagree about.

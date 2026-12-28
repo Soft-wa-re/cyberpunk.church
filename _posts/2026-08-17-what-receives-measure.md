@@ -2,8 +2,8 @@
 layout: post
 title: "What Receives Measure?"
 date: "2026-08-17"
-section: "Foundations"
-order: 2
+section: "Existence, Measure and Evidence"
+order: 7
 argument_graph: epistemic-map
 argument_graph_view: what-receives-measure
 tags:
@@ -57,4 +57,4 @@ Only then can we ask the self-locating question cleanly:
 
 > [Given the observer-histories compatible with our evidence, where does our measure come from?](#argument-map?node=self-location){:.mapped-claim}
 
-The next step is to test that language against its most hostile case: an observer with our present evidence but no genuine past.
+The [snapshot problem]({{ '/continued-coherence-and-the-snapshot-problem/' | relative_url }}) tests this language against an observer with our present evidence and no genuine past.

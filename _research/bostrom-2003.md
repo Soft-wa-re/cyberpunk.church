@@ -8,6 +8,6 @@ Let *p* be the fraction reaching posthumanity and *N* the mean number of runs am
 
     pNH / (pNH + H) = pN / (pN + 1)
 
-We verified this cancellation in Lean. The common population is an assumption. Turning the resulting share into a personal probability requires a further judgment about which observers resemble us.
+We verified this cancellation in Lean. The common source population is an assumption. Turning the resulting share into a personal probability also requires a reason to sample observers like us by that rule, given the evidence available to us.
 
 **Open question.** What if civilizations that produce simulations have fewer ancestors? The 2011 correction tests exactly that case.
