@@ -6,6 +6,6 @@
 - **Architecture.** The mathematics holds whoever is asking. End with one reading for the Created and one for the Creators.
 - **Creator.** We are the builder. Say what the result tells us about our own origins and state any assumption needed to make that connection.
 
-Before finishing an essay, read its first four paragraphs and ask who “we” and “you” are. In a Created essay, the reader is inside the world. Don’t add a builder’s view to balance a Created essay.
+Before finishing an essay, ask what question it answers. In a Created essay, that question is about the world we observe and where it could have come from. Don’t add a builder’s view to balance a Created essay.
 
 Flag any inference about the author’s intent, any proposed new claim, and any proposed deletion of an open question for the author’s review.

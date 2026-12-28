@@ -1,5 +1,5 @@
 import Research.Model
-import Research.Averaging
+import Research.Evidence
 import Research.Histories
 
 namespace Research.Literature
@@ -138,6 +138,15 @@ def nodes : List Node := [
       ⟨``Research.kippingBase, .translation, "Compute the base probability in equation 22"⟩,
       ⟨``Research.averageCeiling, .extension, "Bound the average at any positive model weight"⟩,
       ⟨``Research.kippingGrowth, .extension, "Prove strict growth below one half"⟩],
+    sources? := some [kipping.cite] },
+
+  { id := "posterior-weight", type := .conclusion, article? := some "when-evidence-beats-multiplicity",
+    title := "Evidence can also move the model ceiling",
+    body := "For a positive posterior model weight and positive matching non-replay mass within that model, the simulated average lies below that updated weight. Equal prior odds alone do not impose a half ceiling. This extends Kipping's existence-only comparison with a worked example in which the models give the observation different likelihoods.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.posteriorCeiling, .synthesis, "Apply the ceiling after updating model weights"⟩,
+      ⟨``Research.posteriorWitness, .counterexample, "Cross one half by changing model likelihoods"⟩],
     sources? := some [kipping.cite] },
 
   { id := "averaged-counting-error", type := .conclusion,
@@ -294,7 +303,7 @@ def views : List View := [
     nodes := ["simulation-argument", "two-class-replication", "neutral-multiplicity",
       "common-population-estimate", "unequal-ancestors", "ancestral-disparity",
       "patched-fractions", "bostrom-disjunction", "equal-reality-weights",
-      "finite-bayesian-ceiling", "averaged-counting-error", "bostrom-not-proof",
+      "finite-bayesian-ceiling", "posterior-weight", "averaged-counting-error", "bostrom-not-proof",
       "finite-descendant-share", "weighted-descendant-ceiling", "execution-efficiency-bound",
       "multiplicity-not-probability"] },
   { id := "history-and-work", title := "Spatial repetition and computational reuse",

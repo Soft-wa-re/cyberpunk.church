@@ -7,37 +7,20 @@ argument_graph: epistemic-map
 argument_graph_view: when-evidence-beats-multiplicity
 ---
 
-Consider an origin model with a trillion simulated observers and a billion in the source histories. Call the latter originals relative to this set of simulations. If every observer gets one ticket, the simulated group holds about 99.9% of them.
+In [the escape story]({{ '/which-observers-count/' | relative_url }}), twenty replayed witnesses and ten originals remember what happened. You remember watching the machine leave from inside the laboratory.
 
-Now suppose you know something about yourself that is true of every original and just one in ten thousand simulated observers.
+One fact about you can outweigh any finite lead in the number of simulated observers if it is rare enough among them compared with originals.
 
-Only a hundred million simulated tickets survive. The billion originals are still in the draw. Your simulated share is now **one in eleven**.
+Suppose the replays preserve the escape but vary where people were standing. Five originals remember being inside. Only one replayed witness does. Two thirds of all witnesses are simulated, but among the six witnesses who remember being inside, only one is. If you remember standing outside, the same example favors the simulated group, with nineteen of the twenty-four witnesses on that side.
 
-## Losing ground and losing the lead
+This is why Bostrom and Kulczycki need the *no-defeater premise*. An inference from the larger group to your own case assumes you lack further evidence that defeats it. [A Patch for the Simulation Argument]({{ '/research/bostrom-kulczycki-2011/' | relative_url }})
 
-Call the starting masses *S* and *B*. Let *x* and *y* be the fractions in those groups that match the same evidence.
+## When does the lead change hands?
 
-    Simulated share after filtering = Sx / (Sx + By)
+If both groups start with some weight, the simulated share falls whenever a smaller fraction of simulated observers matches your evidence. [The originals take the lead exactly when their retained weight exceeds the simulated group’s.](#argument-map?node=evidence-threshold){:.mapped-claim} With a large enough starting lead, the simulated group can lose most of its weight and still have the majority. If neither group contains a match, the model gives the evidence zero likelihood and the conditional share is undefined. Evidence can also [change the weight of the model itself]({{ '/research/kipping-2020/' | relative_url }}#posterior-model-weights).
 
-When at least one ticket survives, we can ask two distinct questions.
+## What might count in our case?
 
-* Does the simulated group lose share? With both groups initially present, yes, exactly when *x < y*.
-* Does it lose its majority? [The originals take the lead exactly when Sx falls below By.](#argument-map?node=evidence-threshold){:.mapped-claim}
+Would observers in historical replays often see a quiet sky at our stage of technological development? How often would observers in worlds built for development see cosmic structure on the scale we do? How often would observers in forecasts of a particular event have decades of mutually consistent records available to check?
 
-At one match per thousand simulated observers in our example, the two groups tie. At one per hundred, the simulated group loses most of its tickets and still wins comfortably.
-
-If neither group contains a match, the sampling model assigns the observation zero likelihood and the conditional share is undefined.
-
-## A second draw
-
-[Kipping's model comparison]({{ '/research/kipping-2020/' | relative_url }}) adds another uncertainty. Perhaps there is no population of simulated observers at all.
-
-Consider two models with equal prior weight. In the first, three quarters of observers are simulated. In the second, none are. The initial average is 3/8.
-
-Now take an observation with likelihood one under the first model and one quarter under the second. Suppose it leaves the split *inside* the first model unchanged. The models now have odds of four to one. The average becomes
-
-    4/5 × 3/4 = 3/5
-
-Only the first model contains simulated observers. Even if every observer in it were simulated, the overall share could reach only that model’s weight. [That upper limit, or ceiling, rose from one half to four fifths when the evidence changed the model weights.](#argument-map?node=posterior-weight){:.mapped-claim} This is our example with different likelihoods. Kipping's existence-only comparison uses equal likelihoods.
-
-Evidence can change who remains in the draw within a model and how much weight that model gets overall. Derive both changes from the same observation protocol so each piece of evidence enters the update once. The distinction matters when [the process that selects reports]({{ '/which-reports-reach-the-observer/' | relative_url }}) is part of what the models disagree about.
+We don’t know those rates or the corresponding rates among originals. To learn where we fit, we need accounts that say how often observers with our evidence would be present and [which reports would actually reach them]({{ '/which-reports-reach-the-observer/' | relative_url }}).

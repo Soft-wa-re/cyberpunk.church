@@ -23,10 +23,6 @@ Put our labs *D* sites apart on a line and let signals travel one site per step.
 
 This assumes the receiver starts with no information about that trial and can learn the cards only through our signals. A preparation that left an extra record somewhere could give us a faster test.
 
-## If the instruments can make mistakes
-
-Suppose our instruments sometimes report the wrong color, with an error pattern that stays the same across preparations and is independent of the cards. If both readings flip, their agreement or disagreement stays the same. If just one flips, the comparison reverses. [Knowing how often each instrument errs bounds what we can recover.](#argument-map?node=joint-record-noise){:.mapped-claim} If each errs one time in four and they never err together, exactly half the trials have a single error. Our two preparations then give the same recorded agreement rate.
-
 ## What the labs found in Delft
 
 In 2015, Bas Hensen and colleagues ran a Bell test on entangled electron spins 1.3 kilometres apart. Each lab randomly chose one of two ways to measure its spin and recorded the setting and result. The labs measured too quickly for a signal from either setting choice to reach the other measurement during that trial. [Hensen et al.](https://arxiv.org/abs/1508.05949)
@@ -35,8 +31,12 @@ Think of the test as a game. The two results should agree for three pairs of set
 
 Pooling the records let the team score 196 wins in 245 trials. Their statistical analysis found evidence against the local explanation. Either notebook alone lacks the distant settings and outcomes needed to score the paired trials. A Bell test constrains how our world’s correlations can arise. Our world’s origin is a separate question. [Hensen et al., Figure 4](https://arxiv.org/pdf/1508.05949#page=6)
 
+## If the instruments can make mistakes
+
+Back at our card tables, exactly one wrong reading reverses the comparison. [The two error rates bound what we can recover.](#argument-map?node=joint-record-noise){:.mapped-claim} If both instruments err one time in four and never together, the two preparations look identical. The error pattern must be the same for both preparations and independent of the true cards.
+
 ## What can we learn about our world?
 
-Back at our card tables, a model that deals independently can match each notebook and still fail when we compare them. A single shared random bit and a rule about whether to flip one card can recover the paired results. [A world with uneven simulation fidelity would have to preserve the correlations we could actually test.](#argument-map?node=uneven-quantum-fidelity){:.mapped-claim} What can we learn if a deadline prevents us from collecting every record, but we can use an early result to decide which record to request next?
+A model that deals independently can match each notebook and still fail when we compare them. A single shared random bit and a rule about whether to flip one card can recover the paired results. [A world with uneven simulation fidelity would have to preserve the correlations we could actually test.](#argument-map?node=uneven-quantum-fidelity){:.mapped-claim}
 
 When we compare notes, we can rule out accounts that get each of our experiences right but get their connections wrong. If two accounts of where we came from give the same odds to every comparison we can make, our records leave that question open.
