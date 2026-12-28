@@ -1,5 +1,7 @@
 # Cyberpunk Church · Editorial outline
 
+> If possible realities differ both in their ability to create observers and in those observers' ability to create further observer-containing realities, what measure over observer histories results—and where should an observer like us expect to lie in that reproductive structure?
+
 Where could we have come from? What is the nature of the reality we inhabit? What realities could emerge from ours? The book uses **the Created** for what inhabitants can infer about their origins and **the Creators** for what a world or a civilization can bring into existence. The same world can occupy both roles.
 
 The [published contents](https://cyberpunk.church/#contents) are generated from the chapter and reading order in each essay's front matter. This outline records what each chapter contributes.

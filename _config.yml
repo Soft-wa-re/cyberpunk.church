@@ -45,14 +45,17 @@ markdown: kramdown
 permalink: /:title/
 exclude:
   - .lake
+  - AGENTS.md
   - Main.lean
   - Research
   - lakefile.toml
   - lake-manifest.json
   - lean-toolchain
+  - missions.md
   - node_modules
   - package-lock.json
   - package.json
+  - review-notes.md
   - scripts
   - test
   - vendor
