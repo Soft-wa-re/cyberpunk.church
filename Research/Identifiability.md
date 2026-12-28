@@ -42,6 +42,8 @@ Equivalent laws for a designated experimenter do not by themselves identify the 
 
 ## Where the research could advance
 
+The [research checkpoint](../otherQuestions.md) records the bounded record-access comparison as the first task to revisit after author review.
+
 The pulse result gives a baseline with one intervention and one reader. [When Two Labs Compare Notes](../_posts/2026-12-23-when-two-labs-compare-notes.md) adds two equally weighted record laws with equal local marginals and opposite joint outcomes. The Lean comparison specifies exactly when a receiver on an integer line can collect both records. A midpoint receiver attains the earliest joint test with simultaneous emission and unit signal speed.
 
 The noiseless construction is the baseline. [RecordNoise](RecordNoise.lean) adds readout errors that are independent of the true cards but may be correlated between instruments. With marginal error probabilities *p* and *q*, each at most one half, an admissible joint error law can erase the agreement contrast exactly when *p + q* is at least one half. Thus reaching both records and calibrating the instruments separately can leave the underlying distinction unresolved.
