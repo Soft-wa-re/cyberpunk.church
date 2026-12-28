@@ -1,5 +1,9 @@
 # frozen_string_literal: true
 
+require "json"
+require "open3"
+require "yaml"
+
 # Build a Jekyll projection from the same compiled graph the browser receives.
 module ResearchLibrary
   LABELS = {

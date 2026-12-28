@@ -7,12 +7,12 @@ private def allowedAxioms : List Name := [``propext, ``Classical.choice, ``Quot.
 
 run_cmd do
   let env ← getEnv
-  let modules ← (System.FilePath.mk "Research").readDir
-  for entry in modules do
-    if entry.path.extension == some "lean" then
-      let moduleName := Name.mkSimple "Research" |>.str (entry.path.fileStem.getD "")
+  for path in ← (System.FilePath.mk "Research").walkDir do
+    if path.extension == some "lean" then
+      let names := path.components.dropLast ++ [path.fileStem.getD ""]
+      let moduleName := names.foldl Name.str Name.anonymous
       unless env.header.moduleNames.contains moduleName do
-        throwError "{entry.path} is outside the audited import graph"
+        throwError "{path} is outside the audited import graph"
   for (name, _) in env.constants.toList do
     if let some index := env.getModuleIdxFor? name then
       if (`Research).isPrefixOf env.header.moduleNames[index.toNat]! then
