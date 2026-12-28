@@ -214,6 +214,11 @@ def nodes : List Node := [
     body := "Barta's objection to grabby aliens depends on who populates the expanded domains and how observers are sampled. Likewise, forecasting runs would affect an evidence-conditioned census only to the extent that they execute qualifying observer histories. Many continuations of one computed past require separate accounting of the past and the continuations.",
     epistemics := { status := .accepted, confidence := .high },
     sources? := some [paradox.cite] },
+  { id := "forecast-decision-proximity", type := .hypothesis,
+    title := "Inhabitants of a forecast might cluster near a decision it serves",
+    body := "A forecaster might concentrate detailed runs around events that bear on a particular decision. This could concentrate matching observers there if the runs contain conscious minds and the sampling rule gives those periods extra weight. Ordinary history can also put observers near important decisions of their own. No difference in expected timing has been established.",
+    epistemics := { status := .open, confidence := .low,
+                    cruxes? := some ["Which periods would someone outside the world run in detail, and how often would observers like us see those periods under ordinary development?"] } },
   { id := "early-replay-census", type := .conclusion, article? := some "why-arent-we-in-the-populated-era",
     title := "Replay can make early observations typical only by covering the census deficit",
     body := "In a finite census with original early mass E, original mature mass M, and replay mass R only in the early group, the early group has a strict majority exactly when R exceeds M − E. Originals are the compared source histories outside the replays. If M exceeds positive E and replay achieves that majority, the replay share within the early group exceeds (M − E) / M. A bound on eligible replay mass can rule out a replay majority in that census.",
@@ -290,6 +295,11 @@ def edges : List Edge := [
     «from» := "extraterrestrial-ai-stakes", to := "competitive-forecasting", type := .supports },
   { id := "competitive-forecasting-depends-on-decision-value",
     «from» := "competitive-forecasting", to := "forecast-decision-value", type := .«depends-on» },
+  { id := "forecast-decision-proximity-needs-observers",
+    «from» := "forecast-decision-proximity", to := "competition-observer-gap", type := .«depends-on» },
+  { id := "competitive-forecasting-motivates-decision-proximity",
+    «from» := "competitive-forecasting", to := "forecast-decision-proximity", type := .explains,
+    note? := some "A consequential choice gives a reason to spend compute on particular periods only if resolving those periods improves the choice." },
   { id := "contact-games-inform-forecast-fidelity",
     «from» := "contact-game-models", to := "forecast-fidelity", type := .supports },
   { id := "robust-policies-inform-forecast-fidelity",
@@ -359,11 +369,11 @@ def frontierView : View :=
 def forecastView : View :=
   { id := "how-much-of-a-civilization-must-we-simulate",
     title := "How Much of a Rival Must We Simulate?",
-    description := "An exact test for when refining a forecast can improve a decision.",
+    description := "What makes a forecast worth refining, and whether we could recognize a world run for that purpose.",
     nodes := ["front-warning-window", "two-front-computation-window", "frontier-forecast-budget",
       "competitive-forecasting", "forecast-decision-value",
       "decision-sufficient-forecast", "forecast-fidelity", "robust-policy-comparisons",
-      "competition-observer-gap"] }
+      "competition-observer-gap", "forecast-decision-proximity"] }
 
 def earlinessView : View :=
   { id := "why-arent-we-in-the-populated-era", title := "Why Aren’t We in the Populated Era?",

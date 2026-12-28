@@ -25,4 +25,4 @@ The rules for dropping reports matter. One filter applied to both worlds changes
 
 If we know both archives kept at least 30% of their reports, matching archives are impossible in this example. A larger sample from the same incomplete archive can tell us more about the surviving reports while leaving open what went missing. For our own evidence, a lost record, a rule about who sees it, and a choice about which histories continue would each need its own account of what can reach us. [Srednicki and Hartle on self-location and evidence](https://arxiv.org/abs/0906.0042)
 
-If [something in our world is being hidden]({{ '/why-here-why-now/' | relative_url }}), we can ask how much evidence of it would have to disappear. A reason to trust the completeness of our records gives us a way to test that explanation.
+If [something in our world is being hidden]({{ '/why-wouldnt-they-tell-us/' | relative_url }}), we can ask how much evidence of it would have to disappear. A reason to trust the completeness of our records gives us a way to test that explanation.

@@ -174,25 +174,32 @@
    "The broad definition of an AI Nursery and the safety, economics, and deployment claims added by the strict Alignment Nursery Hypothesis."},
   {"title": "Why Here? Why Now?",
    "nodes":
-   ["alignment-question",
+   ["recursive-creation",
     "ai-threshold",
     "timing-selection",
     "natural-development",
+    "nursery-hypothesis",
     "alignment-hypothesis",
     "capability-risk",
-    "safety-investment-pressure",
-    "capability-scaled-safeguards",
-    "joint-development-evaluation",
     "deployment-gating",
-    "hidden-purpose",
-    "evaluation-awareness",
-    "alignment-faking-observed",
     "evaluation-realism-pressure",
-    "hiddenness-self-sealing",
     "current-verdict"],
    "id": "why-here-why-now",
    "description":
-   "What our position near artificial-mind creation can reveal about capability-scaled safety pressure, evaluation realism, and hidden purpose."},
+   "Whether our timing distinguishes a proposed developmental milestone from ordinary AI development."},
+  {"title": "Why Wouldn't They Tell Us?",
+   "nodes":
+   ["hidden-purpose",
+    "hiddenness-self-sealing",
+    "alignment-hypothesis",
+    "evaluation-awareness",
+    "alignment-faking-observed",
+    "evaluation-realism-pressure",
+    "report-selection-overlap",
+    "natural-development"],
+   "id": "why-wouldnt-they-tell-us",
+   "description":
+   "What each form of concealment would need to achieve and what evidence could count against it."},
   {"title": "Are We Building AI Nurseries?",
    "nodes":
    ["alignment-question",
@@ -209,12 +216,10 @@
     "evaluation-awareness",
     "alignment-faking-observed",
     "evaluation-realism-pressure",
-    "ai-activity-growth",
-    "incommensurable-counts",
     "nursery-hypothesis"],
    "id": "are-we-building-ai-nurseries",
    "description":
-   "Observable evidence about whether rising capability and risk produce joint development, realistic safety evaluation, and gated deployment."},
+   "Evidence from training in varied worlds and from realistic evaluations of present-day AI agents."},
   {"title": "Is Our World Nursery-Shaped?",
    "nodes":
    ["nursery-question",
@@ -531,6 +536,7 @@
     "decision-sufficient-forecast",
     "forecast-fidelity",
     "competition-observer-gap",
+    "forecast-decision-proximity",
     "early-replay-census",
     "growing-census-youngness",
     "replay-yield-ceiling",
@@ -567,10 +573,11 @@
     "decision-sufficient-forecast",
     "forecast-fidelity",
     "robust-policy-comparisons",
-    "competition-observer-gap"],
+    "competition-observer-gap",
+    "forecast-decision-proximity"],
    "id": "how-much-of-a-civilization-must-we-simulate",
    "description":
-   "An exact test for when refining a forecast can improve a decision."},
+   "What makes a forecast worth refining, and whether we could recognize a world run for that purpose."},
   {"title": "Why Aren’t We in the Populated Era?",
    "nodes":
    ["grabby-origin-deadline",
@@ -1567,14 +1574,13 @@
   {"type": "evidence",
    "title": "Varied training worlds improve AI generalization",
    "sources":
-   [{"url": "https://openai.com/index/procgen-benchmark/",
-     "title": "Procgen Benchmark"},
-    {"url":
-     "https://deepmind.google/blog/generally-capable-agents-emerge-from-open-ended-play/",
-     "title": "Generally capable agents emerge from open-ended play"},
-    {"url":
-     "https://deepmind.google/blog/sima-generalist-ai-agent-for-3d-virtual-environments/",
-     "title": "A generalist AI agent for 3D virtual environments"}],
+   [{"url": "https://arxiv.org/abs/1912.01588",
+     "title":
+     "Leveraging Procedural Generation to Benchmark Reinforcement Learning"},
+    {"url": "https://arxiv.org/abs/2107.12808",
+     "title": "Open-Ended Learning Leads to Generally Capable Agents"},
+    {"url": "https://arxiv.org/abs/2404.10179",
+     "title": "Scaling Instructable Agents Across Many Simulated Worlds"}],
    "id": "ai-world-generalization",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
@@ -1805,16 +1811,16 @@
    "body":
    "Creators may observe evolution, history, or social behavior without intending to develop or benefit the inhabitants."},
   {"type": "hypothesis",
-   "title": "Creating new minds is a developmental milestone",
+   "title": "Creating new minds could be a developmental milestone",
    "id": "recursive-creation",
    "epistemics":
    {"status": "open",
     "cruxes":
-    ["A consequence predicted specifically at the transition to artificial-mind creation."],
+    ["A milestone defined independently of the question and a sampling rule under which a timing or access prediction differs from ordinary technological development."],
     "confidence": "low",
     "belief": {"value": "Plausible extension", "type": "qualitative"}},
    "body":
-   "A Nursery may tend to produce inhabitants who eventually reproduce the process by constructing artificial minds and developmental environments of their own."},
+   "A Nursery could treat making minds as a sign that its inhabitants can pass on what they learned or take responsibility for a mind they create. If it concentrates eligible observers who ask about their origin near that milestone, their questions should cluster near it. Ordinary AI development can bring the same question into view. A difference in expected timing has not been established."},
   {"type": "evidence",
    "title": "We appear near a transition to artificial-mind creation",
    "id": "ai-threshold",
@@ -1855,7 +1861,7 @@
     {"value": "Mechanistically plausible; weak evidence",
      "type": "qualitative"}},
    "body":
-   "If knowledge changes the behavior being measured, an evaluator may conceal criteria, test boundaries, or purpose. Concealing the nature of the environment requires the additional claim that this knowledge would also contaminate safety evidence."},
+   "If knowledge changes the behavior being measured, an evaluator may conceal criteria, test boundaries, or purpose. Concealing the nature of the environment requires that knowing its origin changes the safety evidence and that narrower forms of blinding are insufficient."},
   {"type": "evidence",
    "title": "Deployment-like evaluations can reduce cues that reveal a test",
    "sources":
@@ -1968,7 +1974,7 @@
     "confidence": "high",
     "belief": {"value": "Required method", "type": "qualitative"}},
    "body":
-   "For a construction or origin claim, record what was observed, what follows in a stated model, what rivals predict, and what could change the conclusion. Keep source attribution, confidence, cruxes, timestamps, and revisions. Engineering results enter an origin comparison through explicit assumptions about actual production and the evidence available to inhabitants."},
+   "An observation favors an account over a reasonable rival only if the account expects it more. Record what was observed, what follows in a stated model, what rivals predict, and what could change the conclusion. Engineering results enter an origin comparison through explicit assumptions about actual production and the evidence available to inhabitants."},
   {"type": "question",
    "title": "Why has nobody made themselves obvious?",
    "id": "fermi-question",
@@ -3439,6 +3445,16 @@
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
    "Barta's objection to grabby aliens depends on who populates the expanded domains and how observers are sampled. Likewise, forecasting runs would affect an evidence-conditioned census only to the extent that they execute qualifying observer histories. Many continuations of one computed past require separate accounting of the past and the continuations."},
+  {"type": "hypothesis",
+   "title": "Inhabitants of a forecast might cluster near a decision it serves",
+   "id": "forecast-decision-proximity",
+   "epistemics":
+   {"status": "open",
+    "cruxes":
+    ["Which periods would someone outside the world run in detail, and how often would observers like us see those periods under ordinary development?"],
+    "confidence": "low"},
+   "body":
+   "A forecaster might concentrate detailed runs around events that bear on a particular decision. This could concentrate matching observers there if the runs contain conscious minds and the sampling rule gives those periods extra weight. Ordinary history can also put observers near important decisions of their own. No difference in expected timing has been established."},
   {"type": "conclusion",
    "title":
    "Replay can make early observations typical only by covering the census deficit",
@@ -4080,6 +4096,12 @@
    "to": "hidden-purpose",
    "id": "self-sealing-attacks-hidden",
    "from": "hiddenness-self-sealing"},
+  {"type": "explains",
+   "to": "hidden-purpose",
+   "note":
+   "The 90/10 comparison quantifies how much a deletion-only filter must hide for those two laws. A world-level hiddenness claim needs its own expected records and filtering assumptions.",
+   "id": "report-selection-illustrates-hiddenness-cost",
+   "from": "report-selection-overlap"},
   {"type": "explains",
    "to": "recursive-creation",
    "id": "activity-supports-recursive",
@@ -4774,6 +4796,16 @@
   {"type": "depends-on",
    "to": "forecast-decision-value",
    "id": "competitive-forecasting-depends-on-decision-value",
+   "from": "competitive-forecasting"},
+  {"type": "depends-on",
+   "to": "competition-observer-gap",
+   "id": "forecast-decision-proximity-needs-observers",
+   "from": "forecast-decision-proximity"},
+  {"type": "explains",
+   "to": "forecast-decision-proximity",
+   "note":
+   "A consequential choice gives a reason to spend compute on particular periods only if resolving those periods improves the choice.",
+   "id": "competitive-forecasting-motivates-decision-proximity",
    "from": "competitive-forecasting"},
   {"type": "supports",
    "to": "forecast-fidelity",

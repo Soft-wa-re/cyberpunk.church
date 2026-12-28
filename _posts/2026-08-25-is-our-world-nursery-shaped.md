@@ -3,14 +3,16 @@ layout: post
 title: "Is Our World Nursery-Shaped?"
 date: "2026-08-25"
 section: "The Purpose of Worlds"
-order: 29
+order: 30
 argument_graph: epistemic-map
 argument_graph_view: is-our-world-nursery-shaped
 tags:
   - AI Nursery
 ---
 
-Would inhabitants of an AI Nursery expect to see a world like the one we observe? Compare what the [strict Alignment Nursery]({{ '/what-is-an-ai-nursery/' | relative_url }}) predicts with what its alternatives predict. The defining addition is [a safety case built through development that governs later access](#argument-map?node=alignment-hypothesis){:.mapped-claim}.
+[What we see gives little reason to favor an Alignment Nursery over its rivals](#argument-map?node=current-verdict){:.mapped-claim}. The scale and history of our world are still things a Nursery needs to explain.
+
+Would a world that [uses development to decide when its inhabitants can be trusted with wider access](#argument-map?node=alignment-hypothesis){:.mapped-claim} lead us to expect the world we see?
 
 ## The same observation has several explanations
 
@@ -34,9 +36,7 @@ An Alignment Nursery should contain opportunities for cooperation, deception, de
 
 Organisms competing for resources while depending on one another also face these situations. [Social and moral difficulty favors the Nursery only if the observed pattern is more likely under that hypothesis than under natural development.](#argument-map?node=compatibility-not-evidence){:.mapped-claim}
 
-## What would hiddenness explain?
-
-The [hiddenness argument]({{ '/why-here-why-now/' | relative_url }}) requires evidence that knowing the world's nature would change safety-relevant behavior and that cheaper forms of blinding would be insufficient. An absent announcement fits ordinary development, a designer indifferent to being recognized, and an originating process with no channel for intervention.
+See [Why Here? Why Now?]({{ '/why-here-why-now/' | relative_url }}) for timing and [Why Wouldn’t They Tell Us?]({{ '/why-wouldnt-they-tell-us/' | relative_url }}) for hiddenness.
 
 ## The scale a Nursery has to explain
 
@@ -52,4 +52,4 @@ In an ordinary cosmological account, the wider universe is part of the process t
 
 A consequential gate would be informative if the hypothesis specified in advance which access is withheld, which safety evidence governs it, and why ordinary development or a different simulated purpose would rarely produce that pattern. A result from our own AI evaluations can update the [engineering mechanism]({{ '/are-we-building-ai-nurseries/' | relative_url }}), while that likelihood comparison addresses the origin claim.
 
-[The familiar features of our world do little to distinguish a Nursery from its rivals.](#argument-map?node=current-verdict){:.mapped-claim} Familiar development and social stakes have competing explanations. The apparent scale of the world remains a reason to doubt the Nursery account.
+Until we can say what would count as such a gate, the clearest burden on the Nursery is to explain why its inhabitants would see so much world.

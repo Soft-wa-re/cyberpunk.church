@@ -9,34 +9,20 @@ tags:
   - Worked model
 ---
 
-An observatory receives a 50-year-old signal from a civilization building factories in orbit. The people reading it have to decide whether to fund a shared research station far from home or develop the facilities locally. A reply to a new query could take another century.
+An observatory receives 50-year-old light from a rival civilization. The images show factories going up in orbit. The people watching have to decide now whether to build a distant station the rival could help supply or build closer to home. More recent light will arrive too late to show whether the rival’s industry outgrew its dependence on home.
 
-A coarse forecast separates civilizations that will have autonomous industry by then from those that will still depend on supplies from home. Is it worth modeling the politics of the settlements, the reliability of their machines, or what individual people do?
+Could our world be somebody’s forecast?
 
 ## What would change the choice?
 
-Suppose the extra detail distinguishes two possible trajectories within the same coarse forecast. In one, building the shared station is preferable. In the other, local investment is preferable. After weighting the payoff differences by the probabilities, say the first trajectory contributes a gain of 30 from choosing the station and the second a loss of 10.
+The planners need to know whether the rival will be able to supply a distant station. A model that keeps track of factories, cargo and the rate at which new equipment comes online might tell them enough to choose. It can do that without running a single life. Even if the future of both civilizations hangs on the choice, [finer detail adds no value to that decision if it always leaves the same action best](#argument-map?node=decision-sufficient-forecast){:.mapped-claim}.
 
-If the planners must choose the same action for both, they build the station and expect a net gain of 20 relative to investing locally. If a detailed forecast lets them choose by output, they build the station in the first case and invest locally in the second. The expected gain rises to 30. Resolving this distinction is worth at most 10 units before they pay for it.
+Suppose the cases the coarse forecast groups together favor different actions. After allowing for how likely each case is, the station would gain 30 units in one and lose 10 in the other, compared with investing at home. If the planners have to choose once for both, they build the station for an expected gain of 20. If a better forecast can tell them in time which case they are in, they build only in the first and gain 30 in expectation. That makes the added information worth at most 10 units before paying for it. A list showing both futures would leave the choice where it was.
 
-For any finite list of finer outputs within a coarse forecast, add the weighted gains where switching helps. Separately add the weighted losses where switching hurts. [The value of refinement is the smaller of those two sums.](#argument-map?node=decision-sufficient-forecast){:.mapped-claim} It is positive exactly when the finer outputs favor opposite actions somewhere within the same coarse output. This is a restricted application of the decision-theoretic idea that information matters through what it lets a person choose. [Howard](https://doi.org/10.1109/TSSC.1966.300074) · [Blackwell](https://doi.org/10.1214/aoms/1177729032)
+Maybe the answer turns on something harder to model, such as whether separate settlements agree to pool their machines. That could make institutions or individuals worth modeling. [It would take another step for any of those modeled people to be conscious or to have evidence like ours](#argument-map?node=competition-observer-gap){:.mapped-claim}.
 
-## Big stakes can still admit a small model
+## Where would we find ourselves?
 
-Suppose instead that every trajectory consistent with the coarse forecast favors the same investment. Each settlement might follow a different politics, use a different source of energy, and arrive at a different standard of living. Resolving those differences still adds zero value to this choice. The stakes can grow arbitrarily without changing that conclusion.
+Here is our conjecture. [If forecasters concentrate detailed runs around the decisions they care about, inhabitants sampled from those runs should often find themselves close to a decision that matters to someone outside their world](#argument-map?node=forecast-decision-proximity){:.mapped-claim}. That could put us around the time a civilization begins to build autonomous industry away from home, if that is the change the forecast is meant to resolve. A forecast that follows whole histories could put most inhabitants far from the decision. One that runs no conscious people leaves nobody to notice.
 
-A coarse forecast can also distinguish two classes that favor different actions. What matters is whether **the alternatives still grouped together** favor different actions. A model that resolves only the distinctions needed for the decision could match the decision value of a much richer model.
-
-## What can the frontier finish?
-
-Return to the [two fronts launched 50 light-years apart]({{ '/what-would-a-fast-frontier-look-like/' | relative_url }}), each traveling at 0.8 times light speed. The left frontier has about 3.47 years between receiving the first light from the right launch and reaching the meeting point, measured in the home frame. If the onboard computer completes eight units of work per year in that frame, it can finish fewer than 28 units before the meeting.
-
-If a 20-unit calculation produces the two outcomes from our earlier example, it can finish in time. If its cost in payoff units is six, it is worth doing because the gain was ten. A 30-unit calculation misses the meeting. A fast calculation with a payoff cost of twelve finishes and still loses. [The same forecast must finish before the deadline and improve the decision enough to pay for itself.](#argument-map?node=frontier-forecast-budget){:.mapped-claim}
-
-The example assumes fixed throughput, immediate use of the output, and no other constraints on communication inside the frontier. Its work units and payoff units are separate. An engineering estimate would need to say how much scarce capacity the calculation uses and what else that capacity could have done. The case for spending more on forecasting would be stronger if those tradeoffs were favorable across plausible models of the other civilization.
-
-## The hard part is knowing which details matter
-
-These calculations give value to a forecast output only insofar as it is actually available before we commit and its estimated payoff differences are calibrated. Running many scenarios from the same observations can clarify a model's implications. It cannot tell us which scenario occurred merely by generating it. If even a perfect forecast would pay less than the cost of further analysis, a weaker one cannot recover the difference under the same decision model.
-
-The open question is whether a real decision depends on internal events that a cheaper model cannot predict well enough. [The incentive to forecast another civilization](#argument-map?node=competitive-forecasting){:.mapped-claim} can be strong even when the useful forecast [produces no observers like us](#argument-map?node=competition-observer-gap){:.mapped-claim}. A forecast-based account of our origins would have to explain why planners run richer models and how their conscious inhabitants enter the census.
+Ordinary history gives us a reason to notice the same transition. A civilization learning to leave its home planet has its own decisions to make, and the people living through those decisions have reason to think the moment matters. To tell the accounts apart, we would need to identify in advance which periods an outside planner would run in detail and show that observers like us are more likely to find themselves there than in ordinary history. The value of forecasting explains why someone might run a model. The timing of our own lives has yet to show that anybody ran us.
