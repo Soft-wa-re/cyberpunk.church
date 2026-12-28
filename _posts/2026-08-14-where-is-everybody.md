@@ -20,7 +20,7 @@ In 1975, Michael Hart argued that an expanding civilization could settle the gal
 
 The mechanism is simple. Send expeditions to nearby stars. Let each successful settlement, factory, or probe make more expeditions. The frontier then expands without requiring any ship to cross the galaxy by itself. Under Hart's aggressive assumptions—travel at one-tenth the speed of light and no delay before each colony launches again—the wave could cross most of the Milky Way in roughly 650,000 years. In his model, pauses as long as the voyages roughly double the estimate. Slower travel, failed missions, or limited settlement change the timescale further. That is still brief compared with the age of the galaxy.
 
-More importantly, the argument only needs one successful lineage. Most civilizations could remain at home. Most probes could fail. Most species could lose interest in expansion. If technological civilizations have appeared many times over billions of years, the absence of clear local traces constrains how often a lineage can expand far enough to leave evidence that persists and that we would recognize. Given enough time, one exception could spread across the galaxy. It would not necessarily visit every star, but it should become harder to mistake the galaxy it inhabits for an untouched one.
+More importantly, the argument only needs one successful lineage. Most civilizations could remain at home. Most probes could fail. Most species could lose interest in expansion. If technological civilizations have appeared many times over billions of years, the absence of clear local traces constrains how often a lineage can expand far enough to leave evidence that persists and that we would recognize. Given enough time, one exception could spread across the galaxy. [Even an expanding population could leave some systems unsettled.]({{ '/research/carroll-nellenback-2019/' | relative_url }}) But it should become harder to mistake the galaxy it inhabits for an untouched one.
 
 We have not built a machine that can cross interstellar space, extract raw materials, and reproduce without help. The difficulty may be far greater than we imagine. But no known law of physics forbids such a machine, and our progress in automation makes the premise less remote than it once seemed.
 
@@ -64,7 +64,7 @@ Most proposed solutions fall into a few families.
 
 If civilizations are numerous and varied, a model of quiet skies still needs to explain why none has left evidence we would recognize. One expansionist society could matter if it had enough time to reach us or alter something we can observe.
 
-Would access to many alternative histories make expansion less valuable? Only if those histories supplied what a civilization wanted from other places. Running a local simulation might answer a question about evolution. It cannot deliver the raw materials of another star. And ordinary decoherence gives us no general way to collect the findings of our counterparts in other branches. [Even an expanding population could leave some systems unsettled.]({{ '/research/carroll-nellenback-2019/' | relative_url }})
+Would access to many alternative histories make expansion less valuable? A civilization might seek new places to learn how life develops under different conditions. Running a local simulation could answer some of those questions, though it cannot deliver the raw materials of another star. Quantum branching is a different way for alternatives to occur. Those branches could substitute for exploration only if a civilization could learn from what happened in them, and ordinary decoherence gives us no general way to collect the findings of our counterparts.
 
 **Perhaps they are present but remain ambiguous.** Our searches may be looking for the technological equivalent of smoke signals. Evidence might be too distant, too old, too small, or too unlike our expectations. Civilizations could conceal themselves intentionally, as proposed by the Zoo hypothesis,[^zoo-hypothesis] although universal secrecy faces the same coordination problem as universal non-expansion. It is easy to imagine one quiet civilization. If civilizations are common and diverse, it is harder to explain why every one of them is quiet enough to be confused with nature.
 
@@ -84,7 +84,7 @@ We cannot simultaneously assume that life is common, technological intelligence 
 
 Aliens could exist nearby or throughout the galaxy without our knowing it. That is not the strange part. The strange part is that, after billions of years in which even one civilization might have become conspicuous, the galaxy still looks unclaimed.
 
-It also tells us only about this universe. The empty sky may constrain what other civilizations have done under the same physics we inhabit. It cannot tell us whether our universe has a parent, whether other levels of reality exist, or what the laws of such a reality would be.
+The Fermi paradox leaves open which assumption failed. It also tells us only about this universe. The empty sky may constrain what other civilizations have done under the same physics we inhabit. It cannot tell us whether our universe has a parent, whether other levels of reality exist, or what the laws of such a reality would be.
 
 That leaves a stranger question than where everybody is: is this sky all there is?
 
