@@ -1042,7 +1042,7 @@ private def edges : List Edge := [
 
 private def views : List View := [
   { id := "more-copies-are-not-more-probability", title := "More Copies Are Not More Probability",
-    description := "Why observer multiplicity creates a measure and self-location problem rather than directly determining where an observer should expect to be.",
+    description := "How the same observer headcount can support different self-location odds under different weights.",
     nodes := [
       "multiplicity-question",
       "observer-multiplicity",
@@ -1054,7 +1054,7 @@ private def views : List View := [
       "differential-multiplicity",
       "neutral-multiplicity"] },
   { id := "what-receives-measure", title := "What Receives Measure?",
-    description := "Candidate units for anthropic reasoning, the observer-history proposal, and why choosing a domain does not yet supply a weighting rule.",
+    description := "What changes when a census counts people, moments, copies, or connected histories.",
     nodes := [
       "measure-target-question",
       "multiplicity-not-probability",

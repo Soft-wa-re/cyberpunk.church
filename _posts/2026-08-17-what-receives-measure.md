@@ -11,50 +11,16 @@ tags:
   - Measure
 ---
 
-Suppose reality contains ten people, ten thousand conscious programs, and a quantum state with an enormous number of distinguishable branches.
+“I am not the same person I was yesterday. Do I count as two observers?”
 
-How many observers is that?
+A person, a moment, and a separately running copy give different answers to [what we count as one](#argument-map?node=measure-target-question){:.mapped-claim}.
 
-There is no theory-neutral answer. A person persists through time. A program may be copied, paused, resumed, or run twice on the same machine. A branch can be divided into finer branches without changing the physical state. Even before assigning probabilities, we have to decide what the probability is *over*.
+- **A person.** A census of people can count yesterday and today as parts of one continuing life. A count taken at noon answers how many people are present then.
+- **A moment.** A measure can count yesterday's experience and today's separately. Giving each equal interval the same weight then gives longer lives more total weight.
+- **A copy.** Two separately run copies can get two entries under a rule that counts executions. A single saved past feeding two futures raises a harder question. The same stretch of experience can belong to two complete paths even though it was executed once.
 
-> [Anthropic reasoning needs a defined unit of measure, not merely a large population.](#argument-map?node=measure-target-question){:.mapped-claim}
+[Comparing biological and artificial observers requires a unit both can share.](#argument-map?node=incommensurable-counts){:.mapped-claim} A frozen copy with apparent memories poses a different problem from a life in which those events actually happened. The [snapshot essay]({{ '/continued-coherence-and-the-snapshot-problem/' | relative_url }}) asks what another day of ordinary experience can tell us about the difference.
 
-## The denominator comes first
+[Counting connected histories keeps the path from yesterday to today in view.](#argument-map?node=observer-history-measure){:.mapped-claim} [It leaves the weighting rule open](#argument-map?node=measure-rule-unsettled){:.mapped-claim}, including whether two paths sharing a past should each count that past in full.
 
-A census could count organisms, conscious animals, or each physical implementation of an artificial mind. A measure over moments gives more weight to longer or faster-lived minds if it weights each moment equally. A measure over histories needs a rule for distinguishing trajectories and weighting them.
-
-[Comparing humans, animals, and artificial systems requires a shared unit and a reference class.](#argument-map?node=incommensurable-counts){:.mapped-claim}
-
-## Why histories are attractive
-
-An isolated observer-moment can contain apparent memories of a past that never occurred. Cheap copies or accidental observers could dominate a moment-based measure if they are sufficiently abundant and receive comparable weight.
-
-That motivates a measure over observer-histories. Let `H` represent a persisting history rather than one frozen mental state:
-
-```text
-mu(H) = measure assigned to observer-history H
-```
-
-> [Persistent observer-histories are a more promising unit than isolated observer-moments when our evidence includes continued experience and memory.](#argument-map?node=observer-history-measure){:.mapped-claim}
-
-[Writing `mu(H)` names what needs to be weighted; it does not tell us how histories should be weighted.](#argument-map?node=measure-rule-unsettled){:.mapped-claim}
-
-Should measure track duration, computational work, causal integration, physical amplitude, implementation count, or something else? Do two identical implementations receive twice the weight of one? How should partly overlapping histories be handled? A notation can conceal these choices just as easily as a raw count can.
-
-## Stock, flow, and history
-
-The distinction can be made concrete.
-
-- A **stock** asks how many qualifying systems exist at one time.
-- A **flow** asks how much qualifying experience or computation occurs over an interval.
-- A **history** asks which temporally connected trajectories receive measure.
-
-These answer different questions. None is automatically correct for anthropic reasoning.
-
-We use observer histories to keep causal continuity explicit. A moment-based model can also account for sequential evidence if it specifies how observations are linked.
-
-Only then can we ask the self-locating question cleanly:
-
-> [Given the observer-histories compatible with our evidence, where does our measure come from?](#argument-map?node=self-location){:.mapped-claim}
-
-The [snapshot problem]({{ '/continued-coherence-and-the-snapshot-problem/' | relative_url }}) tests this language against an observer with our present evidence and no genuine past.
+On a census of people, yesterday and today can be one life. On a census of moments, they are separate entries. Before asking [where in the population we should expect to be](#argument-map?node=self-location){:.mapped-claim}, we need to say which census we are using. [How Many Times Did Yesterday Happen?]({{ '/how-many-times-did-yesterday-happen/' | relative_url }}) puts the disagreement in a case where the same yesterday leads to three different futures.

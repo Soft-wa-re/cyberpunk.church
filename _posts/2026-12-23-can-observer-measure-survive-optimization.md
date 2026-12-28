@@ -55,10 +55,4 @@ We can [carry an extra count of distinct positions](#argument-map?node=represent
 
 The hard part has moved. **What makes a position distinct before anyone writes a number on it?** Two output addresses can share the same source. Using the count to infer anything about inhabitants requires an independent account of when the addresses stand for distinct experiences.
 
-## What a shared archive must keep
-
-Imagine eight laboratories each leave a one-bit result for a later reader. We require the archive to answer a query at any of the eight addresses with no access to the original runs or to other records. Suppose all 256 joint result patterns are possible. Any two patterns that differ at one address must give different saved states, since the reader could ask for exactly that address. [Eight storage bits are necessary and sufficient here. In general, the archive needs one bit per independently variable result.](#argument-map?node=independent-record-capacity){:.mapped-claim}
-
-If every laboratory always reports the same shared bit, the eight addresses can all read one saved bit. Even physically separate laboratory runs could produce perfectly correlated results. The count of admissible joint patterns, rather than the number of places that can read one, sets the bound here. This is the elementary counting interpretation of bits in information theory. [Shannon](https://www.princeton.edu/~wbialek/rome/refs/shannon_48.pdf)
-
-This gives a conditional route from an [observer census to a resource constraint]({{ '/why-arent-we-in-the-populated-era/' | relative_url }}). If each counted history needs one additional, independently variable record and all those records must remain available at once, a fixed memory budget limits how many such histories the archive can support. We would still need to show that the records are required for those histories, and price their duration or the work of producing them before applying a lifetime yield ceiling.
+The engineer saved a run. Whether she eliminated an observer depends on what made the two experiences distinct. If our own past fed several futures, the number of machines running it would leave that question open for us too.

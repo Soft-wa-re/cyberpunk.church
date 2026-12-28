@@ -58,6 +58,16 @@ Suppose each reader errs on a quarter of trials. Independent errors give agreeme
 
 [RecordNoise](RecordNoise.lean) checks the independent-error formula and the range of *s* obtained from the Fréchet bounds on the probability of both errors. When *p* and *q* are each at most one half, an admissible joint error law can erase the agreement contrast exactly when *p + q* is at least one half. Thus reaching both records and calibrating the instruments separately can leave the underlying distinction unresolved. [Denuit and colleagues on Fréchet bounds](https://jandhaene.org/wp-content/uploads/2025/10/2001-denuit-dhaene-lebaillytilleghem-teghem.pdf)
 
+### What a shared archive must keep
+
+Imagine eight laboratories each leave a one-bit result for a later reader. We require the archive to answer a query at any of the eight addresses with no access to the original runs or to other records. Suppose all 256 joint result patterns are possible. Any two patterns that differ at one address must give different saved states, since the reader could ask for exactly that address. Eight storage bits are necessary and sufficient here. In general, the archive needs one bit per independently variable result.
+
+If every laboratory always reports the same shared bit, the eight addresses can all read one saved bit. Even physically separate laboratory runs could produce perfectly correlated results. The count of admissible joint patterns, rather than the number of places that can read one, sets the bound here. This is the elementary counting interpretation of bits in information theory. [Shannon](https://www.princeton.edu/~wbialek/rome/refs/shannon_48.pdf)
+
+This gives a conditional route from an [observer census to a resource constraint](../_posts/2026-12-23-why-arent-we-in-the-populated-era.md). If each counted history needs one additional, independently variable record and all those records must remain available at once, a fixed memory budget limits how many such histories the archive can support. We would still need to show that the records are required for those histories, and price their duration or the work of producing them before applying a lifetime yield ceiling.
+
+[IndependentRecords.lean](IndependentRecords.lean) checks the exact and probabilistic storage bounds. [Existing archive proof anchors](https://cyberpunk.church/can-observer-measure-survive-optimization/#Research.independentRecordBits)
+
 ### Adaptive access
 
 The next test is whether adaptive experiments or partial copies of several records can separate two models under a communication constraint. A useful answer needs to state what the parties can observe before they act, which messages can reach which readers, and which feature of a joint law the protocol recovers.

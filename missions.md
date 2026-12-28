@@ -10,9 +10,9 @@ Confidence reflects the AI review’s assessment of the evidence for the intende
 | 2 | Are You Living in a Computer Simulation? | Created | High | Bostrom’s numbers apply to us only if we are replays of our makers’ ancestors; if we are new minds, they do not carry over. |
 | 3 | The Architecture of Many Worlds | Created | Medium | \* The quantum world we see has the structure a catalogue of histories would have, and an operator choosing from it would show up only if it chose by outcomes we can measure. |
 | 4 | The Island Universe | Created | High | \* Our observations are consistent with a world supplied only as far as we can check, so every extension of our reach tests where it ends. |
-| 5 | When Two Labs Compare Notes | Created | Medium | Comparing notes showed that the two labs cannot be explained as separate processes following a shared script. |
-| 6 | More Copies Are Not More Probability | Architecture | High | A headcount of observers gives nobody odds about who they are until we fix a unit and a weighting. |
-| 7 | What Receives Measure? | Architecture | High | Same mission as 6. |
+| 5 | When Two Labs Compare Notes | Created | Medium | Comparing notes tests whether two labs can get their results by running separately from a shared script. |
+| 6 | More Copies Are Not More Probability | Architecture | High | The same observer headcount can favor opposite answers about our origins when we change how the observers are weighted. |
+| 7 | What Receives Measure? | Architecture | High | Counting a person, a moment, or a separately run copy as one answers different questions, especially when two lives share a past. |
 | 8 | Continued Coherence and the Snapshot Problem | Created | High | Each ordinary day is evidence that we are not a momentary snapshot, and no evidence that we are not simulated. |
 | 9 | Which Observers Count? | Created | Medium | Our odds of being in a replay depend on how many replays contain someone with our evidence, not on how many are run. |
 | 10 | When Evidence Beats Multiplicity | Created | Medium | One fact about ourselves can outweigh any number of simulated observers, if it is rare enough among them. |

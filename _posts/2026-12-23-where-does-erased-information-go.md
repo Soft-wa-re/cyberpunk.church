@@ -19,8 +19,6 @@ Connect the screen to an unseen blank register and swap them. The screen shows z
 
 A complete reversible update can reach every complete output, including ones with a one on the screen. A visible rule that always outputs zero therefore works on particular preparations, such as a screen paired with a blank register.
 
-For a screen of *n* bits, suppose all input patterns are allowed and the update always leaves the visible word at zero. Exact reversal still has to tell those patterns apart. The [archive bound]({{ '/can-observer-measure-survive-optimization/' | relative_url }}) requires room for at least *n* hidden bits. A swap with a blank *n*-bit register reaches that bound. This counts distinguishable states. A heat, energy, or time estimate takes a separate physical model. [Bennett on logical reversibility](https://www.cs.princeton.edu/courses/archive/fall06/cos576/papers/bennett73.html)
+For a screen of *n* bits, allow all input patterns and always reset the screen to zero. Undoing the reset must distinguish all 2<sup>n</sup> inputs from the hidden state alone, so at least *n* hidden bits are needed. A swap with a blank *n*-bit register reaches that bound. A heat, energy, or time estimate takes a separate physical model. [Bennett on logical reversibility](https://www.cs.princeton.edu/courses/archive/fall06/cos576/papers/bennett73.html)
 
-**For the Created.** If our complete dynamics is reversible, a blank screen leaves the old information elsewhere. The screen alone [cannot tell us what was there]({{ '/can-you-simulate-a-world-backward/' | relative_url }}).
-
-**For the Creators.** An implementation that offers both a reset and a way to undo it must keep enough hidden state to tell the possible inputs apart. The hidden register is part of what the reset costs in storage.
+If our complete dynamics is reversible, apparent erasure in our world tells us that we have stopped following part of its state. To [work backward from the blank screen]({{ '/can-you-simulate-a-world-backward/' | relative_url }}), we would need access to what took the record. The blank screen cannot tell us where to look.

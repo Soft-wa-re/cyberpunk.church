@@ -96,10 +96,11 @@ def nodes : List Node := [
     body := "Local classical response tables can share instructions in advance. If each uses only its own setting, and settings are uniformly chosen independently of the instructions, they win at most three of four setting pairs on average. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4.",
     epistemics := { status := .accepted, confidence := .high,
                     premises? := some "Settings are independent of the shared classical state and of the mode. The bound is on the trial fraction within this architecture. A general resource bound would need a model of communication, time, or energy.",
-                    empiricalSupport? := some "Hensen et al. recorded 196 wins in 245 trials. Their test of the local model gives p ≤ 0.039, accounting for device memory and partial predictability in the settings. Such a violation constrains the local response model under the Bell assumptions. It does not test for simulation in general." },
+                    empiricalSupport? := some "Hensen et al. recorded 196 wins in 245 trials and reported p ≤ 0.039 for the local model. Shalm et al. obtained an adjusted p-value as low as 2.3 × 10⁻⁷ in a later Bell test using photons, accounting for measured predictability in the settings. These tests constrain local response models under the Bell assumptions." },
     sources? := some [
       { title := "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres",
-        url := "https://www.nature.com/articles/nature15759" }],
+        url := "https://www.nature.com/articles/nature15759" },
+      { title := "Strong Loophole-Free Test of Local Realism", url := "https://arxiv.org/abs/1511.03189" }],
     proofs? := some [
       ⟨``Research.chshLocalBound, .restricted, "Check the deterministic CHSH truth-table bound"⟩,
       ⟨``Research.chshCoordinationBound, .synthesis, "Convert an excess CHSH score into a joint-access fraction"⟩] },
