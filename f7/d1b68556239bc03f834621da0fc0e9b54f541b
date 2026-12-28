@@ -1,0 +1,97 @@
+Research/README.md
+  s_e43c3c8adda5d9::t_d97f59170b5e5a 9
+  s_e43c3c8adda5d9::t_1a3de29d2dea40 22,48-56,68,76,82
+  s_e43c3c8adda5d9::t_5c991067562b62 57-64,67
+_layouts/research.html
+  s_e43c3c8adda5d9::t_ca522c80377564 19
+scripts/research_library.rb
+  s_e43c3c8adda5d9::t_ca522c80377564 51,54-63,66-67,97
+_posts/2026-12-23-can-observer-measure-survive-optimization.md
+  s_e43c3c8adda5d9::t_496e095fb63703 1-31,48-58
+  s_e43c3c8adda5d9::t_cae51a74e38888 32-47
+Research/Model.lean
+  s_e43c3c8adda5d9::t_27add40adc4c5d 100,163-165
+_posts/2026-12-23-when-evidence-beats-multiplicity.md
+  s_e43c3c8adda5d9::t_496e095fb63703 1-45
+assets/js/argument-graph.js
+  s_e43c3c8adda5d9::t_f69ce79808f14c 4,6-7,321
+Research/Branching.lean
+  s_e43c3c8adda5d9::t_5f0b5c76d8bb91 94
+  s_e43c3c8adda5d9::t_56a83f9ab3e4d1 84-93,95-100,115-116
+  s_e43c3c8adda5d9::t_69820d1d7c6f1c 1-83,164
+  s_e43c3c8adda5d9::t_1d24a7aa070aee 101-114
+  s_e43c3c8adda5d9::t_815e1b7f40e2fa 117-137,139-163
+  s_e43c3c8adda5d9::t_a97ca7756efafe 138
+_research/schwitzgebel-2013.md
+  s_e43c3c8adda5d9::t_1a3de29d2dea40 14-16
+_posts/2026-12-23-which-observers-count.md
+  s_e43c3c8adda5d9::t_1a3de29d2dea40 43-44
+  s_e43c3c8adda5d9::t_496e095fb63703 1-42,45-49
+Research/Cosmology.lean
+  s_e43c3c8adda5d9::t_27add40adc4c5d 1-66,75-78,80-110
+  s_e43c3c8adda5d9::t_0b4ab6e28afa52 111-148,153-197,199-216
+  s_e43c3c8adda5d9::t_3137be2260592c 79
+  s_e43c3c8adda5d9::t_739172457072ad 67-74,149-152,198
+_posts/2026-12-23-the-island-universe.md
+  s_e43c3c8adda5d9::t_496e095fb63703 1-9
+  s_e43c3c8adda5d9::t_f69ce79808f14c 10-35
+Research/Map.lean
+  s_e43c3c8adda5d9::t_27add40adc4c5d 2,1264-1266
+_includes/proofs.html
+  s_e43c3c8adda5d9::t_ca522c80377564 1-21
+Research/Islands.lean
+  s_e43c3c8adda5d9::t_e106308cea4d28 1-57
+_posts/2026-12-23-the-architecture-of-many-worlds.md
+  s_e43c3c8adda5d9::t_f69ce79808f14c 10-15,17-36
+  s_e43c3c8adda5d9::t_496e095fb63703 1-9
+  s_e43c3c8adda5d9::t_1a3de29d2dea40 16
+_data/library.json
+  s_e43c3c8adda5d9::t_f69ce79808f14c 2-28,32-50,98-99,143-146,188-190,227-228,264-266,299-301,368-369,701-871,902-1010
+  s_e43c3c8adda5d9::t_929b17bba63290 29-31,872-901
+assets/argument-graphs/epistemic-map.json
+  s_e43c3c8adda5d9::t_f69ce79808f14c 304-355,357-393,1989-2106,2125-2201,2938-3010,3019-3058
+  s_e43c3c8adda5d9::t_d218844485a2e3 356,2107-2124,3011-3018
+Research/Selection.lean
+  s_e43c3c8adda5d9::t_e106308cea4d28 1-44,57
+  s_e43c3c8adda5d9::t_1d24a7aa070aee 45-56
+_posts/2026-12-23-how-many-times-did-yesterday-happen.md
+  s_e43c3c8adda5d9::t_496e095fb63703 1-37
+index.html
+  s_e43c3c8adda5d9::t_ca522c80377564 6
+_javascript/argument-graph.js
+  s_e43c3c8adda5d9::t_ca522c80377564 172-174,178
+_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md
+  s_e43c3c8adda5d9::t_496e095fb63703 1-9
+  s_e43c3c8adda5d9::t_f69ce79808f14c 10-51
+_layouts/post.html
+  s_e43c3c8adda5d9::t_ca522c80377564 10-15
+Research/Evidence.lean
+  s_e43c3c8adda5d9::t_f874d1f07a5967 121-133
+  s_e43c3c8adda5d9::t_56a83f9ab3e4d1 1,97-119
+  s_e43c3c8adda5d9::t_a76785f532d0e2 2-47,49-83,85-96,120,134
+  s_e43c3c8adda5d9::t_2c7dec9ed735df 48,84
+test/Graph.lean
+  s_e43c3c8adda5d9::t_2825833a25427d 2,47-53
+_research/bostrom-kulczycki-2011.md
+  s_e43c3c8adda5d9::t_1a3de29d2dea40 15-17
+_posts/2026-12-23-the-price-of-another-world.md
+  s_e43c3c8adda5d9::t_496e095fb63703 1-34
+README.md
+  s_e43c3c8adda5d9::t_1a3de29d2dea40 80-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f7d1b68556239bc03f834621da0fc0e9b54f541b",
+  "prompts": {},
+  "sessions": {
+    "s_e43c3c8adda5d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a080-fec8-73b0-b790-0d1d2d2f2fa7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}

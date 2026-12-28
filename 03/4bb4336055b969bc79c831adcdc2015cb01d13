@@ -1,0 +1,64 @@
+test/Graph.lean
+  s_e43c3c8adda5d9::t_4e27ca1b81a01b 1-20,22-37,41-42
+  s_e43c3c8adda5d9::t_e8ccb8e8e80660 21,43-45
+  s_e43c3c8adda5d9::t_da460d4d7ed5d5 38-40
+Research/Model.lean
+  s_e43c3c8adda5d9::t_e8ccb8e8e80660 130-131
+  s_e43c3c8adda5d9::t_89ec7068a0fe25 1-107,109-129,132-141
+  s_e43c3c8adda5d9::t_2bb4356bdb38ba 108
+.gitignore
+  s_e43c3c8adda5d9::t_89ec7068a0fe25 20
+Research/Multiplicity.lean
+  s_e43c3c8adda5d9::t_89ec7068a0fe25 1-16
+Research/Map.lean
+  s_e43c3c8adda5d9::t_e8ccb8e8e80660 181
+  s_e43c3c8adda5d9::t_a6029c35ed7c0a 51,359-536
+  s_e43c3c8adda5d9::t_5c53c500e48190 1-50,52-180,182-358,537-1266
+package.json
+  s_e43c3c8adda5d9::t_4e27ca1b81a01b 11
+test/argument_graph_test.rb
+  s_e43c3c8adda5d9::t_4e27ca1b81a01b 4-30
+assets/argument-graphs/epistemic-map.json
+  s_e43c3c8adda5d9::t_4e27ca1b81a01b 1-2021
+scripts/build_argument_graphs.rb
+  s_e43c3c8adda5d9::t_4e27ca1b81a01b 4-6,8-10,12-18,20,22-24,27-36,38-39,41,43-68
+_config.yml
+  s_e43c3c8adda5d9::t_4e27ca1b81a01b 42-47
+lean-toolchain
+  s_e43c3c8adda5d9::t_786f0834309510 1
+lakefile.toml
+  s_e43c3c8adda5d9::t_e8ccb8e8e80660 2
+  s_e43c3c8adda5d9::t_89ec7068a0fe25 1,3-10
+lake-manifest.json
+  s_e43c3c8adda5d9::t_89ec7068a0fe25 1-5
+README.md
+  s_e43c3c8adda5d9::t_d44598c56a7bec 3,5,7,9-17,19,21,23,25,27-34,37,39,41-44,46,48,50,52,54,56,60,63,65-66,69
+Main.lean
+  s_e43c3c8adda5d9::t_ab5f2484b95355 1-7
+serve.sh
+  s_1885573c0c2dab::t_ddea0c0da0fba0 1-3,13-15,17-21,25-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "034bb4336055b969bc79c831adcdc2015cb01d13",
+  "prompts": {},
+  "sessions": {
+    "s_1885573c0c2dab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a2a1-460c-74c2-a94c-5ca9001a5d00",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    },
+    "s_e43c3c8adda5d9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a080-fec8-73b0-b790-0d1d2d2f2fa7",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
