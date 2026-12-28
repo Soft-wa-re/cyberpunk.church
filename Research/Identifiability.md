@@ -46,7 +46,15 @@ The [research checkpoint](../otherQuestions.md) records the bounded record-acces
 
 The pulse result gives a baseline with one intervention and one reader. [When Two Labs Compare Notes](../_posts/2026-12-23-when-two-labs-compare-notes.md) adds two equally weighted record laws with equal local marginals and opposite joint outcomes. The Lean comparison specifies exactly when a receiver on an integer line can collect both records. A midpoint receiver attains the earliest joint test with simultaneous emission and unit signal speed.
 
-The noiseless construction is the baseline. [RecordNoise](RecordNoise.lean) adds readout errors that are independent of the true cards but may be correlated between instruments. With marginal error probabilities *p* and *q*, each at most one half, an admissible joint error law can erase the agreement contrast exactly when *p + q* is at least one half. Thus reaching both records and calibrating the instruments separately can leave the underlying distinction unresolved.
+### Readout errors and joint tests
+
+Hold the error law fixed across the two card preparations and assume the errors are independent of the true cards. If *s* is the probability of exactly one error, the matching preparation gives recorded agreement with probability *1 − s*. The opposing preparation gives agreement with probability *s*. Independent readout errors of probabilities *p* and *q* give a signed agreement contrast of *(1 − 2p)(1 − 2q)*.
+
+Suppose each reader errs on a quarter of trials. Independent errors give agreement rates of 62.5% and 37.5%. If the readers always err together, shared flips preserve the full contrast. If they never err on the same trial, exactly half the trials have one error and both agreement rates are 50%. More trials can pin down the recorded agreement rate while leaving the dependence between instrument errors unresolved.
+
+[RecordNoise](RecordNoise.lean) checks the independent-error formula and the range of *s* obtained from the Fréchet bounds on the probability of both errors. When *p* and *q* are each at most one half, an admissible joint error law can erase the agreement contrast exactly when *p + q* is at least one half. Thus reaching both records and calibrating the instruments separately can leave the underlying distinction unresolved. [Denuit and colleagues on Fréchet bounds](https://jandhaene.org/wp-content/uploads/2025/10/2001-denuit-dhaene-lebaillytilleghem-teghem.pdf)
+
+### Adaptive access
 
 The next test is whether adaptive experiments or partial copies of several records can separate two models under a communication constraint. A useful answer needs to state what the parties can observe before they act, which messages can reach which readers, and which feature of a joint law the protocol recovers.
 
