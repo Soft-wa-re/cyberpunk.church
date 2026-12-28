@@ -34,8 +34,8 @@ The [published contents](https://cyberpunk.church/#contents) are generated from 
 
 [What Is an AI Nursery?](_posts/2026-08-22-what-is-an-ai-nursery.md) defines one possible purpose for an intentionally selected or constructed world. The chapter compares its engineering rationale with the claims about timing, hiddenness, and apparent scale that would bear on our own origins. Historical replay and research are other possible purposes. The [argument map's history-search branch](https://cyberpunk.church/argument-map/#argument-map?node=worlds-as-history-search) records the separate idea of sampling histories for an endpoint.
 
-[How Would We Keep Score?](_posts/2026-08-26-how-would-we-keep-score.md) closes the book with a common method. Keep the observation, the claim it bears on, what rival models predict, and what could change the verdict. The Nursery is the worked application.
-
 ## Research apparatus
+
+[How Would We Keep Score?](how-would-we-keep-score.md) is the book’s reference for evaluating evidence. The Nursery is the worked application.
 
 The [research library](https://cyberpunk.church/research/) supplies the literature and attributes translations and extensions. [Lean](Research/README.md) records the exact hypotheses and proofs and supplies the canonical argument graph. The graph also carries editorial relationships and conjectures. The quantitative essays use restricted models and examples to expose the assumptions a broader theory would need.

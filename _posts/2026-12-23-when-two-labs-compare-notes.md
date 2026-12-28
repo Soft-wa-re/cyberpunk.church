@@ -11,7 +11,7 @@ tags:
 
 Two labs open boxes at the same time. Each finds a black or white card. After enough trials, black and white look equally likely in either lab.
 
-A simulation that ran each lab separately, sharing only a script, would fail the Bell test.
+A simulation that ran each lab separately, sharing only a script, would be caught.
 
 The boxes could be prepared to match every time or to hold opposite colors every time. A fair coin decides the color in the first box. Either notebook looks the same under both preparations. [Once the labs can bring the records together](#argument-map?node=joint-record-access){:.mapped-claim}, one pair tells them which preparation they had.
 

@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p><a href="{{ '/' | relative_url }}#{{ page.section | slugify }}">{{ page.section | escape }}</a></p>
+{% if page.section %}<p><a href="{{ '/' | relative_url }}#{{ page.section | slugify }}">{{ page.section | escape }}</a></p>{% endif %}
 <h1>{{ page.title | escape }}</h1>
 
 {{content}}

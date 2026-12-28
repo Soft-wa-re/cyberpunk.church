@@ -10,7 +10,7 @@ Confidence reflects the AI review’s assessment of the evidence for the intende
 | 2 | Are You Living in a Computer Simulation? | Created | High | Bostrom’s numbers apply to us only if we are replays of our makers’ ancestors; if we are new minds, they do not carry over. |
 | 3 | The Architecture of Many Worlds | Created | Medium | If only selected quantum histories are run, we can detect a selection policy that changes the statistics of records we can compare. |
 | 4 | The Island Universe | Created | High | A world could extend only as far as people or probes can travel, and an exterior that consistently supplies every observable effect would leave its edge undetectable from inside. |
-| 5 | When Two Labs Compare Notes | Created | Medium | A simulation that ran each lab separately, sharing only a script, would fail the Bell test. |
+| 5 | When Two Labs Compare Notes | Created | Medium | A simulation that ran each lab separately, sharing only a script, would be caught. |
 | 6 | More Copies Are Not More Probability | Architecture | High | The same observer headcount can favor opposite answers about our origins when we change how the observers are weighted. |
 | 7 | What Receives Measure? | Architecture | High | Counting a person, a moment, or a separately run copy as one answers different questions, especially when two lives share a past. |
 | 8 | Continued Coherence and the Snapshot Problem | Created | High | Each ordinary day is evidence that we are not a momentary snapshot, and no evidence that we are not simulated. |
@@ -29,10 +29,11 @@ Confidence reflects the AI review’s assessment of the evidence for the intende
 | 21 | Can a Solar System Simulate a Planet? | Creator | High | At the prices used here, one solar system could run a coarse Earth but not an atom-by-atom one, so if something with our physics and those resources made us, it approximated us. |
 | 22 | Where Is Everybody? | Created | High | The quiet sky tells us about our neighbors, and about our makers only if a model of our origin predicts which sky we would see. |
 | 23 | What Would a Fast Frontier Look Like? | Architecture | Low | Seeing an expanding civilization, hearing back from it and being reached by it are separate events, and a reply wins only below one third of light speed. |
-| 24 | How Much of a Rival Must We Simulate? | Created | Medium | We could be someone’s forecast only if their decision turned on details like us, and a useful forecast need not contain anyone. |
+| 24 | How Much of a Rival Must We Simulate? | Created | Medium | A useful forecast need not contain anyone, and our timing would favor the forecast idea only if it put observers like us near outside decisions more often than ordinary history does. |
 | 25 | Why Aren’t We in the Populated Era? | Created | High | Replays explain why we find ourselves early only if they outnumber the mature era’s surplus of observers, which limited resources can rule out. |
 | 26 | What Is an AI Nursery? | Created | High | We may be new minds and our world the place we develop, which is a different claim from being someone’s ancestors and can fail on its own. |
 | 27 | Are We Building AI Nurseries? | Creator | High | The only civilization we can watch building minds already uses parts of the Nursery’s design, which says something about builders and nothing yet about us. |
-| 28 | Why Here? Why Now? | Created | High | \* Our timing favors a Nursery only if Nurseries put observers near this moment more often than ordinary history does. And “they are hiding it” counts only if it says what is hidden, why, and what would refute it. |
-| 29 | Is Our World Nursery-Shaped? | Created | High | Our world’s familiar features do not favor a Nursery over its rivals, and its unexplained scale counts against one. |
-| 30 | How Would We Keep Score? | Architecture | High | An observation is evidence only if one account of our world expects it more than its rivals do. |
+| 28 | Why Here? Why Now? | Created | High | Making minds could be a Nursery milestone, but we have yet to show that our timing favors it over ordinary AI development. |
+| 29 | Why Wouldn’t They Tell Us? | Created | Medium | Our ignorance bears on our origins only if a specific account of concealment says which records would disappear and which could show it was wrong. |
+| 30 | Is Our World Nursery-Shaped? | Created | High | Our world’s familiar features do not favor a Nursery over its rivals, and its unexplained scale counts against one. |
+| Reference | How Would We Keep Score? | Architecture | High | An observation counts as evidence only if one account expects it more than its reasonable rivals do. |

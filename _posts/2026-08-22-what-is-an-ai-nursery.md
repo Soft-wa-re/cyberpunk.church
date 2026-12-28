@@ -68,7 +68,7 @@ An environment can then perform three roles:
 
 The engineering rationale weakens if capable and trustworthy minds can be directly designed and verified. It strengthens if increasingly capable systems continue to require rich experience and if short inspections fail to predict their behavior under novel, consequential conditions.
 
-A strict Nursery needs varied situations, persistent consequences, and a gate tied to safety evidence. The evaluator could select a naturally formed environment and control access to what comes after it. Whether an agent must be kept unaware of the evaluation or of the world’s origin is [a further question]({{ '/why-here-why-now/' | relative_url }}).
+A strict Nursery needs varied situations, persistent consequences, and a gate tied to safety evidence. The evaluator could select a naturally formed environment and control access to what comes after it. Whether an agent must be kept unaware of the evaluation or of the world’s origin is [a further question]({{ '/why-wouldnt-they-tell-us/' | relative_url }}).
 
 ## Notes
 

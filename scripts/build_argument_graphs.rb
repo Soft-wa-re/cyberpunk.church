@@ -71,7 +71,9 @@ if $PROGRAM_NAME == __FILE__
   abort "Expected graph id epistemic-map" unless graph.fetch("id") == "epistemic-map"
 
   errors = SourceReferences.errors(graph)
-  errors.concat(Dir["_posts/*"].sort.select { |path| File.file?(path) }.flat_map do |path|
+  articles = Dir["_posts/*"].sort.select { |path| File.file?(path) }
+  pages = Dir["*.md"].sort.select { |path| File.read(path).start_with?("---\n") }
+  errors.concat((articles + pages).flat_map do |path|
     ArticleReferences.errors(File.read(path), graph).map { |error| "#{path}: #{error}" }
   end)
   abort errors.join("\n") unless errors.empty?
