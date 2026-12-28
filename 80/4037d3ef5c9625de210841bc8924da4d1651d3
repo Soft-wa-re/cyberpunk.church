@@ -1,0 +1,27 @@
+scripts/build_argument_graphs.rb
+  s_4c414fbab68540::t_d498e0b80c9191 62-63
+README.md
+  s_4c414fbab68540::t_d498e0b80c9191 19
+package.json
+  s_4c414fbab68540::t_d498e0b80c9191 5-8,11
+test/argument_graph_test.rb
+  s_4c414fbab68540::t_d498e0b80c9191 35-38
+.github/workflows/verify.yml
+  s_4c414fbab68540::t_d498e0b80c9191 17-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "804037d3ef5c9625de210841bc8924da4d1651d3",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
