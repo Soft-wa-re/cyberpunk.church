@@ -16,11 +16,23 @@ A real precedent for the middle row is a Bell experiment. Joint outcome statisti
 
 ## An exact separation with a causal horizon
 
+### Two islands, two flags
+
+Two islands both fly red on Monday, blue on Tuesday, and red on Wednesday. They could use matching calendars or exchange instructions. Give each island one bit. If the bits start equal, a rule that leaves each bit alone and a rule that swaps the bits produce identical records forever. Prepare unequal bits and the two rules disagree on the next step. A long record of agreement can therefore hide a real connection. [Checked equal-input counterexample](https://cyberpunk.church/the-island-universe/#Research.diagonalBlindSpot)
+
+For a deterministic update with every combination of local states allowed, hold one island fixed and vary the other across its possible inputs. Repeat the test with the islands exchanged. Two local update functions exist exactly when neither output varies with the remote input. Composing them gives the joint evolution at every finite horizon. The result allows correlated initial states, gives no bound on the cost of evaluating the local functions, and needs the full input domain for the stated test. [Islands.lean](Islands.lean) · [Factorization proof](https://cyberpunk.church/the-island-universe/#Research.islandFactorization) · [Iteration proof](https://cyberpunk.church/the-island-universe/#Research.islandEvolution)
+
+### The first test that sees a difference
+
 Let sites on a half-line hold bits. The reader can see only site zero at integer times. Compare two laws. The stationary law leaves each site alone. The relay law replaces site *i* with the previous value at *i* + 1.
 
 Allow two initial preparations. All sites can be zero, or a single pulse can be prepared at site *d* > 0 while every other site remains zero. Under the first preparation, the two laws agree forever at the endpoint. Under the pulse preparation they agree at every time before *d*. At time *d* the stationary law gives zero and the relay gives one. Lean verifies all three claims in `remotePulseComparison`. The comparison assumes access to the stated remote preparation and a timed endpoint readout. Any function of just the endpoint readings before *d* receives identical input in the two cases.
 
 `propagationCone` explains why that horizon matters for both laws. For radius *r*, a change in only one initial site outside distance *hr* from the endpoint cannot affect any reading through time *h*. The relay reaches the corresponding bound for *r* = 1. The earliest successful test shows that a remote change matters. It cannot establish that the tested system is uniquely a shift.
+
+### When more islands repeat a history
+
+[Garriga and Vilenkin](../_research/garriga-vilenkin-2001.md) consider recurrence in spatially separated regions. In the finite model, give each island the same deterministic rule and a complete local starting state. Assume their updates are independent. If there are more islands than possible seeds, at least two have identical trajectories at every finite time. Equal coarse records alone do not give this result. An incoming signal can separate the trajectories of two initially identical islands when independence fails. Repetition does not by itself settle [checkpoint sufficiency](../_posts/2026-12-23-the-price-of-another-world.md) or [observer measure](../_posts/2026-12-23-can-observer-measure-survive-optimization.md). [Checked finite diversity bound](https://cyberpunk.church/the-island-universe/#Research.spatialDiversityLimit)
 
 ## The same experiment prices exact replay
 
@@ -44,7 +56,11 @@ Equivalent laws for a designated experimenter do not by themselves identify the 
 
 The [research checkpoint](../otherQuestions.md) records the bounded record-access comparison as the first task to revisit after author review.
 
-The pulse result gives a baseline with one intervention and one reader. [When Two Labs Compare Notes](../_posts/2026-12-23-when-two-labs-compare-notes.md) adds two equally weighted record laws with equal local marginals and opposite joint outcomes. The Lean comparison specifies exactly when a receiver on an integer line can collect both records. A midpoint receiver attains the earliest joint test with simultaneous emission and unit signal speed.
+The pulse result gives a baseline with one intervention and one reader. [When Two Labs Compare Notes](../_posts/2026-12-23-when-two-labs-compare-notes.md) adds two equally weighted record laws with equal local marginals and opposite joint outcomes.
+
+### When the records can meet
+
+Put two labs *D* sites apart on an integer line. They read their cards simultaneously and send the results one site per step. A colleague who receives a record only through these signals can get both by time *h* exactly when *D ≤ 2h*. If the labs are eight sites apart, a midpoint receiver can compare the cards after four steps. Each lab has to wait eight steps to compare them at its own site. The result assumes that the signals are the receiver’s only information about the trial. [Joint-record meeting proof](https://cyberpunk.church/when-two-labs-compare-notes/#Research.jointRecordMeeting)
 
 ### Readout errors and joint tests
 
@@ -53,6 +69,16 @@ Hold the error law fixed across the two card preparations and assume the errors 
 Suppose each reader errs on a quarter of trials. Independent errors give agreement rates of 62.5% and 37.5%. If the readers always err together, shared flips preserve the full contrast. If they never err on the same trial, exactly half the trials have one error and both agreement rates are 50%. More trials can pin down the recorded agreement rate while leaving the dependence between instrument errors unresolved.
 
 [RecordNoise](RecordNoise.lean) checks the independent-error formula and the range of *s* obtained from the Fréchet bounds on the probability of both errors. When *p* and *q* are each at most one half, an admissible joint error law can erase the agreement contrast exactly when *p + q* is at least one half. Thus reaching both records and calibrating the instruments separately can leave the underlying distinction unresolved. [Denuit and colleagues on Fréchet bounds](https://jandhaene.org/wp-content/uploads/2025/10/2001-denuit-dhaene-lebaillytilleghem-teghem.pdf)
+
+### What a shared archive must keep
+
+Imagine eight laboratories each leave a one-bit result for a later reader. We require the archive to answer a query at any of the eight addresses with no access to the original runs or to other records. Suppose all 256 joint result patterns are possible. Any two patterns that differ at one address must give different saved states, since the reader could ask for exactly that address. Eight storage bits are necessary and sufficient here. In general, the archive needs one bit per independently variable result.
+
+If every laboratory always reports the same shared bit, the eight addresses can all read one saved bit. Even physically separate laboratory runs could produce perfectly correlated results. The count of admissible joint patterns, rather than the number of places that can read one, sets the bound here. This is the elementary counting interpretation of bits in information theory. [Shannon](https://www.princeton.edu/~wbialek/rome/refs/shannon_48.pdf)
+
+This gives a conditional route from an [observer census to a resource constraint](../_posts/2026-12-23-why-arent-we-in-the-populated-era.md). If each counted history needs one additional, independently variable record and all those records must remain available at once, a fixed memory budget limits how many such histories the archive can support. We would still need to show that the records are required for those histories, and price their duration or the work of producing them before applying a lifetime yield ceiling.
+
+[IndependentRecords.lean](IndependentRecords.lean) checks the exact and probabilistic storage bounds. [Existing archive proof anchors](https://cyberpunk.church/can-observer-measure-survive-optimization/#Research.independentRecordBits)
 
 ### Adaptive access
 

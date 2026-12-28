@@ -234,7 +234,7 @@ private def worlds : List Node := [
 
   { id := "worlds-as-history-search", type := .hypothesis,
     title := "Constructed worlds could serve as search or inference environments over histories",
-    body := "A creator interested in rare emergent outcomes might value a world-generator as a way to represent, sample, or condition distributions over long trajectories rather than as a reconstruction of one fixed past.",
+    body := "A creator might use a world-generator to explore variations on a history or omit detail that inhabitants cannot test. In one speculative quantum catalogue model, distinguishable records define weighted continuations. Pursuing one supplies the next state, and unpursued histories are never run. Selection can be detected only through a change in the probabilities of accessible records or their correlations.",
     epistemics := { status := .open, confidence := .low,
                     belief? := some (.qualitative "Speculative candidate purpose"),
                     cruxes? := some ["Whether a universe-scale environment provides useful access to outcomes that cheaper models cannot supply.", "Whether generated histories are sampled, searched, physically instantiated, or merely represented."] } },
@@ -1042,7 +1042,7 @@ private def edges : List Edge := [
 
 private def views : List View := [
   { id := "more-copies-are-not-more-probability", title := "More Copies Are Not More Probability",
-    description := "Why observer multiplicity creates a measure and self-location problem rather than directly determining where an observer should expect to be.",
+    description := "How the same observer headcount can support different self-location odds under different weights.",
     nodes := [
       "multiplicity-question",
       "observer-multiplicity",
@@ -1054,7 +1054,7 @@ private def views : List View := [
       "differential-multiplicity",
       "neutral-multiplicity"] },
   { id := "what-receives-measure", title := "What Receives Measure?",
-    description := "Candidate units for anthropic reasoning, the observer-history proposal, and why choosing a domain does not yet supply a weighting rule.",
+    description := "What changes when a census counts people, moments, copies, or connected histories.",
     nodes := [
       "measure-target-question",
       "multiplicity-not-probability",

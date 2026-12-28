@@ -80,6 +80,6 @@ Successive generations could fit on the same machine and still use new energy ea
 
 ## Where does that put us?
 
-**For the Creators.** A civilization that can run one generation has to budget for the work of running its descendants too. The [two-type examples]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}) show why it also matters what kinds of worlds it produces.
+A world that can afford one generation still has to pay for the worlds that follow. The [kind of world it produces]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}) matters too.
 
-**For the Created.** In a family where descendants contain most of the weighted histories that match our evidence, the model places observers like us mostly among descendants. A family can extend many generations and still give most of that weight to its roots. To say which applies to us, start with the kinds of worlds in the family, count the generations in scope, and ask how often each produces observers with our evidence. The [Differential Multiplicity Principle]({{ '/the-differential-multiplicity-principle/' | relative_url }}) explains when reproduction changes those proportions. Our place in the family turns on where histories like ours occur.
+Even an immense family could put nearly everyone who sees a sky like ours near its roots, if later worlds rarely produce that evidence. Or the descendants could make such skies ordinary. The [Differential Multiplicity Principle]({{ '/the-differential-multiplicity-principle/' | relative_url }}) tells us when those proportions shift. To place ourselves in the family, we need to know which generations actually make lives like ours possible and how much weight those lives receive.

@@ -27,4 +27,4 @@ Recursion cannot make up every shortfall. Suppose the first replay generation sp
 
 ## Why do we see an early sky?
 
-If mature territory contains little eligible observer weight, early observations can be common without replay. If it contains a great deal, a replay explanation needs a way to produce enough observers with our evidence. Even then, matching the census would give that explanation a way to account for our sky. Comparing it with other origins also takes their prior weights and what they predict about the rest of what we see.
+To know whether replay explains our early sky, we would need to compare how many eligible observers live in the early and mature eras with how many observers with evidence like ours mature civilizations would actually create in replays.

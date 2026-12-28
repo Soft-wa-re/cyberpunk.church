@@ -12,7 +12,7 @@
     "neutral-multiplicity"],
    "id": "more-copies-are-not-more-probability",
    "description":
-   "Why observer multiplicity creates a measure and self-location problem rather than directly determining where an observer should expect to be."},
+   "How the same observer headcount can support different self-location odds under different weights."},
   {"title": "What Receives Measure?",
    "nodes":
    ["measure-target-question",
@@ -26,7 +26,7 @@
     "boltzmann-snapshot-problem"],
    "id": "what-receives-measure",
    "description":
-   "Candidate units for anthropic reasoning, the observer-history proposal, and why choosing a domain does not yet supply a weighting rule."},
+   "What changes when a census counts people, moments, copies, or connected histories."},
   {"title": "Continued Coherence and the Snapshot Problem",
    "nodes":
    ["observer-history-measure",
@@ -317,7 +317,7 @@
     "uneven-quantum-fidelity"],
    "id": "can-a-solar-system-simulate-a-planet",
    "description":
-   "A thousand-year compute projection, explicit planet workloads, and the economics of restarting from a checkpoint."},
+   "A thousand-year compute projection and the costs of coarse and direct quantum models of a planet."},
   {"title": "Where Does Erased Information Go?",
    "nodes":
    ["visible-reset-memory",
@@ -433,7 +433,9 @@
    "Which assumptions conflict, and what would an additional input buy us?"},
   {"title": "The Island Universe",
    "nodes":
-   ["island-factorization",
+   ["reachable-world-scenery",
+    "uneven-quantum-fidelity",
+    "island-factorization",
     "correlated-islands",
     "checkpoint-sufficiency",
     "description-execution-distinction",
@@ -442,7 +444,7 @@
     "repeating-pasts"],
    "id": "the-island-universe",
    "description":
-   "Local dynamics, repeated trajectories, and the limits of observed agreement."},
+   "Whether our reachable world could be the whole island, with more distant places supplied as scenery."},
   {"title": "The Architecture of Many Worlds",
    "nodes":
    ["quantum-architecture-conjecture",
@@ -452,11 +454,12 @@
     "emergent-branches",
     "fragment-records",
     "formal-machinery-not-design-evidence",
+    "worlds-as-history-search",
     "simulation-relational",
     "host-child-laws"],
    "id": "the-architecture-of-many-worlds",
    "description":
-   "What quantum experiments reveal about alternatives, and what structure worlds with different dynamics might share."},
+   "What observers could detect if only selected quantum histories were ever run."},
   {"title": "The Reproductive Advantage of Physical Laws",
    "nodes":
    ["type-selection",
@@ -486,7 +489,7 @@
     "feedback-probe-budget"],
    "id": "in-defense-of-simulating-with-quantum-mechanics",
    "description":
-   "When can a simulated world approximate one region while keeping its future interactions faithful?"},
+   "When can locality, records, or limited entanglement let us omit detail while preserving the available experiments?"},
   {"title": "The Branching Universe",
    "nodes":
    ["emergent-branches",
@@ -1346,7 +1349,7 @@
     "belief":
     {"value": "Speculative candidate purpose", "type": "qualitative"}},
    "body":
-   "A creator interested in rare emergent outcomes might value a world-generator as a way to represent, sample, or condition distributions over long trajectories rather than as a reconstruction of one fixed past."},
+   "A creator might use a world-generator to explore variations on a history or omit detail that inhabitants cannot test. In one speculative quantum catalogue model, distinguishable records define weighted continuations. Pursuing one supplies the next state, and unpursued histories are never run. Selection can be detected only through a change in the probabilities of accessible records or their correlations."},
   {"type": "claim",
    "title":
    "Quantum theory provides weighted representations of possible histories",
@@ -2673,7 +2676,9 @@
    "sources":
    [{"url": "https://www.nature.com/articles/nature15759",
      "title":
-     "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres"}],
+     "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres"},
+    {"url": "https://arxiv.org/abs/1511.03189",
+     "title": "Strong Loophole-Free Test of Local Realism"}],
    "proofs":
    [{"summary": "Check the deterministic CHSH truth-table bound",
      "name": "Research.chshLocalBound",
@@ -2687,7 +2692,7 @@
     "premises":
     "Settings are independent of the shared classical state and of the mode. The bound is on the trial fraction within this architecture. A general resource bound would need a model of communication, time, or energy.",
     "empiricalSupport":
-    "Hensen et al. recorded 196 wins in 245 trials. Their test of the local model gives p ≤ 0.039, accounting for device memory and partial predictability in the settings. Such a violation constrains the local response model under the Bell assumptions. It does not test for simulation in general.",
+    "Hensen et al. recorded 196 wins in 245 trials and reported p ≤ 0.039 for the local model. Shalm et al. obtained an adjusted p-value as low as 2.3 × 10⁻⁷ in a later Bell test using photons, accounting for measured predictability in the settings. These tests constrain local response models under the Bell assumptions.",
     "confidence": "high"},
    "body":
    "Local classical response tables can share instructions in advance. If each uses only its own setting, and settings are uniformly chosen independently of the instructions, they win at most three of four setting pairs on average. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4.",
@@ -2889,6 +2894,16 @@
    "body":
    "Identity and swap agree whenever both input bits agree. Only identity splits on the full input domain. Agreement on the observed input domain can conceal a coupling that a wider set of interventions would expose.",
    "article": "the-island-universe"},
+  {"type": "hypothesis",
+   "title": "Only places inhabitants can reach might be simulated as places",
+   "id": "reachable-world-scenery",
+   "epistemics":
+   {"status": "open",
+    "cruxes":
+    ["Which accessible experiment could expose a mismatch between earlier observations and what a later visit supplies?"],
+    "confidence": "low"},
+   "body":
+   "In this proposal the island includes everywhere people or probes can travel. Places they can only observe are represented through signals and other effects. New journeys test whether the new measurements agree with the old records. If a bounded model and an extended model agree on every accessible test, those tests cannot distinguish their scope."},
   {"type": "conclusion",
    "title": "Repeated labels may be insufficient to resume a world",
    "proofs":
@@ -4562,6 +4577,12 @@
    "Each local output factors through that island's input by the shared label criterion.",
    "id": "island-factorization-depends-on-checkpoint-sufficiency",
    "from": "island-factorization"},
+  {"type": "explains",
+   "to": "reachable-world-scenery",
+   "note":
+   "The projected-update example illustrates agreement on all accessible tests under its deterministic assumptions. It does not show that our world has a travel boundary.",
+   "id": "checkpoint-sufficiency-explains-reachable-world-scenery",
+   "from": "checkpoint-sufficiency"},
   {"type": "explains",
    "to": "uneven-quantum-fidelity",
    "note":

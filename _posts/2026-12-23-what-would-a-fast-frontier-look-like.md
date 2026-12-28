@@ -41,12 +41,4 @@ The moving front can learn sooner. It heads toward the other launch signal, so a
 
 Let *a* and *b* be the speeds as fractions of light speed. [News reaches either origin before the meeting exactly when *a + b < 1*. News reaches the left front before the meeting whenever *b < 1*. For instructions sent from the left home world **after it sees the right launch** to arrive before the meeting, we need *2a + b < 1*, even if computing the instructions takes no time.](#argument-map?node=two-front-computation-window){:.mapped-claim} For equal speeds of 0.4, both homes see the launches in time, but the message to the meeting point arrives at year 75, after the fronts meet at year 62.5.
 
-This gives the location of computing a role in the explanation. A large installation at home could still train models or prepare policies before launch. A frontier that needs to respond to new observations may have to carry those models and enough local computing power to use them. The timing alone does not say how much computing is useful. Earlier signals, different departure times, and different trajectories can change the available window. [Olson on first-mover advantage and meeting boundaries](https://arxiv.org/abs/1608.07522)
-
-## What would a forecast buy?
-
-Now take the perspective of an expanding civilization deciding how to respond to a potential rival. The stage it observes is already in the past. A report of early space industry may leave open whether the rival now runs autonomous factories off its home world. If the next observation arrives after an investment decision is due, [a forecast could help the incumbent choose with the evidence it has](#argument-map?node=competitive-forecasting){:.mapped-claim}.
-
-A short deadline creates an incentive for a forecast that can improve the choice in time. Start with a coarse model of industry and growth. Ask which decisions would actually change if the model became more detailed. A forecast that gives the same choice across every plausible path can be useful and inexpensive. If the choice hinges on how institutions adopt or constrain autonomous machines, a model may need to resolve more of what happens inside the civilization.
-
-The deadline tells the incumbent how long it has to calculate. The decision tells it what the forecast must resolve.
+Earlier signals, different departures, or different trajectories would change the timing. In the simultaneous 0.8-light-speed example, both home worlds are still waiting for news of the launch when the fronts meet. The crews at the fronts have only the brief window between seeing the signal and reaching each other. [Olson on first-mover advantage and meeting boundaries](https://arxiv.org/abs/1608.07522)
