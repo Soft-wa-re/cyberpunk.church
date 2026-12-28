@@ -1,0 +1,25 @@
+missions.md
+  s_4c414fbab68540::t_73753416aeba0f 11-12
+_posts/2026-12-23-the-island-universe.md
+  s_4c414fbab68540::t_73753416aeba0f 6
+_posts/2026-12-23-the-architecture-of-many-worlds.md
+  s_4c414fbab68540::t_73753416aeba0f 6
+outline.md
+  s_4c414fbab68540::t_73753416aeba0f 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "96d0aa07c3c68400b0ad6f7c3100c600e97056b0",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
