@@ -4,6 +4,8 @@
 
 Where could we have come from? What is the nature of the reality we inhabit? What realities could emerge from ours? The book uses **the Created** for what inhabitants can infer about their origins and **the Creators** for what a world or a civilization can bring into existence. The same world can occupy both roles.
 
+One route through the book starts with the possibility that our next experience sets a deadline for computing its causes. Which alternatives can stay open? How much work can our choices bring into the calculation? If the price falls far enough, who would pay it and how many lives like ours would result? The last two questions keep the distinction between feasibility and evidence in view.
+
 The [published contents](https://cyberpunk.church/#contents) are generated from the chapter and reading order in each essay's front matter. This outline records what each chapter contributes.
 
 ## The Creators and the Created
@@ -12,7 +14,7 @@ The [published contents](https://cyberpunk.church/#contents) are generated from 
 
 ## The Architecture of Reality
 
-[The Architecture of Many Worlds](_posts/2026-12-23-the-architecture-of-many-worlds.md) starts from observed quantum structure and asks what we could detect if only selected histories were ever run. [The Island Universe](_posts/2026-12-23-the-island-universe.md) asks whether a new journey could expose a world supplied only as far as we can reach. The experiments in [When Two Labs Compare Notes](_posts/2026-12-23-when-two-labs-compare-notes.md) show what comparing records can reveal. The [technical notes](Research/Identifiability.md) trace the results on projected dynamics and distinguishability.
+[The Island Universe](_posts/2026-12-23-the-island-universe.md) asks how much history a created world would have to compute if conscious experience brings details into play as needed. [The Architecture of Many Worlds](_posts/2026-12-23-the-architecture-of-many-worlds.md) starts from observed quantum structure and asks what we could detect if only selected histories were ever run. The experiments in [When Two Labs Compare Notes](_posts/2026-12-23-when-two-labs-compare-notes.md) show what comparing records can reveal. The [technical notes](Research/Identifiability.md) trace the results on projected dynamics and distinguishability.
 
 ## Existence, Measure and Evidence
 
@@ -24,7 +26,7 @@ The [published contents](https://cyberpunk.church/#contents) are generated from 
 
 ## The Physics of Creation
 
-[The Price of Another World](_posts/2026-12-23-the-price-of-another-world.md) prices a reusable history and asks what information its saved state must retain. Quantum fidelity, erasure, backward generation, and a Solar System resource scenario test what construction would require. The host's laws govern the resources available, while the descendant's effective laws and its inhabitants' experiments determine the workload. The prices apply to their specified architectures.
+[The Price of Another World](_posts/2026-12-23-the-price-of-another-world.md) prices a reusable history and asks what information its saved state must retain. An experiment with three lamps asks what a reader can make an exact calculation do by checking one more result. Erasure and backward generation expose costs that can otherwise go missing. The Solar System essay asks what it would take to keep one reader going and compares that job with running a whole planet. The host's laws govern the resources available, while the descendant's effective laws and its inhabitants' experiments determine the workload. The prices apply to their specified architectures.
 
 ## Civilization and Cosmic Silence
 

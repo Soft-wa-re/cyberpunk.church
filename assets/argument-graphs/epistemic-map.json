@@ -339,14 +339,16 @@
    "When do repeated histories save work, and what else would connect work to measure?"},
   {"title": "Can a Solar System Simulate a Planet?",
    "nodes":
-   ["solar-simulation-capacity",
+   ["local-circuit-budget",
+    "reachable-world-scenery",
+    "solar-simulation-capacity",
     "solar-checkpoint-native-comparison",
     "checkpoint-savings",
     "physical-reproduction-cost",
     "uneven-quantum-fidelity"],
    "id": "can-a-solar-system-simulate-a-planet",
    "description":
-   "A thousand-year compute projection and the costs of coarse and direct quantum models of a planet."},
+   "How much work reaches one reader in a local circuit, compared with two ways to run a planet."},
   {"title": "Where Does Erased Information Go?",
    "nodes":
    ["visible-reset-memory",
@@ -463,6 +465,8 @@
   {"title": "The Island Universe",
    "nodes":
    ["reachable-world-scenery",
+    "third-reading",
+    "local-circuit-budget",
     "baxter-planetarium",
     "uneven-quantum-fidelity",
     "island-factorization",
@@ -474,7 +478,7 @@
     "repeating-pasts"],
    "id": "the-island-universe",
    "description":
-   "Whether our reachable world could be the whole island, with more distant places supplied as scenery."},
+   "Whether conscious experience could determine which histories a created world has to compute, and what later records would require."},
   {"title": "The Architecture of Many Worlds",
    "nodes":
    ["quantum-architecture-conjecture",
@@ -506,7 +510,10 @@
    "description": "Follow two child types across a finite genealogy."},
   {"title": "In Defense of Simulating with Quantum Mechanics",
    "nodes":
-   ["uneven-quantum-fidelity",
+   ["third-reading",
+    "reachable-world-scenery",
+    "local-circuit-budget",
+    "uneven-quantum-fidelity",
     "phase-memory",
     "fragment-records",
     "coefficient-sign",
@@ -2952,15 +2959,49 @@
    "Identity and swap agree whenever both input bits agree. Only identity splits on the full input domain. Agreement on the observed input domain can conceal a coupling that a wider set of interventions would expose.",
    "article": "the-island-universe"},
   {"type": "hypothesis",
-   "title": "Only places inhabitants can reach might be simulated as places",
+   "title": "Conscious experience might determine which histories are computed",
    "id": "reachable-world-scenery",
    "epistemics":
    {"status": "open",
     "cruxes":
-    ["Which accessible experiment could expose a mismatch between earlier observations and what a later visit supplies?"],
+    ["Can a host sustain the process that gives rise to a life, including the cost of preparing its initial state and carrying forward everything that can affect later decisions?"],
     "confidence": "low"},
    "body":
-   "In this proposal the island includes everywhere people or probes can travel. Places they can only observe are represented through signals and other effects. New journeys test whether the new measurements agree with the old records. If a bounded model and an extended model agree on every accessible test, those tests cannot distinguish their scope."},
+   "Suppose a host computes the causes needed for the next experience of a particular inhabitant just in time. Starting from the state already available, it must evolve every relevant interaction exactly, including indirect effects, correlations and the consequences of choices made along the way. Conscious experience setting the deadline is an extra hypothesis. The proposal does not require an invented past or a rule favoring particular outcomes."},
+  {"type": "conclusion",
+   "title": "A third reading can bring every switch into the calculation",
+   "sources":
+   [{"url": "https://arxiv.org/pdf/1009.6126#page=2",
+     "title": "Monz et al., 14-qubit entanglement: creation and coherence",
+     "note":
+     "Experimental use of parity to probe coherence. The switches and the access calculation are our example."}],
+   "id": "third-reading",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "Fixed measurement basis, arbitrary settings, no cached parity or other information about them. This counts lookups for the specified records, not total simulation work.",
+    "confidence": "high"},
+   "body":
+   "In the ideal three-qubit GHZ example, any two recorded outputs are uniform together. The parity of all three equals the parity of the phase switches. Sampling a pair needs no switch lookups. Completing it exactly for every setting needs every switch if access is by individual classical reads alone."},
+  {"type": "conclusion",
+   "title": "A finite region can reproduce an exact local experiment",
+   "sources":
+   [{"url": "https://arxiv.org/pdf/0707.1454#page=9",
+     "title": "Evenbly and Vidal, Algorithms for entanglement renormalization",
+     "note":
+     "Exact cancellation outside a past causal cone in a particular network. The grid budget is our illustration."},
+    {"url": "https://arxiv.org/pdf/2106.11974#page=25",
+     "title": "Ciccarello et al., Quantum collision models",
+     "note":
+     "A separate model where independent incoming systems interact once and can be traced out."}],
+   "id": "local-circuit-budget",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "At most one gate per site per layer. All preparation and control obey the same locality rule. The numerical comparison checks work and live qubits only.",
+    "confidence": "high"},
+   "body":
+   "In a d-dimensional nearest-neighbor circuit starting from independent zeros, a box of side b + 2D suffices for all local interactions in a central block of side b through D layers. At most D times the box volume in gate slots suffices. The comparison prices this schedule, not the cheapest possible calculation or a human life."},
   {"type": "conclusion",
    "title": "Repeated labels may be insufficient to resume a world",
    "proofs":
@@ -4651,9 +4692,35 @@
    "id": "island-factorization-depends-on-checkpoint-sufficiency",
    "from": "island-factorization"},
   {"type": "explains",
+   "to": "third-reading",
+   "id": "joint-access-explains-third-reading",
+   "from": "joint-record-access"},
+  {"type": "explains",
    "to": "reachable-world-scenery",
    "note":
-   "The projected-update example illustrates agreement on all accessible tests under its deterministic assumptions. It does not show that our world has a travel boundary.",
+   "An exact saving for a restricted set of readings can disappear when an alarm uses the joint result.",
+   "id": "third-reading-explains-deferred-work",
+   "from": "third-reading"},
+  {"type": "explains",
+   "to": "local-circuit-budget",
+   "note":
+   "The checked deterministic example illustrates locality. The quantum circuit calculation is separate.",
+   "id": "cone-explains-local-circuit-budget",
+   "from": "record-cone"},
+  {"type": "explains",
+   "to": "reachable-world-scenery",
+   "id": "local-circuit-budget-explains-deferred-work",
+   "from": "local-circuit-budget"},
+  {"type": "explains",
+   "to": "local-circuit-budget",
+   "note":
+   "The same assumed resources provide a comparison budget. The host need not share our physics.",
+   "id": "local-circuit-budget-uses-solar-comparison",
+   "from": "solar-simulation-capacity"},
+  {"type": "explains",
+   "to": "reachable-world-scenery",
+   "note":
+   "The deterministic checkpoint example illustrates a constraint on deferred computation. A new observation can require information an earlier description omitted.",
    "id": "checkpoint-sufficiency-explains-reachable-world-scenery",
    "from": "checkpoint-sufficiency"},
   {"type": "explains",

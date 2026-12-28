@@ -1,35 +1,45 @@
 ---
 layout: post
 title: "The Island Universe"
-description: "Could the places we can reach be the whole world, with everything beyond them supplied as scenery?"
+description: "Could conscious experience determine which parts of our world have to be computed?"
 section: "The Architecture of Reality"
-order: 4
+order: 3
 argument_graph: epistemic-map
 argument_graph_view: the-island-universe
 ---
 
-For centuries, people on an island have watched a far shore. From the headland they can make out a cliff, a pale strip of beach, and waves breaking over a reef. They have drawn the shore in every season. Their boats have never made the crossing.
+A detector has been running all night in an empty lab. At breakfast a physicist opens the log on her phone. There was a pulse at 2:14. She calls a colleague who has a second instrument across town.
 
-Could the places we can reach be the whole world, with everything beyond them supplied as scenery?
+Suppose we’re living in a simulation. [What if the next moment of conscious experience determines how much of the past has to be calculated?](#argument-map?node=reachable-world-scenery){:.mapped-claim}
 
-While the islanders only look, supplying the far shore means supplying enough light to give them the view they expect. They need to see the shape of the cliff and the waves breaking over the reef. Two people watching from different headlands can compare what they saw. Those views have to agree, but nobody can put a spade into the beach or find out what lies under the cliff.
+## What woke her up?
 
-Then a boat makes it across. The crew can step onto the sand, dig below it, and follow a stream inland. They can bring a piece of the cliff home and hand it to someone who knows the old drawings. A rock that crumbled in their hands might force them to reconsider what they thought the cliff was made of. A beach in an entirely different place from the one both headlands had mapped would be harder to explain. Getting across puts the old view and the new ground in the same set of records.
+Give the detector an alarm. Suppose it wakes the physicist as soon as the pulse arrives. Now the calculation has to reach her at 2:14.
 
-## What our probes bring within reach
+Disconnect the alarm. Suppose for a moment that the only way the pulse can affect anyone is through the log. Now the calculation of the pulse can wait until breakfast. If she deletes the log unread and nothing else ever depends on the result, that calculation can go undone forever.
 
-We have an island of our own. We can walk on the Moon and send a probe to Titan, while most of what we see through a telescope remains out of reach. Here is the speculative version of that distinction. In [a world that supplied detail according to our reach](#argument-map?node=reachable-world-scenery){:.mapped-claim}, the island would be everywhere we could travel or send a probe. Beyond it, scenery would supply the signals that reach us. It would still have to account for the light different telescopes receive and any other effect we can compare.
+The difference between the two nights is a wire.
 
-Apollo 11 brought rocks back from one of the Moon’s dark plains. Earlier probes had found evidence that the dark plains contained material like basalt. The returned samples let people examine the rock itself and date the ancient lava. Sample 10017 is one of those basalts, about 3.6 billion years old. If the samples and repeated measurements at the same site had pointed to incompatible kinds of rock, we would have had to explain the mismatch. The landing made a check like that possible. [NASA’s lunar exploration history](https://science.nasa.gov/solar-system/moon/history-of-lunar-exploration/) · [Lunar Sample Compendium](https://www.lpi.usra.edu/lunar/samples/atlas/compendium/10017.pdf)
+That’s the idea behind **just-in-time simulation**. Start with one of us. To carry her through the next moment, follow the causes of that moment back to what has already been worked out. Then run the missing physics forward. Include what happens in her body, what reaches her from outside it and what she does in response. As soon as she makes the call, her next few minutes depend on what happens at the other end.
 
-At Titan, Huygens sent images through the haze on its way down, then showed rounded objects close to the camera after it landed. A river channel that moved to the wrong side as the probe descended would have put the pictures at odds with the probe’s path. A landing tests how successive views fit together, as well as what the ground looks like close up. A mismatch would first send us back to the instruments and the interpretation of the data. It could count against a particular account of the scenery if that account predicted a failure there. [NASA’s Huygens descent and surface images](https://science.nasa.gov/image-article/apod-2005-january-15-huygens-images-titans-surface/)
+Nobody running the simulation has to guess whether she’ll make the call. They run her up to the decision. If she calls, they have work to do before the other end picks up. If the colleague has already called her, they owe her that interruption either way.
 
-## How far could we tell?
+The pulse still precedes the call. What changes is the order in which another world does the work.
 
-A quiet sky would be cheap scenery in one respect. A model would have no alien traffic to keep consistent across different telescopes. It would still have to supply the stars and everything else we measure. [An ordinary sky can be quiet too]({{ '/where-is-everybody/' | relative_url }}). There may be few detectable neighbours, and our searches cover only a small part of the sky’s history. Silence alone leaves both explanations open.
+## How far back?
 
-[Stephen Baxter proposed an artificial universe designed to look empty](#argument-map?node=baxter-planetarium){:.mapped-claim} and estimated the energy needed for simulations of different sizes and quality. He estimated that a perfect simulation of a coherent human culture spread across about 100 light-years would exceed any generator’s capacity. On that estimate, spreading out could strain a simulation held to that standard. The island question is what people inside could check as new places come within reach. [Baxter’s planetarium hypothesis]({{ '/research/baxter-2001/' | relative_url }})
+Suppose the simulation has [a saved state from midnight]({{ '/the-price-of-another-world/' | relative_url }}). If that state can be copied, many runs can share the work of getting there. But where did it come from? If an earlier run got us to midnight, somebody paid for that run. [Starting a life with memories of a past nobody lived]({{ '/continued-coherence-and-the-snapshot-problem/' | relative_url }}) is a different bet. We can try the shortcut even if yesterday really happened.
 
-An edge that always answers consistently cannot be found from inside. If a distant region is supplied as scenery and a probe at any reachable place gets the same readings it would get from an extended world, the two accounts [give us the same results for every test we can make](#argument-map?node=checkpoint-sufficiency){:.mapped-claim}. A new journey extends what we can check. It gives no verdict about what had to be there before we arrived unless one account predicts a different result.
+A hundred people could open the same log. One pulse would account for all hundred copies. Each person’s reaction still has to happen. And the colleague across town has something much more interesting than another copy. His detector was pointed at the same patch of sky.
 
-[What can be left uncalculated]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}) depends on what a new instrument can check. Moon rocks and pictures from Titan tell us our world held together where we went looking. How far it extends beyond those checks is still open.
+That changes our assumption about the log. If a common event produced both readings, the calculation has to include its effects on both instruments. [A state that suffices for the first reading can fail on the second](#argument-map?node=checkpoint-sufficiency){:.mapped-claim}. With the right experiment, [comparing records can rule out some ways of running two labs separately]({{ '/when-two-labs-compare-notes/' | relative_url }}).
+
+## Where the island ends
+
+People on an island can spend centuries drawing the cliffs on a far shore. Landing gives them a new way to check their drawings. Stephen Baxter’s [planetarium hypothesis](#argument-map?node=baxter-planetarium){:.mapped-claim} puts a limit on how far that can go. He estimated that a perfect simulation of a coherent human culture spanning about 100 light-years would exceed any generator’s capacity. [Baxter’s planetarium hypothesis]({{ '/research/baxter-2001/' | relative_url }})
+
+Our island can grow before we get out of bed. We can reach into last night with a phone. We can also put an instrument to work that will wake us only if a million earlier events add up a certain way. Now even **sleeping through the night** can require an answer about all million.
+
+Our conjecture is that quantum mechanics lets whoever runs this world keep alternatives open and calculate the effects we need exactly, just in time. The extra assumption is that our conscious lives set the deadlines. Ordinary quantum mechanics gives no special job to the physicist waking up.
+
+[Which alternatives can stay open?]({{ '/the-architecture-of-many-worlds/' | relative_url }}) And [how much work can that actually save?]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#the-third-reading) If our decisions keep bringing more of the world into play, the expensive part of a life like ours might be the freedom to decide what to look at next.

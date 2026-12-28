@@ -13,19 +13,27 @@ tags:
 
 A swing takes longer to come back when it hangs from a longer rope. Two people can try this in different places and find the same pattern. Learning the rule tells us what the swing will do. It leaves open how there came to be a world with that rule at all.
 
-Where could this world have come from? One possibility is that another process runs it. Before we can ask whether that is so, we need to say what it would mean.
+We trust physical laws well beyond the place where we test them. We use the same laws on Jupiter and in distant galaxies, to read light from the early universe and to imagine its far future. We’re less certain what those laws say about the inside of a black hole or a time before the Big Bang, if there was one.
 
 The **Created** ask what could have produced the world they observe. The **Creators** ask what worlds they could bring into existence. One civilization can be both.
 
+## How could worlds differ?
+
+- **Different mathematics.** Could entire worlds be described by fundamentally different mathematical structures? It is open what would make such a structure a world.
+- **Different physics.** Worlds could have different laws or physical constants. Lee Smolin proposed that black holes give rise to daughter universes with slightly different constants. If they inherit changes this way, constants that favor black-hole formation could become more common among descendants. That would make the parent a cause of the daughter universe [without having to run it](#argument-map?node=causal-ancestry-not-simulation){:.mapped-claim}. [Smolin on cosmological natural selection](https://arxiv.org/abs/hep-th/0612185)
+- **Many worlds.** In the Everett picture, different outcomes can all occur in branches of one evolving quantum state. Those histories can differ while the rules that govern them stay the same. [The Architecture of Many Worlds]({{ '/the-architecture-of-many-worlds/' | relative_url }})
+
+These possibilities can overlap. A universe with different constants could have branching histories of its own.
+
 ## Five relationships that should not be collapsed
 
-- **Causal ancestry.** A black hole might give rise to another universe. It would be a cause of that universe [even if it never had to run it](#argument-map?node=causal-ancestry-not-simulation){:.mapped-claim}.
+- **Causal ancestry.** A seed gives rise to a tree, which then grows through processes of its own.
 - **Containment.** A pond in a greenhouse sits inside a larger structure. The walls can enclose it without deciding what the fish do.
 - **Implementation.** A computer runs an artificial pond by updating its water, plants, and fish according to the pond’s rules.
 - **Design.** An engineer chooses what goes into a sealed terrarium, then leaves it to develop on its own.
 - **Control.** Someone who had no part in building that terrarium can later change what grows there by heating it from outside.
 
-[Simulation is the third relationship](#argument-map?node=simulation-relational){:.mapped-claim}. The computer carries out the changes that make up the artificial pond’s history. It is the pond’s **host**. A process can bring a world into existence without being its host, and a designer can start something without staying in charge. Finding a host would leave open who started it, whether they chose its rules, and whether they can intervene now.
+[A world is simulated when another process carries out the changes that make up its history](#argument-map?node=simulation-relational){:.mapped-claim}. That process is its **host**. A host could run a world with different constants or run several continuations from a shared past. Whether somebody chose to rerun a history or supply only a moment with apparent memories is a further question about what the host actually runs.
 
 ## “Base” is not a probability rule
 
@@ -41,4 +49,6 @@ There might be several worlds without hosts, or [every world might have a host w
 
 The water in an artificial pond follows rules that differ from those governing the computer it runs on. Likewise, [the physics we observe need not be the physics of a possible host](#argument-map?node=host-child-laws){:.mapped-claim}. What we learn about energy or time here tells us what builders here can work with. Applying those limits to another world would take a reason to think its laws and resources are comparable.
 
-[Bostrom’s Simulation Argument]({{ '/are-you-living-in-a-computer-simulation/' | relative_url }}) asks how the worlds civilizations build might bear on which one we should expect to inhabit. A clue to how our world began, a clue to what keeps it running, and a sign that somebody can change it answer different questions. Keeping them separate helps us see what a discovery really tells us about where we came from.
+If somebody runs our world, did they have to run all of Jupiter for us to time a swing here? Jupiter’s gravity reaches us. That gives us a reason to include its pull in a precise calculation. It leaves open how much of the weather on Jupiter we would have to work out to get that pull right. [The Island Universe]({{ '/the-island-universe/' | relative_url }}) takes that question seriously for one person going about her day.
+
+[Bostrom’s Simulation Argument]({{ '/are-you-living-in-a-computer-simulation/' | relative_url }}) approaches our origins from the other side. If civilizations can bring worlds into existence, what would they actually make, and when would that change where we should expect to find ourselves?
