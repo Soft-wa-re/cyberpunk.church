@@ -60,7 +60,7 @@ An environment can then perform three roles:
 
 The economics improve when those roles overlap. A civilization-scale environment need not exist *only* as an elaborate exam. The same histories, relationships, failures, and consequences that develop a mind can also provide evidence about it. [Development and safety evaluation become one combined process.](#argument-map?node=joint-development-evaluation){:.mapped-claim}
 
-This does not make any imaginable expense rational. It answers a narrower objection: if rich experience is needed for development anyway, using that experience for safety evaluation is cheaper than building an equally rich world solely for testing.
+If rich experience is needed for development anyway, reusing it can save the cost of a separate test environment when both deliver comparable evidence. That comparison uses the builder's available alternatives and resource constraints. The question of what would explain [the apparent scale of our world]({{ '/is-our-world-nursery-shaped/' | relative_url }}) is further downstream.
 
 The engineering rationale weakens if capable and trustworthy minds can be directly designed and verified. It strengthens if increasingly capable systems continue to require rich experience and if short inspections fail to predict their behavior under novel, consequential conditions.
 

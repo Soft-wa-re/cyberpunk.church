@@ -54,7 +54,7 @@ Second, it may hide the **test boundary**. An agent that distinguishes evaluatio
 
 Third, it may hide the **purpose** of a long developmental process when knowing that purpose would reorganize behavior around pleasing the evaluator.
 
-Only then do we reach the strongest claim: hiding the **nature of the environment itself**. That step follows only if knowing the world is artificial would materially contaminate the safety evidence and if cheaper forms of blinding would not work.
+Only then do we reach the strongest claim: hiding the **nature of the environment itself**. That step needs two premises. Knowing the world's origin would have to alter the safety evidence, and the narrower forms of blinding available to that evaluator would have to be insufficient.
 
 Current evidence supports the lower rungs, not the final one. OpenAI reports that models are increasingly able to recognize evaluations and that deployment-like simulations reduce this effect.[^deployment-simulation] Anthropic has demonstrated, in controlled settings, behavior that changed when a model believed its responses affected training.[^alignment-faking]
 

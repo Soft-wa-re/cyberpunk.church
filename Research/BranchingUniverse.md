@@ -4,7 +4,7 @@ Research checkpoint behind the computational cosmology essays. [Architecture.lea
 
 ## What could we infer from branching?
 
-Begin with the correlations, interference, and persistent records observed in our world. An Everettian interpretation asks how effectively separate histories emerge under unitary dynamics. The conjecture that quantum structure reflects a more general architecture of alternative histories goes further and leaves the origin of our world open. A builder has a separate test: whether inputs it merges into one description can give different answers to a later experiment available to inhabitants.
+Begin with the correlations, interference, and persistent records observed in our world. [The Architecture of Many Worlds](../_posts/2026-12-23-the-architecture-of-many-worlds.md) distinguishes an Everettian interpretation of those observations from the conjecture that different realities share quantum structure. The construction test here asks whether inputs a builder merges into one description can give different answers to a later experiment available to inhabitants.
 
 [Everettian simulation, resource bounds, and feedback](EverettianSimulation.md) develops that test using joint Bell records, adaptive probes, and a shared resource budget for 1,000 minds.
 

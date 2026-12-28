@@ -236,6 +236,7 @@
     "hidden-purpose",
     "hiddenness-self-sealing",
     "excess-world",
+    "host-child-laws",
     "compatibility-not-evidence",
     "current-verdict"],
    "id": "is-our-world-nursery-shaped",
@@ -397,12 +398,15 @@
     "archive-budget",
     "past-counts",
     "checkpoint-savings",
+    "checkpoint-sufficiency",
+    "alternative-futures",
     "cost-frequency-premise",
     "physical-reproduction-cost",
     "branch-allocation",
     "description-execution-distinction"],
    "id": "the-price-of-another-world",
-   "description": "Compare execution budgets with proposed observer weights."},
+   "description":
+   "What a saved state must retain, what sharing can save, and why cost alone does not determine observer weight."},
   {"title": "Can Observer Measure Survive Optimization?",
    "nodes":
    ["branching-conflict",
@@ -427,22 +431,26 @@
     "correlated-islands",
     "checkpoint-sufficiency",
     "description-execution-distinction",
-    "self-simulation-prerequisites"],
+    "self-simulation-prerequisites",
+    "spatial-seed-limit",
+    "repeating-pasts"],
    "id": "the-island-universe",
    "description":
-   "Local dynamics, shared inputs and the limits of observed agreement."},
+   "Local dynamics, repeated trajectories, and the limits of observed agreement."},
   {"title": "The Architecture of Many Worlds",
    "nodes":
-   ["checkpoint-sufficiency",
-    "spatial-seed-limit",
-    "alternative-futures",
-    "repeating-pasts",
-    "island-factorization",
-    "checkpoint-savings",
-    "observer-multiplicity",
-    "physical-reproduction-cost"],
+   ["quantum-architecture-conjecture",
+    "quantum-history-space",
+    "path-integral-history-weighting",
+    "phase-memory",
+    "emergent-branches",
+    "fragment-records",
+    "formal-machinery-not-design-evidence",
+    "simulation-relational",
+    "host-child-laws"],
    "id": "the-architecture-of-many-worlds",
-   "description": "When does a shared past suffice to produce the future?"},
+   "description":
+   "What quantum experiments reveal about alternatives, and what structure worlds with different dynamics might share."},
   {"title": "The Reproductive Advantage of Physical Laws",
    "nodes":
    ["type-selection",
@@ -685,7 +693,7 @@
    "note": "Chapter 2, publisher’s synopsis. Interpretive framework.",
    "id": "wallace-2012",
    "authors": ["David Wallace"],
-   "anchors": ["checkpoint-sufficiency"]},
+   "anchors": ["emergent-branches"]},
   {"year": 2024,
    "view": "branching-universe",
    "venue": "Quantum 8, 1494 · 10 October",
@@ -699,7 +707,7 @@
    "id": "touil-2024",
    "authors":
    ["Akram Touil", "Fabio Anza", "Sebastian Deffner", "James P. Crutchfield"],
-   "anchors": ["checkpoint-sufficiency"]},
+   "anchors": ["emergent-branches"]},
   {"year": 2006,
    "view": "branching-universe",
    "venue": "Physical Review A 73, 062310",
@@ -712,7 +720,7 @@
    "The random and singly branching ensembles. Our decoder requires perfect recovery.",
    "id": "blume-kohout-zurek-2006",
    "authors": ["Robin Blume-Kohout", "Wojciech H. Zurek"],
-   "anchors": ["island-factorization"]},
+   "anchors": ["fragment-records"]},
   {"year": 1998,
    "view": "branching-universe",
    "venue": "Fourth Drexel Conference proceedings · preprint 1995",
@@ -725,7 +733,7 @@
    "Conditions (1) and (2) in the abstract concern allowable extensions and persistence of records.",
    "id": "gell-mann-hartle-1998",
    "authors": ["Murray Gell-Mann", "James B. Hartle"],
-   "anchors": ["checkpoint-sufficiency"]},
+   "anchors": ["phase-memory"]},
   {"year": 2003,
    "view": "branching-universe",
    "venue": "Physical Review Letters 91, 147902",
@@ -1312,7 +1320,7 @@
     "confidence": "low",
     "belief": {"type": "unknown"}},
    "body":
-   "Physical reproduction cost creates a demand for purpose: a high-fidelity world needs to produce enough value for its creator to justify the resources spent implementing its histories."},
+   "If producing a world uses resources scarce to its builder, its expected value can be compared with the available alternatives. The apparent scale of a world does not establish that those resources are scarce upstream."},
   {"type": "hypothesis",
    "title":
    "Constructed worlds could serve as search or inference environments over histories",
@@ -1338,7 +1346,18 @@
    "id": "quantum-history-space",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "Sum-over-histories formulations assign amplitudes to alternative trajectories in quantum theory. It remains a conjecture that the structure points to a more general architecture of possible histories. A mathematical representation alone supplies neither cross-history access nor an account of how our world originated."},
+   "Sum-over-histories formulations assign amplitudes to alternative trajectories and combine them to compute predictions under specified dynamics and boundary conditions. A contribution to an amplitude need not correspond to a distinct accessible record."},
+  {"type": "hypothesis",
+   "title":
+   "Quantum structure could extend across realities with different dynamics",
+   "id": "quantum-architecture-conjecture",
+   "epistemics":
+   {"status": "open",
+    "cruxes":
+    ["Which features of quantum structure, if any, would be shared across genuinely different physical dynamics?"],
+    "confidence": "low"},
+   "body":
+   "The conjecture is that the rules governing the composition, interference, and recording of alternatives could be shared across realities with different physical laws and histories. Our observations motivate the conjecture. Its scope, the existence of other realities, and the origin of ours remain open."},
   {"type": "claim",
    "title": "Path integrals weight histories rather than select goals",
    "sources":
@@ -1676,7 +1695,7 @@
     {"value": "Plausible; not yet established at Nursery scale",
      "type": "qualitative"}},
    "body":
-   "The same varied, consequential experience can refine capability or values while revealing how an agent behaves. Joint production makes a large environment more economical than constructing one solely as a test."},
+   "The same varied, consequential experience can refine capability or values while revealing how an agent behaves. Reuse can save the cost of a separate test environment when both arrangements deliver comparable evidence under the builder’s constraints."},
   {"type": "claim",
    "title":
    "Greater freedom and access are withheld until safety is established",
@@ -1898,11 +1917,11 @@
    "epistemics":
    {"status": "open",
     "cruxes":
-    ["Whether a candidate Nursery needs the apparent history for development, or can explain what inhabitants see with a smaller implementation."],
+    ["What generates the scale inhabitants would observe, and how does that process use the originating world's resources?"],
     "confidence": "medium",
     "belief": {"value": "Substantial objection", "type": "qualitative"}},
    "body":
-   "Billions of galaxies, long lifeless eras, inaccessible detail, mass extinction, and immense suffering look costly or unnecessary for developing minds on one planet. Apparent excess counts against the Nursery account until it explains what a smaller world would lose or why inhabitants would see this scale. Silence about size leaves the objection unanswered."},
+   "A Nursery model owes an account of why inhabitants would observe this scale and history. Predicting a much smaller apparent world weakens the model on that evidence. Silence leaves an explanatory gap and supplies no likelihood. A resource-cost objection also requires linking the apparent scale to scarce resources under the originating world's constraints."},
   {"type": "conclusion",
    "title": "Compatibility is not evidence",
    "id": "compatibility-not-evidence",
@@ -2882,7 +2901,7 @@
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
    "A deterministic replay from labels exists exactly when equal labels have equal required outputs. For adaptive probes this means preserving the joint transcript of each allowed policy. A two-bit toy world shows how a checkpoint can fail once a policy can probe a hidden bit. Conversely, when every allowed action respects a projection, an observer with only projected readouts sees the same responses for the full and projected dynamics.",
-   "article": "the-architecture-of-many-worlds"},
+   "article": "the-price-of-another-world"},
   {"type": "conclusion",
    "title": "Feedback can reduce the number of probes a task needs",
    "proofs":
@@ -3075,7 +3094,7 @@
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
    "Under one deterministic isolated dynamics, two equal complete local seeds agree forever, even with different remote environments. Counting sites can overstate experimental diversity.",
-   "article": "the-architecture-of-many-worlds"},
+   "article": "the-island-universe"},
   {"type": "conclusion",
    "title": "Shared execution needs an adequate result archive",
    "proofs":
@@ -3769,6 +3788,24 @@
    "to": "quantum-history-space",
    "id": "path-integrals-explain-quantum-history-space",
    "from": "path-integral-history-weighting"},
+  {"type": "explains",
+   "to": "quantum-architecture-conjecture",
+   "note":
+   "An example of shared formal structure across dynamics motivates the question of how far it extends.",
+   "id": "quantum-histories-motivate-architecture-conjecture",
+   "from": "quantum-history-space"},
+  {"type": "explains",
+   "to": "quantum-architecture-conjecture",
+   "note":
+   "Everettian histories are alternatives within one model. Shared quantum structure across worlds with different dynamics is a further conjecture.",
+   "id": "everett-illustrates-quantum-architecture",
+   "from": "emergent-branches"},
+  {"type": "explains",
+   "to": "quantum-architecture-conjecture",
+   "note":
+   "Shared structure leaves open whether any world is implemented by another.",
+   "id": "implementation-distinct-from-quantum-architecture",
+   "from": "simulation-relational"},
   {"type": "attacks",
    "to": "worlds-as-history-search",
    "note":
@@ -3993,12 +4030,18 @@
    "to": "joint-development-evaluation",
    "id": "specification-attacks-joint",
    "from": "direct-specification"},
-  {"type": "attacks",
+  {"type": "explains",
    "to": "excess-world",
    "note":
-   "Combining development and evaluation improves the economics but does not explain every apparent cosmic cost.",
+   "Reusing a needed environment can explain part of a design choice. The expected observations and their cost upstream still need separate arguments.",
    "id": "joint-attacks-excess",
    "from": "joint-development-evaluation"},
+  {"type": "explains",
+   "to": "excess-world",
+   "note":
+   "The scale inhabitants see does not determine what supplying it costs the host.",
+   "id": "host-and-child-laws-qualify-excess-world-cost",
+   "from": "host-child-laws"},
   {"type": "attacks",
    "to": "hidden-purpose",
    "id": "self-sealing-attacks-hidden",

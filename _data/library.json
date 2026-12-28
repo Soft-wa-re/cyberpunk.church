@@ -5,6 +5,13 @@
       "Research.checkpointBudget",
       "Research.separatingBudget",
       "Research.cheaperButDisputed",
+      "Research.labelFactorization",
+      "Research.insufficientCheckpoint",
+      "Research.localCheckpoint",
+      "Research.shiftCheckpointExact",
+      "Research.interventionProjection",
+      "Research.adaptiveCheckpointExact",
+      "Research.laterProbeBreaksCheckpoint",
       "Research.archivedExpansion"
     ],
     "can-a-solar-system-simulate-a-planet": [
@@ -85,16 +92,7 @@
       "Research.islandFactorization",
       "Research.islandEvolution",
       "Research.diagonalBlindSpot",
-      "Research.remotePulseComparison"
-    ],
-    "the-architecture-of-many-worlds": [
-      "Research.labelFactorization",
-      "Research.insufficientCheckpoint",
-      "Research.localCheckpoint",
-      "Research.shiftCheckpointExact",
-      "Research.interventionProjection",
-      "Research.adaptiveCheckpointExact",
-      "Research.laterProbeBreaksCheckpoint",
+      "Research.remotePulseComparison",
       "Research.spatialDiversityLimit"
     ],
     "the-reproductive-advantage-of-physical-laws": [
@@ -389,7 +387,8 @@
         "when-worlds-make-worlds",
         "where-does-erased-information-go",
         "how-many-times-did-yesterday-happen",
-        "can-observer-measure-survive-optimization"
+        "can-observer-measure-survive-optimization",
+        "the-architecture-of-many-worlds"
       ],
       "related": [
         "pieri-2021",
@@ -455,7 +454,8 @@
       "proofs": [],
       "article_views": [
         "simulation-is-relational",
-        "when-worlds-make-worlds"
+        "when-worlds-make-worlds",
+        "the-architecture-of-many-worlds"
       ],
       "related": [
         "schwitzgebel-2013",
@@ -492,8 +492,7 @@
       "article_views": [
         "more-copies-are-not-more-probability",
         "continued-coherence",
-        "history-and-work",
-        "the-architecture-of-many-worlds"
+        "history-and-work"
       ],
       "related": [
         "schwitzgebel-2013",
@@ -516,18 +515,14 @@
         "David Wallace"
       ],
       "anchors": [
-        "checkpoint-sufficiency"
+        "emergent-branches"
       ],
       "status": "Reviewed · No Lean proof",
       "proofs": [],
       "article_views": [
-        "where-does-erased-information-go",
-        "can-you-simulate-a-world-backward",
-        "when-two-labs-compare-notes",
-        "can-observer-measure-survive-optimization",
-        "the-island-universe",
         "the-architecture-of-many-worlds",
-        "in-defense-of-simulating-with-quantum-mechanics"
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "branching-universe"
       ],
       "related": [
         "touil-2024",
@@ -556,18 +551,14 @@
         "James P. Crutchfield"
       ],
       "anchors": [
-        "checkpoint-sufficiency"
+        "emergent-branches"
       ],
       "status": "Reviewed · No Lean proof",
       "proofs": [],
       "article_views": [
-        "where-does-erased-information-go",
-        "can-you-simulate-a-world-backward",
-        "when-two-labs-compare-notes",
-        "can-observer-measure-survive-optimization",
-        "the-island-universe",
         "the-architecture-of-many-worlds",
-        "in-defense-of-simulating-with-quantum-mechanics"
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "branching-universe"
       ],
       "related": [
         "wallace-2012",
@@ -594,7 +585,7 @@
         "Wojciech H. Zurek"
       ],
       "anchors": [
-        "island-factorization"
+        "fragment-records"
       ],
       "status": "Our mathematical model",
       "proofs": [
@@ -604,8 +595,8 @@
         "Research.redundancyFront"
       ],
       "article_views": [
-        "the-island-universe",
         "the-architecture-of-many-worlds",
+        "in-defense-of-simulating-with-quantum-mechanics",
         "branching-universe"
       ],
       "related": [
@@ -633,7 +624,7 @@
         "James B. Hartle"
       ],
       "anchors": [
-        "checkpoint-sufficiency"
+        "phase-memory"
       ],
       "status": "Our mathematical model",
       "proofs": [
@@ -642,13 +633,9 @@
         "Research.survivingRecord"
       ],
       "article_views": [
-        "where-does-erased-information-go",
-        "can-you-simulate-a-world-backward",
-        "when-two-labs-compare-notes",
-        "can-observer-measure-survive-optimization",
-        "the-island-universe",
         "the-architecture-of-many-worlds",
-        "in-defense-of-simulating-with-quantum-mechanics"
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "branching-universe"
       ],
       "related": [
         "wallace-2012",
@@ -720,7 +707,6 @@
       ],
       "article_views": [
         "the-island-universe",
-        "the-architecture-of-many-worlds",
         "branching-universe"
       ],
       "related": [

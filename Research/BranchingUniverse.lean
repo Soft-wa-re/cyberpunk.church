@@ -10,7 +10,7 @@ private def wallace : Paper :=
     note := "Chapter 2, publisher’s synopsis. Interpretive framework.",
     topic := "The branching universe", view := "branching-universe",
     question := "Can large-scale histories emerge from a single dynamical law?",
-    anchors := ["checkpoint-sufficiency"] }
+    anchors := ["emergent-branches"] }
 
 private def touil : Paper :=
   { id := "touil-2024", title := "Branching States as The Emergent Structure of a Quantum Universe",
@@ -20,7 +20,7 @@ private def touil : Paper :=
     note := "Theorem around Eq. (11), arXiv:2208.05497. The global state is pure.",
     topic := "The branching universe", view := "branching-universe",
     question := "Which correlations constrain a state to lie near branching form?",
-    anchors := ["checkpoint-sufficiency"] }
+    anchors := ["emergent-branches"] }
 
 private def darwin : Paper :=
   { id := "blume-kohout-zurek-2006",
@@ -30,7 +30,7 @@ private def darwin : Paper :=
     note := "The random and singly branching ensembles. Our decoder requires perfect recovery.",
     topic := "The branching universe", view := "branching-universe",
     question := "How many fragments independently carry the same information?",
-    anchors := ["island-factorization"] }
+    anchors := ["fragment-records"] }
 
 private def histories : Paper :=
   { id := "gell-mann-hartle-1998", title := "Strong Decoherence",
@@ -40,7 +40,7 @@ private def histories : Paper :=
     note := "Conditions (1) and (2) in the abstract concern allowable extensions and persistence of records.",
     topic := "The branching universe", view := "branching-universe",
     question := "When does a later description preserve records of an earlier alternative?",
-    anchors := ["checkpoint-sufficiency"] }
+    anchors := ["phase-memory"] }
 
 private def vidal : Paper :=
   { id := "vidal-2003", title := "Efficient Classical Simulation of Slightly Entangled Quantum Computations",
@@ -116,7 +116,7 @@ def nodes : List Node := [
     epistemics := { status := .accepted, confidence := .high },
     sources? := some [arrighi.cite, darwin.cite],
     proofs? := some [⟨``Research.redundancyFront, .synthesis, "Combine a local cone with a count of distinct record locations"⟩] },
-  { id := "spatial-seed-limit", type := .conclusion, article? := some "the-architecture-of-many-worlds",
+  { id := "spatial-seed-limit", type := .conclusion, article? := some "the-island-universe",
     title := "More isolated regions can repeat the same trajectory",
     body := "Under one deterministic isolated dynamics, two equal complete local seeds agree forever, even with different remote environments. Counting sites can overstate experimental diversity.",
     epistemics := { status := .accepted, confidence := .high },

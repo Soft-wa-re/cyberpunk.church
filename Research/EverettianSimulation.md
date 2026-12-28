@@ -27,7 +27,7 @@ Working backward is one possible way to propose a detailed state. Reversing a sp
 
 ## A coherent representation and the origins question
 
-Quantum structure might reflect a more general architecture of alternative histories. This conjecture concerns the origins or scope of the dynamics we observe. The finite representation below addresses a narrower construction question. Given a finite stochastic transition matrix P(y|x), the map
+[The Architecture of Many Worlds](../_posts/2026-12-23-the-architecture-of-many-worlds.md) develops the conjecture about the scope of quantum structure. The finite representation here addresses a construction question. Given a finite stochastic transition matrix P(y|x), the map
 
 \[
 |x\rangle|0\rangle \longmapsto

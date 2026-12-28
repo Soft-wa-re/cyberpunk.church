@@ -23,6 +23,20 @@ For three experiments, sharing the past avoids eighty units of work. At eighty u
 
 The calculation assumes both schedules do the same work after the fork and that the shared schedule starts each run from a copyable classical state. An arbitrary unknown quantum state cannot be cloned. If the experiment needs such a state, the cost of preparing it again belongs in the comparison. [Wootters and Zurek on no-cloning](https://www.nature.com/articles/299802a0) A shared storage bottleneck that slows every experiment needs to be charged somewhere. We are measuring work, not the time until the last experiment finishes.
 
+## What a checkpoint has to remember
+
+Suppose three weather archives use only two labels for their pasts. Two must share a label. If every pair of past label and future outcome is distinct, some repeated label must be followed by different outcomes.
+
+| Region | Past label | Tomorrow |
+| --- | --- | --- |
+| 1 | A | Rain |
+| 2 | A | Clear |
+| 3 | B | Clear |
+
+[A label suffices for deterministic replay exactly when equal labels require equal outputs.](#argument-map?node=checkpoint-sufficiency){:.mapped-claim} A decoder given only A cannot return both rain and clear. If the first two rows both ended in clear, the one shared label would suffice for this task. A fuller state, a branch identifier, or a saved random seed could supply the missing information in another task.
+
+How much state suffices depends on what the replay must return and for how long. On the deterministic line in [The Island Universe]({{ '/the-island-universe/' | relative_url }}), each site reads at most *r* sites away per step. The endpoint readings through time *h* can be reproduced from starting sites 0 through *hr*. In the nearest-neighbor relay, that transcript reveals each of the first *h* + 1 bits. An exact checkpoint for arbitrary binary inputs therefore needs to distinguish all 2<sup>h + 1</sup> patterns. This is an information requirement for the specified readout. It leaves the decoding cost and the requirements of other experiments open.
+
 ## What gets bought?
 
 [Pieri considers a preference for cheaper simulations.]({{ '/research/pieri-2021/' | relative_url }}) A saving can make a project feasible. The people with the budget might spend it on more paths, a more detailed river model, or an entirely different question.
