@@ -1,0 +1,26 @@
+test/argument_graph_test.rb
+  s_4c414fbab68540::t_3ee4e2c38f4350 31-46
+scripts/build_argument_graphs.rb
+  s_4c414fbab68540::t_3ee4e2c38f4350 6,16-18,47-62,73-74,76
+Research/Model.lean
+  s_4c414fbab68540::t_3ee4e2c38f4350 163-164
+test/Graph.lean
+  s_4c414fbab68540::t_3ee4e2c38f4350 30,32,34,36,38-45
+  s_4c414fbab68540::t_03931631188dff 31,33,35,37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5c82f04b42af9bdd20514de32cf9c183eb4e6a70",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}

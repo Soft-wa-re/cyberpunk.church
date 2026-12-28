@@ -1,0 +1,60 @@
+_posts/2026-12-23-how-much-of-a-civilization-must-we-simulate.md
+  s_4c414fbab68540::t_025ba167c353d4 20,32
+_posts/2026-12-23-can-observer-measure-survive-optimization.md
+  s_4c414fbab68540::t_025ba167c353d4 52,58
+_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md
+  s_4c414fbab68540::t_025ba167c353d4 69
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 63,85
+_includes/proofs.html
+  s_4c414fbab68540::t_025ba167c353d4 3
+_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md
+  s_4c414fbab68540::t_025ba167c353d4 57
+_posts/2026-12-23-when-evidence-beats-multiplicity.md
+  s_4c414fbab68540::t_025ba167c353d4 29
+_posts/2026-08-20-when-worlds-make-worlds.md
+  s_4c414fbab68540::t_025ba167c353d4 83
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 65
+_posts/2026-12-23-what-would-a-fast-frontier-look-like.md
+  s_4c414fbab68540::t_025ba167c353d4 42
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 26
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_4c414fbab68540::t_025ba167c353d4 32
+_posts/2026-12-23-where-does-erased-information-go.md
+  s_4c414fbab68540::t_025ba167c353d4 20,37,47
+_posts/2026-12-23-which-reports-reach-the-observer.md
+  s_4c414fbab68540::t_025ba167c353d4 18,26
+_posts/2026-12-23-why-arent-we-in-the-populated-era.md
+  s_4c414fbab68540::t_025ba167c353d4 22,36,42
+_posts/2026-08-15-are-you-living-in-a-computer-simulation.md
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 23
+_posts/2026-08-16-more-copies-are-not-more-probability.md
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 56
+research.html
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 9
+_posts/2026-08-23-why-here-why-now.md
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 31-38
+_posts/2026-08-26-how-would-we-keep-score.md
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 81
+_layouts/post.html
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 10
+_posts/2026-12-23-which-observers-count.md
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 37,47
+index.html
+  s_4c414fbab68540::t_7ca807dbf4db18 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b01175190f2c5327244e644a27f11165b0e7a404",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
