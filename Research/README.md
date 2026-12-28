@@ -80,6 +80,49 @@ For a finite stationary reproduction matrix *K*, the full series *I + K + K² + 
 
 A machine can host one generation at a time using the same capacity, while each generation adds to the cumulative work. If the first generation spends ten work units and the next spends at most four fifths as much at each step, the total through any finite depth stays below fifty units. In the two-type model, strict slack in the cross-type budget lets us choose positive rational weights with a common contraction factor. A capacity weight becomes a work weight only after accounting for the duration and resource use of each generation.
 
+### Two world types and capacity
+
+[The Reproductive Advantage of Physical Laws](../_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md) starts with an example at equal fertility. This example uses [Selection](Selection.lean) for the crossover and [ReproductionBudget](ReproductionBudget.lean) for capacity accounting.
+
+Each row gives expected descendant mass per unit of parent mass.
+
+| Parent | A children | B children |
+|---|---:|---:|
+| A | 0.8 | 0.1 |
+| B | 0.2 | 3.0 |
+
+With current masses *a* and *b*, the next masses are
+
+    A′ = 0.8a + 0.2b
+    B′ = 0.1a + 3.0b
+
+B leads in the next generation exactly when **a < 4b**. Starting from 100 units of A and one of B, we can watch the crossing.
+
+| Generation | A | B |
+|---|---:|---:|
+| 0 | 100 | 1 |
+| 1 | 80.2 | 13 |
+| 2 | 66.76 | 47.02 |
+| 3 | 62.812 | 147.736 |
+
+B gains share well before it takes the lead. The general share criterion compares B’s next share with its current share. The threshold above compares B’s next mass with A’s next mass.
+
+#### Can the children fit?
+
+For a capacity calculation, take the same coefficients as a separate example mapping active units to active units. Price one active A unit at four and one B unit at one. A parent of type B would need 0.2 × 4 + 3 = 3.8 units for output where it had one before. Its row fails the per-parent budget test.
+
+For a fixed nonnegative matrix, checking both pure parent types is necessary and sufficient to bound every generation by its starting capacity for every mixture. This assumes parents release their capacity. With expected active counts the bound is on expected demand. Applying it to observer-history weights requires a justified cost per unit of that measure.
+
+#### Can any capacity weights work?
+
+Give each type 0.8 same-type children per parent. Let A produce 0.1 B children and B produce 0.5 A children. Each type replaces less than one unit of itself. Could a suitable choice of costs keep the combined process within a fixed budget?
+
+Write *u* for the cost of an active A unit and *v* for the cost of an active B unit. An A parent reserves 0.8 × *u* for its own type, so 0.1 × *v* must fit in the remaining 0.2 × *u*. This requires *v* to cost at most twice *u*. A B parent has 0.2 × *v* left to pay for 0.5 × *u*, so *v* must cost at least two and a half times *u*. No positive costs satisfy both demands. Reduce the B-to-A coefficient to 0.4 and the two bounds meet at *v* = 2 × *u*.
+
+For two types that each produce the other, both direct coefficients must be below one, and the product of the two cross-type coefficients must fit within the product of the two remaining fractions. This tests whether **any** positive linear capacity accounting can work. If a weighting exists, a physical application still needs the actual costs to satisfy the test. If none exists, changing the relative price of the two types cannot make the assumed reproduction schedule feasible for every starting mixture.
+
+At the boundary, even a one-way flow can matter. If both types exactly replace themselves and A also produces any B, the A budget already goes entirely to A replacement. Each generation creates an additional B burden. The matrix is triangular with unit diagonal, so its spectral radius is one, yet its powers grow in the off-diagonal entry. A spectral radius of one can also describe a process with constant capacity, such as exact replacement with no cross-type flow. The difference is whether one persistent type keeps feeding another.
+
 ## Foundations and the branching result
 
 [What Receives Measure?](../_posts/2026-08-17-what-receives-measure.md) distinguishes census at a time, accumulated experience over an interval and temporally connected histories. Two different states need not be two histories. [Simulation Is a Relationship](../_posts/2026-08-19-simulation-is-a-relationship.md) makes implementation a relation, without an implied multiplier. In [Branching](Branching.lean), `sharingConflict` uses one natural-valued function of executions and delivered paths throughout. Its two equalities also conflict with strict copy sensitivity regardless of the scale used. They say nothing about whether a hardware merge preserves weighted histories. The graph's logical positions remain a hypothesis.
@@ -87,6 +130,8 @@ A machine can host one generation at a time using the same capacity, while each 
 [More Copies](../_posts/2026-08-16-more-copies-are-not-more-probability.md) weights a history by μ(H) times its evidence likelihood. `prefixRefinement` tests the unnormalized sum for every finite group and every old likelihood. Sufficiency distributes each prefix likelihood across its child weights. Necessity uses singleton groups with likelihood one. Rational arithmetic includes signed inputs algebraically. The measure interpretation requires nonnegative weights, likelihoods in [0,1] and disjoint exhaustive alternatives including termination where applicable. Labels, the partition and weights are supplied. No personal identity or existence of a probability measure on infinite paths is proved.
 
 `shareEquality` reuses `shareComparison` in both directions. With positive starting masses a,b and positive final total, a new pair x,y preserves the share iff xb = ay. `fixedReferenceRefinement` applies this with y = b. [Differential Multiplicity](../_posts/2026-08-21-the-differential-multiplicity-principle.md) concerns relative changes. Equal scaling can conceal absolute growth. [Continued Coherence](../_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md) concerns new evidence. Apply `evidenceDirection` to the current masses and conditional likelihoods of the next observation. A higher likelihood favors persistence given a defined update. No independence across days or automatic penalty for snapshots follows.
+
+For a numerical quantity *F*, direct reweighting by a nonnegative multiplier *M* of positive mean under *q* preserves the mean of *F* exactly when `Cov_q(M, F) = 0`. It preserves the full distribution of *F* exactly when the conditional mean of *M* is the same at every supported value of *F*.
 
 ## Research priorities
 

@@ -7,17 +7,19 @@ argument_graph: epistemic-map
 argument_graph_view: when-evidence-beats-multiplicity
 ---
 
-In [the escape story]({{ '/which-observers-count/' | relative_url }}), twenty replayed witnesses and ten originals remember what happened. You remember watching the machine leave from inside the laboratory.
+A model counts a trillion simulated observers and a billion originals, all with equal weight. One observed fact is true of every original and only one simulated observer in ten thousand. That leaves a hundred million simulated matches and a billion original ones. Among those matches, the simulated share is one in eleven.
 
-One fact about you can outweigh any finite lead in the number of simulated observers if it is rare enough among them compared with originals.
+One fact about us can outweigh any finite lead in the number of simulated observers if it is rare enough among them compared with originals.
 
-Suppose the replays preserve the escape but vary where people were standing. Five originals remember being inside. Only one replayed witness does. Two thirds of all witnesses are simulated, but among the six witnesses who remember being inside, only one is. If you remember standing outside, the same example favors the simulated group, with nineteen of the twenty-four witnesses on that side.
+## Which side of the door?
 
-This is why Bostrom and Kulczycki need the *no-defeater premise*. An inference from the larger group to your own case assumes you lack further evidence that defeats it. [A Patch for the Simulation Argument]({{ '/research/bostrom-kulczycki-2011/' | relative_url }})
+Ten people in the original histories remember a machine escaping from a laboratory. Twenty more remember the escape in replays. The replays preserve the event but can change where a witness stood. Five originals remember being inside the lab. Only one replayed witness does. Two thirds of all witnesses are simulated, but among the six who remember being inside, only one is. Of the twenty-four who remember being outside, nineteen are simulated.
+
+This is why Bostrom and Kulczycki need the *no-defeater premise*. An inference from all witnesses to a particular witness assumes that this witness has no further evidence that defeats it. [A Patch for the Simulation Argument]({{ '/research/bostrom-kulczycki-2011/' | relative_url }})
 
 ## When does the lead change hands?
 
-If both groups start with some weight, the simulated share falls whenever a smaller fraction of simulated observers matches your evidence. [The originals take the lead exactly when their retained weight exceeds the simulated group’s.](#argument-map?node=evidence-threshold){:.mapped-claim} With a large enough starting lead, the simulated group can lose most of its weight and still have the majority. If neither group contains a match, the model gives the evidence zero likelihood and the conditional share is undefined. Evidence can also [change the weight of the model itself]({{ '/research/kipping-2020/' | relative_url }}#posterior-model-weights).
+If both groups start with some weight, the simulated share falls whenever a smaller fraction of simulated observers matches the evidence. [The originals take the lead exactly when their retained weight exceeds the simulated group’s.](#argument-map?node=evidence-threshold){:.mapped-claim} With a large enough starting lead, the simulated group can lose most of its weight and still have the majority. If neither group contains a match, the model gives the evidence zero likelihood and the conditional share is undefined. Evidence can also [change the weight of the model itself]({{ '/research/kipping-2020/' | relative_url }}#posterior-model-weights).
 
 ## What might count in our case?
 

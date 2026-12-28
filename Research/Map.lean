@@ -191,9 +191,10 @@ private def reproduction : List Node := [
 
   { id := "smolin-reproduction-analogy", type := .claim,
     title := "Cosmological natural selection is an analogue, not the same mechanism",
-    body := "Smolin's proposal concerns inheritance and selection among universes hypothesized to arise from black holes. The constructed-world model concerns the observer measure that implementation adds to different descendant types. Differential reproduction is the analogy.",
+    body := "Smolin proposes that black holes produce daughter universes with slightly altered parameters. On his assumptions, almost no small changes to our low-energy parameters would increase average black-hole production. The constructed-world model concerns the observer measure that implementation adds to different descendant types. It does not yet give a prediction about our observed laws that would distinguish it from Smolin's proposal.",
     epistemics := { status := .accepted, confidence := .medium,
-                    belief? := some (.qualitative "Useful comparison with a strict boundary") } }
+                    belief? := some (.qualitative "Useful comparison with a strict boundary") },
+    sources? := some [{ title := "The Status of Cosmological Natural Selection", url := "https://arxiv.org/abs/hep-th/0612185", note? := some "Smolin states the black-hole and parameter-inheritance assumptions and their proposed consequence in §2.2." }] }
 ]
 
 private def worlds : List Node := [

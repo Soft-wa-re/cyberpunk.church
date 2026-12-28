@@ -354,6 +354,7 @@
   {"title": "When Two Labs Compare Notes",
    "nodes":
    ["joint-record-access",
+    "bell-coordination",
     "joint-record-noise",
     "correlated-islands",
     "uneven-quantum-fidelity",
@@ -361,7 +362,7 @@
     "record-cone"],
    "id": "when-two-labs-compare-notes",
    "description":
-   "How bringing records together can expose a law that each observer alone cannot see."},
+   "How paired records let a Bell test reject explanations based on advance local instructions."},
   {"title": "Who Counts as a Witness?",
    "nodes":
    ["matching-histories",
@@ -464,6 +465,7 @@
     "reproduction-kernel",
     "two-class-replication",
     "observer-weighted-law-selection",
+    "smolin-reproduction-analogy",
     "variable-law-fertility",
     "differential-multiplicity",
     "recursive-observer-reproduction"],
@@ -1260,6 +1262,11 @@
   {"type": "claim",
    "title":
    "Cosmological natural selection is an analogue, not the same mechanism",
+   "sources":
+   [{"url": "https://arxiv.org/abs/hep-th/0612185",
+     "title": "The Status of Cosmological Natural Selection",
+     "note":
+     "Smolin states the black-hole and parameter-inheritance assumptions and their proposed consequence in §2.2."}],
    "id": "smolin-reproduction-analogy",
    "epistemics":
    {"status": "accepted",
@@ -1268,7 +1275,7 @@
     {"value": "Useful comparison with a strict boundary",
      "type": "qualitative"}},
    "body":
-   "Smolin's proposal concerns inheritance and selection among universes hypothesized to arise from black holes. The constructed-world model concerns the observer measure that implementation adds to different descendant types. Differential reproduction is the analogy."},
+   "Smolin proposes that black holes produce daughter universes with slightly altered parameters. On his assumptions, almost no small changes to our low-energy parameters would increase average black-hole production. The constructed-world model concerns the observer measure that implementation adds to different descendant types. It does not yet give a prediction about our observed laws that would distinguish it from Smolin's proposal."},
   {"type": "question",
    "title": "What sets prior measure over complete worlds?",
    "id": "world-prior-question",
@@ -2680,10 +2687,10 @@
     "premises":
     "Settings are independent of the shared classical state and of the mode. The bound is on the trial fraction within this architecture. A general resource bound would need a model of communication, time, or energy.",
     "empiricalSupport":
-    "Observed Bell violations constrain local classical explanations under the Bell assumptions. The mixture model applies the score constraint to one proposed host architecture.",
+    "Hensen et al. recorded 196 wins in 245 trials. Their test of the local model gives p ≤ 0.039, accounting for device memory and partial predictability in the settings. Such a violation constrains the local response model under the Bell assumptions. It does not test for simulation in general.",
     "confidence": "high"},
    "body":
-   "Independent local classical response tables win at most three of four uniformly sampled settings. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4.",
+   "Local classical response tables can share instructions in advance. If each uses only its own setting, and settings are uniformly chosen independently of the instructions, they win at most three of four setting pairs on average. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4.",
    "article": "in-defense-of-simulating-with-quantum-mechanics"},
   {"type": "conclusion",
    "title":
