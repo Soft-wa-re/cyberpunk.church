@@ -8,7 +8,9 @@ def solarUsefulRate (seed doublings power efficiency : Nat) : Nat :=
   min (seed * 2^doublings) (power * efficiency)
 
 /-- The largest number of equal real-time workloads under simultaneous
-operation-rate and live-state budgets. Units on each side must match. -/
+operation-rate and live-state budgets, for positive per-world demands.
+The budgets belong to the proposed host. The workload demands depend on
+what that implementation must reproduce. Units on each side must match. -/
 def simultaneousWorlds (rate storage worldRate worldStorage : Nat) : Nat :=
   min (rate / worldRate) (storage / worldStorage)
 

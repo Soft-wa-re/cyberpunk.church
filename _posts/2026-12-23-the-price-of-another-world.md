@@ -7,11 +7,11 @@ argument_graph: epistemic-map
 argument_graph_view: the-price-of-another-world
 ---
 
-Give the researchers a hundred units of work. Reaching midnight costs forty. The three experiments after midnight cost five, fifteen and thirty.
+Give the researchers running the [three midnight experiments]({{ '/how-many-times-did-yesterday-happen/' | relative_url }}) a hundred units of work. Reaching midnight costs forty. The three experiments after midnight cost five, fifteen and thirty.
 
 Running all three from scratch costs 170. Saving midnight once and spending eight units on storage and copying brings the bill down to 98.
 
-The budget has just chosen an architecture. Has it chosen a probability measure?
+The budget distinguishes the two schedules. To draw odds for the person watching yesterday's storm, we still need to know which histories the shared run implements and how they count.
 
 ## The part of the bill that disappears
 

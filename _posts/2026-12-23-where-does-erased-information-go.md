@@ -27,9 +27,9 @@ This is a statement about distinguishable states. It gives no numerical heat, en
 
 ## Reversing the world you can see
 
-Seen from inside, an apparently irreversible process can hide the variables needed to reverse it. The history could be stored in inaccessible surroundings or in degrees of freedom the observer did not track. A simulator following a reversible law has the same accounting problem. If it discards those variables while later interventions can still reveal them, it risks giving answers inconsistent with the earlier evolution.
+Seen from inside, an apparently irreversible process can hide the variables needed to reverse it. The history could be stored in inaccessible surroundings or in degrees of freedom the observer did not track. A proposed simulator of those visible dynamics faces the same constraint when the task includes later interventions that recover the information. A visible reset can support an inference about hidden state under reversible dynamics without identifying where that state resides or how the world came to exist.
 
-This is also a limit on working backward from a visible endpoint. Seeing the screen at zero cannot distinguish a world that started at zero from one that started at one. The information needed to recover the past is in the full endpoint. When an observer or a simulator sees only part of that endpoint, it has to supply a model for the missing variables and their weights.
+This is also a limit on working backward from a visible endpoint. Seeing the screen at zero cannot distinguish a world that started at zero from one that started at one. The information needed to recover the past is in the full endpoint. An inhabitant inferring a past and an engineer preparing a run from such an endpoint both need a model for the missing variables and their weights.
 
 
 ## Can the records keep accumulating forever?

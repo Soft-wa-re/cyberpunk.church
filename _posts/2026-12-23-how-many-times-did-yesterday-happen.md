@@ -7,7 +7,7 @@ argument_graph: epistemic-map
 argument_graph_view: how-many-times-did-yesterday-happen
 ---
 
-Yesterday you watched a storm roll in. Today three researchers want to know what you would do if the power failed, the river flooded, or the sun came out.
+Imagine a simulated settlement. Yesterday you watched a storm roll in. Today, in the world running the settlement, three researchers want to know what you would do if the power failed, the river flooded, or the sun came out.
 
 They can run yesterday three times, once for each experiment. Or they can run it once, save the world at midnight, and begin all three experiments from the same file.
 
@@ -32,6 +32,6 @@ Evidence equally common in both groups [leaves each answer unchanged]({{ '/when-
 
 There is a further wrinkle. If the researchers decide tomorrow to add a fourth experiment, path counting assigns yesterday another unit. Execution counting leaves yesterday alone.
 
-That change need not imply a signal travelling into the past. A person counting complete histories is asking a different question from a person counting events that already happened. Before using either answer as a probability, we need to say which question our observer is trying to answer.
+That change need not imply a signal travelling into the past. A person counting complete histories is asking a different question from a person counting events that already happened. To use either count in a self-location argument, specify whether the observer is sampled from executions or from completed paths. The researchers' choice of schedule leaves that rule open.
 
 [Next — The Price of Another World →]({{ '/the-price-of-another-world/' | relative_url }})

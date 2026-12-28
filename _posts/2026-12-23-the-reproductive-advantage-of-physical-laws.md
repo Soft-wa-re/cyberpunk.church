@@ -60,7 +60,7 @@ At the boundary, even a one-way flow can matter. If both types exactly replace t
 
 ## Which generation are we sampling?
 
-Each row counts just one generation. A census that includes parents and grandparents answers a different question. A census conditioned on evidence about our own physics could change the answer again.
+Each row gives a production rule for one generation. To infer what laws an inhabitant should expect to observe, specify the starting mix, which generations enter the census, the observer measure, and which evidence besides those laws determines eligibility. A capacity check alone supplies none of those weights.
 
 These numbers are chosen examples. We have no measured transition rates for universes. The useful result is a constraint on what we would need to learn. Total fertility alone cannot tell us which laws we should expect to see when parents can produce worlds unlike themselves.
 

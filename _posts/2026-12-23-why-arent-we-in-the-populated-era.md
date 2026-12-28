@@ -7,7 +7,7 @@ argument_graph: epistemic-map
 argument_graph_view: why-arent-we-in-the-populated-era
 ---
 
-If technological societies can grow into interstellar populations, why might we find ourselves before that transition? A civilization could spend a short time learning to sustain industry off its home world and a very long time living across many worlds. If the later stage contains most of the observers, it seems natural to ask why we are here instead.
+We observe a civilization near the beginning of space industry and a sky with no confirmed signs of settlement. If technological societies can spend a short time in that stage and a very long time living across many worlds, why might observers with comparable capacities find themselves in surroundings like ours? The answer depends on how many could arise at each stage and how they enter the comparison.
 
 ## An origin deadline leaves the census open
 
@@ -25,7 +25,7 @@ A reporting cutoff can produce a related bias. Suppose a common outcome occurs i
 
 ## What replay would have to buy
 
-Pick a finite census and specify a reference class that could include observers from either stage. For example, the class might require sustained, coherent experience and the ability to investigate the world, while leaving whether the observer sees a populated sky to be explained. Use the same measure for original and simulated histories. Define the stage from the surroundings available to the observer. A replay run late by its host can present an early stage to its inhabitants.
+Pick a finite census and specify a reference class that could include observers from either stage. For example, the class might require sustained, coherent experience and the ability to investigate the world, while leaving whether the observer sees a populated sky to be explained. Use the same measure for original and replayed histories. Originals here are the observers outside the counted replays in the model. Define the stage from the surroundings available to the observer. A replay run late in host history can present an early stage to its inhabitants.
 
 Let *E* be the qualifying mass of early originals, *M* the qualifying mass of mature originals, and *R* the qualifying mass of early replays. For this model, assume replays add nothing to the mature group. Then the early side has mass *E + R* and the mature side has mass *M*. [Early observations take a strict majority exactly when the replay mass exceeds the deficit *M − E*.](#argument-map?node=early-replay-census){:.mapped-claim}
 
@@ -33,7 +33,7 @@ Suppose mature worlds would contain a thousand qualifying observers for every ea
 
 The same arithmetic can rule the proposal out. If resource limits cap the amount of qualifying replay below the deficit, early observations stay in the minority. Buying more forecasts improves the census only to the extent that they actually execute [histories that qualify](#argument-map?node=matching-histories){:.mapped-claim}. Running a thousand paths from one checkpoint leaves open how many times the shared past is counted.
 
-[The same replay batch must beat fresh trials on cost and close the census deficit.](#argument-map?node=early-replay-census){:.mapped-claim} With fixed start-up cost, work per run, and eligible yield, check the largest batch affordable after reserving resources for other activities. If it fails either test, every smaller batch fails at least that test. This gives the [solar compute budget]({{ '/can-a-solar-system-simulate-a-planet/' | relative_url }}) a precise role while leaving the eligible yield an explicit assumption.
+[To pass both tests, the same replay batch must beat fresh trials on cost and close the census deficit.](#argument-map?node=early-replay-census){:.mapped-claim} With fixed start-up cost, work per run, and eligible yield, check the largest batch affordable after reserving resources for other activities. If it fails either test, every smaller batch fails at least that test. This gives the [solar compute budget]({{ '/can-a-solar-system-simulate-a-planet/' | relative_url }}) a precise role while leaving the eligible yield an explicit assumption.
 
 ## Can recursion make up the deficit?
 
@@ -47,4 +47,4 @@ The example gives a target for physical and philosophical work. We need a defens
 
 This calculation needs a reason to expect a large mature-to-early ratio in the first place. A civilization could occupy a vast volume while supporting little eligible experience. An infinite census would require a limiting or weighting rule, and different rules could change the ratio. We also have to set the eligibility rule independently of the early appearance we are trying to explain.
 
-The research question is whether physical resources and the chosen observer measure bound either population tightly enough to distinguish these stories. If mature domains contain few eligible observers, early typicality can arise without replay. If mature domains contain many, we need to show that a credible reason to simulate yields enough matching histories to overcome that population.
+Physical resources and a stated observer measure can bound the competing populations in a model. If mature domains contain few eligible observers, early typicality can arise without replay. If mature domains contain many, a replay explanation needs a credible allocation of resources that produces enough additional matching histories. Finding an admissible allocation would establish that the proposal can pass this census test. A comparison of origin models would still need their weights and the likelihood of our other evidence.

@@ -3,14 +3,14 @@ layout: post
 title: "Are We Building AI Nurseries?"
 date: "2026-08-24"
 section: "World Purposes"
-order: 3
+order: 2
 argument_graph: epistemic-map
 argument_graph_view: are-we-building-ai-nurseries
 tags:
   - AI Nursery
 ---
 
-We can study parts of the Alignment Nursery mechanism in our own engineering practice. Three questions are already testable: when does interaction improve generalization, when does safety affect access, and when do realistic evaluations predict deployment behavior better?
+Present-day AI developers already face three questions raised by an Alignment Nursery. When does interaction improve generalization? When does safety affect access? When do realistic evaluations predict deployment behavior better?
 
 ## Worlds develop capability
 
@@ -80,11 +80,9 @@ Provider reports illustrate the scale of artificial processing. Google reported 
 
 Those numbers do not count minds. Tokens and messages are flows of computation, not persistent observers. We cannot compare them directly with roughly 8.2 billion humans or with animal populations.[^human-population]
 
-They do measure activity. They can update the claim that a technological civilization may devote extraordinary resources to creating and refining artificial systems. They do not update artificial consciousness or show that we are artificial.
+They measure how much activity developers sustain. Inferring a count of conscious processes from those quantities would require a theory of consciousness and a way to turn activity into units of experience.
 
-Keep the units attached to the claims they can actually bear.
-
-[The evidence ledger]({{ '/how-would-we-keep-score/' | relative_url }}) turns these examples into comparisons that can be revisited as engineering practice changes.
+[Next — Why Here? Why Now? →]({{ '/why-here-why-now/' | relative_url }})
 
 ## Notes
 

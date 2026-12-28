@@ -1,6 +1,6 @@
 # Research Branches and Other Questions
 
-The project now has a foundation-first [master outline](outline.md). Several subjects previously kept here have moved into that core because the argument cannot be stated cleanly without them:
+The [project outline](outline.md) distinguishes what worlds can produce from what inhabitants can learn about their origins. The shared vocabulary also covers these topics.
 
 - anthropic reasoning and self-location;
 - observer-history measures and observer census problems;
@@ -9,7 +9,7 @@ The project now has a foundation-first [master outline](outline.md). Several sub
 - recursive observer reproduction;
 - variable host and child laws;
 - Smolin as an analogue for reproductive selection;
-- quantum history spaces as a possible architecture for later purpose hypotheses.
+- quantum history spaces as a conjecture about the scope of the physics we observe.
 
 This file retains research branches that can deepen those sections but should not silently become premises.
 
@@ -61,13 +61,13 @@ Research anchors:
 - [The fate of black hole singularities and the parameters of the standard models of particle physics and cosmology](https://arxiv.org/abs/gr-qc/9404011) — Lee Smolin (1994)
 - [The status of cosmological natural selection](https://arxiv.org/abs/hep-th/0612185) — Lee Smolin (2006)
 
-## Creator Pathways
+## Origins and Construction
 
 ### Can we reason about an upstream reality?
 
 Job: Make the extrapolation problem explicit.
 
-If a creator evolved under physics like ours, our knowledge of energy, computation, evolution, and civilization may constrain it. If our world is implemented under different host laws, our observations may describe only the child environment.
+If a proposed host operates under comparable physical constraints, measured limits on energy and computation can help price its workload. If its laws differ, the model must explain how the observed physics arises from those laws and which of the constraints carry over.
 
 Which inferences are structural—for example, that some reliable implementation relation exists—and which merely remake the creator in our image?
 
@@ -97,7 +97,7 @@ Destination: `Creator` is not one relation. Every argument must say which additi
 
 ### What can quantum mechanics actually contribute?
 
-Job: Research mechanisms without using `quantum` as a synonym for mystery or purpose.
+The starting point is observed quantum behavior. The conjecture that it expresses a more general architecture of possible histories is a separate question from how a builder would reproduce or use that structure.
 
 Questions promoted to the main outline include:
 

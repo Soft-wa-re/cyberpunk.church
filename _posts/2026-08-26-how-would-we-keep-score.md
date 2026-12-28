@@ -18,14 +18,14 @@ We can track ten propositions:
 
 - **C — Engineered consciousness:** A creator can deliberately instantiate a conscious mind.
 - **D — Development:** Experience inside an environment materially contributes to what an artificial mind becomes.
-- **A — Artificial inhabitants:** We are artificially implemented minds. Whether they reconstruct historical people is a separate question.
+- **A — Artificial inhabitants:** The minds of inhabitants like us are artificially implemented. Whether they reconstruct historical people is a separate question.
 - **N — Nursery:** Our environment was constructed or selected for our development.
 - **S — Safety pressure:** Greater capability and access increase the cost of unsafe deployment enough to justify extraordinary assurance.
 - **J — Joint production:** One rich environment can economically combine development or refinement with safety evaluation.
 - **E — Evaluation realism:** Direct inspection and recognizable tests become less predictive under novel, long-horizon, high-capability conditions.
 - **H — Hidden information:** Concealing criteria, test boundaries, purpose, or the environment's nature preserves safety-relevant evidence.
 - **G — Gated deployment:** Greater freedom, capability, or access remains conditional on an adequate safety case.
-- **L — Alignment Nursery:** Our Nursery uses that combined process to develop and establish the safety of new intelligences before wider deployment.
+- **L — Alignment Nursery:** Our observed world was selected or constructed to develop and evaluate new intelligences, with wider access contingent on the result.
 
 The broad AI Nursery requires C, D, A, and N. The strict version adds joint development and evaluation (J) and a consequential safety gate (G). Safety pressure and evaluation limits (S and E) motivate paying for that design. Hiddenness (H) is a further hypothesis when awareness would undermine the evidence.
 
@@ -86,7 +86,7 @@ The evidence ledger should preserve sources, mechanisms, alternatives, confidenc
 
 The prediction ledger should record what we expected before the next generation of systems arrived. For the safety mechanism, that means tracking capability, autonomy, evaluation realism, evaluation awareness, safety expenditure, deployment gates, and post-deployment failures over time.
 
-Epistemic values should remain displayed rather than automatically propagated. A probability on S cannot become a probability on L until the other dependencies and the relevant update rules are defensible.
+Epistemic values should remain displayed rather than automatically propagated. Evidence about S measures a pressure on designers. To use it to update L, explain why it changes the relative likelihood of the observations under a Nursery origin and its rivals.
 
 ## Notes
 

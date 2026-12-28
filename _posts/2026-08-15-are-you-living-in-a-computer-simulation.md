@@ -8,7 +8,7 @@ argument_graph: epistemic-map
 argument_graph_view: simulation-argument
 ---
 
-Nick Bostrom's Simulation Argument[^bostrom-paper] asks what follows if advanced civilizations create enormous populations of conscious simulations of their ancestors. Why expect to belong to the small original population?
+Nick Bostrom's Simulation Argument[^bostrom-paper] connects a question about builders to a question about inhabitants. Suppose advanced civilizations create enormous populations of conscious simulations of their ancestors. Under what conditions should that change our odds of being in a replay ourselves?
 
 ## The argument is not the hypothesis
 
@@ -20,7 +20,7 @@ Bostrom argues for a conditional trilemma. Under his premises, at least one of t
 
 The possibilities can overlap, and the argument does not assign each of them a one-in-three probability. It says we cannot confidently deny all three at once.
 
-If enough civilizations survive and run enough faithful copies, simulated observers can dominate the relevant population. The original calculation used a common ancestral population in both terms. [Bostrom and Kulczycki’s correction]({{ '/research/bostrom-kulczycki-2011/' | relative_url }}) shows how unequal populations can skew that estimate and states the extra conditions for two repairs.
+If enough civilizations survive and run enough faithful copies, simulated observers can dominate the relevant population. Here the originals are the people counted outside the replays in the model. The label identifies their role in the comparison. The original calculation used a common ancestral population in both terms. [Bostrom and Kulczycki’s correction]({{ '/research/bostrom-kulczycki-2011/' | relative_url }}) shows how unequal populations can skew that estimate and states the extra conditions for two repairs.
 
 ## What has to be true
 
@@ -70,9 +70,9 @@ He also does not give us a way to estimate every possible creator.
 
 We cannot extrapolate from humanity's computers and assume that a being outside our reality followed the same technological path. If our world is artificial, its laws may describe the constructed environment rather than the machinery beneath it. Its creators could face different resources, limits, and motives—or be so unlike us that those words no longer transfer.
 
-Bostrom avoids that problem by making a narrower argument about civilizations with histories and observers like ours. If we are not simulated, our physics can help us reason about what our descendants might build. Learning that we are simulated would settle our own origin. It would take further evidence to infer that almost all observers like us share it.
+Bostrom makes a narrower argument about civilizations with histories and observers like ours. Observed physics constrains what our descendants might build whichever origin story is true. Establishing that our world is implemented elsewhere would establish one [relationship]({{ '/simulation-is-a-relationship/' | relative_url }}). The ancestry, intentions, and reach of the implementing system would still be open, as would the fraction of comparable observers that share this origin.
 
-The Fermi Paradox has a similarly limited role. An apparently unclaimed galaxy may tell us something about how often technological civilizations survive or become conspicuous. That bears on the first branch. It tells us nothing directly about creators outside our observable universe.
+An apparently unclaimed galaxy may tell us something about survival and conspicuous expansion under the physics we observe. Using it to estimate survival among Bostrom's producers requires a model in which those populations face comparable conditions and would leave traces observers like us could find.
 
 ## What if we are not the ancestors?
 
@@ -82,7 +82,7 @@ That is no longer Bostrom's ancestor-simulation argument. His population estimat
 
 But his argument exposes the questions we need to answer. Can an artificial mind be conscious? Would it need an experienced world? Why would anyone create it? And what, if anything, can a mind inside that world learn about its origin?
 
-The [AI Nursery hypothesis]({{ '/what-is-an-ai-nursery/' | relative_url }}) takes up those questions.
+[More Copies Are Not More Probability]({{ '/more-copies-are-not-more-probability/' | relative_url }}) takes up the step from a population to personal odds. The [AI Nursery hypothesis]({{ '/what-is-an-ai-nursery/' | relative_url }}) explores one possible purpose for creating new minds.
 
 ## Notes
 

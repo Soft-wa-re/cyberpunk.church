@@ -84,9 +84,9 @@ We cannot simultaneously assume that life is common, technological intelligence 
 
 Aliens could exist nearby or throughout the galaxy without our knowing it. That is not the strange part. The strange part is that, after billions of years in which even one civilization might have become conspicuous, the galaxy still looks unclaimed.
 
-The Fermi paradox leaves open which assumption failed. It also tells us only about this universe. The empty sky may constrain what other civilizations have done under the same physics we inhabit. It cannot tell us whether our universe has a parent, whether other levels of reality exist, or what the laws of such a reality would be.
+The Fermi paradox leaves open which assumption failed. Its immediate subject is the sky we observe and the civilizations that might have left traces in it. A proposed origin for our reality could make the quiet sky relevant by predicting it under a specified model of what inhabitants would see. That comparison would have to account for the quiet skies ordinary settlement models can already produce.
 
-That leaves a stranger question than where everybody is: is this sky all there is?
+The [fast-frontier model]({{ '/what-would-a-fast-frontier-look-like/' | relative_url }}) makes one such selection argument precise. The [Simulation Argument]({{ '/are-you-living-in-a-computer-simulation/' | relative_url }}) raises a different question about where observers like us might be found.
 
 ## Notes
 

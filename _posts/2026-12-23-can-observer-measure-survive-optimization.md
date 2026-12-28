@@ -31,7 +31,7 @@ Suppose instead that we keep sharing and assign exactly one unit to each indepen
 
 ## Yesterday and today
 
-A census, observer-time, and a measure of whole trajectories answer different questions. [Our working history measure]({{ '/what-receives-measure/' | relative_url }}) needs a rule for how to weight the possibilities that extend a shared past.
+A census, observer-time, and a measure of whole trajectories answer different questions. [Our proposed unit of measure, the observer history]({{ '/what-receives-measure/' | relative_url }}) needs a rule for how to weight the possibilities that extend a shared past.
 
 Suppose yesterday's history has weight one. Today we distinguish two mutually exclusive continuations within the same model, with weights ¼ and ¾. Both include yesterday. For evidence already available yesterday with likelihood *L*, their combined contribution is
 
@@ -51,7 +51,7 @@ Both descriptions give us one execution and two paths. A rule looking only at th
 
 We can [carry an extra count of distinct positions](#argument-map?node=represented-positions){:.mapped-claim} with each execution. When two groups merge, add their counts. When a group is genuinely duplicated, give the duplicate as many fresh positions as the original. For disjoint groups, merging preserves the total and duplication doubles it.
 
-The hard part has moved. **What makes a position distinct before anyone writes a number on it?** Two output addresses are easy to manufacture. We still need an independent account of when they stand for two experiences.
+The hard part has moved. **What makes a position distinct before anyone writes a number on it?** Two output addresses can share the same source. Using the count to infer anything about inhabitants requires an independent account of when the addresses stand for distinct experiences.
 
 ## What a shared archive must keep
 

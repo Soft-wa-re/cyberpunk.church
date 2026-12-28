@@ -1,10 +1,10 @@
 # The Branching Universe
 
-Research checkpoint and proposed series. [Architecture.lean](Architecture.lean) contains the proofs. [BranchingUniverse.lean](BranchingUniverse.lean) supplies citations, attribution and the shared `branching-universe` view. Open the map beneath any of the seven new Existing Research entries. The citations below identify the relevant passages. No article series has been published.
+Research checkpoint behind the computational cosmology essays. [Architecture.lean](Architecture.lean) contains the proofs. [BranchingUniverse.lean](BranchingUniverse.lean) supplies citations, attribution and the shared `branching-universe` view. Open the map beneath any of the seven new Existing Research entries. The citations below identify the relevant passages. The outline at the end records the earlier proposed sequence.
 
 ## What could we infer from branching?
 
-Assume unitary dynamics and take Everett seriously. Stable histories would tell us something about correlations, locality and the information that can be ignored in making particular predictions. Identifying a host computer, a purpose or even the cost of a faithful classical simulation takes further evidence. A central test for a proposed implementation is whether two inputs it identifies can give different answers to an allowed later experiment.
+Begin with the correlations, interference, and persistent records observed in our world. An Everettian interpretation asks how effectively separate histories emerge under unitary dynamics. The conjecture that quantum structure reflects a more general architecture of alternative histories goes further and leaves the origin of our world open. A builder has a separate test: whether inputs it merges into one description can give different answers to a later experiment available to inhabitants.
 
 [Everettian simulation, resource bounds, and feedback](EverettianSimulation.md) develops that test using joint Bell records, adaptive probes, and a shared resource budget for 1,000 minds.
 
@@ -26,7 +26,7 @@ For a local measurement ignoring the environment the off-diagonal coefficient ca
 
 - [Touil et al., theorem around Eq. 11](https://arxiv.org/pdf/2208.05497) start with a pure system–fragment–remainder state. Small discord measured on the fragment and mutual information near the system entropy yield high squared overlap with a branching state. This conditional structure theorem does not imply that arbitrary dynamics produce the required correlations. A low-entanglement conditional branch need not mean low global rank throughout time.
 - [Blume-Kohout and Zurek](https://arxiv.org/abs/quant-ph/0505031) compare generic and singly branching ensembles. Many fragments revealing one stable label can improve accessibility without increasing the number of outcomes. [Gell-Mann and Hartle](https://arxiv.org/abs/gr-qc/9509054) impose restrictions on future alternatives and generalized records to retain a past. In the histories formalism the real part of the cross term controls additivity for a pair of alternatives. Approximate medium decoherence suppresses the whole off-diagonal element. A diagonal reduced state at one instant does not settle every later history question.
-- [Vidal, Eq. 4, Lemmas 1–2, Theorem 1](https://arxiv.org/pdf/quant-ph/0301063) gives a sufficient classical simulation regime. In the chain representation, about (2χ² + χ)n parameters and order χ³ arithmetic per neighboring two-site update depend on the rank bound along the evolution. Gate count, chosen ordering, precision and update costs matter. This is no general lower bound or estimate of the universe’s physical cost.
+- [Vidal, Eq. 4, Lemmas 1–2, Theorem 1](https://arxiv.org/pdf/quant-ph/0301063) gives a sufficient classical simulation regime. In the chain representation, about (2χ² + χ)n parameters and order χ³ arithmetic per neighboring two-site update depend on the rank bound along the evolution. Gate count, chosen ordering, precision and update costs matter. This is no general lower bound or a cost estimate for implementing the quantum dynamics we observe.
 - [Arrighi and Dowek, §§2 onward](https://arxiv.org/pdf/1102.1612) connect bounded propagation with other postulates including uniformity, bounded local information, quiescence and restrictions on coefficients. Our causal cone uses one premise in a deterministic model. No conclusion about efficient computability follows from it alone.
 
 ### What Lean checks
@@ -69,7 +69,7 @@ For an objective like covering possible evolutionary endpoints, historical varia
 
 A Fermi explanation additionally needs the tradeoff to operate across nearly all potential expansionists, persist over astronomical times and suppress detectable signals, artifacts and waste heat in our region. More branching might equally include more expansionist trajectories. [Carroll-Nellenback et al.](https://arxiv.org/abs/1902.04450) provide a competing spatial account with stellar motion and finite settlement lifetimes. Lack of a local visit does not amount to an absence of technosignatures. A useful comparison would predict occupancy, remnant ages and emission signatures under matched source populations and survey coverage. No measured substitution rate or unique signal of design has been identified.
 
-## Proposed series · The Branching Universe
+## Earlier outline for the branching essays
 
 1. **Where is the fork instruction?** Follow an apparatus interaction into the environment. Use the relative-sign experiment to show what a classical tree drops.
 2. **How far has the news travelled?** Compare record redundancy with diversity. Start from the eleven possible readers after ten radius-one steps.
@@ -78,6 +78,6 @@ A Fermi explanation additionally needs the tradeoff to operate across nearly all
 5. **What can a saved past buy?** Price a replay archive and new jobs, then test whether their children can fit in the same capacity.
 6. **Would a branching galaxy be quiet?** Contrast a readout objective with mere realization, resource gathering and partial settlement. End with the missing empirical discriminator.
 
-### Next tractable experiment
+### Open model comparison
 
 Compare genuinely separate fragments with many correlated readouts of one noisy record. Start with two conditional states of a single record, append blank registers and apply the same reversible copying circuit to both states. The joint inner product should stay fixed even as the number of readable locations grows. Contrast that prediction with the product bound in `residualInterference`. A useful extension must specify the allowed later operations, since coherent erasure can invalidate an earlier local approximation. Defer full Hilbert-space, entropy and cosmological limit arguments.

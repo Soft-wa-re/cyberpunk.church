@@ -74,7 +74,7 @@ def papers := [wallace, touil, darwin, histories, vidal, arrighi, aurora]
 def nodes : List Node := [
   { id := "emergent-branches", type := .hypothesis,
     title := "One quantum state can support stable macroscopic histories",
-    body := "In the Everett reading, environmental correlations suppress local interference. For a pure tripartite state, small fragment discord and mutual information near system entropy constrain proximity to branching form. A static bound does not demonstrate a cosmic scheduler.",
+    body := "Environmental correlations suppress accessible interference in the stated quantum models. In the Everett reading, persistent records help define effectively separate histories. For a pure tripartite state, small fragment discord and mutual information near system entropy bound proximity to branching form. The bound concerns the specified state and partition.",
     epistemics := { status := .tentative, confidence := .medium },
     sources? := some [wallace.cite, touil.cite] },
   { id := "phase-memory", type := .conclusion,
@@ -151,7 +151,7 @@ def nodes : List Node := [
       ⟨``Research.oneWayCriticalGrowth, .extension, "Compute the resulting linear growth at every finite generation"⟩] },
   { id := "historical-substitution", type := .hypothesis,
     title := "Could alternative histories substitute for other sites?",
-    body := "Substitution requires equivalent outcomes for the objective, sufficient variation and access to the results. Explaining silence also requires a tradeoff suppressing detectable activity here. Partial settlement offers a separate explanation.",
+    body := "Historical exploration can substitute for settlement if it serves the same objective and reduces the incentive to expand. Learning from alternative histories requires access to their outcomes. Explaining the quiet sky further requires that the tradeoff suppress detectable activity in the region we observe. Partial settlement offers a separate explanation.",
     epistemics := { status := .open, confidence := .low },
     sources? := some [aurora.cite] }
 ]

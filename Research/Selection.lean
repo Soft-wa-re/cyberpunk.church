@@ -5,7 +5,8 @@ namespace Research
 
 /-- Rows are parent types A and B, columns are child types A and B.
 Entries are nonnegative expected child masses per unit parent mass in
-applications. Off-diagonal terms allow changes of type. -/
+applications. Off-diagonal terms allow changes of type. This is a one-step
+production rule; an observer census over depths needs a separate rule. -/
 def offspring (aa ab ba bb : Rat) (m : Rat × Rat) : Rat × Rat :=
   (m.1*aa + m.2*ba, m.1*ab + m.2*bb)
 

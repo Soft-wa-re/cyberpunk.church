@@ -7,7 +7,7 @@ argument_graph: epistemic-map
 argument_graph_view: the-architecture-of-many-worlds
 ---
 
-Three observatories send us their entire weather archives. Two report exactly the same past. Can we store one archive and use it to predict both futures?
+Suppose a researcher is building a replay from the weather archives of three observatories. Two report exactly the same past. Can one saved state predict both futures? The alternatives here are spatial regions or replayed histories. The first question is what a deterministic archive can retain.
 
 That depends on what the archive leaves out.
 
@@ -27,7 +27,7 @@ Every row has a distinct past–future pair. Any program given just A must retur
 
 ## What a checkpoint has to remember
 
-A replay system could include additional state, take a branch identifier as input, or record a random seed. The archive might still save enormous amounts of work. Each of these gives the replay more input than the coarse label alone.
+A replay system could include additional state, take a branch identifier as input, or record a random seed. Each gives the replay more input than the coarse label alone. The same test can be applied to what inhabitants can see. If their available actions all give the same projected updates in two models, they would need a new kind of access to tell those models apart.
 
 If the complete pairs can repeat too, the conclusion changes. Replace rain with clear in the first row. A single rule now predicts all three futures.
 

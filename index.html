@@ -5,13 +5,24 @@ layout: default
 <div class="home">
   <section class="home__section">
     <h2>The Creators and the Created</h2>
-    <p>What realities could civilizations bring into existence, and what can inhabitants infer about the processes that produced their own? A civilization can occupy both roles.</p>
-    <ul>
-      <li><a href="{{ '/when-worlds-make-worlds/' | relative_url }}">What we could bring into existence</a></li>
-      <li><a href="{{ '/is-our-world-nursery-shaped/' | relative_url }}">What we could infer about our origins</a></li>
-    </ul>
+    <p>We study what realities can produce and what inhabitants can learn about their own origins. A world could have an upstream origin and still give rise to worlds of its own.</p>
+    <p>Start with <a href="{{ '/simulation-is-a-relationship/' | relative_url }}">Simulation Is a Relationship</a>.</p>
+    <h3>The Creators</h3>
+    <p>What could a civilization like ours bring into existence?</p>
+    <ol>
+      <li><a href="{{ '/when-worlds-make-worlds/' | relative_url }}">When Worlds Make Worlds</a></li>
+      <li><a href="{{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}">In Defense of Simulating with Quantum Mechanics</a></li>
+      <li><a href="{{ '/can-a-solar-system-simulate-a-planet/' | relative_url }}">Can a Solar System Simulate a Planet?</a></li>
+    </ol>
+    <h3>The Created</h3>
+    <p>What processes could have produced the reality we observe, and what could distinguish them from inside it?</p>
+    <ol>
+      <li><a href="{{ '/are-you-living-in-a-computer-simulation/' | relative_url }}">Are You Living in a Computer Simulation?</a></li>
+      <li><a href="{{ '/when-evidence-beats-multiplicity/' | relative_url }}">When Evidence Beats Multiplicity</a></li>
+      <li><a href="{{ '/the-island-universe/' | relative_url }}">The Island Universe</a></li>
+    </ol>
   </section>
-  {% assign sections = "Dilemmas|Foundations|Reproductive Reality|World Purposes|Computational Cosmology|Interstellar Competition" | split: "|" %}
+  {% assign sections = "Foundations|Dilemmas|Reproductive Reality|Computational Cosmology|Interstellar Competition|World Purposes" | split: "|" %}
   {% for section in sections %}
     {% assign posts = site.posts | where: "section", section | sort: "order" %}
     {% if posts.size > 0 %}

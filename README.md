@@ -2,6 +2,8 @@
 
 Jekyll blog using the Hacker theme. [Research/Map.lean](Research/Map.lean) assembles the canonical argument graph, including [literature nodes and views](Research/Literature.lean). Lean exports schema v1 JSON for the existing Cytoscape inspector and deterministic layout. Ruby checks post references and writes or compares the export.
 
+The project studies what worlds and civilizations could bring into existence and what inhabitants can infer about their origins. [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) is the shared starting point. The homepage presents both routes through the published essays. The [outline](outline.md) and [research notes](Research/README.md) record the conceptual and mathematical work behind them.
+
 ## Set up and build
 
 Use Node.js, Ruby with Bundler, librsvg for the social card, and Elan for Lean. On macOS, from the repository root, run

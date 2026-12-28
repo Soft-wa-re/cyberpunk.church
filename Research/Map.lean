@@ -65,7 +65,7 @@ private def measure : List Node := [
 
   { id := "persistent-simulation", type := .hypothesis,
     title := "A simulation could generate a persistent coherent history",
-    body := "A faithful implementation can continue stable dynamics and preserve causal history, making ordinary future observations about as expected as they are under a persistent base world.",
+    body := "A faithful implementation can realize stable dynamics and preserve causal history. Whether ordinary continuation distinguishes it from a world without upstream implementation depends on their predictions under the same observation protocol.",
     epistemics := { status := .open, confidence := .low } },
 
   { id := "continued-coherence", type := .evidence,
@@ -81,8 +81,8 @@ private def measure : List Node := [
                     cruxes? := some ["Whether the proposed snapshot ensemble already includes correlated successor states or complete encoded histories."] } },
 
   { id := "coherence-neutral-persistent", type := .conclusion,
-    title := "Continued coherence need not distinguish persistent simulation from base reality",
-    body := "If both models implement the same durable laws and histories, ordinary continuation can have nearly equal likelihood under each and therefore provide almost no Bayes factor between them.",
+    title := "Continued coherence need not identify an upstream implementation",
+    body := "If two persistent models give ordinary continuation nearly equal conditional likelihood under the same observation and selection protocol, that evidence gives a likelihood ratio near one. One model can have an upstream implementation and the other can lack one.",
     epistemics := { status := .tentative, confidence := .medium,
                     belief? := some (.qualitative "Important limit on simulation tests") } },
 
@@ -96,19 +96,19 @@ private def measure : List Node := [
 private def reproduction : List Node := [
   { id := "simulation-relational", type := .claim,
     title := "Simulation is an implementation relationship between realities",
-    body := "A world is simulated relative to a causally upstream process that implements its dynamics. Simulation is not an intrinsic material category or another standalone level in a multiverse taxonomy.",
+    body := "A world is simulated relative to a process whose states and updates realize its dynamics. The same world could be implemented upstream and implement a descendant of its own. The world we observe can be the subject of either question.",
     epistemics := { status := .tentative, confidence := .medium,
                     belief? := some (.qualitative "Working definition"),
                     cruxes? := some ["Which counterfactual and causal conditions distinguish implementation from mere mathematical correspondence."] } },
 
   { id := "causal-ancestry-not-simulation", type := .conclusion,
-    title := "Causal ancestry, construction, and simulation are different relations",
-    body := "A universe can cause or contain another universe without implementing its dynamics. A civilization can initiate a world without observing, controlling, or simulating it.",
+    title := "Causal ancestry, implementation, design, and control are different relations",
+    body := "A universe can cause or contain another without implementing its dynamics. An agent can intentionally initiate a world whose later evolution it cannot observe or control. Evidence for one relation needs a further premise to establish another.",
     epistemics := { status := .accepted, confidence := .high } },
 
   { id := "base-no-anthropic-privilege", type := .conclusion,
-    title := "Ontological priority gives no automatic anthropic priority",
-    body := "Being causally upstream does not by itself assign greater observer measure. Any preference for base observers must follow from a prior, physical costs, implementation or consciousness constraints, reproduction dynamics, or another explicit measure.",
+    title := "Upstream position gives no automatic anthropic priority",
+    body := "A model can call a world base when it has no upstream implementation. This is a statement about the implementation relation, distinct from the question of causal ancestry. A prior or observer measure determines how such worlds are weighted.",
     epistemics := { status := .accepted, confidence := .high,
                     belief? := some (.qualitative "Core methodological conclusion"),
                     cruxes? := some ["Whether a defensible measure contains a principled upstream or non-implemented preference."] } },
@@ -120,7 +120,7 @@ private def reproduction : List Node := [
 
   { id := "host-child-laws", type := .claim,
     title := "Host physics and child physics need not match",
-    body := "A host with laws theta_H can implement a child environment with laws theta_C. Host laws determine available resources and computation costs; child laws may be selected for the constructed world's purpose.",
+    body := "Host laws constrain the resources and costs of implementation. Inhabitants discover the effective laws of their world. To apply their measured limits to a proposed host, the model must justify why the relevant host constraints are comparable.",
     epistemics := { status := .tentative, confidence := .medium,
                     belief? := some (.qualitative "Important structural possibility"),
                     cruxes? := some ["Which properties must remain invariant across a genuine implementation relationship."] } },
@@ -186,12 +186,12 @@ private def reproduction : List Node := [
 
   { id := "observer-weighted-law-selection", type := .conclusion,
     title := "Laws can become differentially represented in the observer-weighted genealogy",
-    body := "If world types reproduce descendant observer measure at different rates, their laws or chosen child laws can become overrepresented down the constructed-world family tree without becoming more common among base universes.",
+    body := "If world types reproduce descendant observer measure at different rates, their laws or chosen child laws can gain share among descendants while the starting distribution stays fixed. Inference about observed laws also needs a census rule and evidence likelihoods.",
     epistemics := { status := .tentative, confidence := .medium } },
 
   { id := "smolin-reproduction-analogy", type := .claim,
     title := "Cosmological natural selection is an analogue, not the same mechanism",
-    body := "Smolin's proposal selects among physically reproduced universes through black holes. Constructed-world reproduction instead selects within an observer-weighted genealogy unless it also changes the population of base physical universes.",
+    body := "Smolin's proposal concerns inheritance and selection among universes hypothesized to arise from black holes. The constructed-world model concerns the observer measure that implementation adds to different descendant types. Differential reproduction is the analogy.",
     epistemics := { status := .accepted, confidence := .medium,
                     belief? := some (.qualitative "Useful comparison with a strict boundary") } }
 ]
@@ -240,7 +240,7 @@ private def worlds : List Node := [
 
   { id := "quantum-history-space", type := .claim,
     title := "Quantum theory provides weighted representations of possible histories",
-    body := "Sum-over-histories formulations assign amplitudes to alternative trajectories. This supplies mathematical history structure but does not imply that every history is an accessible database entry or that the dynamics search for a desired result.",
+    body := "Sum-over-histories formulations assign amplitudes to alternative trajectories in quantum theory. It remains a conjecture that the structure points to a more general architecture of possible histories. A mathematical representation alone supplies neither cross-history access nor an account of how our world originated.",
     epistemics := { status := .accepted, confidence := .high },
     sources? := some [
       { title := "Space-Time Approach to Non-Relativistic Quantum Mechanics", url := "https://doi.org/10.1103/RevModPhys.20.367", note? := some "Feynman's path-integral formulation expresses quantum amplitudes through sums over paths." }] },
@@ -310,8 +310,8 @@ private def worlds : List Node := [
 
 private def nurseries : List Node := [
   { id := "nursery-question", type := .question,
-    title := "Are we artificial minds developing inside a constructed world?",
-    body := "The central question combines several claims that must be tracked separately—engineered consciousness, artificial inhabitants, development through experience, a constructed environment, and possibly alignment evaluation.",
+    title := "Are we artificial minds developing in a world chosen for that purpose?",
+    body := "The Nursery is one origin hypothesis. It combines engineered consciousness, development through experience, and an environment selected or built to develop the inhabitants. Alignment evaluation adds a further purpose and a gate.",
     epistemics := { status := .open, confidence := .low,
                     belief? := some (.unknown),
                     cruxes? := some ["Whether any observation can distinguish a Nursery from natural development and other simulation hypotheses."] } },
@@ -375,7 +375,7 @@ private def nurseries : List Node := [
 
   { id := "artificial-minds", type := .hypothesis,
     title := "We are artificial conscious minds",
-    body := "The inhabitants are conscious minds implemented by engineered processes. Whether these minds reconstruct historical people is a separate claim.",
+    body := "The hypothesis is that inhabitants of the reality we observe are conscious minds implemented by engineered processes. Whether they reconstruct historical people is a separate claim.",
     epistemics := { status := .open, confidence := .low,
                     belief? := some (.unknown) } },
 
@@ -388,7 +388,7 @@ private def nurseries : List Node := [
 
   { id := "alignment-hypothesis", type := .hypothesis,
     title := "The Nursery develops and establishes safety before deployment",
-    body := "The strict Alignment Nursery Hypothesis says a rich environment both develops or refines artificial minds and provides evidence that they are safe enough before they receive greater freedom, capability, or access.",
+    body := "A strict Alignment Nursery uses a rich environment to develop or refine artificial minds and uses the resulting safety evidence to govern later access. As an origin hypothesis it says this mechanism is at work in the environment we observe. That application requires evidence that distinguishes it from rival accounts.",
     epistemics := { status := .open, confidence := .low,
                     belief? := some (.qualitative "Coherent mechanism; weakly evidenced here"),
                     cruxes? := some ["Whether advanced creators would need behavioral development and safety evidence rather than direct design, inspection, or correction."],
@@ -485,18 +485,18 @@ private def evaluation : List Node := [
     epistemics := { status := .accepted, confidence := .high } },
 
   { id := "natural-development", type := .hypothesis,
-    title := "Minds and their environment arose naturally",
-    body := "Evolution, scarcity, cooperation, competition, and observer selection explain developmental minds without a constructed purpose.",
+    title := "Ordinary evolution can account for local development",
+    body := "Evolution, scarcity, cooperation, competition, and observer selection can explain why inhabitants develop as they do without invoking a developmental purpose for their environment. Those local mechanisms can also occur in an ancestor replay.",
     epistemics := { status := .open, confidence := .high,
-                    belief? := some (.qualitative "Strong default explanation") } },
+                    belief? := some (.qualitative "Competing explanation of local development") } },
 
   { id := "ancestor-simulation", type := .hypothesis,
-    title := "The inhabitants are simulated ancestors",
+    title := "Our observed history could be an ancestor replay",
     body := "A creator reconstructs or varies beings from its own history. The simulated inhabitants are subjects of the reconstruction rather than new minds being developed as its product.",
     epistemics := { status := .open, confidence := .low } },
 
   { id := "research-simulation", type := .hypothesis,
-    title := "The world exists to study a process",
+    title := "Our observed world could have been built for research",
     body := "Creators may observe evolution, history, or social behavior without intending to develop or benefit the inhabitants.",
     epistemics := { status := .open, confidence := .low } },
 
@@ -513,7 +513,7 @@ private def evaluation : List Node := [
     epistemics := { status := .tentative, confidence := .medium } },
 
   { id := "timing-selection", type := .objection,
-    title := "Technological observers naturally see themselves near their frontier",
+    title := "A sampling rule could favor observers near a technological frontier",
     body := "Any civilization able to discuss artificial minds may find itself near the period when artificial intelligence becomes technically possible. The timing may follow from the observer definition rather than a Nursery objective.",
     epistemics := { status := .accepted, confidence := .high,
                     belief? := some (.qualitative "Strong selection-effect objection") },
@@ -572,11 +572,11 @@ private def evaluation : List Node := [
                     cruxes? := some ["Whether observers unlike us should affect the probability that we are artificial."] } },
 
   { id := "excess-world", type := .objection,
-    title := "The universe appears vastly larger than a nursery requires",
+    title := "The scale we observe appears larger than a Nursery requires",
     body := "Billions of galaxies, long lifeless eras, inaccessible detail, mass extinction, and immense suffering look costly or unnecessary for developing minds on one planet. Apparent excess counts against the Nursery account until it explains what a smaller world would lose or why inhabitants would see this scale. Silence about size leaves the objection unanswered.",
     epistemics := { status := .open, confidence := .medium,
                     belief? := some (.qualitative "Substantial objection"),
-                    cruxes? := some ["Whether the environment is simulated selectively, physically constructed, or requires its apparent history to generate the intended development."] } },
+                    cruxes? := some ["Whether a candidate Nursery needs the apparent history for development, or can explain what inhabitants see with a smaller implementation."] } },
 
   { id := "compatibility-not-evidence", type := .conclusion,
     title := "Compatibility is not evidence",
@@ -646,8 +646,8 @@ private def fermi : List Node := [
     epistemics := { status := .open, confidence := .low } },
 
   { id := "fermi-constraint", type := .conclusion,
-    title := "The empty sky constrains combinations of same-level stories",
-    body := "We cannot confidently accept common life, common intelligence, long survival, feasible expansion, conspicuous engineering, and adequate searches while remaining unsurprised by an apparently unclaimed galaxy. This says little about creators outside our causal level.",
+    title := "The quiet sky constrains models of observable activity",
+    body := "We cannot confidently accept common life, common intelligence, long survival, feasible expansion, conspicuous engineering, and adequate searches while remaining unsurprised by an apparently unclaimed galaxy. An upstream origin model enters the comparison only if it predicts which sky inhabitants would observe.",
     epistemics := { status := .accepted, confidence := .medium,
                     belief? := some (.qualitative "Strong constraint; no unique solution") } }
 ]
@@ -655,7 +655,7 @@ private def fermi : List Node := [
 private def simulation : List Node := [
   { id := "simulation-argument", type := .question,
     title := "What does Bostrom's Simulation Argument establish?",
-    body := "If advanced civilizations can create vast numbers of conscious ancestor simulations, population reasoning pressures the belief that we are among the rare original observers.",
+    body := "Actual production of qualifying conscious ancestor histories can shift their modeled share. Inferring our self-location additionally requires comparing witnesses with our evidence under a specified sampling rule.",
     epistemics := { status := .open, confidence := .medium },
     sources? := some [
       { Literature.bostrom.cite with url := "https://simulation-argument.com/simulation/" }] },
@@ -672,7 +672,7 @@ private def simulation : List Node := [
 
   { id := "mostly-simulated", type := .hypothesis,
     title := "Almost all observers with experiences like ours are simulated",
-    body := "If mature civilizations create huge populations of conscious ancestors, simulated observers can vastly outnumber original biological observers.",
+    body := "Conscious ancestor replays can dominate a census if they contribute sufficiently more eligible observer weight than the source histories. The comparison does not assign ultimate origin to the sources.",
     epistemics := { status := .open, confidence := .low } },
 
   { id := "abundant-compute", type := .assumption,
@@ -681,8 +681,8 @@ private def simulation : List Node := [
     epistemics := { status := .tentative, confidence := .low } },
 
   { id := "bostrom-disjunction", type := .conclusion,
-    title := "At least one branch of the trilemma must carry substantial weight",
-    body := "Given conscious emulation, abundant computation, some willing simulators, and the observer-sampling step, we cannot confidently deny posthuman failure, posthuman abstention, and simulated-observer dominance at the same time.",
+    title := "The population assumptions give Bostrom’s trilemma",
+    body := "Under the population assumptions, if enough civilizations mature and enough mature civilizations produce enough conscious ancestor replays, simulated observers dominate the relevant population. Moving from that population share to personal odds requires the observer-sampling premise.",
     epistemics := { status := .tentative, confidence := .medium } },
 
   { id := "bostrom-not-proof", type := .conclusion,
@@ -734,11 +734,11 @@ private def edges : List Edge := [
   { id := "ancestry-supports-relational-definition",
     «from» := "causal-ancestry-not-simulation", to := "simulation-relational", type := .supports },
   { id := "simulation-relation-supports-base-conclusion",
-    «from» := "simulation-relational", to := "base-no-anthropic-privilege", type := .supports },
+    «from» := "simulation-relational", to := "base-no-anthropic-privilege", type := .explains },
   { id := "measure-supports-base-conclusion",
     «from» := "multiplicity-not-probability", to := "base-no-anthropic-privilege", type := .supports },
   { id := "no-base-supports-base-conclusion",
-    «from» := "base-may-not-exist", to := "base-no-anthropic-privilege", type := .supports },
+    «from» := "base-may-not-exist", to := "base-no-anthropic-privilege", type := .explains },
   { id := "host-child-depends-implementation",
     «from» := "host-child-laws", to := "simulation-relational", type := .«depends-on» },
   { id := "ancestor-explains-ancestry-distinction",
@@ -754,7 +754,8 @@ private def edges : List Edge := [
   { id := "kernel-depends-histories",
     «from» := "reproduction-kernel", to := "observer-history-measure", type := .«depends-on» },
   { id := "simulation-dominance-supports-replication",
-    «from» := "mostly-simulated", to := "simulation-replication-advantage", type := .supports },
+    «from» := "mostly-simulated", to := "simulation-replication-advantage", type := .explains,
+    note? := some "The census outcome illustrates what high replication could yield under the population assumptions." },
   { id := "compute-supports-replication",
     «from» := "abundant-compute", to := "simulation-replication-advantage", type := .supports },
   { id := "replication-supports-kernel",
@@ -766,7 +767,7 @@ private def edges : List Edge := [
   { id := "recursive-depends-kernel",
     «from» := "recursive-observer-reproduction", to := "reproduction-kernel", type := .«depends-on» },
   { id := "recursion-entails-convergence-question",
-    «from» := "recursive-observer-reproduction", to := "reproduction-convergence", type := .entails },
+    «from» := "recursive-observer-reproduction", to := "reproduction-convergence", type := .explains },
   { id := "distinction-explains-cost",
     «from» := "description-execution-distinction", to := "physical-reproduction-cost", type := .explains },
   { id := "differential-alternative-neutral",
@@ -852,7 +853,8 @@ private def edges : List Edge := [
   { id := "uncertainty-attacks-consciousness",
     «from» := "consciousness-uncertain", to := "engineered-consciousness", type := .attacks },
   { id := "human-supports-development",
-    «from» := "human-development", to := "development-matters", type := .supports },
+    «from» := "human-development", to := "development-matters", type := .explains,
+    note? := some "Human development gives an example of experience shaping a mind. It leaves the conditions for comparable artificial development open." },
   { id := "ai-worlds-support-development",
     «from» := "ai-world-generalization", to := "development-matters", type := .supports },
   { id := "specification-attacks-development",
@@ -866,7 +868,8 @@ private def edges : List Edge := [
   { id := "alignment-depends-on-nursery",
     «from» := "alignment-hypothesis", to := "nursery-hypothesis", type := .«depends-on» },
   { id := "alignment-depends-on-risk",
-    «from» := "alignment-hypothesis", to := "capability-risk", type := .«depends-on» },
+    «from» := "alignment-hypothesis", to := "capability-risk", type := .explains,
+    note? := some "Increasing risk can motivate this design. A safety gate is the defining feature in the hypothesis." },
   { id := "risk-supports-investment",
     «from» := "capability-risk", to := "safety-investment-pressure", type := .supports },
   { id := "safeguards-support-risk",
@@ -875,12 +878,12 @@ private def edges : List Edge := [
   { id := "safeguards-support-investment",
     «from» := "capability-scaled-safeguards", to := "safety-investment-pressure", type := .supports },
   { id := "investment-supports-alignment",
-    «from» := "safety-investment-pressure", to := "alignment-hypothesis", type := .supports,
-    note? := some "Safety pressure supplies a reason to pay for an Alignment Nursery; it does not show that we inhabit one." },
+    «from» := "safety-investment-pressure", to := "alignment-hypothesis", type := .explains,
+    note? := some "Safety pressure can motivate builders. Evidence about our origins requires a prediction about what inhabitants would observe relative to rival models." },
   { id := "verification-supports-alignment",
-    «from» := "direct-verification-limits", to := "alignment-hypothesis", type := .supports },
+    «from» := "direct-verification-limits", to := "alignment-hypothesis", type := .explains },
   { id := "joint-supports-alignment",
-    «from» := "joint-development-evaluation", to := "alignment-hypothesis", type := .supports,
+    «from» := "joint-development-evaluation", to := "alignment-hypothesis", type := .explains,
     note? := some "Joint production answers part of the cost objection by making the environment useful for both refinement and assurance." },
   { id := "joint-depends-development",
     «from» := "joint-development-evaluation", to := "development-matters", type := .«depends-on» },
@@ -895,10 +898,10 @@ private def edges : List Edge := [
   { id := "development-supports-requirements",
     «from» := "development-matters", to := "nursery-world-requirements", type := .supports },
   { id := "laws-support-requirements",
-    «from» := "stable-laws", to := "nursery-world-requirements", type := .supports },
+    «from» := "stable-laws", to := "nursery-world-requirements", type := .explains },
   { id := "stakes-support-requirements",
-    «from» := "social-stakes", to := "nursery-world-requirements", type := .supports,
-    note? := some "Social stakes make our world compatible with behavioral safety evaluation but do not distinguish it from natural development." },
+    «from» := "social-stakes", to := "nursery-world-requirements", type := .explains,
+    note? := some "The same social stakes can arise in ordinary evolution and in an environment used for behavioral evaluation." },
   { id := "natural-explains-development",
     «from» := "natural-development", to := "human-development", type := .explains },
   { id := "natural-explains-laws",
@@ -912,10 +915,11 @@ private def edges : List Edge := [
   { id := "research-alternative-nursery",
     «from» := "research-simulation", to := "nursery-hypothesis", type := .«alternative-to» },
   { id := "recursive-supports-nursery",
-    «from» := "recursive-creation", to := "nursery-hypothesis", type := .supports,
-    note? := some "This is weak unless recursive creation is more expected under Nursery than under ordinary technological development." },
+    «from» := "recursive-creation", to := "nursery-hypothesis", type := .explains,
+    note? := some "A timing observation would favor the Nursery only if it were more likely among eligible observers there than under ordinary technological development." },
   { id := "threshold-supports-recursive",
-    «from» := "ai-threshold", to := "recursive-creation", type := .supports },
+    «from» := "ai-threshold", to := "recursive-creation", type := .explains,
+    note? := some "Current AI development makes the proposed milestone intelligible. It leaves the origin of this civilization open." },
   { id := "timing-attacks-recursive",
     «from» := "timing-selection", to := "recursive-creation", type := .attacks },
   { id := "natural-explains-threshold",
@@ -927,7 +931,8 @@ private def edges : List Edge := [
   { id := "faking-supports-realism",
     «from» := "alignment-faking-observed", to := "evaluation-realism-pressure", type := .supports },
   { id := "realism-supports-hidden",
-    «from» := "evaluation-realism-pressure", to := "hidden-purpose", type := .supports },
+    «from» := "evaluation-realism-pressure", to := "hidden-purpose", type := .explains,
+    note? := some "Hiding the environment’s origin also requires that knowing it would change the evidence and that narrower blinding would fail." },
   { id := "specification-attacks-joint",
     «from» := "direct-specification", to := "joint-development-evaluation", type := .attacks },
   { id := "joint-attacks-excess",
@@ -936,7 +941,7 @@ private def edges : List Edge := [
   { id := "self-sealing-attacks-hidden",
     «from» := "hiddenness-self-sealing", to := "hidden-purpose", type := .attacks },
   { id := "activity-supports-recursive",
-    «from» := "ai-activity-growth", to := "recursive-creation", type := .supports },
+    «from» := "ai-activity-growth", to := "recursive-creation", type := .explains },
   { id := "activity-supports-census",
     «from» := "ai-activity-growth", to := "observer-census", type := .supports },
   { id := "counts-attack-census",
@@ -950,7 +955,8 @@ private def edges : List Edge := [
   { id := "compatibility-supports-verdict",
     «from» := "compatibility-not-evidence", to := "current-verdict", type := .supports },
   { id := "safety-pressure-supports-verdict",
-    «from» := "safety-investment-pressure", to := "current-verdict", type := .supports },
+    «from» := "safety-investment-pressure", to := "current-verdict", type := .explains,
+    note? := some "This informs the engineering assessment in the verdict. The origin assessment uses observations and rival predictions." },
   { id := "excess-supports-verdict",
     «from» := "excess-world", to := "current-verdict", type := .supports },
   { id := "verdict-supports-ledger",
@@ -1001,7 +1007,8 @@ private def edges : List Edge := [
   { id := "simulation-assumes-reference",
     «from» := "mostly-simulated", to := "reference-class", type := .assumes },
   { id := "ancestor-supports-simulation",
-    «from» := "ancestor-simulation", to := "mostly-simulated", type := .supports },
+    «from» := "ancestor-simulation", to := "mostly-simulated", type := .explains,
+    note? := some "Ancestor replay illustrates a mechanism. Population dominance requires enough consciously instantiated matches under the same measure." },
   { id := "disjunction-entails-not-proof",
     «from» := "bostrom-disjunction", to := "bostrom-not-proof", type := .entails },
   { id := "reference-supports-not-proof",
@@ -1034,7 +1041,7 @@ private def views : List View := [
       "incommensurable-counts",
       "boltzmann-snapshot-problem"] },
   { id := "continued-coherence", title := "Continued Coherence and the Snapshot Problem",
-    description := "How sequentially coherent evidence can reject ephemeral observer models without distinguishing a faithful persistent simulation from a persistent base world.",
+    description := "What continued coherence tells an observer about persistence, and when that evidence leaves upstream implementation open.",
     nodes := [
       "observer-history-measure",
       "measure-rule-unsettled",
@@ -1045,7 +1052,7 @@ private def views : List View := [
       "coherence-neutral-persistent",
       "boltzmann-snapshot-problem"] },
   { id := "simulation-is-relational", title := "Simulation Is a Relationship",
-    description := "The distinctions among causal ancestry, implementation, construction, control, and base status—and why upstream position supplies no automatic anthropic weight.",
+    description := "The shared foundation for what worlds can produce and what inhabitants can infer about their origins.",
     nodes := [
       "simulation-relational",
       "causal-ancestry-not-simulation",
@@ -1251,7 +1258,7 @@ private def views : List View := [
 def graph : Graph where
   id := "epistemic-map"
   title := "Cyberpunk Church Epistemic Map"
-  description := "The canonical map of anthropic measure, observer histories, reproductive reality, proposed purposes for constructed worlds, and the dilemmas that motivate the inquiry."
+  description := "What worlds and civilizations could bring into existence, what inhabitants can infer about their origins, and the assumptions that connect these questions."
   papers := Literature.papers ++ BranchingUniverse.papers ++ InterstellarCompetition.papers
   nodes := measure ++ reproduction ++ worlds ++ nurseries ++ evaluation ++ fermi ++ simulation ++ Literature.nodes ++ Cosmology.nodes ++ BranchingUniverse.nodes ++ InterstellarCompetition.nodes
   edges := edges ++ Literature.edges ++ Cosmology.edges ++ BranchingUniverse.edges ++ InterstellarCompetition.edges

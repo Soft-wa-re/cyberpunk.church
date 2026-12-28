@@ -10,23 +10,9 @@ tags:
   - AI Nursery
 ---
 
-The usual simulation story begins with someone like us.
+What would make a civilization build or select a world for minds to grow up in? An ancestor replay aims to reproduce minds from history. In an **AI Nursery**, the minds are the product and the world offers somewhere for them to develop.
 
-An advanced civilization becomes curious about its past. It builds a sufficiently powerful computer and fills it with sufficiently accurate replicas of its ancestors.
-
-But historical people are only one kind of mind that might inhabit an artificial world, and historical reconstruction is only one reason to construct one.
-
-Suppose the inhabitants are not replicas of anybody.
-
-Suppose the minds are the product.
-
-Suppose the world exists because minds need somewhere to develop.
-
-That is the broad **AI Nursery** concept:
-
-> [We may be artificial conscious minds developing inside an environment constructed or selected by another intelligence.](#argument-map?node=nursery-hypothesis){:.mapped-claim}
-
-The stronger hypothesis adds a reason to go to extraordinary lengths.
+Applied to our origins, this becomes [the hypothesis that we are artificial conscious minds developing in an environment another intelligence constructed or selected for us](#argument-map?node=nursery-hypothesis){:.mapped-claim}. That application asks for evidence about this world, beyond the case for building one.
 
 ## The broad Nursery
 
@@ -76,7 +62,7 @@ The economics improve when those roles overlap. A civilization-scale environment
 
 This does not make any imaginable expense rational. It answers a narrower objection: if rich experience is needed for development anyway, using that experience for safety evaluation is cheaper than building an equally rich world solely for testing.
 
-The hypothesis weakens if capable and trustworthy minds can be directly designed and verified. It strengthens if increasingly capable systems continue to require rich experience and if short inspections fail to predict their behavior under novel, consequential conditions.
+The engineering rationale weakens if capable and trustworthy minds can be directly designed and verified. It strengthens if increasingly capable systems continue to require rich experience and if short inspections fail to predict their behavior under novel, consequential conditions.
 
 ## Why might the evaluation be hard to recognize?
 
@@ -88,7 +74,9 @@ Existing evaluations offer examples of hiding test cues. [The timing essay]({{ '
 
 ## What would an Alignment Nursery need?
 
-A strict Nursery needs stable rules, varied situations, persistent consequences, and a deployment gate tied to safety evidence. Our own development gives us examples of the first three. The [comparison with natural development and other simulations]({{ '/is-our-world-nursery-shaped/' | relative_url }}) asks which of these features could reveal the world's purpose.
+A strict Nursery needs stable rules, varied situations, persistent consequences, and a deployment gate tied to safety evidence. A gate requires control over access. The evaluator need only control that access, and could select a naturally formed environment for the job.
+
+[Next — Are We Building AI Nurseries? →]({{ '/are-we-building-ai-nurseries/' | relative_url }})
 
 ## Notes
 

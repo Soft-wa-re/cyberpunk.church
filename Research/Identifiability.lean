@@ -36,8 +36,10 @@ theorem shiftCheckpointExact {S Label : Type} (fallback : S) (horizon : Nat)
   simpa only [funext_iff, window] using
     (labelFactorization label window (fun _ => fallback)).symm
 
-/-- If every available action respects a projection, an implementation
-and its projected state agree after every sequence of available actions. -/
+/-- From the projected initial state, deterministic visible dynamics match
+the projection of full dynamics after each available action sequence. The
+premise quantifies over the given action set. It gives a condition for equal
+projected observations, leaving the causal origin of the full state open. -/
 theorem interventionProjection {State View Action : Type}
     (project : State → View) (step : State → Action → State)
     (viewStep : View → Action → View)

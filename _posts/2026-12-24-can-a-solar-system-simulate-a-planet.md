@@ -8,7 +8,7 @@ argument_graph: epistemic-map
 argument_graph_view: can-a-solar-system-simulate-a-planet
 ---
 
-Give a civilization a thousand years of improvements in computing, ideal scalable quantum computers, and access to the matter and energy of the Solar System. Could it run one Earth-sized world at real time?
+Imagine a future civilization working under the physics we observe, with a thousand years of improvements in computing, ideal scalable quantum computers, and access to the matter and energy of the Solar System. Could it run one Earth-sized descendant world at real time?
 
 **A planet with a modeled environment and minds can fit a generous budget by a wide margin, if those models are adequate. A direct quantum calculation at a specified atomic resolution can miss the same budget by many orders of magnitude.** The difference matters because a historian trying a hundred futures needs a reproducible starting point, while an inhabitant may be able to ask a question the historian never anticipated.
 
@@ -82,4 +82,4 @@ Suppose a researcher wants variants of the same industrial transition. A reusabl
 
 For a model with a classical saved state, branching from a checkpoint is a meaningful option. An arbitrary unknown quantum state cannot simply be cloned into independent branches. The uncertain part must be re-prepared, recomputed, or retained in an architecture that supplies the required experiments. Charge those costs before claiming the saving. [Wootters and Zurek on no-cloning](https://www.nature.com/articles/299802a0)
 
-**My answer for one planet:** the priced coarse world fits the illustrative throughput and memory budgets. Sustaining those budgets also requires engineering the power supply and heat rejection. The direct quantum Earth at the selected resolution already misses the priced budgets. The mass-conversion power figure is an upper bound before accounting for the hardware and power needed to reject the heat. The most productive unknown is how far we can lower the workload while preserving the observations and interventions the inhabitants need. The checkpoint gives a strong reason to build a model if it clears that test.
+**My answer for one planet:** the priced coarse world fits the illustrative throughput and memory budgets. Sustaining those budgets also requires engineering the power supply and heat rejection. The direct quantum Earth at the selected resolution already misses the priced budgets. The mass-conversion power figure is an upper bound before accounting for the hardware and power needed to reject the heat. The most productive unknown is how far we can lower the workload while preserving the observations and interventions the inhabitants need. A reusable checkpoint can justify building the model if the task clears that test. To apply these numbers to a possible origin of our own world, we would need a host with comparable constraints and a workload that reproduces the observations available to us.

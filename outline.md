@@ -1,22 +1,11 @@
-# Multiplicity, Measure, and Reproductive Reality
+# The Creators and the Created
 
-## The central question
+[Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) gives the shared starting point. A world can have a causal ancestor, be implemented by another process, be intentionally brought into being, or remain open to intervention. These relations can coexist. Each needs its own argument.
 
-> If possible realities differ both in their ability to create observers and in those observers' ability to create further observer-containing realities, what measure over observer histories results—and where should an observer like us expect to lie in that reproductive structure?
+- **The Creators.** What realities could a civilization like ours bring into existence? [When Worlds Make Worlds](_posts/2026-08-20-when-worlds-make-worlds.md) introduces reproduction. The construction essays price information, fidelity, and work under specified constraints.
+- **The Created.** What processes could have produced the world we observe? [Continued Coherence and the Snapshot Problem](_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md) starts from successive observations. [The Island Universe](_posts/2026-12-23-the-island-universe.md) and [When Two Labs Compare Notes](_posts/2026-12-23-when-two-labs-compare-notes.md) ask how experimental access limits what inhabitants can distinguish.
 
-The project proceeds in this order:
-
-```text
-What realities and observers are generated?
-    → What receives measure?
-    → Where should an observer expect to be?
-    → How do observer-containing realities reproduce?
-    → How does differential reproduction change the measure?
-    → Why would expensive worlds be generated?
-    → Is an Alignment Nursery one possible purpose?
-```
-
-The AI Nursery and Alignment Nursery remain important applications. They are not the foundation.
+A construction result can inform an origin model once the model says what gets built, which histories count, and what inhabitants can observe. Extrapolating a resource bound also requires comparable constraints on a possible host. Reproduction and the AI Nursery are applications of this approach. The thematic outline below includes earlier proposed essays. The homepage gives the order of the published essays.
 
 ## Four constraints the project must not lose
 
@@ -24,25 +13,19 @@ The AI Nursery and Alignment Nursery remain important applications. They are not
 
 Under direct reweighting, a class keeps its share exactly when its mean multiplier equals that of its complement, assuming both groups start with positive mass and the final total is positive. Uniform multiplication and independence are sufficient cases. See [The Differential Multiplicity Principle](_posts/2026-08-21-the-differential-multiplicity-principle.md).
 
-### Ontological priority is not anthropic priority
+### Upstream position and observer weight
 
-A causally upstream or "base" reality receives no automatic self-locating privilege merely because it is upstream.
-
-```text
-ontological priority ≠ anthropic priority
-```
-
-Any preference for base reality must emerge from an actual measure: a prior over worlds, implementation constraints, physical reproduction costs, consciousness requirements, finite resources, or some other defensible weighting rule. In some ontologies there may be no unique base level at all.
+Within an implementation model, *base* means having no upstream implementation. A world with that status could still have a causal ancestor. An observer-weighted comparison requires a prior and a sampling rule, whether the model has one starting world, several, or no first implementation layer.
 
 ### Persistent simulations and snapshots make different predictions
 
 Continued coherent experience strongly discriminates against cheap snapshot observers, false-history observers, and Boltzmann-type fluctuations when those models assign low probability to the next coherent observation.
 
-It does not necessarily discriminate between a persistent faithful simulation and a persistent base world:
+It does not necessarily discriminate between a persistent faithful simulation and a persistent world without upstream implementation:
 
 ```text
 P(next evidence | history, persistent simulation)
-    ≈ P(next evidence | history, base)
+    ≈ P(next evidence | history, persistent world without upstream implementation)
 
 P(next evidence | history, snapshot)
     ≪ P(next evidence | history, persistent world)
@@ -58,7 +41,7 @@ A host world with laws `theta_H` may implement a child world with laws `theta_C`
 theta_H ≠ theta_C
 ```
 
-The host requires physics that makes the implementation physically possible and worth its cost. The child requires physics suited to the purpose of the constructed world. We cannot infer that simulation is expensive in the host merely because the physics observed inside the child does not look optimized for computation.
+The host's physics sets its available resources. The child’s effective physics sets what a faithful implementation must reproduce. A designer might choose the target physics for a purpose. A cost estimate needs the host constraints and the fidelity required by the task.
 
 ## Formal vocabulary
 
@@ -128,7 +111,7 @@ Job: Use sequential evidence to distinguish persistent-world models from cheap s
 
 If a model creates only a present observer-state with apparent memories, it must also explain why the next observation continues the same stable history. Each ordinary continuation can lower the relative likelihood of ephemeral models.
 
-Do not overclaim. A persistent faithful simulation may predict continued coherence as well as a base world. Continued normal physics can therefore crush some simulation hypotheses while leaving others almost untouched.
+Ordinary continuation disfavors any model that assigns it low likelihood, including some snapshot models. Two persistent models can have the same conditional predictions even when they posit different implementation relations.
 
 Boltzmann brains and snapshot observers are adversarial cases for proposed measures. They are not automatically solved by replacing observer moments with histories, especially when a snapshot contains encoded false memories of a history it never experienced.
 
@@ -142,9 +125,9 @@ Distinguish causal ancestry, physical containment, implementation, intentional c
 
 A black-hole daughter universe can have a parent without being a simulation. A civilization can initiate a universe without controlling its development. A mathematical structure can be discussed without positing a unique implementation layer.
 
-Preserve the base-reality question: if we are base, what feature of the measure is supposed to make base observers probable? Being causally upstream is not itself an anthropic weight.
+Ask which relation the word *base* refers to and which independently specified rule sets observer weight.
 
-Destination: `simulated` names a relation between levels, while `base` is a position in a relation—not an automatic probability advantage.
+Destination: Use *simulated* for a world realized by a further process. Use *base* only when a model specifies that there is no such upstream implementation.
 
 ## 7. Many-Worlds Without Branch Counting
 
@@ -230,7 +213,7 @@ Destination: Observed child physics cannot by itself reveal the host's computati
 
 Job: Explain the surprising consequence of differential reproduction.
 
-Worlds with different laws may become differentially represented down the genealogy of constructed realities. This is selection in an observer-weighted family tree, not necessarily selection among base physical universes.
+Worlds with different laws may become differentially represented down the genealogy of constructed realities. This changes the composition of descendants under the stipulated measure. The starting population can remain fixed.
 
 Smolin provides a conceptual comparison:
 
@@ -315,7 +298,7 @@ Job: Place Many-Worlds, path integrals, quantum search, and postselection in the
 - Postselection demonstrates the power of conditioning on outcomes but is not an ordinary free computational resource.
 - Many-Worlds supplies multiplicity but not an exploitable database merely because branches exist.
 
-Destination: Physics may contain useful architectures for representing or searching histories without providing evidence that this is their purpose.
+Destination: Begin with interference and records in the physics we observe. A more general architecture of alternative histories is a conjecture. Whether an engineer could exploit its structure, or whether some generative process explains it, requires separate arguments.
 
 ## 19. Where Should We Expect to Be?
 
