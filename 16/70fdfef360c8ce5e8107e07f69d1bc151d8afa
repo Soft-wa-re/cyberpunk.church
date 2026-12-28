@@ -1,0 +1,27 @@
+_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md
+  s_4c414fbab68540::t_362c114bba65e0 61
+_posts/2026-08-24-are-we-building-ai-nurseries.md
+  s_4c414fbab68540::t_362c114bba65e0 79,96
+Research/EverettianSimulation.md
+  s_4c414fbab68540::t_362c114bba65e0 69-71
+Research/Map.lean
+  s_4c414fbab68540::t_362c114bba65e0 297-298,556
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_48dd86154262f1 1442,1457,1870-1871,1873
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1670fdfef360c8ce5e8107e07f69d1bc151d8afa",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
