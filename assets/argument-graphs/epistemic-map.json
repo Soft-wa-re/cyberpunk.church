@@ -282,6 +282,7 @@
     "bostrom-disjunction",
     "equal-reality-weights",
     "finite-bayesian-ceiling",
+    "posterior-weight",
     "averaged-counting-error",
     "bostrom-not-proof",
     "finite-descendant-share",
@@ -353,6 +354,7 @@
   {"title": "When Two Labs Compare Notes",
    "nodes":
    ["joint-record-access",
+    "bell-coordination",
     "joint-record-noise",
     "correlated-islands",
     "uneven-quantum-fidelity",
@@ -360,7 +362,7 @@
     "record-cone"],
    "id": "when-two-labs-compare-notes",
    "description":
-   "How bringing records together can expose a law that each observer alone cannot see."},
+   "How paired records let a Bell test reject explanations based on advance local instructions."},
   {"title": "Who Counts as a Witness?",
    "nodes":
    ["matching-histories",
@@ -385,7 +387,8 @@
     "self-location",
     "differential-multiplicity"],
    "id": "when-evidence-beats-multiplicity",
-   "description": "Within-model selection and between-model evidence."},
+   "description":
+   "How evidence about an observer can reverse the majority within a model."},
   {"title": "How Many Times Did Yesterday Happen?",
    "nodes":
    ["past-counts",
@@ -462,6 +465,7 @@
     "reproduction-kernel",
     "two-class-replication",
     "observer-weighted-law-selection",
+    "smolin-reproduction-analogy",
     "variable-law-fertility",
     "differential-multiplicity",
     "recursive-observer-reproduction"],
@@ -1258,6 +1262,11 @@
   {"type": "claim",
    "title":
    "Cosmological natural selection is an analogue, not the same mechanism",
+   "sources":
+   [{"url": "https://arxiv.org/abs/hep-th/0612185",
+     "title": "The Status of Cosmological Natural Selection",
+     "note":
+     "Smolin states the black-hole and parameter-inheritance assumptions and their proposed consequence in §2.2."}],
    "id": "smolin-reproduction-analogy",
    "epistemics":
    {"status": "accepted",
@@ -1266,7 +1275,7 @@
     {"value": "Useful comparison with a strict boundary",
      "type": "qualitative"}},
    "body":
-   "Smolin's proposal concerns inheritance and selection among universes hypothesized to arise from black holes. The constructed-world model concerns the observer measure that implementation adds to different descendant types. Differential reproduction is the analogy."},
+   "Smolin proposes that black holes produce daughter universes with slightly altered parameters. On his assumptions, almost no small changes to our low-energy parameters would increase average black-hole production. The constructed-world model concerns the observer measure that implementation adds to different descendant types. It does not yet give a prediction about our observed laws that would distinguish it from Smolin's proposal."},
   {"type": "question",
    "title": "What sets prior measure over complete worlds?",
    "id": "world-prior-question",
@@ -1439,7 +1448,7 @@
    "body":
    "Given a suitable preparation procedure and a way to recognize successful outcomes, amplitude amplification can provide a quadratic improvement over repeated independent sampling. It does not make exponentially rare histories free or supply the success criterion by itself."},
   {"type": "claim",
-   "title": "Free postselection would be extraordinarily powerful",
+   "title": "Quantum computation with free postselection has the power of PP",
    "sources":
    [{"url": "https://arxiv.org/abs/quant-ph/0412187",
      "title":
@@ -1454,7 +1463,7 @@
     {"value": "Useful limit, not a proposed physical resource",
      "type": "qualitative"}},
    "body":
-   "Postselection formalizes conditioning on a chosen measurement outcome, but treating arbitrary postselection as a free operation yields computational power beyond ordinary quantum computation. It is a boundary case, not an available history-search mechanism."},
+   "Free postselection lets a quantum computer condition on a chosen measurement outcome of nonzero probability at no cost. That model has the power of PP. PP contains ordinary bounded-error quantum computation (BQP), and the containment is widely believed to be strict. Whether it is strict remains open. Free postselection is an idealized resource for history search."},
   {"type": "objection",
    "title":
    "Representing many histories does not make rare-history search cheap",
@@ -1867,10 +1876,10 @@
    "title": "Artificial cognitive activity is growing rapidly",
    "sources":
    [{"url":
-     "https://blog.google/intl/fr-fr/nouvelles-de-lentreprise/technologie/sundar-pichai-io-2026/",
-     "title": "Google I/O 2026",
+     "https://blog.google/intl/en-africa/products/explore-get-answers/sundar-pichai-io-2026/",
+     "title": "Google I/O 2026 opening keynote",
      "note":
-     "Google reported more than 3.2 quadrillion tokens processed across its AI surfaces in May 2026."},
+     "In May 2026, Google reported that it was processing more than 3.2 quadrillion tokens a month across its platforms."},
     {"url": "https://openai.com/global-affairs/new-economic-analysis/",
      "title": "OpenAI economic analysis",
      "note":
@@ -2220,6 +2229,27 @@
    "body":
    "equalPosterior and kippingBase verify the equal-odds calculation. Base probability is 1/2 + 1/(2(N+1)). kippingGrowth proves the simulated average increases strictly yet stays below half at every finite count. averageCeiling generalizes the bound to any fixed positive posterior model weight."},
   {"type": "conclusion",
+   "title": "Evidence can also move the model ceiling",
+   "sources":
+   [{"url": "https://arxiv.org/abs/2008.12254v1",
+     "title":
+     "David Kipping (2020), A Bayesian Approach to the Simulation Argument",
+     "paper": "kipping-2020",
+     "note":
+     "Equations 2 and 13–22. Existence evidence alone, equal prior odds."}],
+   "proofs":
+   [{"summary": "Apply the ceiling after updating model weights",
+     "name": "Research.posteriorCeiling",
+     "kind": "synthesis"},
+    {"summary": "Cross one half by changing model likelihoods",
+     "name": "Research.posteriorWitness",
+     "kind": "counterexample"}],
+   "id": "posterior-weight",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "For a positive posterior model weight and positive matching non-replay mass within that model, the simulated average lies below that updated weight. Equal prior odds alone do not impose a half ceiling. This extends Kipping's existence-only comparison with a worked example in which the models give the observation different likelihoods.",
+   "article": "when-evidence-beats-multiplicity"},
+  {"type": "conclusion",
    "title":
    "Model averaging preserves a counting error at fixed positive weight",
    "sources":
@@ -2513,7 +2543,7 @@
    "id": "report-selection-overlap",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "With a common selection rule positive on a report class, equality of the selected laws requires proportional weights on the surviving reports. If the two models may discard different reports and retain equal mass, the greatest amount they can retain in common is the sum of their smaller weights in each category. This is a finite deletion-only model.",
+   "With a common positive filter, the selected laws agree exactly when their original weights are proportional on the surviving categories. With different deletion-only filters and equal retention, the most mass they can retain in common is the sum of the smaller weights per category. For report laws split 90/10 and 10/90, the overlap is 20%. Even with unequal retention, the smaller archive cannot exceed that overlap if the two archives have the same proportions.",
    "article": "which-reports-reach-the-observer"},
   {"type": "conclusion",
    "title":
@@ -2657,10 +2687,10 @@
     "premises":
     "Settings are independent of the shared classical state and of the mode. The bound is on the trial fraction within this architecture. A general resource bound would need a model of communication, time, or energy.",
     "empiricalSupport":
-    "Observed Bell violations constrain local classical explanations under the Bell assumptions. The mixture model applies the score constraint to one proposed host architecture.",
+    "Hensen et al. recorded 196 wins in 245 trials. Their test of the local model gives p ≤ 0.039, accounting for device memory and partial predictability in the settings. Such a violation constrains the local response model under the Bell assumptions. It does not test for simulation in general.",
     "confidence": "high"},
    "body":
-   "Independent local classical response tables win at most three of four uniformly sampled settings. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4.",
+   "Local classical response tables can share instructions in advance. If each uses only its own setting, and settings are uniformly chosen independently of the instructions, they win at most three of four setting pairs on average. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4.",
    "article": "in-defense-of-simulating-with-quantum-mechanics"},
   {"type": "conclusion",
    "title":
@@ -2725,20 +2755,6 @@
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
    "For positive initial masses, the higher retention rate gains share. A majority depends on the products of masses and rates. If neither class matches, the conditional share is undefined.",
-   "article": "when-evidence-beats-multiplicity"},
-  {"type": "conclusion",
-   "title": "Evidence can also move the model ceiling",
-   "proofs":
-   [{"summary": "Apply the ceiling after updating model weights",
-     "name": "Research.posteriorCeiling",
-     "kind": "synthesis"},
-    {"summary": "Cross one half by changing model likelihoods",
-     "name": "Research.posteriorWitness",
-     "kind": "counterexample"}],
-   "id": "posterior-weight",
-   "epistemics": {"status": "accepted", "confidence": "high"},
-   "body":
-   "For a positive posterior model weight and positive matching non-replay mass within that model, the simulated average lies below that updated weight. Equal prior odds alone do not impose a half ceiling.",
    "article": "when-evidence-beats-multiplicity"},
   {"type": "claim",
    "title": "Executions and paths count a shared past differently",

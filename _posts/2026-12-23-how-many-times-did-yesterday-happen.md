@@ -7,7 +7,7 @@ argument_graph: epistemic-map
 argument_graph_view: how-many-times-did-yesterday-happen
 ---
 
-Imagine a simulated settlement. Yesterday you watched a storm roll in. Today, in the world running the settlement, three researchers want to know what you would do if the power failed, the river flooded, or the sun came out.
+Yesterday you watched a storm roll in. Today three researchers want to know what you would do if the power failed, the river flooded, or the sun came out.
 
 They can run yesterday three times, once for each experiment. Or they can run it once, save the world at midnight, and begin all three experiments from the same file.
 

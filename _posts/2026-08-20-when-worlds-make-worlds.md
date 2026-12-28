@@ -11,7 +11,11 @@ tags:
   - Measure
 ---
 
-Suppose a civilization can construct conscious minds. It might produce many more observer-histories than biology produced on the way to that civilization. Its own origin can be left open while we ask what it can build.
+If worlds can produce more worlds, where in that family would we expect to find observers like us?
+
+How much weight each generation carries depends on what worlds produce and how we count their observers.
+
+Once minds can be constructed, a civilization might produce many more observer-histories than biology produced on the way to that civilization.
 
 Call this the **replication advantage**.
 
@@ -50,7 +54,7 @@ K_ij = expected descendant observer-history measure
 
 > [A reproduction kernel records both how much observer measure a world produces and which kinds of worlds receive it.](#argument-map?node=reproduction-kernel){:.mapped-claim}
 
-The kernel can incorporate many bottlenecks without pretending they are independent: the probability intelligence develops, whether it survives, its accessible resources, the cost of computation, the possibility of artificial consciousness, and the purposes for which it constructs worlds.
+The kernel can account for whether intelligence develops, what it can afford to run, and whether the worlds it makes contain conscious observers.
 
 ## Recursion changes the result
 
@@ -62,36 +66,20 @@ m_(n+1) = m_n K
 
 [Descendants may produce further descendants, so a census across depths adds the mass of each generation.](#argument-map?node=recursive-observer-reproduction){:.mapped-claim}
 
-In a finite, stationary toy model, the standard spectral-radius test gives a dividing line for the full matrix series. Our results checked in Lean cover finite generations and finite-depth bounds.
-
-```text
-spectral radius(K) < 1  -> I + K + K^2 + ... converges
-spectral radius(K) = 1  -> the series does not converge
-spectral radius(K) > 1  -> the series does not converge and expanding modes grow
-```
-
-For a particular starting distribution `m_0`, only the part of the kernel reachable from `m_0` matters. In the standard nonnegative case, if an accessible reproductive mode has spectral radius at least one, its infinite descendant sum fails to converge without an additional cutoff or weighting rule.
-
-[Whether recursive observer measure converges is a property of reproduction rates and the measure—not of depth by itself.](#argument-map?node=reproduction-convergence){:.mapped-claim}
-
-Real models may have changing resources, nonstationary civilizations, finite lifetimes, or infinite measures. They may impose a physical cutoff, normalization, discount, or different measure rule. The criterion concerns the mass series in this finite linear model.
+If each generation contributes less weight by the same factor, the sum settles toward a finite total. If each contributes as much as the previous one, the total keeps growing. [The convergence of the census depends on the reproduction rates and the measure.](#argument-map?node=reproduction-convergence){:.mapped-claim} The same issue arises with several world types. Our Lean results cover finite generations and finite-depth bounds.
 
 ## A budget for space or a budget for work?
 
-Imagine each world takes one unit of capacity and exactly replaces itself. The old world hands its capacity to the new one. Every generation fits in the same machine. If running each world also spends one unit of work, the total work after a thousand generations is a thousand units. The capacity was reusable. The work was consumed afresh.
-
-If each generation costs at most a fixed fraction *q* of the previous one, with *q* below one, [the sum through any finite depth is at most the starting demand divided by *1 − q*.](#argument-map?node=cumulative-reproduction-work){:.mapped-claim} Starting with ten units and retaining at most four fifths at each step caps the total at fifty units. In the [two-type model]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}), strict slack in the cross-type budget lets us construct positive rational weights with a common contraction factor.
-
-This prices work when the weights already account for the work each active unit uses over its generation. A capacity weight can measure memory or occupied hardware instead. To turn it into work, we must account for how long each generation runs and what it consumes while it runs. Counting observers requires a further conversion.
+Successive generations could fit on the same machine and still use new energy each time they run. When each generation’s work is at most a fixed fraction *q* of the previous one’s, with *q* below one, [the total through any finite depth is at most the starting demand divided by *1 − q*.](#argument-map?node=cumulative-reproduction-work){:.mapped-claim} Work and occupied capacity need separate accounts. Both are separate from how many observers we count.
 
 ## Short descriptions can be expensive to run
-
-One earlier intuition was that deeper simulations should receive lower prior probability because they require longer descriptions. That need not follow.
 
 “Run this world-generator recursively one more time” may add almost nothing to a program's description. Executing the additional world may still require enormous resources.
 
 > [Description complexity and physical execution cost are separate constraints.](#argument-map?node=description-execution-distinction){:.mapped-claim}
 
-Algorithmic priors may tell us how much prior weight to give a compact generative rule. Resource accounting tells us whether that rule can actually produce the observer histories it describes. Neither substitutes for the other.
+## Where does that put us?
 
-A kernel can also change which laws dominate descendants. To use that output to infer something about our own origins, we would need a starting distribution, a census across specified generations, and a rule for weighting histories compatible with our evidence. The [Differential Multiplicity Principle]({{ '/the-differential-multiplicity-principle/' | relative_url }}) shows how reweighting changes a share once those choices are made. The [two-type examples]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}) show why total output alone misses changes in the mix of laws.
+**For the Creators.** A civilization that can run one generation has to budget for the work of running its descendants too. The [two-type examples]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}) show why it also matters what kinds of worlds it produces.
+
+**For the Created.** In a family where descendants contain most of the weighted histories that match our evidence, the model places observers like us mostly among descendants. A family can extend many generations and still give most of that weight to its roots. To say which applies to us, start with the kinds of worlds in the family, count the generations in scope, and ask how often each produces observers with our evidence. The [Differential Multiplicity Principle]({{ '/the-differential-multiplicity-principle/' | relative_url }}) explains when reproduction changes those proportions. Our place in the family turns on where histories like ours occur.

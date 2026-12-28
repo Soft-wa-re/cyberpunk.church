@@ -1,5 +1,14 @@
 {
   "articles": {
+    "when-evidence-beats-multiplicity": [
+      "Research.posteriorCeiling",
+      "Research.posteriorWitness",
+      "Research.neutralEvidence",
+      "Research.evidenceDirection",
+      "Research.evidenceMajority",
+      "Research.replicationAfterEvidence",
+      "Research.selectionWitness"
+    ],
     "the-price-of-another-world": [
       "Research.checkpointCriterion",
       "Research.checkpointBudget",
@@ -63,15 +72,6 @@
       "Research.matchingHistoryBound",
       "Research.matchingMajority",
       "Research.finerEvidenceWitness"
-    ],
-    "when-evidence-beats-multiplicity": [
-      "Research.neutralEvidence",
-      "Research.evidenceDirection",
-      "Research.evidenceMajority",
-      "Research.replicationAfterEvidence",
-      "Research.selectionWitness",
-      "Research.posteriorCeiling",
-      "Research.posteriorWitness"
     ],
     "how-many-times-did-yesterday-happen": [
       "Research.competingMeasures",
@@ -291,6 +291,8 @@
         "Research.kippingBase",
         "Research.averageCeiling",
         "Research.kippingGrowth",
+        "Research.posteriorCeiling",
+        "Research.posteriorWitness",
         "Research.equalWeightBridge",
         "Research.averagedCounterexample",
         "Research.recursiveAverage",
@@ -1501,6 +1503,30 @@
         "kipping-2020"
       ]
     },
+    "Research.posteriorCeiling": {
+      "code": "/-- Our two-model extension. Condition prior masses using model likelihoods;\nthe alternative has no simulated members. S and B already match the evidence\ninside the simulation model. The posterior, not the prior, is the ceiling. -/\ntheorem posteriorCeiling (prior other likelihood alternative w S B : Rat)\n    (update : conditionalShare prior other likelihood alternative = some w)\n    (positive : 0 < prior*likelihood) (hs : 0 ≤ S) (hb : 0 < B) :\n    averagedShare w S B < w := by\n  apply averageCeiling _ _ _ _ hs hb\n  unfold conditionalShare at update\n  split at update\n  · obtain ⟨_,_,_,_,_,_,pos⟩ := ‹0 ≤ prior ∧ _›\n    cases update\n    rw [share, Rat.lt_div_iff pos, Rat.zero_mul]\n    exact positive\n  · contradiction",
+      "file": "Research/Evidence.lean",
+      "summary": "Apply the ceiling after updating model weights",
+      "name": "Research.posteriorCeiling",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "posterior-weight",
+      "papers": [
+        "kipping-2020"
+      ]
+    },
+    "Research.posteriorWitness": {
+      "code": "/-- A consistent pair of models: equal prior odds, likelihoods 1 and 1/4,\nand within-model share 3/4 unchanged. Averaging crosses one half. -/\ntheorem posteriorWitness :\n    conditionalShare 1 1 1 (1/4) = some (4/5) ∧\n    averagedShare (1/2) 3 1 = 3/8 ∧ averagedShare (4/5) 3 1 = 3/5 := by\n  decide +kernel",
+      "file": "Research/Evidence.lean",
+      "summary": "Cross one half by changing model likelihoods",
+      "name": "Research.posteriorWitness",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "posterior-weight",
+      "papers": [
+        "kipping-2020"
+      ]
+    },
     "Research.equalWeightBridge": {
       "code": "/-- Our bridge from Bostrom's common-population model to Kipping eq. 2.\nMean runs per base civilization may be rational. Interpreting this as a\nreality count additionally requires matching units and reference classes. -/\ntheorem equalWeightBridge (p runs h : Rat) (hh : 0 < h) :\n    (1/2) * originalFraction p runs h = averagedShare (1/2) (p*runs) 1 := by\n  rw [originalCancellation _ _ _ hh]\n  rfl",
       "file": "Research/Averaging.lean",
@@ -2074,26 +2100,6 @@
       "kind": "counterexample",
       "label": "Our counterexample",
       "claim": "evidence-threshold",
-      "papers": []
-    },
-    "Research.posteriorCeiling": {
-      "code": "/-- Our two-model extension. Condition prior masses using model likelihoods;\nthe alternative has no simulated members. S and B already match the evidence\ninside the simulation model. The posterior, not the prior, is the ceiling. -/\ntheorem posteriorCeiling (prior other likelihood alternative w S B : Rat)\n    (update : conditionalShare prior other likelihood alternative = some w)\n    (positive : 0 < prior*likelihood) (hs : 0 ≤ S) (hb : 0 < B) :\n    averagedShare w S B < w := by\n  apply averageCeiling _ _ _ _ hs hb\n  unfold conditionalShare at update\n  split at update\n  · obtain ⟨_,_,_,_,_,_,pos⟩ := ‹0 ≤ prior ∧ _›\n    cases update\n    rw [share, Rat.lt_div_iff pos, Rat.zero_mul]\n    exact positive\n  · contradiction",
-      "file": "Research/Evidence.lean",
-      "summary": "Apply the ceiling after updating model weights",
-      "name": "Research.posteriorCeiling",
-      "kind": "synthesis",
-      "label": "Our synthesis",
-      "claim": "posterior-weight",
-      "papers": []
-    },
-    "Research.posteriorWitness": {
-      "code": "/-- A consistent pair of models: equal prior odds, likelihoods 1 and 1/4,\nand within-model share 3/4 unchanged. Averaging crosses one half. -/\ntheorem posteriorWitness :\n    conditionalShare 1 1 1 (1/4) = some (4/5) ∧\n    averagedShare (1/2) 3 1 = 3/8 ∧ averagedShare (4/5) 3 1 = 3/5 := by\n  decide +kernel",
-      "file": "Research/Evidence.lean",
-      "summary": "Cross one half by changing model likelihoods",
-      "name": "Research.posteriorWitness",
-      "kind": "counterexample",
-      "label": "Our counterexample",
-      "claim": "posterior-weight",
       "papers": []
     },
     "Research.competingMeasures": {

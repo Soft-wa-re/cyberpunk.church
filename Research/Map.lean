@@ -191,9 +191,10 @@ private def reproduction : List Node := [
 
   { id := "smolin-reproduction-analogy", type := .claim,
     title := "Cosmological natural selection is an analogue, not the same mechanism",
-    body := "Smolin's proposal concerns inheritance and selection among universes hypothesized to arise from black holes. The constructed-world model concerns the observer measure that implementation adds to different descendant types. Differential reproduction is the analogy.",
+    body := "Smolin proposes that black holes produce daughter universes with slightly altered parameters. On his assumptions, almost no small changes to our low-energy parameters would increase average black-hole production. The constructed-world model concerns the observer measure that implementation adds to different descendant types. It does not yet give a prediction about our observed laws that would distinguish it from Smolin's proposal.",
     epistemics := { status := .accepted, confidence := .medium,
-                    belief? := some (.qualitative "Useful comparison with a strict boundary") } }
+                    belief? := some (.qualitative "Useful comparison with a strict boundary") },
+    sources? := some [{ title := "The Status of Cosmological Natural Selection", url := "https://arxiv.org/abs/hep-th/0612185", note? := some "Smolin states the black-hole and parameter-inheritance assumptions and their proposed consequence in §2.2." }] }
 ]
 
 private def worlds : List Node := [
@@ -294,8 +295,8 @@ private def worlds : List Node := [
       { title := "Quantum Amplitude Amplification and Estimation", url := "https://arxiv.org/abs/quant-ph/0005055", note? := some "Brassard, Høyer, Mosca, and Tapp establish the quadratic query improvement under the algorithm's assumptions." }] },
 
   { id := "postselection-power", type := .claim,
-    title := "Free postselection would be extraordinarily powerful",
-    body := "Postselection formalizes conditioning on a chosen measurement outcome, but treating arbitrary postselection as a free operation yields computational power beyond ordinary quantum computation. It is a boundary case, not an available history-search mechanism.",
+    title := "Quantum computation with free postselection has the power of PP",
+    body := "Free postselection lets a quantum computer condition on a chosen measurement outcome of nonzero probability at no cost. That model has the power of PP. PP contains ordinary bounded-error quantum computation (BQP), and the containment is widely believed to be strict. Whether it is strict remains open. Free postselection is an idealized resource for history search.",
     epistemics := { status := .accepted, confidence := .high,
                     belief? := some (.qualitative "Useful limit, not a proposed physical resource") },
     sources? := some [
@@ -553,7 +554,7 @@ private def evaluation : List Node := [
     body := "Providers report billions of daily interactions and quadrillions of monthly tokens, showing a steep increase in artificial cognitive processing without establishing that any process is conscious.",
     epistemics := { status := .accepted, confidence := .high },
     sources? := some [
-      { title := "Google I/O 2026", url := "https://blog.google/intl/fr-fr/nouvelles-de-lentreprise/technologie/sundar-pichai-io-2026/", note? := some "Google reported more than 3.2 quadrillion tokens processed across its AI surfaces in May 2026." },
+      { title := "Google I/O 2026 opening keynote", url := "https://blog.google/intl/en-africa/products/explore-get-answers/sundar-pichai-io-2026/", note? := some "In May 2026, Google reported that it was processing more than 3.2 quadrillion tokens a month across its platforms." },
       { title := "OpenAI economic analysis", url := "https://openai.com/global-affairs/new-economic-analysis/", note? := some "OpenAI reported more than 2.5 billion ChatGPT messages per day in July 2025." }] },
 
   { id := "observer-census", type := .question,

@@ -9,34 +9,28 @@ tags:
   - Worked model
 ---
 
-Two laboratories each open a box at the same time. Each finds a black or white card. They can repeat the experiment and discover that black and white are equally likely in either lab.
+Two labs open boxes at the same time. Each finds a black or white card. After enough trials, black and white look equally likely in either lab.
 
-There are two ways to prepare those boxes. One puts matching cards in them on every trial. The other always puts different cards in them. A fair choice determines which lab gets black in the second preparation, or which color both labs get in the first.
+Comparing records has let us reject a picture of our world in which each lab answers only from instructions fixed in advance and its own independently chosen setting.
 
-Each lab, looking at its own record, sees the same law in both cases. If the labs keep matching trial numbers and later compare their notes, they can tell the two preparations apart on a single trial.
+The boxes could be prepared to match every time or to hold opposite colors every time. A fair coin decides the color in the first box. Either notebook looks the same under both preparations. Pair the entries by trial and one pair tells the labs which preparation they had.
 
 ## How long until the records can meet?
 
-Suppose the two records are made at integer sites zero and *D*. Signals can travel one site per step. The labs start transmitting as soon as they read their cards. Allow a receiver at any integer site between them. By time *h*, the first record can reach any site up to *h*. The second can reach as far back as *D − h*.
+The labs are *D* sites apart on a line. Both read their cards and send the results at the same time. Signals travel one site per step, and a colleague at a site between the labs can wait for both.
 
-[Some receiver gets both records by time h exactly when D ≤ 2h.](#argument-map?node=joint-record-access){:.mapped-claim} For labs eight sites apart, the midpoint can compare the cards after four steps. Either lab needs eight steps to make the comparison at its own site.
+[Some receiver gets both records by time h exactly when D ≤ 2h.](#argument-map?node=joint-record-access){:.mapped-claim} If the labs are eight sites apart, the midpoint can compare cards after four steps. A receiver at either lab has to wait eight steps.
 
-Two assumptions make the lower bound work. Before the records are made, receivers have no side information about that trial. And their only access to the cards is through the stated signal paths. A receiver who gets information about just one card faces the same distribution under both preparations. The result concerns this interface. A different preparation procedure might leave additional records elsewhere, available sooner.
+This assumes that the signals are the receiver’s only source of information about that trial.
 
-## If the instruments can make mistakes
+## What the labs found in Delft
 
-Now suppose each reader sometimes reports the wrong color. Hold the error law fixed across the two preparations and assume the errors are independent of the cards. If both instruments flip their readings, the comparison survives. If exactly one flips, agreement becomes disagreement and disagreement becomes agreement.
+In 2015, Bas Hensen and colleagues ran a Bell test on entangled electron spins 1.3 kilometres apart. Each lab randomly chose one of two ways to measure its spin and recorded the setting and result. The labs measured too quickly for a signal from either setting choice to reach the other measurement during that trial. [Hensen et al.](https://arxiv.org/abs/1508.05949)
 
-Call the probability of exactly one flip *s*. The matching preparation then gives recorded agreement with probability *1 − s*, while the opposing preparation gives agreement with probability *s*. At *s = ½* the observed difference vanishes. If the instrument errors are independent with probabilities *p* and *q*, the difference is *(1 − 2p)(1 − 2q)*.
+The test scores agreement for three pairs of settings and disagreement for the fourth. If each lab follows an advance instruction sheet telling it how to answer its own settings, satisfying the first three rules forces the answers to agree for the fourth pair too. Even if the sheets share information, [the average win rate is at most three quarters](#argument-map?node=bell-coordination){:.mapped-claim} when the four setting pairs are equally likely and chosen independently of the instructions.
 
-[The marginal error rates alone put sharp bounds on what the joint test can recover.](#argument-map?node=joint-record-noise){:.mapped-claim} Suppose each reader errs on a quarter of trials. With independent errors, the two preparations yield agreement rates of 62.5% and 37.5%. If the readers always err together, the comparison remains perfect. If they never err on the same trial, exactly half the trials have a single error, and the comparison becomes useless. The instruments have the same individual accuracy in all three cases. More trials could pin down the agreement rate while leaving the dependence between instrument errors unresolved. The calculation uses the Fréchet bounds on the joint error event. [Denuit and colleagues](https://jandhaene.org/wp-content/uploads/2025/10/2001-denuit-dhaene-lebaillytilleghem-teghem.pdf)
+Pooling the records revealed 196 wins in 245 trials. Under the local model, a result at least this extreme had a probability of at most 3.9%, even allowing instruments to remember earlier trials and accounting for imperfections in the random choices. The Delft comparison gave us grounds to reject a world where each lab gets its answer from its own setting and instructions fixed in advance. [Hensen et al., Figure 4](https://arxiv.org/pdf/1508.05949#page=6)
 
-## What an approximation has to preserve
+In the card example, [one wrong reading reverses the comparison and two wrong readings preserve it](#argument-map?node=joint-record-noise){:.mapped-claim}.
 
-Suppose a world model gets each lab right by choosing each card color independently. The local results look perfect. Once the notes are compared, the model predicts a mixture of matching and opposite cards, while each proposed preparation predicts only one kind of pair. The approximation fails precisely where the accessible observations become joint.
-
-Preserving the joint law here is cheap. A model can keep one shared random bit and a rule about whether to flip the second card. The need to retain a correlation can sometimes amount to retaining a small description. In a larger system, the question is which correlations can still be tested, how long the relevant records have to survive, and what it costs to preserve them. [The proposal for uneven simulation fidelity](#argument-map?node=uneven-quantum-fidelity){:.mapped-claim} depends on those costs. Detectable memory under a specified set of interventions is also a central issue in quantum process models. [Pollock and colleagues](https://arxiv.org/abs/1801.09811)
-
-Combining the records reveals a property of their joint law. A common preparation and a register maintained by a hypothetical host could give the same joint law. A reader comparing the cards can distinguish the two stated preparations, while those two origins of the same joint law would require another accessible test. Each additional record matters only if the competing explanations predict different responses when it becomes available.
-
-An open question is whether a reader who chooses which record to request based on an earlier result can distinguish two models under a deadline that rules out collecting all the records.
+Our world could still be simulated. A simulation that tracks both labs together could pass by [reproducing the correlations we can measure](#argument-map?node=uneven-quantum-fidelity){:.mapped-claim} while leaving the labs unable to signal to each other during the trial.

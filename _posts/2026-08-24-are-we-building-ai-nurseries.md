@@ -76,7 +76,7 @@ We can now watch whether that pressure grows or stalls.
 
 ## Scale counts, but for a different claim
 
-Provider reports illustrate the scale of artificial processing. Google reported more than 3.2 quadrillion tokens processed across its AI surfaces in May 2026, while OpenAI reported more than 2.5 billion ChatGPT messages per day in July 2025.[^google-tokens][^openai-messages]
+Provider reports illustrate the scale of artificial processing. In May 2026, Google reported that it was processing more than 3.2 quadrillion tokens a month across its platforms.[^google-tokens] In July 2025, OpenAI reported more than 2.5 billion ChatGPT messages per day.[^openai-messages]
 
 Those numbers do not count minds. Tokens and messages are flows of computation, not persistent observers. We cannot compare them directly with roughly 8.2 billion humans or with animal populations.[^human-population]
 
@@ -93,6 +93,6 @@ They measure how much activity developers sustain. Inferring a count of consciou
 [^deployment-simulation]: OpenAI, [“Predicting model behavior before release by simulating deployment”](https://openai.com/index/deployment-simulation/) (2026).
 [^alignment-faking]: Anthropic, [“Alignment faking in large language models”](https://www.anthropic.com/research/alignment-faking) (2024).
 [^alignment-audits]: Anthropic, [“Auditing language models for hidden objectives”](https://www.anthropic.com/research/auditing-hidden-objectives) (2025).
-[^google-tokens]: Google, [I/O 2026 keynote summary](https://blog.google/intl/fr-fr/nouvelles-de-lentreprise/technologie/sundar-pichai-io-2026/). The total covers Google's platforms, not global AI use.
+[^google-tokens]: Google, [I/O 2026 opening keynote](https://blog.google/intl/en-africa/products/explore-get-answers/sundar-pichai-io-2026/).
 [^openai-messages]: OpenAI, [“OpenAI's new economic analysis”](https://openai.com/global-affairs/new-economic-analysis/) (2025).
 [^human-population]: United Nations, [*World Population Prospects 2024* summary](https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/).

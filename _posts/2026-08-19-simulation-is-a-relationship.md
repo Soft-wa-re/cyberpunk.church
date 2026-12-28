@@ -11,7 +11,7 @@ tags:
   - Anthropics
 ---
 
-What could a civilization like ours bring into existence? What could the world we observe tell us about how it came to exist? These are the questions of **the Creators** and **the Created**. They are perspectives on a relationship. A civilization could build a world whether its own reality arose independently, was produced by some upstream process, or is itself implemented elsewhere.
+Where could we have come from? What could a civilization like ours bring into existence? These are the questions of **the Created** and **the Creators**. They are perspectives on a relationship. A civilization could build a world whether its own reality arose independently, was produced by some upstream process, or is itself implemented elsewhere.
 
 A world may have discrete laws, finite information, strange constants, or unusually simple mathematics. Those are features inhabitants could observe. Whether the laws are fundamental, emerge from an impersonal causal process, or are realized by another system is a further question.
 
@@ -36,6 +36,8 @@ A designer could set initial conditions for a process that then runs on its own.
 When a model calls a world *base*, ask what relation has no predecessor. Here the term means the world has no upstream implementation in the model. It can still have a causal origin. [Its observers’ weight depends on the sampling rule.](#argument-map?node=base-no-anthropic-privilege){:.mapped-claim}
 
 If one upstream civilization produces many persistent observer-histories, those histories do not become anthropically negligible merely because they are downstream. Conversely, if constructed histories are extraordinarily expensive or impossible to make conscious, base observers may dominate. Either conclusion must come from a prior, a consciousness theory, resource constraints, or a reproduction model—not from the word *base*.
+
+> If we are base, what is supposed to make being base probable?
 
 Some ontologies have indefinitely many upstream layers, several roots, or mathematical structures with no privileged physical origin.
 

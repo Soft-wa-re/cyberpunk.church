@@ -10,7 +10,13 @@ tags:
   - AI Nursery
 ---
 
-What would make a civilization build or select a world for minds to grow up in? An ancestor replay aims to reproduce minds from history. In an **AI Nursery**, the minds are the product and the world offers somewhere for them to develop.
+The usual simulation story begins with someone like us. A civilization curious about its past builds a computer and uses it to reconstruct the lives of its ancestors.
+
+Suppose we are not replicas of anybody.
+
+Suppose the minds are the product.
+
+Suppose the world exists because minds need somewhere to develop. That is the broad **AI Nursery** concept.
 
 Applied to our origins, this becomes [the hypothesis that we are artificial conscious minds developing in an environment another intelligence constructed or selected for us](#argument-map?node=nursery-hypothesis){:.mapped-claim}. That application asks for evidence about this world, beyond the case for building one.
 

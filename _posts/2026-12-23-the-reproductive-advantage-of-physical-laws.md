@@ -9,59 +9,16 @@ tags:
   - Worked model
 ---
 
-Imagine 99 units of observer measure in worlds of type A and one in worlds of type B. Every unit produces exactly one unit of descendant measure.
+Why do we find ourselves under these laws?
 
-Can B become the majority in a single generation?
+If worlds can produce descendants with different laws, the laws observers encounter could become common because many parents produce those descendants.
 
-Suppose A sends three quarters of its output to B, while B produces only B. The next generation contains 24.75 units of A and 75.25 units of B. [The minority wins even though neither type produces more in total.](#argument-map?node=type-selection){:.mapped-claim}
+Start with 99 units of observer measure in worlds of type A and one in worlds of type B. Each unit produces one unit of descendant measure. Suppose A sends three quarters of its output to B, while B produces only B. In the next generation, A has 24.75 units and B has 75.25. [A type that began in the minority becomes the majority even though both types produce the same total per unit.](#argument-map?node=type-selection){:.mapped-claim}
 
-## The destination matters
+## Which laws would each process favor?
 
-Our earlier [Differential Multiplicity Principle]({{ '/the-differential-multiplicity-principle/' | relative_url }}) asks when multiplying worlds changes the balance of observer measure. If every child inherits its parent’s type, the type with the larger multiplier gains share.
+In the [Differential Multiplicity Principle]({{ '/the-differential-multiplicity-principle/' | relative_url }}), multiplying one kind of observer more than others increases its share. If every world passes down its laws unchanged, a type gains share among children by producing more than the others. Once parents can make children unlike themselves, [we have to track where each parent’s output goes](#argument-map?node=reproduction-kernel){:.mapped-claim}. Production must also fit a resource budget. A model can ask [whether each type can afford its output](#argument-map?node=architecture-budget){:.mapped-claim} and [whether any positive capacity weights can fit both types](#argument-map?node=mutual-reproduction-capacity){:.mapped-claim}.
 
-Constructed worlds complicate that picture. A host could implement laws unlike its own. The [reproduction kernel](#argument-map?node=reproduction-kernel){:.mapped-claim} records how much mass each parent sends to each destination.
+[Smolin’s cosmological natural selection](#argument-map?node=smolin-reproduction-analogy){:.mapped-claim} proposes that black holes give rise to daughter universes that inherit slightly altered physical parameters. Under his assumptions, almost no small changes to our low-energy parameters should increase the average number of black holes produced. Among constructed descendants, the laws that builders choose or manage to implement more often could be more common for observers. The toy example shows how that could happen even if those laws do little to help their own worlds produce descendants. [Smolin, §2.2](https://arxiv.org/pdf/hep-th/0612185#page=6)
 
-Here is a second example. Each row gives expected descendant mass per unit of parent mass.
-
-| Parent | A children | B children |
-|---|---:|---:|
-| A | 0.8 | 0.1 |
-| B | 0.2 | 3.0 |
-
-With current masses *a* and *b*, the next masses are
-
-    A′ = 0.8a + 0.2b
-    B′ = 0.1a + 3.0b
-
-B leads in the next generation exactly when **a < 4b**. Starting from 100 units of A and one of B, we can watch the crossing.
-
-| Generation | A | B |
-|---|---:|---:|
-| 0 | 100 | 1 |
-| 1 | 80.2 | 13 |
-| 2 | 66.76 | 47.02 |
-| 3 | 62.812 | 147.736 |
-
-B gains share well before it takes the lead. The general share criterion compares B’s next share with its current share. The threshold above compares B’s next mass with A’s next mass.
-
-## Can the children fit?
-
-For a capacity calculation, take the same coefficients as a separate example mapping active units to active units. Price one active A unit at four and one B unit at one. A parent of type B would need 0.2 × 4 + 3 = 3.8 units for output where it had one before. Its row fails the per-parent budget test.
-
-For a fixed nonnegative matrix, [checking both pure parent types is necessary and sufficient to bound every generation by its starting capacity for every mixture](#argument-map?node=architecture-budget){:.mapped-claim}. This assumes parents release their capacity. With expected active counts the bound is on expected demand. Applying it to observer-history weights requires a justified cost per unit of that measure.
-
-## Can any capacity weights work?
-
-Give each type 0.8 same-type children per parent. Let A produce 0.1 B children and B produce 0.5 A children. Each type replaces less than one unit of itself. Could a suitable choice of costs keep the combined process within a fixed budget?
-
-Write *u* for the cost of an active A unit and *v* for the cost of an active B unit. An A parent reserves 0.8*u* for its own type, so 0.1*v* must fit in the remaining 0.2*u*. This requires *v* to cost at most twice *u*. A B parent has 0.2*v* left to pay for 0.5*u*, so *v* must cost at least two and a half times *u*. No positive costs satisfy both demands. Reduce the B-to-A coefficient to 0.4 and the two bounds meet at *v* = 2*u*.
-
-For two types that each produce the other, [both direct coefficients must be below one, and the product of the two cross-type coefficients must fit within the product of the two remaining fractions.](#argument-map?node=mutual-reproduction-capacity){:.mapped-claim} This tests whether **any** positive linear capacity accounting can work. If a weighting exists, a physical application still needs the actual costs to satisfy the test. If none exists, changing the relative price of the two types cannot make the assumed reproduction schedule feasible for every starting mixture.
-
-At the boundary, even a one-way flow can matter. If both types exactly replace themselves and A also produces any B, the A budget already goes entirely to A replacement. Each generation creates an additional B burden. The matrix is triangular with unit diagonal, so its spectral radius is one, yet its powers grow in the off-diagonal entry. A spectral radius of one can also describe a process with constant capacity, such as exact replacement with no cross-type flow. The difference is whether one persistent type keeps feeding another. [Swart on multitype branching processes](https://staff.utia.cas.cz/swart/lecture_notes/chain23_10_30.pdf#page=92)
-
-## Which generation are we sampling?
-
-Each row gives a production rule for one generation. To infer what laws an inhabitant should expect to observe, specify the starting mix, which generations enter the census, the observer measure, and which evidence besides those laws determines eligibility. A capacity check alone supplies none of those weights.
-
-These numbers are chosen examples. We have no measured transition rates for universes. The useful result is a constraint on what we would need to learn. Total fertility alone cannot tell us which laws we should expect to see when parents can produce worlds unlike themselves.
+The two mechanisms could lead to different expectations. We can’t yet name a feature of our observed laws for which this construction model and Smolin’s proposal make different predictions. The 99-to-1 example gives us a possibility, with no measured rates behind it. To learn why we see these laws, we would need to know what each process produces and how often an observer with our other evidence would encounter the result.
