@@ -3,7 +3,7 @@ layout: post
 title: "The Island Universe"
 description: "Could conscious experience determine which parts of our world have to be computed?"
 section: "The Architecture of Reality"
-order: 4
+order: 3
 argument_graph: epistemic-map
 argument_graph_view: the-island-universe
 ---

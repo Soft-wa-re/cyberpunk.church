@@ -12,7 +12,7 @@ The [published contents](https://cyberpunk.church/#contents) are generated from 
 
 ## The Architecture of Reality
 
-[The Architecture of Many Worlds](_posts/2026-12-23-the-architecture-of-many-worlds.md) starts from observed quantum structure and asks what we could detect if only selected histories were ever run. [The Island Universe](_posts/2026-12-23-the-island-universe.md) asks how much history a created world would have to compute if conscious experience brings details into play as needed. The experiments in [When Two Labs Compare Notes](_posts/2026-12-23-when-two-labs-compare-notes.md) show what comparing records can reveal. The [technical notes](Research/Identifiability.md) trace the results on projected dynamics and distinguishability.
+[The Island Universe](_posts/2026-12-23-the-island-universe.md) asks how much history a created world would have to compute if conscious experience brings details into play as needed. [The Architecture of Many Worlds](_posts/2026-12-23-the-architecture-of-many-worlds.md) starts from observed quantum structure and asks what we could detect if only selected histories were ever run. The experiments in [When Two Labs Compare Notes](_posts/2026-12-23-when-two-labs-compare-notes.md) show what comparing records can reveal. The [technical notes](Research/Identifiability.md) trace the results on projected dynamics and distinguishability.
 
 ## Existence, Measure and Evidence
 

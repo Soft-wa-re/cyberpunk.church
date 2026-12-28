@@ -8,8 +8,8 @@ Confidence reflects the AI review’s assessment of the evidence for the intende
 | --- | --- | --- | --- | --- |
 | 1 | Simulation Is a Relationship | Architecture | High | Being simulated is a relation between two processes, separate from being caused, contained, designed or controlled. |
 | 2 | Are You Living in a Computer Simulation? | Created | High | Bostrom’s numbers apply to us only if we are replays of our makers’ ancestors; if we are new minds, they do not carry over. |
-| 3 | The Architecture of Many Worlds | Created | Medium | If only selected quantum histories are run, we can detect a selection policy that changes the statistics of records we can compare. |
-| 4 | The Island Universe | Created | High | If conscious experience brings histories into computation as needed, how much work would it take to sustain our lives and keep our records in agreement? |
+| 3 | The Island Universe | Created | High | If conscious experience brings histories into computation as needed, how much work would it take to sustain our lives and keep our records in agreement? |
+| 4 | The Architecture of Many Worlds | Created | Medium | If only selected quantum histories are run, we can detect a selection policy that changes the statistics of records we can compare. |
 | 5 | When Two Labs Compare Notes | Created | Medium | A simulation that ran each lab separately, sharing only a script, would be caught. |
 | 6 | More Copies Are Not More Probability | Architecture | High | The same observer headcount can favor opposite answers about our origins when we change how the observers are weighted. |
 | 7 | What Receives Measure? | Architecture | High | Counting a person, a moment, or a separately run copy as one answers different questions, especially when two lives share a past. |

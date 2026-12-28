@@ -3,7 +3,7 @@ layout: post
 title: "The Architecture of Many Worlds"
 description: "If only some quantum histories are pursued, could we tell from inside?"
 section: "The Architecture of Reality"
-order: 3
+order: 4
 argument_graph: epistemic-map
 argument_graph_view: the-architecture-of-many-worlds
 ---
