@@ -1,0 +1,37 @@
+_posts/2026-08-15-are-you-living-in-a-computer-simulation.md
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 23
+_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 63,85
+_posts/2026-08-16-more-copies-are-not-more-probability.md
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 56
+research.html
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 9
+_posts/2026-12-23-what-would-a-fast-frontier-look-like.md
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 26
+_posts/2026-08-20-when-worlds-make-worlds.md
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 65
+_posts/2026-08-23-why-here-why-now.md
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 31-38
+_posts/2026-08-26-how-would-we-keep-score.md
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 81
+_layouts/post.html
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 10
+_posts/2026-12-23-which-observers-count.md
+  s_4c414fbab68540::t_2bbfbb3a4ecc75 37,47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7444929647e3bcf8ba78176bab9fd4c999aed3a2",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
