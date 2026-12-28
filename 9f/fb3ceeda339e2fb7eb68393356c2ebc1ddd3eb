@@ -1,0 +1,68 @@
+_posts/2026-08-16-more-copies-are-not-more-probability.md
+  s_4c414fbab68540::t_1af8b8355964f4 14,16,18,20,22,24
+missions.md
+  s_4c414fbab68540::t_6dcf454f22a70c 13-15
+Research/SolarSystemSimulationAppendix.md
+  s_4c414fbab68540::t_53e9c19f776b2c 1-65
+Research/ArchitectureOfManyWorldsOutline.md
+  s_4c414fbab68540::t_92cf509128a831 1-10
+_posts/2026-08-20-when-worlds-make-worlds.md
+  s_4c414fbab68540::t_6dcf454f22a70c 85
+  s_4c414fbab68540::t_4f33a71f2dca1d 83
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_4c414fbab68540::t_6dcf454f22a70c 38
+_posts/2026-08-21-the-differential-multiplicity-principle.md
+  s_4c414fbab68540::t_160943369c7085 31
+  s_4c414fbab68540::t_6dcf454f22a70c 29
+Research/Identifiability.md
+  s_4c414fbab68540::t_1af8b8355964f4 61-70
+Research/IslandUniverseOutline.md
+  s_4c414fbab68540::t_92cf509128a831 1-9
+Research/Map.lean
+  s_4c414fbab68540::t_4f33a71f2dca1d 1045,1057
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_3bc2b12fcf8d30 15,29,2676-2678,2692
+_posts/2026-08-17-what-receives-measure.md
+  s_4c414fbab68540::t_1af8b8355964f4 14,16,18-20,22,24,26
+Research/Cosmology.lean
+  s_4c414fbab68540::t_164d58857b7d75 99,102-103
+_posts/2026-12-23-the-price-of-another-world.md
+  s_4c414fbab68540::t_164d58857b7d75 38,42,44
+_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md
+  s_4c414fbab68540::t_53e9c19f776b2c 13,15,17,25,27,31,33,35,39,41
+  s_4c414fbab68540::t_160943369c7085 19,23,29
+otherQuestions.md
+  s_4c414fbab68540::t_53e9c19f776b2c 77
+  s_4c414fbab68540::t_4f33a71f2dca1d 51-56
+AGENTS.md
+  s_4c414fbab68540::t_6dcf454f22a70c 6
+_posts/2026-12-23-can-observer-measure-survive-optimization.md
+  s_4c414fbab68540::t_1af8b8355964f4 58
+_posts/2026-12-23-when-two-labs-compare-notes.md
+  s_4c414fbab68540::t_6dcf454f22a70c 14,26
+  s_4c414fbab68540::t_160943369c7085 24
+_posts/2026-08-15-are-you-living-in-a-computer-simulation.md
+  s_4c414fbab68540::t_1af8b8355964f4 11,13,15,17-18,21,23,25,29,31,33,35,40
+_posts/2026-12-23-where-does-erased-information-go.md
+  s_4c414fbab68540::t_6dcf454f22a70c 22,24
+_posts/2026-12-23-what-would-a-fast-frontier-look-like.md
+  s_4c414fbab68540::t_53e9c19f776b2c 44
+_posts/2026-12-23-can-you-simulate-a-world-backward.md
+  s_4c414fbab68540::t_6dcf454f22a70c 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9ffb3ceeda339e2fb7eb68393356c2ebc1ddd3eb",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
