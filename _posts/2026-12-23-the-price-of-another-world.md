@@ -1,17 +1,17 @@
 ---
 layout: post
 title: "The Price of Another World"
-section: "Computational Cosmology"
-order: 4
+section: "The Physics of Creation"
+order: 17
 argument_graph: epistemic-map
 argument_graph_view: the-price-of-another-world
 ---
 
-Give the researchers running the [three midnight experiments]({{ '/how-many-times-did-yesterday-happen/' | relative_url }}) a hundred units of work. Reaching midnight costs forty. The three experiments after midnight cost five, fifteen and thirty.
+Three researchers want different continuations of the same simulated day. They can run the common past three times or [save it once at midnight]({{ '/how-many-times-did-yesterday-happen/' | relative_url }}). Reaching midnight costs forty units of work, and the three continuations cost five, fifteen, and thirty. They have a hundred units available.
 
 Running all three from scratch costs 170. Saving midnight once and spending eight units on storage and copying brings the bill down to 98.
 
-The budget distinguishes the two schedules. To draw odds for the person watching yesterday's storm, we still need to know which histories the shared run implements and how they count.
+The saving depends on doing the same experiments from the saved state. The bill has two parts worth checking, the work to reuse that state and the information it has to retain.
 
 ## The part of the bill that disappears
 
@@ -44,5 +44,3 @@ How much state suffices depends on what the replay must return and for how long.
 There is a second limit. Suppose each of three experiments costs ten units after midnight, reaching midnight costs forty and storage costs eight. Running these three from scratch would cost 150. The same 150 pays for the shared run and **three extra jobs at 24 each**. If each original outcome must be recoverable from its label alone, a one-bit label, a tag that can only be 0 or 1, can distinguish at most two of the three outcomes. [Both the work budget and the archive must suffice.](#argument-map?node=archive-budget){:.mapped-claim} This counts labels, with the cost of writing them included in overhead.
 
 Even when the budget admits only the shared design, [the two counts of yesterday still disagree](#argument-map?node=work-without-measure){:.mapped-claim}. What exactly did the engineer eliminate?
-
-[Next — Can Observer Measure Survive Optimization? →]({{ '/can-observer-measure-survive-optimization/' | relative_url }})

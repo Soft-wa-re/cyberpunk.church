@@ -2,8 +2,8 @@
 layout: post
 title: "In Defense of Simulating with Quantum Mechanics"
 description: "What observed quantum physics would require of a simulation, and where an implementation might be able to save work."
-section: "Computational Cosmology"
-order: 9
+section: "The Physics of Creation"
+order: 18
 argument_graph: epistemic-map
 argument_graph_view: in-defense-of-simulating-with-quantum-mechanics
 tags:
@@ -11,7 +11,7 @@ tags:
   - Simulation
 ---
 
-Interference, quantum correlations, and stable records are features of the world we observe. Any proposed origin of that world has to account for them. A civilization trying to reproduce such a world has a related engineering question. Which parts of the quantum evolution can it approximate while keeping those observations intact?
+Interference, quantum correlations, and stable records are features of the world we observe. [The Architecture of Many Worlds]({{ '/the-architecture-of-many-worlds/' | relative_url }}) asks what they tell us about reality. Here the question is what a builder could afford to approximate while preserving what inhabitants can observe.
 
 Suppose an island civilization has looked at a planet through telescopes for centuries. Now it sends a probe. The probe drills into a rock, brings home a sample, and lets two laboratories date its crystals.
 
@@ -21,9 +21,7 @@ There's a plausible architecture here. [Use the same physics throughout the worl
 
 ## What do two paths cost?
 
-Send a photon into an ideal, balanced interferometer. It can reach the final beam splitter by either of two paths. Halfway through, a path measurement would give each route with probability one half. If the paths stay coherent, changing their relative phase can send the photon to a different output detector. The probabilities halfway through were identical in both cases. [The part that mattered later was the relative phase.](#argument-map?node=phase-memory){:.mapped-claim}
-
-Now let a small quantum memory record which route the photon took. For a perfect record, the two paths become correlated with orthogonal memory states. Leave that record in place and the photon alone loses its interference. A partial record can leave some interference intact. Undo the recording coherently before recombining the paths and the interference can return. That last step works if the memory held the only record. Once the route has also been written elsewhere, reversing the local memory leaves the other records intact. The credit for suppressing interference belongs to the physical interaction that made the record. A person reading it is optional. [Englert's treatment of interference and path information](https://doi.org/10.1103/PhysRevLett.77.2154)
+In a two-path interferometer, [relative phase changes the result when the paths recombine](#argument-map?node=phase-memory){:.mapped-claim}. Now give the apparatus a quantum memory that records which route the photon took. A perfect record correlates the paths with orthogonal memory states, so interference disappears in a measurement of the photon alone. A partial record can leave some interference intact. Undo the recording coherently before recombination and the interference can return if the memory held the only record. Reversing it leaves any other records intact. The physical interaction makes the record whether anyone reads it or not. [Englert's treatment of interference and path information](https://doi.org/10.1103/PhysRevLett.77.2154)
 
 | What the experiment allows | What the simulator must reproduce |
 | --- | --- |
@@ -57,12 +55,10 @@ Feedback changes which probes are used. Imagine three readable bits. The first s
 
 An operator studying one island's industrial transition could run forward from many starting points or propose full states that match a desired endpoint. Unitary evolution can be reversed from a full state. A description of the transition leaves many such states possible. Finding and checking good proposals is part of the cost of [working backward]({{ '/can-you-simulate-a-world-backward/' | relative_url }}). [Léonard on endpoint-conditioned histories](https://arxiv.org/abs/1308.0215)
 
-An implementation can carry the full coherent evolution or approximate alternatives separately when the experiments available to inhabitants cannot recover the discarded interference. Choosing only favored outcomes to continue is a further decision. It can change how often inhabitants encounter each kind of record. [The Architecture of Many Worlds]({{ '/the-architecture-of-many-worlds/' | relative_url }}) asks what the structure of alternatives might mean for reality itself. [Wallace on emergent branching]({{ '/research/wallace-2012/' | relative_url }}) · [Gell-Mann and Hartle on persistent records](https://arxiv.org/abs/gr-qc/9509054)
+An implementation can carry the full coherent evolution or approximate alternatives separately when available experiments cannot recover the discarded interference. Choosing only favored outcomes to continue can also change how often inhabitants encounter each kind of record. [Wallace on emergent branching]({{ '/research/wallace-2012/' | relative_url }}) · [Gell-Mann and Hartle on persistent records](https://arxiv.org/abs/gr-qc/9509054)
 
 ## What a builder could use
 
 Quantum mechanics lets a model carry the correlations that give future interactions their answers. Locality and decoherence can make some of those correlations safe to approximate for a while. Together they make a world of uneven fidelity an intelligible engineering proposal. The advantage depends on the host, the accuracy required, and how much work the inhabitants can demand as they extend their reach. In the other direction, a specific implementation could fail if it loses a correlation inhabitants can test. An implementation and an unimplemented world that agree on the available joint experiments cannot be distinguished by those experiments alone.
 
 The question I'd want to price is the probe's return. **How much of a planet's history can the simulator leave unresolved and still give its inhabitants a rock they can study in ways the operator never anticipated?** A convincing answer would tell us how much work a quantum world can defer while preserving the freedom of its inhabitants to find things out.
-
-[Next — When Two Labs Compare Notes →]({{ '/when-two-labs-compare-notes/' | relative_url }})

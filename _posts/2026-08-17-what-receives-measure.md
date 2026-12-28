@@ -2,8 +2,8 @@
 layout: post
 title: "What Receives Measure?"
 date: "2026-08-17"
-section: "Foundations"
-order: 3
+section: "Existence, Measure and Evidence"
+order: 7
 argument_graph: epistemic-map
 argument_graph_view: what-receives-measure
 tags:

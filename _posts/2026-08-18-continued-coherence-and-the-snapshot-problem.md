@@ -2,8 +2,8 @@
 layout: post
 title: "Continued Coherence and the Snapshot Problem"
 date: "2026-08-18"
-section: "Foundations"
-order: 4
+section: "Existence, Measure and Evidence"
+order: 8
 argument_graph: epistemic-map
 argument_graph_view: continued-coherence
 tags:
@@ -29,17 +29,7 @@ While both models give the observed sequence positive likelihood, the successive
 
 ## Two ways to get a persistent history
 
-Compare a persistent world with no upstream implementation in its model to a persistent simulation. If both assign nearly the same likelihood to orderly continuation under the same observation protocol, then normal physics tomorrow is about equally likely under either.
-
-```text
-P(E(t+1) | E<=t, persistent simulation)
-    approximately equals
-    P(E(t+1) | E<=t, persistent non-simulated world)
-```
-
-> [Continued coherence can strongly disfavor snapshots that predict little chance of continuation while doing little to distinguish two persistent models with matching predictions.](#argument-map?node=coherence-neutral-persistent){:.mapped-claim}
-
-A simulated life may persist. A cosmology with no upstream implementation may produce momentary observers. Persistence and implementation vary independently in this comparison.
+[A persistent simulation and a persistent world with no upstream implementation can give orderly continuation the same conditional likelihood.](#argument-map?node=coherence-neutral-persistent){:.mapped-claim} In that case tomorrow's observations support persistence equally in both models. Whether the life continues and whether another process implements it are separate questions.
 
 ## The Boltzmann-brain stress test
 

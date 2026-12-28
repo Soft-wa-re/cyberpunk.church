@@ -410,7 +410,7 @@ def views : List View := [
     description := "How bringing records together can expose a law that each observer alone cannot see.",
     nodes := ["joint-record-access", "joint-record-noise", "correlated-islands", "uneven-quantum-fidelity",
       "checkpoint-sufficiency", "record-cone"] },
-  { id := "which-observers-count", title := "Which Observers Count?",
+  { id := "which-observers-count", title := "Who Counts as a Witness?",
     description := "From ancestral populations to evidence-matched groups.",
     nodes := ["matching-histories", "faithful-evidence", "engineered-consciousness",
       "patched-fractions", "ancestral-disparity", "reference-class",

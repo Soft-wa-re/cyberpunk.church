@@ -2,8 +2,8 @@
 layout: post
 title: "More Copies Are Not More Probability"
 date: "2026-08-16"
-section: "Foundations"
-order: 2
+section: "Existence, Measure and Evidence"
+order: 6
 argument_graph: epistemic-map
 argument_graph_view: more-copies-are-not-more-probability
 tags:
@@ -17,29 +17,13 @@ tags:
 
 ## Reality may make copies in many ways
 
-Different origin models offer different sources of observers. An enormous cosmos may contain spatially separated observers with the same local evidence. An Everettian model allows alternative outcomes. Other models appeal to cosmological reproduction, constructed worlds, or mathematical structures with no causal relation to one another. Even ordinary biological reproduction raises the question of how to weight related lives.
-
-[Reality may therefore generate observers compatible with our evidence through several different mechanisms.](#argument-map?node=observer-multiplicity){:.mapped-claim}
-
-That creates a self-location problem:
+[Several mechanisms could produce observers compatible with our evidence](#argument-map?node=observer-multiplicity){:.mapped-claim}. They might arise in distant regions, Everettian alternatives, biological or cosmological lineages, constructed worlds, or mathematical structures with no causal relation. That creates a self-location problem.
 
 > Given all observer-instantiations compatible with what I know, where should I expect to be?
 
-Saying "where there are more copies" only postpones the question. More according to which unit? Physical bodies? Conscious moments? Computations? Branch weight? Persistent lives? Perfect duplicates? Similar observers? How are short lives compared with long ones? How are biological and artificial implementations compared?
-
-A raw count silently answers all of those questions at once.
-
 ## Every count contains a measure
 
-Suppose a model contains one biological observer and one thousand artificial observer processes. The statement does not yet imply odds of one thousand to one.
-
-We still need to know:
-
-- whether the artificial processes are conscious;
-- whether simultaneous processes are distinct observers;
-- whether they persist long enough to count as histories rather than isolated states;
-- whether unlike implementations belong in the same reference class;
-- whether all qualifying instances receive equal weight.
+Suppose a model contains one biological observer and a thousand artificial processes. A simple count gives odds of a thousand to one if each process supplies one distinct conscious observer of the stipulated kind and every such observer gets the same weight. The choice of unit matters when lives differ in duration or when processes represent only isolated moments.
 
 The same lesson appears in Everettian quantum mechanics. The existence of multiple branches does not license naive equal branch counting. Work on self-locating uncertainty in Everettian theories treats the weighting rule—rather than branch existence—as the central probability problem.[^everett-measure]
 

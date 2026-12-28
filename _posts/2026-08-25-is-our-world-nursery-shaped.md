@@ -2,8 +2,8 @@
 layout: post
 title: "Is Our World Nursery-Shaped?"
 date: "2026-08-25"
-section: "World Purposes"
-order: 4
+section: "The Purpose of Worlds"
+order: 29
 argument_graph: epistemic-map
 argument_graph_view: is-our-world-nursery-shaped
 tags:
@@ -53,5 +53,3 @@ In an ordinary cosmological account, the wider universe is part of the process t
 A consequential gate would be informative if the hypothesis specified in advance which access is withheld, which safety evidence governs it, and why ordinary development or a different simulated purpose would rarely produce that pattern. A result from our own AI evaluations can update the [engineering mechanism]({{ '/are-we-building-ai-nurseries/' | relative_url }}), while that likelihood comparison addresses the origin claim.
 
 [The familiar features of our world do little to distinguish a Nursery from its rivals.](#argument-map?node=current-verdict){:.mapped-claim} Familiar development and social stakes have competing explanations. The apparent scale of the world remains a reason to doubt the Nursery account.
-
-[Next — How Would We Keep Score? →]({{ '/how-would-we-keep-score/' | relative_url }})

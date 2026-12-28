@@ -1,8 +1,8 @@
 # cyberpunk.church
 
-Jekyll blog using the Hacker theme. [Research/Map.lean](Research/Map.lean) assembles the canonical argument graph, including [literature nodes and views](Research/Literature.lean). Lean exports schema v1 JSON for the existing Cytoscape inspector and deterministic layout. Ruby checks post references and writes or compares the export.
+An evolving book using Jekyll and the Hacker theme. [Research/Map.lean](Research/Map.lean) assembles the canonical argument graph, including [literature nodes and views](Research/Literature.lean). Lean exports schema v1 JSON for the existing Cytoscape inspector and deterministic layout. Ruby checks article references and writes or compares the export.
 
-The project studies what worlds and civilizations could bring into existence and what inhabitants can infer about their origins. [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) is the shared starting point. The homepage presents both routes through the published essays. The [outline](outline.md) and [research notes](Research/README.md) record the conceptual and mathematical work behind them.
+The book asks what could have produced our world, what kind of reality we inhabit, and what worlds could emerge from ours. [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) and [The Architecture of Many Worlds](_posts/2026-12-23-the-architecture-of-many-worlds.md) are its foundations. The homepage gives the book order and shorter routes through the two perspectives. The [outline](outline.md) and [research notes](Research/README.md) explain how the chapters and mathematics fit together.
 
 ## Set up and build
 
@@ -64,9 +64,11 @@ To add a result, write a `def` for each new concept, state the precise propositi
 
 Lean resolves the declaration names and supplies compiler-recorded source ranges for theorem excerpts. The export audits all declarations in the research import graph, including unmapped theorems, and rejects modules outside that graph and dependencies beyond `propext`, `Classical.choice`, and `Quot.sound`. The collection uses local proof text, so readers can inspect the checked version without a remote source checkout. Related entries share a graph view or a proof. These reading links do not imply historical influence.
 
-## Publish a post
+## Publish an essay
 
-Add a view to `views` with `id`, `title`, `description` and a nonempty `nodes` list. Every edge with both endpoints in that list appears automatically. Create a dated Markdown file in `_posts/` and include these fields in its frontmatter, using your view ID.
+Set `section` to the chapter name and give `order` a unique number in the book's sequence. Keep each chapter contiguous in that sequence. The homepage groups the sorted essays by chapter. Previous, next, and related-article links also use the same order. Use the `Worked model` tag for technical studies that readers can consult separately. Keep the dated filename stable when editing a display title to preserve the URL.
+
+For the argument map, add a view with `id`, `title`, `description` and a nonempty `nodes` list. Every edge with both endpoints in that list appears automatically. Include these fields using your view ID.
 
 ```yaml
 argument_graph: epistemic-map
@@ -79,7 +81,7 @@ Link a claim in that view with Kramdown.
 [Uniform multiplication preserves the share.](#argument-map?node=neutral-multiplicity){:.mapped-claim}
 ```
 
-Omit the view for the full map, or both fields for a post without a graph. The standalone map lives at `/argument-map/`. Edit `_config.yml` for the homepage feature and social-card text.
+Omit the view for the full map, or both fields for a post without a graph. The standalone map lives at `/argument-map/`. Edit `_config.yml` for the social-card text.
 
 For a proof in an original article, set the claim’s `article?` to the post slug in Lean. Include that claim in the view of the same name, use that view as `argument_graph_view` and keep the default post permalink. The library builder resolves the post and the shared proof include renders its declarations. Reserve paper sources for claims you can attribute to the literature.
 

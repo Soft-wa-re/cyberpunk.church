@@ -3,7 +3,7 @@ layout: post
 title: "When Worlds Make Worlds"
 date: "2026-08-20"
 section: "Reproductive Reality"
-order: 1
+order: 14
 argument_graph: epistemic-map
 argument_graph_view: when-worlds-make-worlds
 tags:

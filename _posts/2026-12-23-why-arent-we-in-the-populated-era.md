@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "Why Aren’t We in the Populated Era?"
-section: "Interstellar Competition"
-order: 3
+section: "Civilization and Cosmic Silence"
+order: 25
 argument_graph: epistemic-map
 argument_graph_view: why-arent-we-in-the-populated-era
 ---

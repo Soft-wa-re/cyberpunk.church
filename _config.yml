@@ -20,9 +20,8 @@ social_card:
   tagline: passing obsessions, taken slightly too seriously.
   prompt: follow the rabbit hole_
 
-# Secondary annotation shown below the homepage's post sections.
+# Homepage link to the canonical argument map.
 argument_map:
-  text: Explore the full argument map →
   url: /argument-map/
 
 # jekyll-seo-tag reads its fallback image from front-matter defaults.

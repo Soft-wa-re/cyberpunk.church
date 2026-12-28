@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "How Many Times Did Yesterday Happen?"
-section: "Computational Cosmology"
-order: 3
+section: "Reproductive Reality"
+order: 12
 argument_graph: epistemic-map
 argument_graph_view: how-many-times-did-yesterday-happen
 ---
@@ -33,5 +33,3 @@ Evidence equally common in both groups [leaves each answer unchanged]({{ '/when-
 There is a further wrinkle. If the researchers decide tomorrow to add a fourth experiment, path counting assigns yesterday another unit. Execution counting leaves yesterday alone.
 
 That change need not imply a signal travelling into the past. A person counting complete histories is asking a different question from a person counting events that already happened. To use either count in a self-location argument, specify whether the observer is sampled from executions or from completed paths. The researchers' choice of schedule leaves that rule open.
-
-[Next — The Price of Another World →]({{ '/the-price-of-another-world/' | relative_url }})

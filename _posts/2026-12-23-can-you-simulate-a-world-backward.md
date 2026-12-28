@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Can You Simulate a World Backward?"
-section: "Computational Cosmology"
-order: 12
+section: "The Physics of Creation"
+order: 20
 argument_graph: epistemic-map
 argument_graph_view: can-you-simulate-a-world-backward
+tags:
+  - Worked model
 ---
 
 Suppose a researcher constructing a world wants to study the first year a civilization can build machines that keep a distant settlement running without help from home. The researcher could start with many plausible worlds and wait to see which reach that point. Or start at the transition and run the laws backward to see which pasts lead there.
@@ -34,5 +36,3 @@ To return the right mixture by rejection, the generator must accept the second k
 [The exact break-even test applies to every outcome.](#argument-map?node=endpoint-sampling-cost){:.mapped-claim} Take the forward hit rate and multiply by the ratio of backward attempt work to forward attempt work. Multiply each target probability by that break-even rate. The proposal must supply at least that much probability for every outcome. If it does, an acceptance rule can match the forward cost. The comparison assumes fixed attempt costs and independent draws from the two specified procedures. It prices this proposal and correction method. Another proposal, direct sampling, or a way to share work between attempts can change the result. [Devroye on rejection sampling](https://luc.devroye.org/LucDevroye-NonUniformRandomVariateGeneration-10.1007_978-1-4613-8643-8-1986.pdf)
 
 For a simulator interested in a transition, there is a further choice. It might deliberately favor surprising but possible histories because they reveal more about what can go wrong. That can be useful research. To use those runs in a self-location argument, first establish that they instantiate qualifying observers. The operator's selection policy then enters the [count of histories that match the evidence](#argument-map?node=matching-histories){:.mapped-claim}. The physical rules determine which histories fit a given endpoint. Inhabitants reasoning backward from their records need a prior over candidate pasts and an observation model. The fact that such inference is possible supplies no evidence by itself that an upstream process generated their world backward.
-
-[Continue — Where Does Erased Information Go? →]({{ '/where-does-erased-information-go/' | relative_url }})

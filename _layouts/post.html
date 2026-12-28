@@ -2,9 +2,29 @@
 layout: default
 ---
 
-<h1>{{ page.title }}</h1>
+<p><a href="{{ '/' | relative_url }}#{{ page.section | slugify }}">{{ page.section | escape }}</a></p>
+<h1>{{ page.title | escape }}</h1>
 
 {{content}}
+
+{% assign book = site.posts | sort: "order" %}
+{% for post in book %}
+  {% if post.url == page.url %}
+    <nav aria-label="Book navigation">
+      {% unless forloop.first %}
+        {% assign previous_index = forloop.index0 | minus: 1 %}
+        {% assign previous = book[previous_index] %}
+        <p><a rel="prev" href="{{ previous.url | relative_url }}">← Previous · {{ previous.title | escape }}</a></p>
+      {% endunless %}
+      {% unless forloop.last %}
+        {% assign next = book[forloop.index] %}
+        <p><a rel="next" href="{{ next.url | relative_url }}">Next · {{ next.title | escape }} →</a></p>
+      {% endunless %}
+      <p><a href="{{ '/' | relative_url }}#contents">Book contents</a></p>
+    </nav>
+    {% break %}
+  {% endif %}
+{% endfor %}
 
 {% if page.argument_graph %}
   <p><a href="{{ '/research/' | relative_url }}#what-lean-checks">How to read the Lean proofs</a></p>

@@ -599,7 +599,7 @@ private def evaluation : List Node := [
 
   { id := "evidence-ledger", type := .conclusion,
     title := "Track claims, alternatives, cruxes, and predictions separately",
-    body := "The project should record which claim an observation updates, the mechanism, expectations under alternatives, confidence, cruxes, sources, timestamps, and revision history.",
+    body := "For a construction or origin claim, record what was observed, what follows in a stated model, what rivals predict, and what could change the conclusion. Keep source attribution, confidence, cruxes, timestamps, and revisions. Engineering results enter an origin comparison through explicit assumptions about actual production and the evidence available to inhabitants.",
     epistemics := { status := .accepted, confidence := .high,
                     belief? := some (.qualitative "Required method") } }
 ]
@@ -979,6 +979,12 @@ private def edges : List Edge := [
     «from» := "excess-world", to := "current-verdict", type := .supports },
   { id := "verdict-supports-ledger",
     «from» := "current-verdict", to := "evidence-ledger", type := .supports },
+  { id := "continued-coherence-illustrates-evidence-ledger",
+    «from» := "coherence-discriminates-snapshots", to := "evidence-ledger", type := .explains },
+  { id := "checkpoint-savings-illustrate-evidence-ledger",
+    «from» := "checkpoint-savings", to := "evidence-ledger", type := .explains },
+  { id := "fermi-constraint-illustrates-evidence-ledger",
+    «from» := "fermi-constraint", to := "evidence-ledger", type := .explains },
   { id := "central-depends-artificial",
     «from» := "nursery-question", to := "artificial-minds", type := .«depends-on» },
   { id := "central-depends-nursery",
@@ -1250,8 +1256,12 @@ private def views : List View := [
       "compatibility-not-evidence",
       "current-verdict"] },
   { id := "how-would-we-keep-score", title := "How Would We Keep Score?",
-    description := "The separable Nursery and alignment-safety claims, directional updates, observer census, and evidence discipline needed before attempting a single probability.",
+    description := "A shared method for recording observations, model assumptions, evidence, and revisions, with the Alignment Nursery as a worked example.",
     nodes := [
+      "evidence-ledger",
+      "coherence-discriminates-snapshots",
+      "checkpoint-savings",
+      "fermi-constraint",
       "nursery-question",
       "alignment-question",
       "engineered-consciousness",
@@ -1270,7 +1280,6 @@ private def views : List View := [
       "observer-census",
       "incommensurable-counts",
       "reference-class",
-      "evidence-ledger",
       "current-verdict"] }
 ]
 

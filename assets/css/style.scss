@@ -4,12 +4,6 @@
 @import 'jekyll-theme-hacker';
 @import 'argument-graph';
 
-.home__map-link {
-  padding-top: 18px;
-  margin-top: 48px;
-  border-top: 1px dashed rgba(181, 232, 83, 0.32);
-}
-
 .home__section + .home__section {
   margin-top: 48px;
 }
@@ -19,13 +13,8 @@
 
   li {
     padding-left: 8px;
-    margin-bottom: 24px;
+    margin-bottom: 0.55em;
   }
-
-  h3 {
-    margin-bottom: 2px;
-  }
-
 }
 
 .library, .paper-copy, .research-links {

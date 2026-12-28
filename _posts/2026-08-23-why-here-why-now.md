@@ -2,8 +2,8 @@
 layout: post
 title: "Why Here? Why Now?"
 date: "2026-08-23"
-section: "World Purposes"
-order: 3
+section: "The Purpose of Worlds"
+order: 28
 argument_graph: epistemic-map
 argument_graph_view: why-here-why-now
 tags:
@@ -56,9 +56,7 @@ Third, it may hide the **purpose** of a long developmental process when knowing 
 
 Only then do we reach the strongest claim: hiding the **nature of the environment itself**. That step needs two premises. Knowing the world's origin would have to alter the safety evidence, and the narrower forms of blinding available to that evaluator would have to be insufficient.
 
-Current evidence supports the lower rungs, not the final one. OpenAI reports that models are increasingly able to recognize evaluations and that deployment-like simulations reduce this effect.[^deployment-simulation] Anthropic has demonstrated, in controlled settings, behavior that changed when a model believed its responses affected training.[^alignment-faking]
-
-[These studies support the case for less recognizable tests](#argument-map?node=evaluation-realism-pressure){:.mapped-claim} in their settings. Extending that case to a lifetime, a civilization, or ignorance of reality would require further evidence.
+[Current evaluations support the case for less recognizable tests in particular settings](#argument-map?node=evaluation-realism-pressure){:.mapped-claim}. They show why cues about a test or about training can matter.[^deployment-simulation][^alignment-faking] The [engineering examples]({{ '/are-we-building-ai-nurseries/' | relative_url }}) concern recognizable evaluations. Extending them to a lifetime, a civilization, or ignorance of the world's origin requires further evidence.
 
 ## Preventing a self-sealing hypothesis
 
@@ -72,13 +70,7 @@ To prevent that, each layer of hiddenness needs its own possible failure:
 - Hidden purpose weakens if knowing the purpose does not change safety-relevant behavior.
 - A hidden artificial world weakens if the lower-cost forms of blinding are sufficient.
 
-The order matters. Evidence for one rung should not leak upward into all the others.
-
-## Why now is useful
-
-Our historical position gives us a time series about a civilization confronting these engineering problems. The next essay asks which features of the world might discriminate among accounts of its origins.
-
-[Next — Is Our World Nursery-Shaped? →]({{ '/is-our-world-nursery-shaped/' | relative_url }})
+Our historical position lets us watch one civilization confront the engineering problem. A model that uses our ignorance as evidence about origins still needs to specify which layer is hidden, why it matters, and what evidence could count against it.
 
 ## Notes
 

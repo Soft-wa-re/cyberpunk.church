@@ -2,8 +2,8 @@
 layout: post
 title: "The Architecture of Many Worlds"
 description: "Could the quantum structure we observe be shared by realities with different laws and histories?"
-section: "Computational Cosmology"
-order: 7
+section: "The Architecture of Reality"
+order: 3
 argument_graph: epistemic-map
 argument_graph_view: the-architecture-of-many-worlds
 ---
@@ -37,5 +37,3 @@ For **the Creators**, a shared architecture would change the question of what a 
 For **the Created**, quantum observations might tell us more about the structure an origin account must respect than about which origin is ours. A reality with an upstream implementation and one without it could share the same quantum structure and accessible records. To distinguish their origins, we would need a feature that one account makes more likely than the other. [Simulation Is a Relationship]({{ '/simulation-is-a-relationship/' | relative_url }}) explains which further relationships such evidence would have to establish.
 
 If very different laws can share this architecture, what about our world follows from the shared structure, and what still needs an explanation specific to this history?
-
-[Next — The Reproductive Advantage of Physical Laws →]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }})

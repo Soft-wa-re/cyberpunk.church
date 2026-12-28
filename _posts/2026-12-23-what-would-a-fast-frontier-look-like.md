@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "What Would a Fast Frontier Look Like?"
-section: "Interstellar Competition"
-order: 1
+section: "Civilization and Cosmic Silence"
+order: 23
 argument_graph: epistemic-map
 argument_graph_view: what-would-a-fast-frontier-look-like
 ---
@@ -49,6 +49,4 @@ Now take the perspective of an expanding civilization deciding how to respond to
 
 A short deadline creates an incentive for a forecast that can improve the choice in time. Start with a coarse model of industry and growth. Ask which decisions would actually change if the model became more detailed. A forecast that gives the same choice across every plausible path can be useful and inexpensive. If the choice hinges on how institutions adopt or constrain autonomous machines, a model may need to resolve more of what happens inside the civilization.
 
-That is the next question. **How much of another civilization must a forecast reproduce before it can change a real decision?**
-
-[Next — How Much of a Civilization Must We Simulate? →]({{ '/how-much-of-a-civilization-must-we-simulate/' | relative_url }})
+The deadline tells the incumbent how long it has to calculate. The decision tells it what the forecast must resolve.

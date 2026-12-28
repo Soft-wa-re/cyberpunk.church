@@ -2,7 +2,7 @@
 layout: post
 title: "Simulation Is a Relationship"
 date: "2026-08-19"
-section: "Foundations"
+section: "The Creators and the Created"
 order: 1
 argument_graph: epistemic-map
 argument_graph_view: simulation-is-relational
@@ -49,4 +49,4 @@ A host optimized for abundant computation might implement a child with slow, exp
 
 The physical laws we measure constrain what a civilization operating under those laws could implement. To apply the same resource estimates to a hypothetical host, we would need a reason to think its relevant laws and resources are comparable.
 
-[When Worlds Make Worlds]({{ '/when-worlds-make-worlds/' | relative_url }}) asks what a reality can produce. [When Two Labs Compare Notes]({{ '/when-two-labs-compare-notes/' | relative_url }}) asks what shared observations can reveal about the process that produced them. To turn a production model into odds about our own origins, start with [what a population count leaves open]({{ '/more-copies-are-not-more-probability/' | relative_url }}).
+A world can have an upstream origin and still bring other worlds into existence. [Bostrom's Simulation Argument]({{ '/are-you-living-in-a-computer-simulation/' | relative_url }}) gives a concrete example of the move between the two perspectives. If civilizations produce more inhabitants, when does that change what any one inhabitant should believe about where they came from?

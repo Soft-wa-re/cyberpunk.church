@@ -244,7 +244,11 @@
    "A comparison of the strict Alignment Nursery's safety mechanism with natural development, other simulations, and observations that could raise or lower it."},
   {"title": "How Would We Keep Score?",
    "nodes":
-   ["nursery-question",
+   ["evidence-ledger",
+    "coherence-discriminates-snapshots",
+    "checkpoint-savings",
+    "fermi-constraint",
+    "nursery-question",
     "alignment-question",
     "engineered-consciousness",
     "development-matters",
@@ -262,11 +266,10 @@
     "observer-census",
     "incommensurable-counts",
     "reference-class",
-    "evidence-ledger",
     "current-verdict"],
    "id": "how-would-we-keep-score",
    "description":
-   "The separable Nursery and alignment-safety claims, directional updates, observer census, and evidence discipline needed before attempting a single probability."},
+   "A shared method for recording observations, model assumptions, evidence, and revisions, with the Alignment Nursery as a worked example."},
   {"title": "Civilizations, observers and model uncertainty",
    "nodes":
    ["simulation-argument",
@@ -358,7 +361,7 @@
    "id": "when-two-labs-compare-notes",
    "description":
    "How bringing records together can expose a law that each observer alone cannot see."},
-  {"title": "Which Observers Count?",
+  {"title": "Who Counts as a Witness?",
    "nodes":
    ["matching-histories",
     "faithful-evidence",
@@ -547,7 +550,7 @@
    "id": "what-would-a-fast-frontier-look-like",
    "description":
    "Visibility, arrival and the window for a conversation before a front reaches us."},
-  {"title": "How Much of a Civilization Must We Simulate?",
+  {"title": "How Much of a Rival Must We Simulate?",
    "nodes":
    ["front-warning-window",
     "two-front-computation-window",
@@ -1953,7 +1956,7 @@
     "confidence": "high",
     "belief": {"value": "Required method", "type": "qualitative"}},
    "body":
-   "The project should record which claim an observation updates, the mechanism, expectations under alternatives, confidence, cruxes, sources, timestamps, and revision history."},
+   "For a construction or origin claim, record what was observed, what follows in a stated model, what rivals predict, and what could change the conclusion. Keep source attribution, confidence, cruxes, timestamps, and revisions. Engineering results enter an origin comparison through explicit assumptions about actual production and the evidence available to inhabitants."},
   {"type": "question",
    "title": "Why has nobody made themselves obvious?",
    "id": "fermi-question",
@@ -4088,6 +4091,18 @@
    "to": "evidence-ledger",
    "id": "verdict-supports-ledger",
    "from": "current-verdict"},
+  {"type": "explains",
+   "to": "evidence-ledger",
+   "id": "continued-coherence-illustrates-evidence-ledger",
+   "from": "coherence-discriminates-snapshots"},
+  {"type": "explains",
+   "to": "evidence-ledger",
+   "id": "checkpoint-savings-illustrate-evidence-ledger",
+   "from": "checkpoint-savings"},
+  {"type": "explains",
+   "to": "evidence-ledger",
+   "id": "fermi-constraint-illustrates-evidence-ledger",
+   "from": "fermi-constraint"},
   {"type": "depends-on",
    "to": "artificial-minds",
    "id": "central-depends-artificial",

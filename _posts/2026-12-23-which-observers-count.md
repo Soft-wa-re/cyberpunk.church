@@ -1,17 +1,15 @@
 ---
 layout: post
-title: "Which Observers Count?"
-section: "Computational Cosmology"
-order: 1
+title: "Who Counts as a Witness?"
+section: "Existence, Measure and Evidence"
+order: 9
 argument_graph: epistemic-map
 argument_graph_view: which-observers-count
 ---
 
 Imagine a historian with the budget to replay ten civilizations. She is interested in exactly one event, the first time a machine in each civilization talks its way out of a laboratory.
 
-Eight civilizations never build such a machine. She replays all ten anyway.
-
-How many more witnesses does that buy her?
+Eight civilizations never build such a machine. She replays all ten anyway. For an observer who remembers the escape, what matters is how many replays create another witness with that memory.
 
 ## Start with the people who were there
 
@@ -45,5 +43,3 @@ If every replay preserves the side of the door too, each archived witness contri
 Suppose one of the twenty simulated witnesses was inside, compared with five of the ten originals. Among everyone who remembers the escape, two thirds are simulated. Among those who remember it **from inside**, only one sixth are.
 
 For a reader with the finer evidence, the coarse majority has reversed. Bostrom and Kulczycki’s patch requires that observers have no further evidence that defeats the inference from the coarse group to their own case. They call this the no-defeater premise. Here, remembering that we stood inside favors the original group. Remembering that we stood outside favors the simulated group, which has 19 of the 24 witnesses on that side.
-
-[Next — When Evidence Beats Multiplicity →]({{ '/when-evidence-beats-multiplicity/' | relative_url }})

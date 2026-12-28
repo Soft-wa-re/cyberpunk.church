@@ -2,8 +2,8 @@
 layout: post
 title: "What Is an AI Nursery?"
 date: "2026-08-22"
-section: "World Purposes"
-order: 1
+section: "The Purpose of Worlds"
+order: 26
 argument_graph: epistemic-map
 argument_graph_view: what-is-an-ai-nursery
 tags:
@@ -58,25 +58,11 @@ An environment can then perform three roles:
 - **Revelation:** unfamiliar situations expose properties that short, recognizable tests miss.
 - **Selection:** different developmental outcomes receive different access or futures.
 
-The economics improve when those roles overlap. A civilization-scale environment need not exist *only* as an elaborate exam. The same histories, relationships, failures, and consequences that develop a mind can also provide evidence about it. [Development and safety evaluation become one combined process.](#argument-map?node=joint-development-evaluation){:.mapped-claim}
-
-If rich experience is needed for development anyway, reusing it can save the cost of a separate test environment when both deliver comparable evidence. That comparison uses the builder's available alternatives and resource constraints. The question of what would explain [the apparent scale of our world]({{ '/is-our-world-nursery-shaped/' | relative_url }}) is further downstream.
+[The same experience can develop a mind and provide evidence about it.](#argument-map?node=joint-development-evaluation){:.mapped-claim} Reusing an environment can save the cost of a separate test when both give comparable evidence under the builder's constraints. Explaining [the apparent scale of our world]({{ '/is-our-world-nursery-shaped/' | relative_url }}) takes a further argument.
 
 The engineering rationale weakens if capable and trustworthy minds can be directly designed and verified. It strengthens if increasingly capable systems continue to require rich experience and if short inspections fail to predict their behavior under novel, consequential conditions.
 
-## Why might the evaluation be hard to recognize?
-
-An obvious test measures test-taking.
-
-An agent that knows which behavior earns release can display that behavior until release. An agent that recognizes the evaluation context may act differently there than it would with real freedom or power. As agents become better at modeling their evaluators, the evaluator may need more realistic situations, longer horizons, hidden criteria, and fewer cues separating evaluation from deployment.
-
-Existing evaluations offer examples of hiding test cues. [The timing essay]({{ '/why-here-why-now/' | relative_url }}) separates blinding criteria, test boundaries, purpose, and the environment's origin. Each step needs its own justification.
-
-## What would an Alignment Nursery need?
-
-A strict Nursery needs stable rules, varied situations, persistent consequences, and a deployment gate tied to safety evidence. A gate requires control over access. The evaluator need only control that access, and could select a naturally formed environment for the job.
-
-[Next — Are We Building AI Nurseries? →]({{ '/are-we-building-ai-nurseries/' | relative_url }})
+A strict Nursery needs varied situations, persistent consequences, and a gate tied to safety evidence. The evaluator could select a naturally formed environment and control access to what comes after it. Whether an agent must be kept unaware of the evaluation or of the world’s origin is [a further question]({{ '/why-here-why-now/' | relative_url }}).
 
 ## Notes
 

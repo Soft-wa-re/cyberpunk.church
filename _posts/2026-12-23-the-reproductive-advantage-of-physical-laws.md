@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "The Reproductive Advantage of Physical Laws"
-section: "Computational Cosmology"
-order: 8
+section: "Reproductive Reality"
+order: 16
 argument_graph: epistemic-map
 argument_graph_view: the-reproductive-advantage-of-physical-laws
+tags:
+  - Worked model
 ---
 
 Imagine 99 units of observer measure in worlds of type A and one in worlds of type B. Every unit produces exactly one unit of descendant measure.
@@ -63,5 +65,3 @@ At the boundary, even a one-way flow can matter. If both types exactly replace t
 Each row gives a production rule for one generation. To infer what laws an inhabitant should expect to observe, specify the starting mix, which generations enter the census, the observer measure, and which evidence besides those laws determines eligibility. A capacity check alone supplies none of those weights.
 
 These numbers are chosen examples. We have no measured transition rates for universes. The useful result is a constraint on what we would need to learn. Total fertility alone cannot tell us which laws we should expect to see when parents can produce worlds unlike themselves.
-
-[Next — In Defense of Simulating with Quantum Mechanics →]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }})

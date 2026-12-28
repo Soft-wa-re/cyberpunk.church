@@ -2,8 +2,8 @@
 layout: post
 title: "Are We Building AI Nurseries?"
 date: "2026-08-24"
-section: "World Purposes"
-order: 2
+section: "The Purpose of Worlds"
+order: 27
 argument_graph: epistemic-map
 argument_graph_view: are-we-building-ai-nurseries
 tags:
@@ -81,8 +81,6 @@ Provider reports illustrate the scale of artificial processing. Google reported 
 Those numbers do not count minds. Tokens and messages are flows of computation, not persistent observers. We cannot compare them directly with roughly 8.2 billion humans or with animal populations.[^human-population]
 
 They measure how much activity developers sustain. Inferring a count of conscious processes from those quantities would require a theory of consciousness and a way to turn activity into units of experience.
-
-[Next — Why Here? Why Now? →]({{ '/why-here-why-now/' | relative_url }})
 
 ## Notes
 

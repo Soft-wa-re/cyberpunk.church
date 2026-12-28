@@ -358,7 +358,7 @@ def frontierView : View :=
 
 def forecastView : View :=
   { id := "how-much-of-a-civilization-must-we-simulate",
-    title := "How Much of a Civilization Must We Simulate?",
+    title := "How Much of a Rival Must We Simulate?",
     description := "An exact test for when refining a forecast can improve a decision.",
     nodes := ["front-warning-window", "two-front-computation-window", "frontier-forecast-budget",
       "competitive-forecasting", "forecast-decision-value",

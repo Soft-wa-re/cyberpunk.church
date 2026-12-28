@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "The Island Universe"
-section: "Computational Cosmology"
-order: 6
+section: "The Architecture of Reality"
+order: 4
 argument_graph: epistemic-map
 argument_graph_view: the-island-universe
 ---
@@ -39,5 +39,3 @@ A real cosmology may constrain which combinations of states are possible. The du
 [Garriga and Vilenkin]({{ '/research/garriga-vilenkin-2001/' | relative_url }}) consider how histories might repeat in spatially separated regions. A finite model makes one route to repetition precise. Give every island the same deterministic rule and let each evolve independently from a complete local starting state. If there are more islands than possible starting states, [some pair has the same local trajectory at every finite time](#argument-map?node=spatial-seed-limit){:.mapped-claim}. Equal coarse records alone give no such result. An incoming signal, for example, can make two initially identical regions evolve differently.
 
 An observer who can access only a projection of a world's state faces a related limit. If every available action gives the same projected update in two models, and they start from the same visible state, every sequence of those actions gives the same visible record. A new kind of observation or intervention would be needed to distinguish them. Repeated records, exact [replay]({{ '/the-price-of-another-world/' | relative_url }}), and additional [observer measure]({{ '/can-observer-measure-survive-optimization/' | relative_url }}) are separate questions.
-
-[Next — The Architecture of Many Worlds →]({{ '/the-architecture-of-many-worlds/' | relative_url }})

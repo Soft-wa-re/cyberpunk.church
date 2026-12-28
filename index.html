@@ -3,43 +3,34 @@ layout: default
 ---
 
 <div class="home">
+  {% assign book = site.posts | sort: "order" %}
+  {% assign chapters = book | group_by: "section" %}
+  {% assign first = book | first %}
   <section class="home__section">
-    <h2>The Creators and the Created</h2>
-    <p>We study what realities can produce and what inhabitants can learn about their own origins. A world could have an upstream origin and still give rise to worlds of its own.</p>
-    <p>Start with <a href="{{ '/simulation-is-a-relationship/' | relative_url }}">Simulation Is a Relationship</a>, then ask what different realities might share in <a href="{{ '/the-architecture-of-many-worlds/' | relative_url }}">The Architecture of Many Worlds</a>.</p>
-    <h3>The Creators</h3>
-    <p>What could a civilization like ours bring into existence?</p>
-    <ol>
-      <li><a href="{{ '/when-worlds-make-worlds/' | relative_url }}">When Worlds Make Worlds</a></li>
-      <li><a href="{{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}">In Defense of Simulating with Quantum Mechanics</a></li>
-      <li><a href="{{ '/can-a-solar-system-simulate-a-planet/' | relative_url }}">Can a Solar System Simulate a Planet?</a></li>
-    </ol>
-    <h3>The Created</h3>
-    <p>What processes could have produced the reality we observe, and what could distinguish them from inside it?</p>
-    <ol>
-      <li><a href="{{ '/are-you-living-in-a-computer-simulation/' | relative_url }}">Are You Living in a Computer Simulation?</a></li>
-      <li><a href="{{ '/when-evidence-beats-multiplicity/' | relative_url }}">When Evidence Beats Multiplicity</a></li>
-      <li><a href="{{ '/the-island-universe/' | relative_url }}">The Island Universe</a></li>
-    </ol>
+    <h2>Where could a world come from?</h2>
+    <p>Where could we have come from? What kind of reality do we inhabit? What realities could emerge from ours? These questions belong together. The laws we observe constrain what we can bring into existence. They also constrain what any account of our origins has to explain.</p>
+    <p><strong>The Created</strong> asks what inhabitants can infer from inside their world. <strong>The Creators</strong> asks what a civilization could bring into existence. A world could have an upstream origin and still give rise to worlds of its own.</p>
+    <p>Start with <a href="{{ first.url | relative_url }}">{{ first.title | escape }}</a>. These two shorter routes follow a single question across chapters.</p>
+    <ul>
+      <li>Explore origins through <a href="{{ '/the-architecture-of-many-worlds/' | relative_url }}">quantum structure</a>, then <a href="{{ '/when-evidence-beats-multiplicity/' | relative_url }}">what changes the odds</a>.</li>
+      <li>Explore creation through <a href="{{ '/when-worlds-make-worlds/' | relative_url }}">how worlds reproduce</a>, then <a href="{{ '/the-price-of-another-world/' | relative_url }}">what it costs to run another history</a>.</li>
+    </ul>
+    <p><a href="{{ '/research/' | relative_url }}">Research library</a> · <a href="{{ site.argument_map.url | relative_url }}">Argument map</a> · <a href="{{ '/how-would-we-keep-score/' | relative_url }}">How we evaluate claims</a></p>
   </section>
-  {% assign sections = "Foundations|Dilemmas|Reproductive Reality|Computational Cosmology|Interstellar Competition|World Purposes" | split: "|" %}
-  {% for section in sections %}
-    {% assign posts = site.posts | where: "section", section | sort: "order" %}
-    {% if posts.size > 0 %}
-      <section class="home__section">
-        <h2>{{ section }}</h2>
+  <nav aria-labelledby="contents">
+    <h2 id="contents">Book contents</h2>
+    {% for chapter in chapters %}
+      <section class="home__section" id="{{ chapter.name | slugify }}">
+        <h3>{{ chapter.name | escape }}</h3>
         <ol class="post-list">
-          {% for post in posts %}
-            <li><h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a></h3></li>
+          {% for post in chapter.items %}
+            <li>
+              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+              {% if post.tags contains 'Worked model' %}<small>· Worked model</small>{% endif %}
+            </li>
           {% endfor %}
         </ol>
       </section>
-    {% endif %}
-  {% endfor %}
-  <section class="home__section">
-    <h2>Existing Research</h2>
-    <p>Read the papers behind our articles and inspect the mathematics we’ve checked in Lean.</p>
-    <a href="{{ '/research/' | relative_url }}">Explore the research library →</a>
-  </section>
-  <p class="home__map-link"><a href="{{ site.argument_map.url | relative_url }}">{{ site.argument_map.text }}</a></p>
+    {% endfor %}
+  </nav>
 </div>

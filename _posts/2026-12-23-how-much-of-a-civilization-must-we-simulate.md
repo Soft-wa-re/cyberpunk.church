@@ -1,10 +1,12 @@
 ---
 layout: post
-title: "How Much of a Civilization Must We Simulate?"
-section: "Interstellar Competition"
-order: 2
+title: "How Much of a Rival Must We Simulate?"
+section: "Civilization and Cosmic Silence"
+order: 24
 argument_graph: epistemic-map
 argument_graph_view: how-much-of-a-civilization-must-we-simulate
+tags:
+  - Worked model
 ---
 
 An observatory receives a 50-year-old signal from a civilization building factories in orbit. The people reading it have to decide whether to fund a shared research station far from home or develop the facilities locally. A reply to a new query could take another century.
@@ -37,6 +39,4 @@ The example assumes fixed throughput, immediate use of the output, and no other 
 
 These calculations give value to a forecast output only insofar as it is actually available before we commit and its estimated payoff differences are calibrated. Running many scenarios from the same observations can clarify a model's implications. It cannot tell us which scenario occurred merely by generating it. If even a perfect forecast would pay less than the cost of further analysis, a weaker one cannot recover the difference under the same decision model.
 
-The open problem is to find a setting where the decision depends on internal events and there is no comparably useful shortcut for predicting their effects. [The incentive to forecast another civilization](#argument-map?node=competitive-forecasting){:.mapped-claim} leaves [the number of observers produced by the forecast](#argument-map?node=competition-observer-gap){:.mapped-claim} open. A planner could get substantial value from thousands of coarse scenarios while creating no histories like ours. A model of our origins based on those forecasts would need to show why planners choose runs that instantiate conscious observers with our evidence and how those observers enter the census.
-
-[Next — Why Aren’t We in the Populated Era? →]({{ '/why-arent-we-in-the-populated-era/' | relative_url }})
+The open question is whether a real decision depends on internal events that a cheaper model cannot predict well enough. [The incentive to forecast another civilization](#argument-map?node=competitive-forecasting){:.mapped-claim} can be strong even when the useful forecast [produces no observers like us](#argument-map?node=competition-observer-gap){:.mapped-claim}. A forecast-based account of our origins would have to explain why planners run richer models and how their conscious inhabitants enter the census.

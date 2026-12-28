@@ -2,10 +2,12 @@
 layout: post
 title: "Can a Solar System Simulate a Planet?"
 description: "A thousand-year computing projection, two workloads for an Earth-sized world, and the value of a reusable checkpoint."
-section: "Computational Cosmology"
-order: 14
+section: "The Physics of Creation"
+order: 21
 argument_graph: epistemic-map
 argument_graph_view: can-a-solar-system-simulate-a-planet
+tags:
+  - Worked model
 ---
 
 Imagine a future civilization working under the physics we observe, with a thousand years of improvements in computing, ideal scalable quantum computers, and access to the matter and energy of the Solar System. Could it run one Earth-sized descendant world at real time?
