@@ -1,0 +1,23 @@
+Research/Map.lean
+  s_4c414fbab68540::t_135b707e99c7a6 576,589
+_posts/2026-08-25-is-our-world-nursery-shaped.md
+  s_4c414fbab68540::t_41ff0138577140 51,57
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_af00a141dcaf22 1903,1926
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bc0c7a77428c4ccc613d65f0330831865067e615",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
