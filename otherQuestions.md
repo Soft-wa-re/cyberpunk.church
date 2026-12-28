@@ -10,6 +10,18 @@ The seven-chapter [book](outline.md), [research library](https://cyberpunk.churc
 
 **What the author should review.** Read the two foundations first, then challenge the steps from an engineering result to an origin claim in *Why Aren’t We in the Populated Era?* and *Is Our World Nursery-Shaped?*. Check that the quantum conjecture reads as a conjecture, the Nursery's scale objection survives without assuming our physics upstream, and the conclusions of the technical essays match their displayed premises. Check the attribution and scope of the literature wherever a publication claim would depend on it. Use [How Would We Keep Score?](_posts/2026-08-26-how-would-we-keep-score.md) to record disagreements before revising claims or graph edges.
 
+## Why we’re doing this
+
+**The Creators and the Created are equally important.** What realities could emerge from ours, and what can the reality we inhabit tell us about where we came from? Autonomous AI, the possibility of self-replicating probes, and the prospect of Solar System-scale computing make the question of what civilizations could bring into existence timely.
+
+**The “What If?” conjecture.** Quantum mechanics might express a general architecture of possible realities with different laws and histories. The physics we observe gives us a starting point for that conjecture. It remains open whether the structure extends beyond our world, and whether differential reproduction of realities could change the distribution of physical laws experienced by inhabitants.
+
+**Observer identity.** “I am not the same person I was yesterday. Do I count as two observers?” The question comes before any census of copies or branches. What makes two moments part of one observer’s history, and when should they count separately?
+
+**Importance and tractability.** The first task below is a manageable mathematical starting point. The questions about identity, origins, and the scope of quantum mechanics are philosophically important even where we lack the premises to formalize them. Formalization makes assumptions and consequences checkable. Scientific discovery also requires evidence that can distinguish accounts of reality.
+
+When research resumes, we intend to investigate suitable research prizes, essay competitions, and external research challenges, checking their scope and eligibility at that time. We will also keep paying down technical and conceptual debt so that the proofs, graph, and essays remain clear about which claims are established and which still need an argument.
+
 ## Priorities for a restart
 
 ### 1. Which records let inhabitants distinguish two models?
