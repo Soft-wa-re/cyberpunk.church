@@ -160,6 +160,8 @@ def Graph.validate (g : Graph) : Except String Unit := do
       unless ids.contains anchor do throw s!"{p.id}: missing article anchor {anchor}"
   for n in g.nodes do
     for src in n.sources?.getD [] do
+      if [src.title, src.url, src.note?.getD ""].all (fun text => text.trim.isEmpty) then
+        throw s!"{n.id}: source must include a title, URL, or note"
       if let some id := src.paper? then
         unless paperIds.contains id do throw s!"{n.id}: missing paper {id}"
     if let some slug := n.article? then

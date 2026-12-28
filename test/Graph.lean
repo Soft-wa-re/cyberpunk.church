@@ -27,6 +27,22 @@ private def valid (g : Graph) : Bool := g.validate.isOk
 #guard !valid { sample with views := [{ view with nodes := ["a", "a"] }] }
 #guard !valid { sample with views := [{ view with nodes := [] }] }
 
+-- Lean's typed constructors replace the former Ruby/schema enum checks.
+#guard_msgs (drop info) in
+#check_failure ({ node with type := .fact })
+#guard_msgs (drop info) in
+#check_failure ({ edge with type := .maybeSupports })
+#guard_msgs (drop info) in
+#check_failure ({ node with unsupported := true })
+#guard_msgs (drop info) in
+#check_failure ({ node.epistemics with updates? := some { sideways? := some ["Unknown"] } })
+
+#guard !valid { sample with nodes := [
+  { node with sources? := some [{ title := " ", url := "" }] }, { node with id := "b" }] }
+#guard valid { sample with nodes := [
+  { node with sources? := some [{ title := "", url := "", note? := some "Source note" }] },
+  { node with id := "b" }] }
+
 private def withUpdates (u : Updates) : Graph :=
   { sample with nodes := [{ node with epistemics := { node.epistemics with updates? := some u } },
                           { node with id := "b" }] }

@@ -3,6 +3,7 @@
 require "fileutils"
 require "json"
 require "open3"
+require "uri"
 require "yaml"
 require_relative "research_library"
 
@@ -12,7 +13,9 @@ module ArticleReferences
 
   def self.errors(source, graph)
     header = source[/\A---\s*\n(.*?)\n---\s*\n/m, 1]
-    fields = header && YAML.safe_load(header) || {}
+    fields = header ? YAML.safe_load(header) : nil
+    fields = {} if fields.nil?
+    return ["frontmatter must be a mapping"] unless fields.is_a?(Hash)
     targets = source.scan(LINK).flatten
     unless fields.key?("argument_graph")
       return [] if targets.empty? && !fields.key?("argument_graph_view")
@@ -41,6 +44,22 @@ module ArticleReferences
   end
 end
 
+module SourceReferences
+  def self.errors(graph)
+    graph.fetch("nodes").flat_map do |node|
+      node.fetch("sources", []).filter_map do |source|
+        url = source.fetch("url")
+        begin
+          URI.parse(url)
+          nil
+        rescue URI::InvalidURIError
+          "#{node.fetch('id')}: invalid source URI reference #{url.inspect}"
+        end
+      end
+    end
+  end
+end
+
 if $PROGRAM_NAME == __FILE__
   check = ARGV.delete("--check")
   abort "Usage: ruby scripts/build_argument_graphs.rb [--check]" unless ARGV.empty?
@@ -51,9 +70,10 @@ if $PROGRAM_NAME == __FILE__
   graph = JSON.parse(json)
   abort "Expected graph id epistemic-map" unless graph.fetch("id") == "epistemic-map"
 
-  errors = Dir["_posts/*"].sort.select { |path| File.file?(path) }.flat_map do |path|
+  errors = SourceReferences.errors(graph)
+  errors.concat(Dir["_posts/*"].sort.select { |path| File.file?(path) }.flat_map do |path|
     ArticleReferences.errors(File.read(path), graph).map { |error| "#{path}: #{error}" }
-  end
+  end)
   abort errors.join("\n") unless errors.empty?
 
   directory = "assets/argument-graphs"
