@@ -1,0 +1,51 @@
+_posts/2026-08-16-more-copies-are-not-more-probability.md
+  s_4c414fbab68540::t_025ba167c353d4 56
+_posts/2026-12-23-how-much-of-a-civilization-must-we-simulate.md
+  s_4c414fbab68540::t_025ba167c353d4 20,32
+research.html
+  s_4c414fbab68540::t_025ba167c353d4 9
+_posts/2026-12-23-can-observer-measure-survive-optimization.md
+  s_4c414fbab68540::t_025ba167c353d4 52,58
+_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md
+  s_4c414fbab68540::t_025ba167c353d4 69
+_includes/proofs.html
+  s_4c414fbab68540::t_025ba167c353d4 3
+_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md
+  s_4c414fbab68540::t_025ba167c353d4 57
+_posts/2026-08-26-how-would-we-keep-score.md
+  s_4c414fbab68540::t_025ba167c353d4 81
+_posts/2026-12-23-when-evidence-beats-multiplicity.md
+  s_4c414fbab68540::t_025ba167c353d4 29
+_posts/2026-08-15-are-you-living-in-a-computer-simulation.md
+  s_4c414fbab68540::t_025ba167c353d4 23
+_posts/2026-08-20-when-worlds-make-worlds.md
+  s_4c414fbab68540::t_025ba167c353d4 65,83
+_posts/2026-12-23-what-would-a-fast-frontier-look-like.md
+  s_4c414fbab68540::t_025ba167c353d4 26,42
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_4c414fbab68540::t_025ba167c353d4 32
+_posts/2026-12-23-where-does-erased-information-go.md
+  s_4c414fbab68540::t_025ba167c353d4 20,37,47
+_posts/2026-12-23-which-reports-reach-the-observer.md
+  s_4c414fbab68540::t_025ba167c353d4 18,26
+_posts/2026-12-23-why-arent-we-in-the-populated-era.md
+  s_4c414fbab68540::t_025ba167c353d4 22,36,42
+_posts/2026-12-23-which-observers-count.md
+  s_4c414fbab68540::t_025ba167c353d4 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "21a098f20adaa3aa2b999f72bbfe2d035c69fb14",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
