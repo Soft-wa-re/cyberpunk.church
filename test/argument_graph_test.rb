@@ -32,7 +32,10 @@ class ArticleReferencesTest < Minitest::Test
 end
 
 class ResearchLibraryTest < Minitest::Test
-  PROOF_SOURCES = ResearchLibrary.proof_sources
+  # arguments:check already compares this library with Lean's fresh export.
+  PROOF_SOURCES = JSON.parse(File.read("_data/library.json")).fetch("proofs").transform_values do |proof|
+    proof.slice("file", "code")
+  end
 
   def setup
     @graph = JSON.parse(File.read("assets/argument-graphs/epistemic-map.json"))

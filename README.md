@@ -16,7 +16,7 @@ npm test
 npm run build
 ```
 
-Elan selects the pinned toolchain in this directory. Lake compiles the exporter and checks the proofs using Lean's standard library. After editing research, run `npm run arguments:build` before `npm test`. Tests check graph integrity, article references, committed JSON freshness, JavaScript syntax, social cards and all layouts. Run `npm run layouts:check` for layouts alone.
+Elan selects the pinned toolchain in this directory. The npm scripts run Ruby under Bundler so the JSON exporter uses the version in `Gemfile.lock`. Lake compiles the exporter and checks the proofs using Lean's standard library. After editing research, run `npm run arguments:build` before `npm test`. Tests check graph integrity, article references, committed JSON freshness, JavaScript syntax, social cards and all layouts. Run `npm run layouts:check` for layouts alone.
 
 `npm run build` regenerates the graph, browser bundle and social card before building `_site/`. Commit the generated assets with source changes. GitHub Pages can serve the checked-in assets through Jekyll without running Lean. For local preview run `JEKYLL_NO_BUNDLER_REQUIRE=true bundle exec jekyll serve` after building.
 
