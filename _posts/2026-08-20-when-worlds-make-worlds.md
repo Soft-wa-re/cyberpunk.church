@@ -11,7 +11,9 @@ tags:
   - Measure
 ---
 
-Suppose a civilization can construct conscious minds. It might produce many more observer-histories than biology produced on the way to that civilization. Its own origin can be left open while we ask what it can build.
+If worlds can produce more worlds, where in that family would we expect to find observers like us?
+
+Once minds can be constructed, a civilization might produce many more observer-histories than biology produced on the way to that civilization.
 
 Call this the **replication advantage**.
 

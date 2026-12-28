@@ -39,6 +39,8 @@ Several bottlenecks can matter at once. Life could be uncommon, technological in
 
 This compares models of the sky we actually observe. An origin model could enter the comparison by predicting what inhabitants would see. It would have to compete with ordinary settlement models that also leave quiet skies. The [fast-frontier calculation]({{ '/what-would-a-fast-frontier-look-like/' | relative_url }}) separates the time at which observers could recognize expansion from the time at which it could reach them.
 
+That leaves a stranger question than where everybody is: is this sky all there is?
+
 ## Notes
 
 [^technosignature]: [Technosignature](https://en.wikipedia.org/wiki/Technosignature)

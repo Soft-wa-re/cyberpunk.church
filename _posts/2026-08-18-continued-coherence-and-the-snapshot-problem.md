@@ -43,4 +43,6 @@ Counting histories instead of moments may help, but it does not solve the proble
 
 The same [evidence comparison]({{ '/when-evidence-beats-multiplicity/' | relative_url }}) applies regardless of whether the candidates were produced by a simulator or a natural fluctuation.
 
+Another coherent day moves probability away from hypotheses that expected only a convincing present. It need not move probability away from all simulations.
+
 [^boltzmann]: Sean M. Carroll, [“Why Boltzmann Brains Are Bad”](https://arxiv.org/abs/1702.00850) (2017), develops the case that a cosmology dominated by observers arising from fluctuations fails as a successful account of our orderly data.
