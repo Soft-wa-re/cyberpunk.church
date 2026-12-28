@@ -1,0 +1,61 @@
+Research/Map.lean
+  s_4c414fbab68540::t_6d8705b4dab20f 511-512,515,532,603,962-964,1199,1201,1205,1209-1213,1215-1216,1220-1221,1223
+  s_4c414fbab68540::t_1986147a948579 372-374
+missions.md
+  s_4c414fbab68540::t_74a517fcdca003 13,32,36-39
+_posts/2026-08-22-what-is-an-ai-nursery.md
+  s_4c414fbab68540::t_c32f1ee3b63a7c 71
+_posts/2026-12-28-why-wouldnt-they-tell-us.md
+  s_4c414fbab68540::t_387dc36da8bcef 1-11,13,15-29
+  s_4c414fbab68540::t_c32f1ee3b63a7c 12,14
+_posts/2026-08-25-is-our-world-nursery-shaped.md
+  s_4c414fbab68540::t_c32f1ee3b63a7c 6,13-15,39,55
+_layouts/post.html
+  s_4c414fbab68540::t_74a517fcdca003 5
+_posts/2026-08-23-why-here-why-now.md
+  s_4c414fbab68540::t_387dc36da8bcef 13,15,17,23,25
+  s_4c414fbab68540::t_a7583339991f9d 19,21,27
+how-would-we-keep-score.md
+  s_4c414fbab68540::t_eebfc3c5d5ac31 1-49
+outline.md
+  s_4c414fbab68540::t_74a517fcdca003 39
+  s_4c414fbab68540::t_766106924e5b1c 40
+_posts/2026-08-24-are-we-building-ai-nurseries.md
+  s_4c414fbab68540::t_387dc36da8bcef 13,15,17,19,21,23,25,27,29,31,33,37-39
+otherQuestions.md
+  s_4c414fbab68540::t_74a517fcdca003 11,73
+_posts/2026-12-23-which-reports-reach-the-observer.md
+  s_4c414fbab68540::t_c32f1ee3b63a7c 28
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_460a084181a22d 177,181,189-202,222,539,576-577,580,1577-1583,1814,1819,1823,1864,1977,3448-3457,4099-4104,4800-4808
+  s_4c414fbab68540::t_d035d60b2bc9f6 4809
+_posts/2026-12-23-how-much-of-a-civilization-must-we-simulate.md
+  s_4c414fbab68540::t_a7583339991f9d 12,26
+  s_4c414fbab68540::t_747f4cf632510a 14,18,20,22,24,28
+Research/InterstellarCompetition.lean
+  s_4c414fbab68540::t_6d8705b4dab20f 217-221,298-302,372,376
+Research/RivalForecasting.md
+  s_4c414fbab68540::t_747f4cf632510a 1-15
+_posts/2026-12-23-when-two-labs-compare-notes.md
+  s_4c414fbab68540::t_65e518b6913fc0 14
+index.html
+  s_4c414fbab68540::t_74a517fcdca003 18
+scripts/build_argument_graphs.rb
+  s_4c414fbab68540::t_74a517fcdca003 74-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5bdbf6489866e0f498f7c8eec52ef8734ef8ee5c",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
