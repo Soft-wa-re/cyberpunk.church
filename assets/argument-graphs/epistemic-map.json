@@ -474,7 +474,7 @@
     "repeating-pasts"],
    "id": "the-island-universe",
    "description":
-   "Whether our reachable world could be the whole island, with more distant places supplied as scenery."},
+   "Whether conscious experience could determine which histories a created world has to compute, and what later records would require."},
   {"title": "The Architecture of Many Worlds",
    "nodes":
    ["quantum-architecture-conjecture",
@@ -2952,15 +2952,15 @@
    "Identity and swap agree whenever both input bits agree. Only identity splits on the full input domain. Agreement on the observed input domain can conceal a coupling that a wider set of interventions would expose.",
    "article": "the-island-universe"},
   {"type": "hypothesis",
-   "title": "Only places inhabitants can reach might be simulated as places",
+   "title": "Conscious experience might determine which histories are computed",
    "id": "reachable-world-scenery",
    "epistemics":
    {"status": "open",
     "cruxes":
-    ["Which accessible experiment could expose a mismatch between earlier observations and what a later visit supplies?"],
+    ["How much unresolved history can a new experience require, and when is preserving those alternatives cheaper than running their dynamics in detail?"],
     "confidence": "low"},
    "body":
-   "In this proposal the island includes everywhere people or probes can travel. Places they can only observe are represented through signals and other effects. New journeys test whether the new measurements agree with the old records. If a bounded model and an extended model agree on every accessible test, those tests cannot distinguish their scope."},
+   "A created world could start from a common state with memories and records. Its operator would retain a quantum description of weighted continuations and supply a compatible history as outcomes enter conscious experience. Deferred details must remain compatible with earlier records and the statistics of joint observations. The cost of carrying the quantum description and supplying compatible histories is open."},
   {"type": "conclusion",
    "title": "Repeated labels may be insufficient to resume a world",
    "proofs":
@@ -4653,7 +4653,7 @@
   {"type": "explains",
    "to": "reachable-world-scenery",
    "note":
-   "The projected-update example illustrates agreement on all accessible tests under its deterministic assumptions. It does not show that our world has a travel boundary.",
+   "The deterministic checkpoint example illustrates a constraint on deferred computation. A new observation can require information an earlier description omitted.",
    "id": "checkpoint-sufficiency-explains-reachable-world-scenery",
    "from": "checkpoint-sufficiency"},
   {"type": "explains",
