@@ -1900,7 +1900,7 @@
     "confidence": "medium",
     "belief": {"value": "Substantial objection", "type": "qualitative"}},
    "body":
-   "Billions of galaxies, long lifeless eras, inaccessible detail, mass extinction, and immense suffering look costly or unnecessary for developing minds on one planet."},
+   "Billions of galaxies, long lifeless eras, inaccessible detail, mass extinction, and immense suffering look costly or unnecessary for developing minds on one planet. Apparent excess counts against the Nursery account until it explains what a smaller world would lose or why inhabitants would see this scale. Silence about size leaves the objection unanswered."},
   {"type": "conclusion",
    "title": "Compatibility is not evidence",
    "id": "compatibility-not-evidence",
@@ -1923,7 +1923,7 @@
     {"value": "Worth investigating; low current confidence",
      "type": "qualitative"}},
    "body":
-   "Rising capability can create strong incentives for joint development, evaluation, and gated deployment. Current AI practice supports those causal pressures, while known features of our world remain well explained by natural development and other alternatives."},
+   "Rising capability can create strong incentives for joint development, evaluation, and gated deployment. Current AI practice supports those causal pressures. Known features of our world remain well explained by natural development and other alternatives, and the Nursery still owes an account of the apparent excess scale."},
   {"type": "conclusion",
    "title": "Track claims, alternatives, cruxes, and predictions separately",
    "id": "evidence-ledger",
@@ -2316,7 +2316,7 @@
    "id": "checkpoint-savings",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "Both schedules pay for the same N continuations, which can have different costs. Sharing saves work exactly when overhead is below the work avoided by removing N−1 prefix executions. A budget admits only the shared schedule exactly when there are strict savings.",
+   "The shared schedule assumes a copyable classical checkpoint. Both schedules pay for the same N continuations, which can have different costs. Sharing saves work exactly when overhead is below the work avoided by removing N−1 prefix executions. A budget admits only the shared schedule exactly when there are strict savings.",
    "article": "the-price-of-another-world"},
   {"type": "hypothesis",
    "title": "Will cheaper simulations actually run more often?",
@@ -2453,12 +2453,12 @@
    "epistemics":
    {"status": "accepted",
     "premises":
-    "Useful operation costs, live-state demands, and device densities are scenario inputs; their physical attainability is open.",
+    "Useful operation costs, live-state demands, and device densities are scenario inputs. Sustaining the mass-conversion rate also requires heat rejection at the assumed power.",
     "empiricalSupport":
     "Measured solar luminosity and hardware benchmarks anchor parts of the scenario. No planet simulation at either specified workload has been demonstrated.",
     "confidence": "high"},
    "body":
-   "A conditional thousand-year growth projection is capped by useful work per joule and available power. With separately specified live-state budgets the worked coarse model fits, while the worked direct quantum discretization exceeds both budgets. The arithmetic takes workload sizes, efficiency and accessible hardware as premises.",
+   "A conditional thousand-year growth projection is capped by useful work per joule and available power. With separately specified live-state budgets the worked coarse model fits, while the worked direct quantum discretization exceeds both budgets. The checked arithmetic takes workload sizes, efficiency and accessible hardware as premises. The article separately estimates ideal heat rejection and compares the assumed energy costs with the Landauer limit for irreversible erasure.",
    "article": "can-a-solar-system-simulate-a-planet"},
   {"type": "conclusion",
    "title": "Reusable checkpoints can pay for a costly simulated setup",

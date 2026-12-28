@@ -48,10 +48,10 @@ The Alignment Nursery has a better answer than a pure examination story. [If a r
 
 That improves the economics without explaining every apparent cost. A joint process could still be far smaller, shorter, and less cruel than our universe appears to be. Selective simulation, physical construction, or a generative history may reduce the cost, but each adds assumptions.
 
-Under naturalism, the wider universe is not an educational expense. It is simply the process that produced our local conditions. Apparent excess would count against a Nursery model that predicts a substantially smaller world. Evaluating the objection requires a model of how much scale the creator needs and what it costs.
+Under naturalism, the wider universe is simply the process that produced our local conditions. A Nursery has an extra burden. [The apparent excess scale counts against it until it explains why a world like this is needed.](#argument-map?node=excess-world){:.mapped-claim} A model can meet that burden by showing what a smaller world would lose, or by explaining why inhabitants would see this much scale even if the creator only had to build a small part. A model that says nothing about size still owes that explanation. It gives us no likelihood to assign to the scale we see, and no answer to the objection.
 
 ## What would discriminate?
 
 A consequential gate would be informative if the hypothesis specified in advance which access is withheld, which safety evidence governs it, and why ordinary development or a different simulated purpose would rarely produce that pattern. A result from our own AI evaluations can update the [engineering mechanism]({{ '/are-we-building-ai-nurseries/' | relative_url }}), while that likelihood comparison addresses the origin claim.
 
-[The familiar features of our world do little to distinguish a Nursery from its rivals.](#argument-map?node=current-verdict){:.mapped-claim} Familiar development and social stakes have competing explanations. The apparent scale of the world remains an open cost question.
+[The familiar features of our world do little to distinguish a Nursery from its rivals.](#argument-map?node=current-verdict){:.mapped-claim} Familiar development and social stakes have competing explanations. The apparent scale of the world remains a reason to doubt the Nursery account.

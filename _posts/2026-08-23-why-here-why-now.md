@@ -28,6 +28,14 @@ The powerful move is to treat our position as data.
 
 We should do the same with the Nursery. Define the strict mechanism, locate ourselves within it, and say what observations should change it.
 
+The Alignment Nursery mechanism is:
+
+1. [greater capability and access raise the cost of unsafe deployment](#argument-map?node=capability-risk){:.mapped-claim};
+2. rising risk justifies greater investment in development and assurance;
+3. a rich environment can develop a mind and reveal its behavior at the same time;
+4. evaluation awareness creates pressure for increasingly realistic tests;
+5. wider freedom or access remains gated on a safety case.
+
 Our timing gives us a chance to observe the [proposed engineering mechanism]({{ '/what-is-an-ai-nursery/' | relative_url }}) as it develops. Natural technological development can also produce an AI frontier. To make this timing evidence about our origin, we'd need the expected timing of artificial-mind creation under each hypothesis and a rule for which observers are likely to notice it. Without both, the apparent coincidence supplies no likelihood comparison.
 
 ## Why don't we know?

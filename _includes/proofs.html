@@ -1,6 +1,6 @@
 {% if include.names.size > 0 %}
   <h2 id="proofs">Inspect the mathematics</h2>
-  <p>Lean checks each statement under its stated assumptions. Expand a result to read its complete proof.</p>
+  <p>Expand a result to read its complete proof.</p>
   {% for name in include.names %}
     {% assign proof = site.data.library.proofs[name] %}
     <details class="proof" id="{{ name }}">

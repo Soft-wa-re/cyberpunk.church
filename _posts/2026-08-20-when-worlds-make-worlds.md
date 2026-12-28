@@ -62,7 +62,7 @@ m_(n+1) = m_n K
 
 [Descendants may produce further descendants, so a census across depths adds the mass of each generation.](#argument-map?node=recursive-observer-reproduction){:.mapped-claim}
 
-In a finite, stationary toy model, the standard spectral-radius test gives a dividing line for the full matrix series. Our Lean results concern finite generations and finite-depth bounds.
+In a finite, stationary toy model, the standard spectral-radius test gives a dividing line for the full matrix series. Our results checked in Lean cover finite generations and finite-depth bounds.
 
 ```text
 spectral radius(K) < 1  -> I + K + K^2 + ... converges
@@ -80,7 +80,7 @@ Real models may have changing resources, nonstationary civilizations, finite lif
 
 Imagine each world takes one unit of capacity and exactly replaces itself. The old world hands its capacity to the new one. Every generation fits in the same machine. If running each world also spends one unit of work, the total work after a thousand generations is a thousand units. The capacity was reusable. The work was consumed afresh.
 
-[Lean gives a bound on the total when work demand strictly contracts.](#argument-map?node=cumulative-reproduction-work){:.mapped-claim} If each generation costs at most a fixed fraction *q* of the previous one, with *q* below one, the sum through any finite depth is at most the starting demand divided by *1 − q*. Starting with ten units and retaining at most four fifths at each step caps the total at fifty units. In the [two-type model]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}), strict slack in the cross-type budget lets us construct positive rational weights with a common contraction factor.
+If each generation costs at most a fixed fraction *q* of the previous one, with *q* below one, [the sum through any finite depth is at most the starting demand divided by *1 − q*.](#argument-map?node=cumulative-reproduction-work){:.mapped-claim} Starting with ten units and retaining at most four fifths at each step caps the total at fifty units. In the [two-type model]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}), strict slack in the cross-type budget lets us construct positive rational weights with a common contraction factor.
 
 This prices work when the weights already account for the work each active unit uses over its generation. A capacity weight can measure memory or occupied hardware instead. To turn it into work, we must account for how long each generation runs and what it consumes while it runs. Counting observers requires a further conversion.
 

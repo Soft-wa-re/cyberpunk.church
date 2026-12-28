@@ -49,13 +49,13 @@ Imagine two different accounts of the shared machine. In one it implements two l
 
 Both descriptions give us one execution and two paths. A rule looking only at those numbers cannot return two different answers.
 
-We can [carry an extra count of distinct positions](#argument-map?node=represented-positions){:.mapped-claim} with each execution. When two groups merge, add their counts. When a group is genuinely duplicated, give the duplicate as many fresh positions as the original. Lean verifies that merging preserves the total and duplication doubles it, assuming disjoint groups.
+We can [carry an extra count of distinct positions](#argument-map?node=represented-positions){:.mapped-claim} with each execution. When two groups merge, add their counts. When a group is genuinely duplicated, give the duplicate as many fresh positions as the original. For disjoint groups, merging preserves the total and duplication doubles it.
 
 The hard part has moved. **What makes a position distinct before anyone writes a number on it?** Two output addresses are easy to manufacture. We still need an independent account of when they stand for two experiences.
 
 ## What a shared archive must keep
 
-Imagine eight laboratories each leave a one-bit result for a later reader. We require the archive to answer a query at any of the eight addresses with no access to the original runs or to other records. Suppose all 256 joint result patterns are possible. Any two patterns that differ at one address must give different saved states, since the reader could ask for exactly that address. [Lean checks that eight storage bits are necessary in this example and sufficient in the general model with one bit per independent result.](#argument-map?node=independent-record-capacity){:.mapped-claim}
+Imagine eight laboratories each leave a one-bit result for a later reader. We require the archive to answer a query at any of the eight addresses with no access to the original runs or to other records. Suppose all 256 joint result patterns are possible. Any two patterns that differ at one address must give different saved states, since the reader could ask for exactly that address. [Eight storage bits are necessary and sufficient here. In general, the archive needs one bit per independently variable result.](#argument-map?node=independent-record-capacity){:.mapped-claim}
 
 If every laboratory always reports the same shared bit, the eight addresses can all read one saved bit. Even physically separate laboratory runs could produce perfectly correlated results. The count of admissible joint patterns, rather than the number of places that can read one, sets the bound here. This is the elementary counting interpretation of bits in information theory. [Shannon](https://www.princeton.edu/~wbialek/rome/refs/shannon_48.pdf)
 
