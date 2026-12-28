@@ -1,0 +1,50 @@
+_posts/2026-12-23-why-arent-we-in-the-populated-era.md
+  s_4c414fbab68540::t_b964b6d2df818f 10,18
+  s_4c414fbab68540::t_58fd231fa4419b 12,14,16,20,22,24,26,28,30
+_posts/2026-08-21-the-differential-multiplicity-principle.md
+  s_4c414fbab68540::t_ec30b30a9173ac 17,25,27,29,31
+  s_4c414fbab68540::t_d2736d92da0e20 23
+  s_4c414fbab68540::t_b964b6d2df818f 15
+  s_4c414fbab68540::t_fbcf4322afaa43 16
+Research/GrowingPopulationsAndReportingDelays.md
+  s_4c414fbab68540::t_58fd231fa4419b 1-9
+Research/README.md
+  s_4c414fbab68540::t_d2736d92da0e20 85
+  s_4c414fbab68540::t_b964b6d2df818f 134
+  s_4c414fbab68540::t_58fd231fa4419b 83-84,86-125
+  s_4c414fbab68540::t_6d78765262af24 135
+Research/Cosmology.lean
+  s_4c414fbab68540::t_d2736d92da0e20 96,99,403-404,442
+missions.md
+  s_4c414fbab68540::t_95d3c80abf5268 13
+_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md
+  s_4c414fbab68540::t_58fd231fa4419b 12,14,16,18,20,24
+  s_4c414fbab68540::t_b964b6d2df818f 22
+_posts/2026-12-23-when-two-labs-compare-notes.md
+  s_4c414fbab68540::t_95d3c80abf5268 12,14,16,24,30,34,36
+  s_4c414fbab68540::t_ec30b30a9173ac 22,32
+  s_4c414fbab68540::t_b964b6d2df818f 20
+_posts/2026-12-23-when-evidence-beats-multiplicity.md
+  s_4c414fbab68540::t_95d3c80abf5268 12,14,16-18,22
+  s_4c414fbab68540::t_b964b6d2df818f 10
+Research/Map.lean
+  s_4c414fbab68540::t_d2736d92da0e20 194,196-197
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_a361fd88f5c574 357,365,468,1265-1269,1278,2690,2693
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6a0879f7eb66e4168b728ed9aa239753ac5509c9",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
