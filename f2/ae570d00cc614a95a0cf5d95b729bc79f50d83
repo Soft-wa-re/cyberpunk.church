@@ -1,0 +1,39 @@
+outline.md
+  s_4c414fbab68540::t_48fe912d883074 15,37
+  s_4c414fbab68540::t_1ba5fd6a4be312 38
+README.md
+  s_4c414fbab68540::t_48fe912d883074 5
+Research/Map.lean
+  s_4c414fbab68540::t_48fe912d883074 1265-1284
+_posts/2026-12-28-where-should-we-expect-to-be.md
+  s_4c414fbab68540::t_3b2619af6ba6af 1-20,22-26,28-34,36-37
+  s_4c414fbab68540::t_d1d94b410de7ff 21
+  s_4c414fbab68540::t_48fe912d883074 27,35
+review-notes.md
+  s_4c414fbab68540::t_48fe912d883074 3-4
+index.html
+  s_4c414fbab68540::t_d1d94b410de7ff 12
+  s_4c414fbab68540::t_48fe912d883074 10-11,13,15-16
+missions.md
+  s_4c414fbab68540::t_48fe912d883074 39
+_data/library.json
+  s_4c414fbab68540::t_cd992a220f3454 306,829,1273,1319
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_efb371e66e5a9c 250-271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f2ae570d00cc614a95a0cf5d95b729bc79f50d83",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
