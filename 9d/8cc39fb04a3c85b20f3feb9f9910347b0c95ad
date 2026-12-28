@@ -1,0 +1,30 @@
+_posts/2026-12-23-how-many-times-did-yesterday-happen.md
+  s_4c414fbab68540::t_dcd925aa94cfe8 10
+_posts/2026-08-22-what-is-an-ai-nursery.md
+  s_4c414fbab68540::t_dcd925aa94cfe8 13-19
+_posts/2026-08-19-simulation-is-a-relationship.md
+  s_4c414fbab68540::t_dcd925aa94cfe8 14,40
+  s_4c414fbab68540::t_c5572b95e8bd61 41
+_posts/2026-08-14-where-is-everybody.md
+  s_4c414fbab68540::t_dcd925aa94cfe8 42-43
+_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md
+  s_4c414fbab68540::t_dcd925aa94cfe8 46-47
+_posts/2026-08-20-when-worlds-make-worlds.md
+  s_4c414fbab68540::t_dcd925aa94cfe8 14-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9d8cc39fb04a3c85b20f3feb9f9910347b0c95ad",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
