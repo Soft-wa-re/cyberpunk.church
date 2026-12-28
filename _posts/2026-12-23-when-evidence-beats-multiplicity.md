@@ -38,7 +38,7 @@ Now take an observation with likelihood one under the first model and one quarte
 
     4/5 × 3/4 = 3/5
 
-[The ceiling moved because the model weights moved.](#argument-map?node=posterior-weight){:.mapped-claim} This is our example with different likelihoods. Kipping's existence-only comparison uses equal likelihoods.
+Only the first model contains simulated observers. Even if every observer in it were simulated, the overall share could reach only that model’s weight. [That upper limit, or ceiling, rose from one half to four fifths when the evidence changed the model weights.](#argument-map?node=posterior-weight){:.mapped-claim} This is our example with different likelihoods. Kipping's existence-only comparison uses equal likelihoods.
 
 The example supplies both likelihoods and the within-model weights. For an application, derive both from the same observation protocol so each piece of evidence enters the update once.
 

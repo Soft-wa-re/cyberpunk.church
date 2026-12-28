@@ -2316,7 +2316,7 @@
    "id": "checkpoint-savings",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "Both schedules pay for the same N continuations, which can have different costs. Sharing saves work exactly when overhead is below the work avoided by removing N−1 prefix executions. A budget admits only the shared schedule exactly when there are strict savings.",
+   "The shared schedule assumes a copyable classical checkpoint. Both schedules pay for the same N continuations, which can have different costs. Sharing saves work exactly when overhead is below the work avoided by removing N−1 prefix executions. A budget admits only the shared schedule exactly when there are strict savings.",
    "article": "the-price-of-another-world"},
   {"type": "hypothesis",
    "title": "Will cheaper simulations actually run more often?",
