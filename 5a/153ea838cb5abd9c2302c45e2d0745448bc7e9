@@ -1,0 +1,29 @@
+missions.md
+  s_4c414fbab68540::t_b6dcb0a9a41eb8 12
+outline.md
+  s_4c414fbab68540::t_b6dcb0a9a41eb8 15
+Research/Cosmology.lean
+  s_4c414fbab68540::t_b6dcb0a9a41eb8 204-205,207,369,440
+_posts/2026-12-23-the-island-universe.md
+  s_4c414fbab68540::t_d6a7e742aecd92 4,11,13,15,17,23,25,27,29,33
+  s_4c414fbab68540::t_2dd8e5b72938e0 19,21
+  s_4c414fbab68540::t_c79dcc94b99c63 31
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_6ccb5a077247f1 477,2955,2960,2963,4656
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5a153ea838cb5abd9c2302c45e2d0745448bc7e9",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
