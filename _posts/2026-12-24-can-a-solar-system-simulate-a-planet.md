@@ -31,9 +31,34 @@ A **solar-powered** installation retains the Sun and intercepts its luminosity o
 
 A **mass-conversion** installation spends some of the system's mass itself. Its full rest-energy stock is about 1.8 × 10<sup>47</sup> joules. Spending that entire stock uniformly over a thousand years would average 5.7 × 10<sup>36</sup> watts, or 5.7 × 10<sup>54</sup> operations per second at the illustrative 10<sup>−18</sup> joules per operation. This is an extreme arithmetic ceiling for that efficiency. Spending the entire stock leaves no matter for the computer. For an explicit split, spend 10% of the stock over the millennium and assign the other 90% to infrastructure. Even with perfect mass-to-usable-energy conversion, that gives 5.7 × 10<sup>53</sup> operations per second and about 1.8 × 10<sup>30</sup> kilograms for hardware. This scenario replaces the solar-powered case. It consumes a finite stock, while Lloyd's bound concerns energy participating in computation at a given time.
 
+### Where does the heat go?
+
+Here is an idealized heat estimate. Assume the installation runs steadily, its usable power ultimately becomes heat on site, and perfect blackbody surfaces radiate into cold space. The Stefan–Boltzmann law gives the required emitting area as power divided by σ times temperature to the fourth power. Count both sides if both can radiate freely. [NASA on blackbody radiation](https://ntrs.nasa.gov/api/citations/19990024831/downloads/19990024831.pdf#page=8)
+
+| Power to reject | Emitting area at 300 K | Temperature with the sunlight case's emitting area |
+| --- | ---: | ---: |
+| Full sunlight, 3.83 × 10<sup>26</sup> W | 8.3 × 10<sup>23</sup> m² | 300 K |
+| 10% mass conversion, 5.7 × 10<sup>35</sup> W | 1.2 × 10<sup>33</sup> m² | 59,000 K |
+| Full-stock thought experiment, 5.7 × 10<sup>36</sup> W | 1.2 × 10<sup>34</sup> m² | 105,000 K |
+
+At 300 K the 10% scenario needs about 1.5 billion times the sunlight case's emitting area. The hot figures are radiator temperatures under the same-area assumption. Keeping the computer cooler while rejecting heat at those temperatures would require a separate heat-transport and power budget. Directing useful energy out of the installation would change the on-site heat load. The mass stock therefore gives a ceiling on supplied power. Reaching it as sustained computing throughput requires somewhere for that power to go.
+
+### Can an operation use that little energy?
+
+Landauer's limit at 300 K is about 2.9 × 10<sup>−21</sup> joules for irreversibly erasing one independent unknown bit in an ideal reset. A useful operation may erase several bits, a fraction of a bit on average, or none. The comparison below gives erasure the whole energy budget. Real hardware has other costs too. [Bérut et al. on Landauer's limit](https://www.nature.com/articles/nature10872)
+
+| Energy per useful operation | How much irreversible erasure that energy buys at 300 K |
+| --- | ---: |
+| 10<sup>−12</sup> J | 3.5 × 10<sup>8</sup> bits |
+| 10<sup>−18</sup> J | 350 bits |
+| 10<sup>−24</sup> J | About one bit per 2,900 operations |
+| 5.7 × 10<sup>−32</sup> J, the direct-quantum power target below | About one bit per 50 billion gates |
+
+Reversible computing would have to keep irreversible erasure below those rates while still delivering the required work. It can recover scratch space by undoing intermediate calculations, at a cost in extra work or retained state. If you instead budget one irreversible bit reset per operation, the two lowest energy figures require reset temperatures of about 0.10 K and 6 nanokelvin, respectively, even before other costs. Cooling the reset stage shifts the heat-rejection problem. Refrigeration draws power and colder radiators of the same area reject less heat. These comparisons show how much the aggressive efficiencies demand. They leave the cost of an actual reversible or cooled computer open. [Bennett on reversible computation](https://www.cs.princeton.edu/courses/archive/fall06/cos576/papers/bennett73.html)
+
 ## What fits at real time?
 
-**A modeled civilization.** An Earth-sized surface has about 5.1 × 10^8 square kilometers. At one square kilometer per horizontal cell and 100 vertical layers, an illustrative environmental grid has about 5 × 10<sup>10</sup> cells. At 10^4 operations per cell per ten-second update, it uses about 5 × 10<sup>13</sup> operations per simulated second. This grid alone does not model biology, chemistry, cities, or what a microscope sees. Give ten billion modeled people a separate budget of 10<sup>18</sup> operations per person per second, for 10<sup>28</sup> in total. Whole-brain-emulation estimates depend heavily on the chosen level of detail. Here the per-person number is an input, and whether any given model produces conscious experience is open. [NASA surface area](https://science.nasa.gov/moon/by-the-numbers/) · [Sandberg and Bostrom’s emulation roadmap](https://ora.ox.ac.uk/objects/uuid%3Aa6880196-34c7-47a0-80f1-74d32ab98788)
+**A modeled civilization.** An Earth-sized surface has about 5.1 × 10<sup>8</sup> square kilometers. At one square kilometer per horizontal cell and 100 vertical layers, an illustrative environmental grid has about 5 × 10<sup>10</sup> cells. At 10<sup>4</sup> operations per cell per ten-second update, it uses about 5 × 10<sup>13</sup> operations per simulated second. This grid alone does not model biology, chemistry, cities, or what a microscope sees. Give ten billion modeled people a separate budget of 10<sup>18</sup> operations per person per second, for 10<sup>28</sup> in total. Whole-brain-emulation estimates depend heavily on the chosen level of detail. Here the per-person number is an input, and whether any given model produces conscious experience is open. [NASA surface area](https://science.nasa.gov/moon/by-the-numbers/) · [Sandberg and Bostrom’s emulation roadmap](https://ora.ox.ac.uk/objects/uuid%3Aa6880196-34c7-47a0-80f1-74d32ab98788)
 
 Price the complete hypothetical workload at a round 10<sup>30</sup> useful operations per second and 10<sup>27</sup> live classical bits, allowing substantial headroom above those two examples. If the installation supplies 10<sup>30</sup> usable classical bits and the solar-powered rate above, one such model fits. The arithmetic maximum is 1,000 simultaneous worlds, limited by the assumed storage provision. That maximum assumes perfectly divisible capacity and no sharing or scheduling effects. Under the twenty-year doubling trajectory the rate budget at year 1,000 would be about 1.1 × 10<sup>33</sup>, still enough for this particular workload. At the fifty-year rate the projection would fall short.
 
@@ -57,4 +82,4 @@ Suppose a researcher wants variants of the same industrial transition. A reusabl
 
 For a model with a classical saved state, branching from a checkpoint is a meaningful option. An arbitrary unknown quantum state cannot simply be cloned into independent branches. The uncertain part must be re-prepared, recomputed, or retained in an architecture that supplies the required experiments. Charge those costs before claiming the saving. [Wootters and Zurek on no-cloning](https://www.nature.com/articles/299802a0)
 
-**My answer for one planet:** the Solar System can afford the priced coarse world in this scenario. The direct quantum Earth at the selected resolution misses the priced budgets even with ideal scalable quantum hardware. The most productive unknown is how far we can lower the workload while preserving the observations and interventions the inhabitants need. The checkpoint gives a strong reason to build a model if it clears that test.
+**My answer for one planet:** the priced coarse world fits the illustrative throughput and memory budgets. Sustaining those budgets also requires engineering the power supply and heat rejection. The direct quantum Earth at the selected resolution already misses the priced budgets, and the mass-conversion heat load makes the power-only estimate more generous still. The most productive unknown is how far we can lower the workload while preserving the observations and interventions the inhabitants need. The checkpoint gives a strong reason to build a model if it clears that test.

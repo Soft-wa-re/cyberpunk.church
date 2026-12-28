@@ -15,9 +15,9 @@ def nodes : List Node := [
   { id := "solar-simulation-capacity", type := .conclusion,
     article? := some "can-a-solar-system-simulate-a-planet",
     title := "Planet capacity depends on the workload and the resource that runs out first",
-    body := "A conditional thousand-year growth projection is capped by useful work per joule and available power. With separately specified live-state budgets the worked coarse model fits, while the worked direct quantum discretization exceeds both budgets. The arithmetic takes workload sizes, efficiency and accessible hardware as premises.",
+    body := "A conditional thousand-year growth projection is capped by useful work per joule and available power. With separately specified live-state budgets the worked coarse model fits, while the worked direct quantum discretization exceeds both budgets. The checked arithmetic takes workload sizes, efficiency and accessible hardware as premises. The article separately estimates ideal heat rejection and compares the assumed energy costs with the Landauer limit for irreversible erasure.",
     epistemics := { status := .accepted, confidence := .high,
-                    premises? := some "Useful operation costs, live-state demands, and device densities are scenario inputs; their physical attainability is open.",
+                    premises? := some "Useful operation costs, live-state demands, and device densities are scenario inputs. Sustaining the mass-conversion rate also requires heat rejection at the assumed power.",
                     empiricalSupport? := some "Measured solar luminosity and hardware benchmarks anchor parts of the scenario. No planet simulation at either specified workload has been demonstrated." },
     proofs? := some [
       ⟨``Research.simultaneousWorldsExact, .abstraction, "Combine live-state and throughput limits for identical workloads"⟩,
