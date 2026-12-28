@@ -1,0 +1,22 @@
+Research/Identifiability.md
+  s_4c414fbab68540::t_39d45876e55e47 49-57
+_posts/2026-12-23-when-two-labs-compare-notes.md
+  s_4c414fbab68540::t_39d45876e55e47 12,14,16,20,22,24,30,32,34,36,38,40,42
+  s_4c414fbab68540::t_9582a2a0678ee0 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a749fb59ec8be5c3102a9292b1a5bdf005935501",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
