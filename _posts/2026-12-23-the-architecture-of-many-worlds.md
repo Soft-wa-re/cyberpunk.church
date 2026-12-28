@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Architecture of Many Worlds"
-description: "Could the quantum structure we observe be shared by realities with different laws and histories?"
+description: "If only some quantum histories are pursued, could we tell from inside?"
 section: "The Architecture of Reality"
 order: 3
 argument_graph: epistemic-map
@@ -10,30 +10,24 @@ argument_graph_view: the-architecture-of-many-worlds
 
 Imagine a photon approaching two paths through a balanced interferometer. Each path would be equally likely if we measured which one it took. Leave the paths coherent and bring them back together, and changing the relative phase can send the photon to a different detector. The list of paths stayed the same. What changed was how their contributions combined.
 
-That gives us a question about reality itself. Could the way alternatives combine be shared by worlds with very different physical laws and histories?
+If quantum probabilities are a catalogue of possible next histories and only some are ever pursued, could our measurements tell us from inside?
 
-## The quantum structure we observe
+The interferometer shows where the catalogue has to start. Before a route leaves a record, [the two paths can still combine](#argument-map?node=phase-memory){:.mapped-claim}. Treat them as two separate histories at that point and the change in the detector pattern goes missing. Let a device record the route without absorbing the photon. Once the two routes leave perfectly distinguishable records, the interference disappears from the image made by the photons alone. If the experiment can undo that interaction and bring the paths back together, treating them as separate can fail again. For this proposal, the options are histories with records that stay distinct for the experiments we can do. [Gell-Mann and Hartle on persistent records]({{ '/research/gell-mann-hartle-1998/' | relative_url }})
 
-Interference makes the relative phase of alternatives observable when they can be recombined. [Our two-mode example](#argument-map?node=phase-memory){:.mapped-claim} shows the distinction with two rational amplitudes. The second mixing can give different results even when the intermediate intensities agree. The example illustrates one feature of quantum theory in a finite model.
+## Choosing the next history
 
-The same theory accounts for conditions in which interference becomes hard to see. When different outcomes leave distinguishable records in an apparatus and its surroundings, experiments without access to those records can lose sensitivity to the relative phase. An experiment that can undo the relevant interactions coherently may recover it. In [Everett's account as developed by Wallace]({{ '/research/wallace-2012/' | relative_url }}), [stable records help define effectively separate histories within a single evolving quantum state](#argument-map?node=emergent-branches){:.mapped-claim}. Their separation is approximate and depends on whether later interactions can bring the alternatives back together. This picture supplies no unique count of branches or general way to read their records side by side. [Gell-Mann and Hartle on persistent records]({{ '/research/gell-mann-hartle-1998/' | relative_url }})
+Here is the speculation. Given the current state and the experiment being done, quantum mechanics gives weights for the possible next records. Think of those weighted options as a catalogue. An operator pursues one continuation, its events leave a record, and the resulting state supplies the next catalogue. If the operator wants two versions, it has to pursue both. The unpursued histories are never run, so nobody lives in them.
 
-## The laws and history of this world
+[Someone might use such a world to explore variations on a history](#argument-map?node=worlds-as-history-search){:.mapped-claim}. Start a river town on the same morning before a storm and follow one history in which the river overtops its banks and another in which it stays below them. The point is to see whether the town’s warning system reaches the people who need it in either case. Each history the operator studies has to be run far enough for those consequences to occur.
 
-Even in the interferometer, quantum theory leaves work to the particular physical model. The setup determines the phases the paths accumulate and which detector clicks are possible. At the scale of a world, the degrees of freedom, their interactions, and the state they start in matter in the same way. A shared rule for combining alternatives does not specify the particles, forces, or cosmic history we observe.
+There is also a reason to stop. Imagine an instrument on a distant rock that records a random result but never sends a signal, has no effect anyone can measure, and will never be visited. An operator could skip calculating that record. If a later probe can retrieve it, or some effect of it has already reached someone, the operator has something to account for. A record can be spared only while its absence makes no difference to what the inhabitants can find out.
 
-The [sum-over-histories formulation](#argument-map?node=quantum-history-space){:.mapped-claim} makes the distinction visible. The dynamics and boundary conditions determine the contributions from possible trajectories. The quantum rules tell us how those contributions enter a prediction. Different choices of dynamics can use the same formalism. A path contributing to a calculation also need not leave any distinct record. [Feynman's formulation of nonrelativistic quantum mechanics](https://doi.org/10.1103/RevModPhys.20.367)
+In [Everett’s account]({{ '/research/wallace-2012/' | relative_url }}), [the branches are parts of one evolving quantum state](#argument-map?node=emergent-branches){:.mapped-claim}. Every branch happens, including the ones from which we receive no record. The catalogue proposal changes that commitment. Only the histories actually pursued happen. Following one trajectory is familiar as a calculation for some quantum systems. In that use, [Daley’s method](https://arxiv.org/pdf/1405.6694#page=10) samples from the probabilities the model already gives. An operator that prefers some results would be adding a rule of its own.
 
-## Could the structure extend to other realities?
+## What would the records show?
 
-[Our conjecture is that quantum structure could be a general architecture of alternative possible histories across realities with different dynamics.](#argument-map?node=quantum-architecture-conjecture){:.mapped-claim} The proposal is stronger than the idea that a world admits many paths. A classical probability model already does that. The question is whether rules for composing systems and combining alternatives, including the possibility of interference and of stable records, are shared more widely than the particular laws we observe.
+Suppose a detector should record left and right equally often. An operator pursues every left outcome and only half the right outcomes. If each pursued run contributes one observed result, we should see about two left records for every right one over many trials. We could compare that ratio with the equal odds predicted for the apparatus. The same reasoning applies if the bias only shows up when two sets of results are compared.
 
-Everettian branches are alternatives within a specified quantum model. Worlds with different fundamental dynamics are a different kind of alternative. Even if their dynamics shared quantum structure, the conjecture would leave open which worlds exist, whether any are causally related, and whether there is a probability measure over them. Evidence from our world motivates the comparison. Extending the structure beyond it remains conjectural.
+A choice could escape notice if it preserves the odds of every record we can obtain, including combinations of records and the results of experiments we choose after seeing earlier ones. An operator who selects on a feature nobody can access could leave that evidence unchanged, provided the feature also has no effect on those odds. Keeping the single-detector totals even would be too little if the paired records still gave the choice away.
 
-## The Creators and the Created
-
-For **the Creators**, a shared architecture would change the question of what a civilization could bring into existence. It might be able to vary interactions and starting conditions while the rules for composing alternatives carry over. Which descendants it could actually realize would still depend on its causal reach, resources, and the means by which it brings a world into being. [When Worlds Make Worlds]({{ '/when-worlds-make-worlds/' | relative_url }}) takes up those relationships.
-
-For **the Created**, quantum observations might tell us more about the structure an origin account must respect than about which origin is ours. A reality with an upstream implementation and one without it could share the same quantum structure and accessible records. To distinguish their origins, we would need a feature that one account makes more likely than the other. [Simulation Is a Relationship]({{ '/simulation-is-a-relationship/' | relative_url }}) explains which further relationships such evidence would have to establish.
-
-If very different laws can share this architecture, what about our world follows from the shared structure, and what still needs an explanation specific to this history?
+Our experiments can rule out a rule that makes us see the wrong pattern often enough. If all the records we can check follow the usual quantum odds, [the measurements leave open whether any histories were selected at all](#argument-map?node=formal-machinery-not-design-evidence){:.mapped-claim}. They tell us how the world answers our experiments. They cannot tell us which unobserved alternatives were ever run.

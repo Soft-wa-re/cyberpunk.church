@@ -1,41 +1,33 @@
 ---
 layout: post
 title: "The Island Universe"
+description: "Could the places we can reach be the whole world, with everything beyond them supplied as scenery?"
 section: "The Architecture of Reality"
 order: 4
 argument_graph: epistemic-map
 argument_graph_view: the-island-universe
 ---
 
-Every morning two islands raise the same flag. Both fly red on Monday, blue on Tuesday, and red again on Wednesday.
+For centuries, people on an island have watched a far shore. From the headland they can make out a cliff, a pale strip of beach, and waves breaking over a reef. They have drawn the shore in every season. Their boats have never made the crossing.
 
-They might be following identical calendars. They might also be exchanging instructions by radio. To someone who sees only the flags, both stories fit. The question is what further observation would tell an inhabitant whether the islands are causally coupled.
+Could the places we can reach be the whole world, with everything beyond them supplied as scenery?
 
-## Two bits and a hidden wire
+While the islanders only look, supplying the far shore means supplying enough light to give them the view they expect. They need to see the shape of the cliff and the waves breaking over the reef. Two people watching from different headlands can compare what they saw. Those views have to agree, but nobody can put a spade into the beach or find out what lies under the cliff.
 
-Give each island one bit. Consider two possible laws for tomorrow.
+Then a boat makes it across. The crew can step onto the sand, dig below it, and follow a stream inland. They can bring a piece of the cliff home and hand it to someone who knows the old drawings. A rock that crumbled in their hands might force them to reconsider what they thought the cliff was made of. A beach in an entirely different place from the one both headlands had mapped would be harder to explain. Getting across puts the old view and the new ground in the same set of records.
 
-* Keep your own bit.
-* Take the other island’s bit.
+## What our probes bring within reach
 
-Start with equal bits and the two laws agree forever. Start with different bits and the first law leaves them alone while the second swaps them. [Even an unlimited record of equal inputs misses the difference.](#argument-map?node=correlated-islands){:.mapped-claim}
+We have an island of our own. We can walk on the Moon and send a probe to Titan, while most of what we see through a telescope remains out of reach. Here is the speculative version of that distinction. In [a world that supplied detail according to our reach](#argument-map?node=reachable-world-scenery){:.mapped-claim}, the island would be everywhere we could travel or send a probe. Beyond it, scenery would supply the signals that reach us. It would still have to account for the light different telescopes receive and any other effect we can compare.
 
-The same blind spot can persist across a line of sites. Start with every bit off. A line whose bits stay put and a line that relays each bit one site toward the reader per step both look quiet. Set a distant bit at site *d*. An observer who reads only site zero can distinguish the two at step *d*, when the relay first delivers the pulse.
+Apollo 11 brought rocks back from one of the Moon’s dark plains. Earlier probes had found evidence that the dark plains contained material like basalt. The returned samples let people examine the rock itself and date the ancient lava. Sample 10017 is one of those basalts, about 3.6 billion years old. If the samples and repeated measurements at the same site had pointed to incompatible kinds of rock, we would have had to explain the mismatch. The landing made a check like that possible. [NASA’s lunar exploration history](https://science.nasa.gov/solar-system/moon/history-of-lunar-exploration/) · [Lunar Sample Compendium](https://www.lpi.usra.edu/lunar/samples/atlas/compendium/10017.pdf)
 
-## When can we unplug the wire?
+At Titan, Huygens sent images through the haze on its way down, then showed rounded objects close to the camera after it landed. A river channel that moved to the wrong side as the probe descended would have put the pictures at odds with the probe’s path. A landing tests how successive views fit together, as well as what the ground looks like close up. A mismatch would first send us back to the instruments and the interpretation of the data. It could count against a particular account of the scenery if that account predicted a failure there. [NASA’s Huygens descent and surface images](https://science.nasa.gov/image-article/apod-2005-january-15-huygens-images-titans-surface/)
 
-Suppose a deterministic rule updates the two islands together. Allow every combination of local states. Hold the first island fixed and vary the second through all its possible states. Does the first island’s next state ever change? Repeat the experiment in reverse.
+## How far could we tell?
 
-[Two separate update functions exist exactly when neither output changes with the remote input.](#argument-map?node=island-factorization){:.mapped-claim} Each local input labels a set of joint states, and the local output must agree throughout that set. The [same criterion tests whether a checkpoint suffices]({{ '/the-price-of-another-world/#what-a-checkpoint-has-to-remember' | relative_url }}).
+A quiet sky would be cheap scenery in one respect. A model would have no alien traffic to keep consistent across different telescopes. It would still have to supply the stars and everything else we measure. [An ordinary sky can be quiet too]({{ '/where-is-everybody/' | relative_url }}). There may be few detectable neighbours, and our searches cover only a small part of the sky’s history. Silence alone leaves both explanations open.
 
-Applying the resulting functions step by step reproduces the joint evolution at every finite time. An engineer could use that factorization to represent the regions separately. An inhabitant with access only to the equal-state records could still miss a real connection.
+An edge that always answers consistently cannot be found from inside. If a distant region is supplied as scenery and a probe at any reachable place gets the same readings it would get from an extended world, the two accounts [give us the same results for every test we can make](#argument-map?node=checkpoint-sufficiency){:.mapped-claim}. A new journey extends what we can check. It gives no verdict about what had to be there before we arrived unless one account predicts a different result.
 
-This result allows the islands to start with matching calendars. It says nothing about how likely matching calendars are. It also gives no bound on how expensive the two functions are to evaluate.
-
-A real cosmology may constrain which combinations of states are possible. The dummy input might then describe an impossible universe. Before using this test on physical regions we need to specify the allowed states and what each region is given at the start.
-
-## When more islands repeat the same history
-
-[Garriga and Vilenkin]({{ '/research/garriga-vilenkin-2001/' | relative_url }}) consider how histories might repeat in spatially separated regions. A finite model makes one route to repetition precise. Give every island the same deterministic rule and let each evolve independently from a complete local starting state. If there are more islands than possible starting states, [some pair has the same local trajectory at every finite time](#argument-map?node=spatial-seed-limit){:.mapped-claim}. Equal coarse records alone give no such result. An incoming signal, for example, can make two initially identical regions evolve differently.
-
-An observer who can access only a projection of a world's state faces a related limit. If every available action gives the same projected update in two models, and they start from the same visible state, every sequence of those actions gives the same visible record. A new kind of observation or intervention would be needed to distinguish them. Repeated records, exact [replay]({{ '/the-price-of-another-world/' | relative_url }}), and additional [observer measure]({{ '/can-observer-measure-survive-optimization/' | relative_url }}) are separate questions.
+The Moon rocks and the pictures from Titan tell us that the world held together where we went looking. [In Defense of Simulating with Quantum Mechanics]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}) asks what could be left uncalculated while still giving us a world that holds up when we get there.

@@ -11,7 +11,7 @@ tags:
   - Measure
 ---
 
-“I am not the same person I was yesterday. Do I count as two observers?”
+I am not the same person I was yesterday. Do I count as two observers?
 
 A person, a moment, and a separately running copy give different answers to [what we count as one](#argument-map?node=measure-target-question){:.mapped-claim}.
 

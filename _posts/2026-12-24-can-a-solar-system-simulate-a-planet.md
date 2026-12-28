@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Can a Solar System Simulate a Planet?"
-description: "A thousand-year computing projection, two workloads for an Earth-sized world, and the value of a reusable checkpoint."
+description: "A thousand-year computing projection and two workloads for an Earth-sized world."
 section: "The Physics of Creation"
 order: 21
 argument_graph: epistemic-map
@@ -34,8 +34,4 @@ At 300 K, ideal radiators would need about **2,200 km²** to reject a coarse wor
 
 At 300 K the energy needed to erase one unknown independent bit is at least about 2.9 × 10<sup>−21</sup> joules, so the direct model’s mass-conversion power target would demand almost entirely reversible operations, much colder erasures, or some combination before other costs enter. [Bérut et al. on Landauer’s limit](https://www.nature.com/articles/nature10872)
 
-## When is it worth putting a civilization in software?
-
-A researcher trying five variants could pay 100 work units for each fresh physical trial, or spend 250 once on a reusable setup and 40 per continuation. The virtual trials cost 450 versus 500. At four trials the decision reverses. [The break-even test](#argument-map?node=solar-checkpoint-native-comparison){:.mapped-claim} assumes comparable experimental results and a genuinely reusable checkpoint. An arbitrary unknown quantum state cannot be cloned, so preparing it again or otherwise supplying the required experiments belongs in the bill. [Wootters and Zurek](https://www.nature.com/articles/299802a0)
-
-For our origins, the remaining question is what an approximation could leave out while still accounting for observations we can make. [The quantum comparison]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}) asks what has to survive when inhabitants can combine records and choose their own experiments.
+[The Price of Another World]({{ '/the-price-of-another-world/' | relative_url }}) considers when reusing a saved past is cheaper. For our origins, the remaining question is what an approximation could leave out while still accounting for observations we can make. [The quantum comparison]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}) asks what has to survive when inhabitants can combine records and choose their own experiments.

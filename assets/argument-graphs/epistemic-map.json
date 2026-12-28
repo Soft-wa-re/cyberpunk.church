@@ -317,7 +317,7 @@
     "uneven-quantum-fidelity"],
    "id": "can-a-solar-system-simulate-a-planet",
    "description":
-   "A thousand-year compute projection, explicit planet workloads, and the economics of restarting from a checkpoint."},
+   "A thousand-year compute projection and the costs of coarse and direct quantum models of a planet."},
   {"title": "Where Does Erased Information Go?",
    "nodes":
    ["visible-reset-memory",
@@ -433,7 +433,9 @@
    "Which assumptions conflict, and what would an additional input buy us?"},
   {"title": "The Island Universe",
    "nodes":
-   ["island-factorization",
+   ["reachable-world-scenery",
+    "uneven-quantum-fidelity",
+    "island-factorization",
     "correlated-islands",
     "checkpoint-sufficiency",
     "description-execution-distinction",
@@ -442,7 +444,7 @@
     "repeating-pasts"],
    "id": "the-island-universe",
    "description":
-   "Local dynamics, repeated trajectories, and the limits of observed agreement."},
+   "Whether our reachable world could be the whole island, with more distant places supplied as scenery."},
   {"title": "The Architecture of Many Worlds",
    "nodes":
    ["quantum-architecture-conjecture",
@@ -452,11 +454,12 @@
     "emergent-branches",
     "fragment-records",
     "formal-machinery-not-design-evidence",
+    "worlds-as-history-search",
     "simulation-relational",
     "host-child-laws"],
    "id": "the-architecture-of-many-worlds",
    "description":
-   "What quantum experiments reveal about alternatives, and what structure worlds with different dynamics might share."},
+   "What observers could detect if only selected quantum histories were ever run."},
   {"title": "The Reproductive Advantage of Physical Laws",
    "nodes":
    ["type-selection",
@@ -1346,7 +1349,7 @@
     "belief":
     {"value": "Speculative candidate purpose", "type": "qualitative"}},
    "body":
-   "A creator interested in rare emergent outcomes might value a world-generator as a way to represent, sample, or condition distributions over long trajectories rather than as a reconstruction of one fixed past."},
+   "A creator might use a world-generator to explore variations on a history or omit detail that inhabitants cannot test. In one speculative quantum catalogue model, distinguishable records define weighted continuations. Pursuing one supplies the next state, and unpursued histories are never run. Selection can be detected only through a change in the probabilities of accessible records or their correlations."},
   {"type": "claim",
    "title":
    "Quantum theory provides weighted representations of possible histories",
@@ -2891,6 +2894,16 @@
    "body":
    "Identity and swap agree whenever both input bits agree. Only identity splits on the full input domain. Agreement on the observed input domain can conceal a coupling that a wider set of interventions would expose.",
    "article": "the-island-universe"},
+  {"type": "hypothesis",
+   "title": "Only places inhabitants can reach might be simulated as places",
+   "id": "reachable-world-scenery",
+   "epistemics":
+   {"status": "open",
+    "cruxes":
+    ["Which accessible experiment could expose a mismatch between earlier observations and what a later visit supplies?"],
+    "confidence": "low"},
+   "body":
+   "In this proposal the island includes everywhere people or probes can travel. Places they can only observe are represented through signals and other effects. New journeys test whether the new measurements agree with the old records. If a bounded model and an extended model agree on every accessible test, those tests cannot distinguish their scope."},
   {"type": "conclusion",
    "title": "Repeated labels may be insufficient to resume a world",
    "proofs":
@@ -4564,6 +4577,12 @@
    "Each local output factors through that island's input by the shared label criterion.",
    "id": "island-factorization-depends-on-checkpoint-sufficiency",
    "from": "island-factorization"},
+  {"type": "explains",
+   "to": "reachable-world-scenery",
+   "note":
+   "The projected-update example illustrates agreement on all accessible tests under its deterministic assumptions. It does not show that our world has a travel boundary.",
+   "id": "checkpoint-sufficiency-explains-reachable-world-scenery",
+   "from": "checkpoint-sufficiency"},
   {"type": "explains",
    "to": "uneven-quantum-fidelity",
    "note":

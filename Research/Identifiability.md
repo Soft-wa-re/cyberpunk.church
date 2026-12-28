@@ -16,11 +16,23 @@ A real precedent for the middle row is a Bell experiment. Joint outcome statisti
 
 ## An exact separation with a causal horizon
 
+### Two islands, two flags
+
+Two islands both fly red on Monday, blue on Tuesday, and red on Wednesday. They could use matching calendars or exchange instructions. Give each island one bit. If the bits start equal, a rule that leaves each bit alone and a rule that swaps the bits produce identical records forever. Prepare unequal bits and the two rules disagree on the next step. A long record of agreement can therefore hide a real connection. [Checked equal-input counterexample](https://cyberpunk.church/the-island-universe/#Research.diagonalBlindSpot)
+
+For a deterministic update with every combination of local states allowed, hold one island fixed and vary the other across its possible inputs. Repeat the test with the islands exchanged. Two local update functions exist exactly when neither output varies with the remote input. Composing them gives the joint evolution at every finite horizon. The result allows correlated initial states, gives no bound on the cost of evaluating the local functions, and needs the full input domain for the stated test. [Islands.lean](Islands.lean) · [Factorization proof](https://cyberpunk.church/the-island-universe/#Research.islandFactorization) · [Iteration proof](https://cyberpunk.church/the-island-universe/#Research.islandEvolution)
+
+### The first test that sees a difference
+
 Let sites on a half-line hold bits. The reader can see only site zero at integer times. Compare two laws. The stationary law leaves each site alone. The relay law replaces site *i* with the previous value at *i* + 1.
 
 Allow two initial preparations. All sites can be zero, or a single pulse can be prepared at site *d* > 0 while every other site remains zero. Under the first preparation, the two laws agree forever at the endpoint. Under the pulse preparation they agree at every time before *d*. At time *d* the stationary law gives zero and the relay gives one. Lean verifies all three claims in `remotePulseComparison`. The comparison assumes access to the stated remote preparation and a timed endpoint readout. Any function of just the endpoint readings before *d* receives identical input in the two cases.
 
 `propagationCone` explains why that horizon matters for both laws. For radius *r*, a change in only one initial site outside distance *hr* from the endpoint cannot affect any reading through time *h*. The relay reaches the corresponding bound for *r* = 1. The earliest successful test shows that a remote change matters. It cannot establish that the tested system is uniquely a shift.
+
+### When more islands repeat a history
+
+[Garriga and Vilenkin](../_research/garriga-vilenkin-2001.md) consider recurrence in spatially separated regions. In the finite model, give each island the same deterministic rule and a complete local starting state. Assume their updates are independent. If there are more islands than possible seeds, at least two have identical trajectories at every finite time. Equal coarse records alone do not give this result. An incoming signal can separate the trajectories of two initially identical islands when independence fails. Repetition does not by itself settle [checkpoint sufficiency](../_posts/2026-12-23-the-price-of-another-world.md) or [observer measure](../_posts/2026-12-23-can-observer-measure-survive-optimization.md). [Checked finite diversity bound](https://cyberpunk.church/the-island-universe/#Research.spatialDiversityLimit)
 
 ## The same experiment prices exact replay
 
