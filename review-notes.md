@@ -1,6 +1,8 @@
 # Cyberpunk Church review notes
 
-Dec 28, 2026 · @Tom
+Dec 28, 2026 · AI review guided by some of the author’s comments
+
+The author’s own reading pass is still ahead. We are fixing known problems before that pass. The missions below are drafts. The author has confirmed only the direction of essays 3, 4, 18, and 20.
 
 Sixteen of the 30 essays are meant to ask a Created question, but only seven are written that way. These notes cover the `simulationTheory3` branch at commit `bfef383`. **Created** means we are the subject, **Architecture** means the math holds whoever is asking, and **Creator** means we are the builder.
 
