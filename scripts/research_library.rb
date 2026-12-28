@@ -12,23 +12,11 @@ module ResearchLibrary
     "counterexample" => "Our counterexample"
   }.freeze
 
-  # Lean resolves each quoted name at compile time. Extract the exact source of
-  # top-level theorems using this project's unindented declaration convention.
-  def self.theorems
-    index = {}
-    Dir["Research/*.lean"].sort.each do |path|
-      source = File.read(path)
-      source.split(/(?=^\S)/).each do |block|
-        name = block[/\Atheorem (\w+)\b/, 1]
-        next unless name
+  def self.proof_sources
+    json, status = Open3.capture2("lake", "env", "lean", "-DwarningAsError=true", "scripts/Proofs.lean")
+    raise "Lean proof audit failed:\n#{json}" unless status.success?
 
-        key = "Research.#{name}"
-        raise "Ambiguous declaration #{key}" if index.key?(key)
-
-        index[key] = { "file" => path, "code" => block.rstrip }
-      end
-    end
-    index
+    JSON.parse(json)
   end
 
   def self.status(kinds)
@@ -39,14 +27,13 @@ module ResearchLibrary
     "Reviewed · No Lean proof"
   end
 
-  def self.build(graph)
+  def self.build(graph, sources: proof_sources)
     papers = graph.fetch("papers").to_h { |p| [p.fetch("id"), p.dup] }
     entries = Dir["_research/*.md"].map { |path| File.basename(path, ".md") }
     missing = (papers.keys - entries) + (entries - papers.keys)
     raise "Unmatched papers or entries: #{missing.join(', ')}" unless missing.empty?
 
     views = graph.fetch("views")
-    sources = theorems
     proofs = {}
     articles = {}
     graph.fetch("nodes").each do |node|

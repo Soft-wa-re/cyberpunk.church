@@ -36,6 +36,15 @@ private def withUpdates (u : Updates) : Graph :=
 #guard !valid (withUpdates { up? := some [] })
 #guard !valid (withUpdates { down? := some [" "] })
 
+private def withSupport (premises empirical : String) : Graph :=
+  { sample with nodes := [{ node with epistemics :=
+      { node.epistemics with premises? := some premises, empiricalSupport? := some empirical } },
+      { node with id := "b" }] }
+
+#guard valid (withSupport "Ideal devices" "Laboratory evidence")
+#guard !valid (withSupport "" "Laboratory evidence")
+#guard !valid (withSupport "Ideal devices" " ")
+
 private def belief := Lean.toJson (Belief.probability { numerator := 25, places := 2 })
 #guard (belief.getObjVal? "value").toOption.map Lean.Json.compress == some "0.25"
 #guard (belief.getObjVal? "type").toOption == some (.str "probability")

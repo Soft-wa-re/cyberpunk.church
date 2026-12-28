@@ -64,6 +64,30 @@ theorem phaseBlindParityError (error : Rat) :
     refine ⟨1/2, by decide +kernel, by decide +kernel, fun phase => ?_⟩
     cases phase <;> simp [bellRecordLaws.2.2] <;> grind
 
+/-- For the bell-coordination node. A fixed shared seed gives separate
+binary response tables. At least one of the four CHSH inputs must fail. -/
+theorem chshLocalBound (a0 a1 b0 b1 : Bool) :
+    [a0 == b0, a0 == b1, a1 == b0, a1 != b1].count true ≤ 3 := by
+  cases a0 <;> cases a1 <;> cases b0 <;> cases b1 <;> decide
+
+/-- For the bell-coordination node. If the host selects a joint-access
+mode independently of the settings, its trial fraction must cover the
+gap above a local 3/4 win rate, even granting perfect joint play. -/
+theorem chshCoordinationBound (jointFraction localRate jointRate : Rat)
+    (nonnegative : 0 ≤ jointFraction) (atMostOne : jointFraction ≤ 1)
+    (localCap : localRate ≤ 3/4) (jointCap : jointRate ≤ 1) :
+    4 * ((1 - jointFraction) * localRate + jointFraction * jointRate) - 3 ≤ jointFraction := by
+  have hLocal := Rat.mul_le_mul_of_nonneg_left localCap
+    (show 0 ≤ 1 - jointFraction by grind)
+  have hJoint := Rat.mul_le_mul_of_nonneg_left jointCap nonnegative
+  have upper := Rat.le_trans (Rat.add_le_add_right.mpr hLocal) (Rat.add_le_add_left.mpr hJoint)
+  have scaled := Rat.mul_le_mul_of_nonneg_left upper (by decide +kernel : (0 : Rat) ≤ 4)
+  have ceiling : 4 * ((1 - jointFraction) * (3/4) + jointFraction * 1) = 3 + jointFraction := by
+    have quarter : (4 : Rat) * (3/4) = 3 := by decide +kernel
+    grind
+  rw [ceiling] at scaled
+  grind
+
 /-- Two real path contributions to one output. With unit conditional
 environment vectors in product form, their inner product is the product
 of the individual fragment overlaps. This factorization is assumed. -/

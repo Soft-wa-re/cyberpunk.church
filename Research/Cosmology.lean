@@ -16,7 +16,9 @@ def nodes : List Node := [
     article? := some "can-a-solar-system-simulate-a-planet",
     title := "Planet capacity depends on the workload and the resource that runs out first",
     body := "A conditional thousand-year growth projection is capped by useful work per joule and available power. With separately specified live-state budgets the worked coarse model fits, while the worked direct quantum discretization exceeds both budgets. The arithmetic takes workload sizes, efficiency and accessible hardware as premises.",
-    epistemics := { status := .accepted, confidence := .high },
+    epistemics := { status := .accepted, confidence := .high,
+                    premises? := some "Useful operation costs, live-state demands, and device densities are scenario inputs; their physical attainability is open.",
+                    empiricalSupport? := some "Measured solar luminosity and hardware benchmarks anchor parts of the scenario. No planet simulation at either specified workload has been demonstrated." },
     proofs? := some [
       ⟨``Research.simultaneousWorldsExact, .abstraction, "Combine live-state and throughput limits for identical workloads"⟩,
       ⟨``Research.sharedEnvironmentCapacity, .extension, "Reserve a shared environment's capacity before sizing the resident population"⟩,
@@ -80,12 +82,27 @@ def nodes : List Node := [
   { id := "joint-record-access", type := .conclusion, article? := some "when-two-labs-compare-notes",
     title := "Identical local records can conceal different joint laws",
     body := "Two labs can each see a fair bit while their joint X parity distinguishes two Bell phases. One prediction shared by both phases incurs at least one-half error on the parity event for one phase. On an integer line with simultaneous records and unit propagation speed, a collection point exists by time h exactly when the separation is at most 2h.",
-    epistemics := { status := .accepted, confidence := .high },
+    epistemics := { status := .accepted, confidence := .high,
+                    premises? := some "The parity calculation assumes ideal preparations and identical measurement bases in each test. The collection deadline assumes propagation on an integer line.",
+                    empiricalSupport? := some "Bell experiments test stronger measurement-setting dependence; these proofs check the ideal record laws and a separate timing model." },
     proofs? := some [
       ⟨``Research.jointRecordComparison, .counterexample, "Give indistinguishable local records with perfectly distinguishable joint records"⟩,
       ⟨``Research.bellRecordLaws, .synthesis, "Check the joint Z law, local X laws and phase-sensitive X parity for two Bell states"⟩,
       ⟨``Research.phaseBlindParityError, .extension, "Find the best uniform parity error after merging the two phase labels"⟩,
       ⟨``Research.jointRecordMeeting, .extension, "Characterize when a receiver can collect both records"⟩] },
+  { id := "bell-coordination", type := .conclusion,
+    article? := some "in-defense-of-simulating-with-quantum-mechanics",
+    title := "CHSH bounds the fraction of classical trials needing joint access",
+    body := "Independent local classical response tables win at most three of four uniformly sampled settings. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4.",
+    epistemics := { status := .accepted, confidence := .high,
+                    premises? := some "Settings are independent of the shared classical state and of the mode. Joint access is priced by trial fraction rather than bits, time, or energy.",
+                    empiricalSupport? := some "Bell violations are observed. The mixture model is a conditional constraint on a particular host architecture." },
+    sources? := some [
+      { title := "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres",
+        url := "https://www.nature.com/articles/nature15759" }],
+    proofs? := some [
+      ⟨``Research.chshLocalBound, .restricted, "Check the deterministic CHSH truth-table bound"⟩,
+      ⟨``Research.chshCoordinationBound, .synthesis, "Convert an excess CHSH score into a joint-access fraction"⟩] },
   { id := "joint-record-noise", type := .conclusion, article? := some "when-two-labs-compare-notes",
     title := "Joint tests constrain the law only as far as the instruments are calibrated",
     body := "With binary readout errors independent of the cards, the agreement contrast depends on the probability of exactly one error. Independent errors multiply their signed reliability factors. If each instrument errs at most half the time and the dependence is unknown, the contrast can vanish exactly when the two marginal error rates sum to at least one half.",
@@ -212,6 +229,8 @@ def nodes : List Node := [
     title := "A quantum simulator could vary fidelity across regions",
     body := "A regional approximation would be adequate if it preserved the responses that inhabitants can access through the stated horizon and accuracy. Enlarging the detailed region may require earlier records and correlations. The cost depends on the host and workload.",
     epistemics := { status := .open, confidence := .low,
+                    premises? := some "Locality and restricted entanglement justify compression only in models that satisfy the relevant bounds. The inhabited-world extrapolation is open.",
+                    empiricalSupport? := some "Laboratory quantum correlations inform the required observations. No evidence here identifies a simulator or demonstrates savings for a civilization.",
                     cruxes? := some ["Whether a cheaper exterior model can support new joint observations as access expands."] },
     sources? := some [
       { title := "Theory of Trotter Error with Commutator Scaling", url := "https://arxiv.org/abs/1912.08854",
@@ -284,6 +303,9 @@ def edges : List Edge := [
   { id := "joint-records-constrain-uneven-fidelity",
     «from» := "joint-record-access", to := "uneven-quantum-fidelity", type := .explains,
     note? := some "A model matching each local observation can fail a joint comparison once the records can meet." },
+  { id := "bell-coordination-informs-uneven-fidelity",
+    «from» := "bell-coordination", to := "uneven-quantum-fidelity", type := .explains,
+    note? := some "Saving local response tables and a shared classical seed cannot by itself reproduce the full CHSH law." },
   { id := "joint-records-inform-checkpoint-sufficiency",
     «from» := "joint-record-access", to := "checkpoint-sufficiency", type := .explains,
     note? := some "A checkpoint sufficient for individual output laws may omit correlations needed by a joint readout." },
@@ -431,7 +453,7 @@ def views : List View := [
     description := "When can a simulated world approximate one region while keeping its future interactions faithful?",
     nodes := ["uneven-quantum-fidelity", "phase-memory", "fragment-records", "coefficient-sign",
       "record-cone", "emergent-branches", "checkpoint-sufficiency", "description-execution-distinction",
-      "joint-record-access", "feedback-probe-budget"] }
+      "joint-record-access", "bell-coordination", "feedback-probe-budget"] }
 ]
 
 end Research.Cosmology

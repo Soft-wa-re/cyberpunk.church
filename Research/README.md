@@ -8,7 +8,7 @@ Start with [Multiplicity](Multiplicity.lean), then [Simulation](Simulation.lean)
 
 ## Current architectural research
 
-[Everettian simulation, resource bounds, and feedback](EverettianSimulation.md) connects operational fidelity, the thousand-brain workload, gravitational constraints, and observer-history measure to the adaptive checkpoint model.
+[The Creators and the Created](EverettianSimulation.md) connects operational fidelity, the thousand-brain workload, gravitational constraints, and observer-history measure to the adaptive checkpoint model.
 
 [The Branching Universe](BranchingUniverse.md) reviews the physics, maps four architectures, and documents the original results in [Architecture](Architecture.lean). The Everettian note above frames a joint test of checkpoint accuracy and feedback under restricted access. The product-record and residual-interference results give a separate way to test how correlations affect a coarse model.
 
@@ -85,7 +85,7 @@ Eight original articles use the views in [Cosmology](Cosmology.lean). The linked
 
 ## Verification and maintenance
 
-The default Lake target imports all proof modules through `Main.lean`. The compiler checks proofs independently of graph validation. For a transitive trust check, put `import Research.Map` and a line such as `#print axioms Research.averagedEfficiency` in a temporary Lean file and run `lake env lean path/to/file.lean`. The current audit covers 138 mapped theorems across 28 mathematical modules. Their dependencies are subsets of `propext`, `Classical.choice` and `Quot.sound`. No project axioms, proof placeholders or native decision oracles were used.
+The default Lake target imports all proof modules through `Main.lean`. The compiler checks proofs independently of graph validation. For a transitive trust check, put `import Research.Map` and a line such as `#print axioms Research.averagedEfficiency` in a temporary Lean file and run `lake env lean path/to/file.lean`. The automated audit checks all project declarations, including unmapped results. Its dependency allowlist consists of `propext`, `Classical.choice` and `Quot.sound`. No project axioms, proof placeholders or native decision oracles were used.
 
 For nonvacuity, the first patch includes a checked witness. Other domains include two unit masses with multipliers 2 and 1, a producer and nonproducer with X = N = H = 1, equal prior masses with unit likelihood, and N = 0 and 1 realities for the growth comparison. Two runs with P = 2, F = 1 and O = 1 cost 6 independently and 5 together. Two regions with one past and different Boolean futures witness the distinct-pair premise.
 

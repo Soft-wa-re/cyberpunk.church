@@ -467,6 +467,7 @@
     "checkpoint-sufficiency",
     "description-execution-distinction",
     "joint-record-access",
+    "bell-coordination",
     "feedback-probe-budget"],
    "id": "in-defense-of-simulating-with-quantum-mechanics",
    "description":
@@ -2449,7 +2450,13 @@
      "name": "Research.solarWorkloadExamples",
      "kind": "synthesis"}],
    "id": "solar-simulation-capacity",
-   "epistemics": {"status": "accepted", "confidence": "high"},
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "Useful operation costs, live-state demands, and device densities are scenario inputs; their physical attainability is open.",
+    "empiricalSupport":
+    "Measured solar luminosity and hardware benchmarks anchor parts of the scenario. No planet simulation at either specified workload has been demonstrated.",
+    "confidence": "high"},
    "body":
    "A conditional thousand-year growth projection is capped by useful work per joule and available power. With separately specified live-state budgets the worked coarse model fits, while the worked direct quantum discretization exceeds both budgets. The arithmetic takes workload sizes, efficiency and accessible hardware as premises.",
    "article": "can-a-solar-system-simulate-a-planet"},
@@ -2597,10 +2604,40 @@
      "name": "Research.jointRecordMeeting",
      "kind": "extension"}],
    "id": "joint-record-access",
-   "epistemics": {"status": "accepted", "confidence": "high"},
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "The parity calculation assumes ideal preparations and identical measurement bases in each test. The collection deadline assumes propagation on an integer line.",
+    "empiricalSupport":
+    "Bell experiments test stronger measurement-setting dependence; these proofs check the ideal record laws and a separate timing model.",
+    "confidence": "high"},
    "body":
    "Two labs can each see a fair bit while their joint X parity distinguishes two Bell phases. One prediction shared by both phases incurs at least one-half error on the parity event for one phase. On an integer line with simultaneous records and unit propagation speed, a collection point exists by time h exactly when the separation is at most 2h.",
    "article": "when-two-labs-compare-notes"},
+  {"type": "conclusion",
+   "title": "CHSH bounds the fraction of classical trials needing joint access",
+   "sources":
+   [{"url": "https://www.nature.com/articles/nature15759",
+     "title":
+     "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres"}],
+   "proofs":
+   [{"summary": "Check the deterministic CHSH truth-table bound",
+     "name": "Research.chshLocalBound",
+     "kind": "restricted"},
+    {"summary": "Convert an excess CHSH score into a joint-access fraction",
+     "name": "Research.chshCoordinationBound",
+     "kind": "synthesis"}],
+   "id": "bell-coordination",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "Settings are independent of the shared classical state and of the mode. Joint access is priced by trial fraction rather than bits, time, or energy.",
+    "empiricalSupport":
+    "Bell violations are observed. The mixture model is a conditional constraint on a particular host architecture.",
+    "confidence": "high"},
+   "body":
+   "Independent local classical response tables win at most three of four uniformly sampled settings. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4.",
+   "article": "in-defense-of-simulating-with-quantum-mechanics"},
   {"type": "conclusion",
    "title":
    "Joint tests constrain the law only as far as the instruments are calibrated",
@@ -2868,6 +2905,10 @@
    "id": "uneven-quantum-fidelity",
    "epistemics":
    {"status": "open",
+    "premises":
+    "Locality and restricted entanglement justify compression only in models that satisfy the relevant bounds. The inhabited-world extrapolation is open.",
+    "empiricalSupport":
+    "Laboratory quantum correlations inform the required observations. No evidence here identifies a simulator or demonstrates savings for a civilization.",
     "cruxes":
     ["Whether a cheaper exterior model can support new joint observations as access expands."],
     "confidence": "low"},
@@ -3355,9 +3396,19 @@
      "kind": "extension"},
     {"summary": "Bound the simulated share among early histories",
      "name": "Research.earlyReplaySimulatedFloor",
-     "kind": "extension"}],
+     "kind": "extension"},
+    {"summary":
+     "Test budget, native-trial savings, and an early majority on the same replay batch",
+     "name": "Research.affordableReplayMajority",
+     "kind": "synthesis"}],
    "id": "early-replay-census",
-   "epistemics": {"status": "accepted", "confidence": "high"},
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "The census is finite, uses one observer-measure rule, and counts replay only in the early group. The mature-to-early ratio and eligible yield are open.",
+    "empiricalSupport":
+    "Available observations do not establish either a population of mature extraterrestrial observers or a count of eligible replay histories.",
+    "confidence": "high"},
    "body":
    "In a finite census with original early mass E, original mature mass M, and replay mass R only in the early group, the early group has a strict majority exactly when R exceeds M − E. If M exceeds positive E and replay achieves that majority, the replay share within the early group exceeds (M − E) / M. A bound on eligible replay mass can rule out the explanation.",
    "article": "why-arent-we-in-the-populated-era"},
@@ -3443,6 +3494,10 @@
    "id": "competitive-forecasting",
    "epistemics":
    {"status": "open",
+    "premises":
+    "The forecast must arrive before commitment, improve a consequential decision, and beat alternatives at its estimated cost. The required fidelity and observer yield are unknown.",
+    "empiricalSupport":
+    "There is no observed extraterrestrial forecast or expansion race. The argument draws on decision theory and conditional expansion models.",
     "cruxes":
     ["Which evidence of a rival is available before commitments become irreversible?",
      "Does additional model fidelity improve decisions enough to beat coarse ensembles, waiting or robust choices?",
@@ -4289,6 +4344,12 @@
    "A model matching each local observation can fail a joint comparison once the records can meet.",
    "id": "joint-records-constrain-uneven-fidelity",
    "from": "joint-record-access"},
+  {"type": "explains",
+   "to": "uneven-quantum-fidelity",
+   "note":
+   "Saving local response tables and a shared classical seed cannot by itself reproduce the full CHSH law.",
+   "id": "bell-coordination-informs-uneven-fidelity",
+   "from": "bell-coordination"},
   {"type": "explains",
    "to": "checkpoint-sufficiency",
    "note":

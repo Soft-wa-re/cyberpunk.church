@@ -49,6 +49,8 @@ structure Updates where
 structure Epistemics where
   status : Status
   confidence : Confidence
+  premises? : Option String := none
+  empiricalSupport? : Option String := none
   belief? : Option Belief := none
   cruxes? : Option (List String) := none
   updates? : Option Updates := none
@@ -164,6 +166,8 @@ def Graph.validate (g : Graph) : Except String Unit := do
       unless g.views.any (fun v => v.id == slug && v.nodes.contains n.id) do
         throw s!"{n.id}: article view {slug} must include its claim"
     requireText n.id n.title
+    if let some text := n.epistemics.premises? then requireText n.id text
+    if let some text := n.epistemics.empiricalSupport? then requireText n.id text
     if let some (.qualitative q) := n.epistemics.belief? then requireText n.id q
     for c in n.epistemics.cruxes?.getD [] do requireText n.id c
     if let some u := n.epistemics.updates? then

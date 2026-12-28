@@ -32,16 +32,18 @@ class ArticleReferencesTest < Minitest::Test
 end
 
 class ResearchLibraryTest < Minitest::Test
+  PROOF_SOURCES = ResearchLibrary.proof_sources
+
   def setup
     @graph = JSON.parse(File.read("assets/argument-graphs/epistemic-map.json"))
   end
 
   def test_authorship_and_proof_extraction
-    library = ResearchLibrary.build(@graph)
+    library = ResearchLibrary.build(@graph, sources: PROOF_SOURCES)
     proof = library["proofs"].fetch("Research.patchCounterexample")
     assert_equal "publishedCounterexample", proof["kind"]
     assert_equal "synthesis", library["proofs"].fetch("Research.averagedCounterexample")["kind"]
-    assert_match(/\Atheorem patchCounterexample /, proof["code"])
+    assert_match(/^theorem patchCounterexample /, proof["code"])
     assert_includes proof["code"], "originalCancellation"
     refute_includes proof["code"], "theorem patchLowerBound"
     assert_empty library["papers"].fetch("wolpert-2025")["proofs"]
@@ -51,7 +53,7 @@ class ResearchLibraryTest < Minitest::Test
   end
 
   def test_architecture_proofs_preserve_attribution
-    library = ResearchLibrary.build(@graph)
+    library = ResearchLibrary.build(@graph, sources: PROOF_SOURCES)
     assert_empty library["papers"].fetch("touil-2024")["proofs"]
     assert_includes library["papers"].fetch("vidal-2003")["proofs"], "Research.signObstruction"
     assert_equal "counterexample", library["proofs"].fetch("Research.signObstruction")["kind"]
@@ -60,7 +62,7 @@ class ResearchLibraryTest < Minitest::Test
   end
 
   def test_checkpoint_proofs_are_shared_by_the_paper_and_article
-    library = ResearchLibrary.build(@graph)
+    library = ResearchLibrary.build(@graph, sources: PROOF_SOURCES)
     paper = library["papers"].fetch("schwitzgebel-2013").fetch("proofs")
     article = library["articles"].fetch("the-price-of-another-world")
 
@@ -72,11 +74,11 @@ class ResearchLibraryTest < Minitest::Test
 
   def test_missing_theorem_is_rejected
     @graph["nodes"].find { |n| n["proofs"] }["proofs"].first["name"] = "Research.missing"
-    assert_raises(KeyError) { ResearchLibrary.build(@graph) }
+    assert_raises(KeyError) { ResearchLibrary.build(@graph, sources: PROOF_SOURCES) }
   end
 
   def test_paper_view_must_contain_its_claims
     @graph["papers"].first["view"] = "history-and-work"
-    assert_match(/invalid map link/, assert_raises(RuntimeError) { ResearchLibrary.build(@graph) }.message)
+    assert_match(/invalid map link/, assert_raises(RuntimeError) { ResearchLibrary.build(@graph, sources: PROOF_SOURCES) }.message)
   end
 end
