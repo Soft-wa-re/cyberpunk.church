@@ -28,6 +28,22 @@ class ArticleReferencesTest < Minitest::Test
     assert_match(/require argument_graph/, errors("title: Post", evidence).first)
     assert_match(/unknown view/, errors("#{graph}\nargument_graph_view: other").first)
     assert_match(/expected argument_graph/, errors("argument_graph: wrong").first)
+    assert_match(/expected argument_graph/, errors("argument_graph: [site-map]").first)
+    assert_match(/unknown view/, errors(graph + "\nargument_graph_view: [post-view]").first)
+    assert_equal ["frontmatter must be a mapping"], errors("[site-map]")
+  end
+end
+
+class SourceReferencesTest < Minitest::Test
+  def test_accepts_uri_references_and_reports_invalid_ones
+    graph = { "nodes" => [
+      { "id" => "valid", "sources" => [
+        { "url" => "https://example.com/article" }, { "url" => "/research/#proofs" }, { "url" => "" }
+      ] },
+      { "id" => "broken", "sources" => [{ "url" => "https://example.com/two words" }] }
+    ] }
+    assert_equal ['broken: invalid source URI reference "https://example.com/two words"'],
+                 SourceReferences.errors(graph)
   end
 end
 
