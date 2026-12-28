@@ -1,0 +1,51 @@
+_posts/2026-12-23-the-price-of-another-world.md
+  s_4c414fbab68540::t_204f4331796e47 26-27,29-37,39
+  s_4c414fbab68540::t_a0a2cef1215a87 28,38
+_posts/2026-12-23-the-island-universe.md
+  s_4c414fbab68540::t_204f4331796e47 29,37-41
+  s_4c414fbab68540::t_55eb311bc65737 42
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_4c414fbab68540::t_a0a2cef1215a87 58,60
+Research/BranchingUniverse.md
+  s_4c414fbab68540::t_d9177a46d02f79 7
+Research/EverettianSimulation.md
+  s_4c414fbab68540::t_d9177a46d02f79 30
+_posts/2026-08-25-is-our-world-nursery-shaped.md
+  s_4c414fbab68540::t_a0a2cef1215a87 41,43,45,47,49
+Research/Map.lean
+  s_4c414fbab68540::t_d9177a46d02f79 229,243,248-253,442,582,585,832-840,954-958,1249
+Research/BranchingUniverse.lean
+  s_4c414fbab68540::t_d9177a46d02f79 119
+  s_4c414fbab68540::t_8c197c7958f52b 13,23,33,43
+index.html
+  s_4c414fbab68540::t_a0a2cef1215a87 9
+_posts/2026-08-22-what-is-an-ai-nursery.md
+  s_4c414fbab68540::t_a0a2cef1215a87 63
+_posts/2026-12-23-the-architecture-of-many-worlds.md
+  s_4c414fbab68540::t_8c197c7958f52b 11
+  s_4c414fbab68540::t_204f4331796e47 4,13,15,17,19,21,23,25,27,29,31,33,35,37,39
+Research/Cosmology.lean
+  s_4c414fbab68540::t_d9177a46d02f79 209,428-430,438,440,442-445
+_posts/2026-08-23-why-here-why-now.md
+  s_4c414fbab68540::t_8c197c7958f52b 57
+_data/library.json
+  s_4c414fbab68540::t_9477d261d2b361 8-14,95,390-391,457-458,495,518,524-525,554,560-561,588,599,627,637-638
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_9a837c9217af04 239,401-402,408-409,434-436,439,442-450,452-453,696,710,723,736,1323,1349-1360,1698,1920,1924,2904,3097,3791-3808,4033,4036,4039-4044
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d0facfd20afe5467e7e7fdccd6093303e365e70a",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
