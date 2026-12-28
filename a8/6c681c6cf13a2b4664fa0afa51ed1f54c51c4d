@@ -1,0 +1,29 @@
+Research/Literature.lean
+  s_4c414fbab68540::t_4a558aa7e8c510 179
+_posts/2026-12-23-how-many-times-did-yesterday-happen.md
+  s_4c414fbab68540::t_4dee6fc8023737 27
+_posts/2026-12-23-the-price-of-another-world.md
+  s_4c414fbab68540::t_87634d368bad27 24,30
+_posts/2026-12-23-when-evidence-beats-multiplicity.md
+  s_4c414fbab68540::t_2babe42b971eab 41
+_posts/2026-12-23-which-observers-count.md
+  s_4c414fbab68540::t_9a43c5bbcced84 47
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_a3ad957b68f786 2319
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a86c681c6cf13a2b4664fa0afa51ed1f54c51c4d",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
