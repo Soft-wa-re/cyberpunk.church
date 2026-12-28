@@ -573,7 +573,7 @@ private def evaluation : List Node := [
 
   { id := "excess-world", type := .objection,
     title := "The universe appears vastly larger than a nursery requires",
-    body := "Billions of galaxies, long lifeless eras, inaccessible detail, mass extinction, and immense suffering look costly or unnecessary for developing minds on one planet.",
+    body := "Billions of galaxies, long lifeless eras, inaccessible detail, mass extinction, and immense suffering look costly or unnecessary for developing minds on one planet. Apparent excess counts against the Nursery account until it explains what a smaller world would lose or why inhabitants would see this scale. Silence about size leaves the objection unanswered.",
     epistemics := { status := .open, confidence := .medium,
                     belief? := some (.qualitative "Substantial objection"),
                     cruxes? := some ["Whether the environment is simulated selectively, physically constructed, or requires its apparent history to generate the intended development."] } },
@@ -586,7 +586,7 @@ private def evaluation : List Node := [
 
   { id := "current-verdict", type := .conclusion,
     title := "The Alignment Nursery has a coherent safety motive but weak evidence about our world",
-    body := "Rising capability can create strong incentives for joint development, evaluation, and gated deployment. Current AI practice supports those causal pressures, while known features of our world remain well explained by natural development and other alternatives.",
+    body := "Rising capability can create strong incentives for joint development, evaluation, and gated deployment. Current AI practice supports those causal pressures. Known features of our world remain well explained by natural development and other alternatives, and the Nursery still owes an account of the apparent excess scale.",
     epistemics := { status := .tentative, confidence := .medium,
                     belief? := some (.qualitative "Worth investigating; low current confidence"),
                     cruxes? := some ["Whether evidence about our world can distinguish the Nursery from natural development and other simulation purposes."] } },
