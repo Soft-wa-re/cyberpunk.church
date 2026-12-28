@@ -21,6 +21,8 @@ The same headcount can favor the original under a different weighting. Suppose e
 
 [Many mechanisms could produce observers with evidence like ours](#argument-map?node=observer-multiplicity){:.mapped-claim}, including distant regions, quantum alternatives, and constructed worlds. In Everettian quantum mechanics, for example, the presence of multiple branches leaves open how to weight them.[^everett-measure]
 
-For any proposed origin, decide [what counts as a life]({{ '/what-receives-measure/' | relative_url }}) and how much weight each history gets. Multiply each weight by the chance that the history supplies our evidence, then divide by the total surviving weight if it is finite and positive. Even if a model made a trillion lives like ours, that headcount alone would leave our odds of being among them open.
+For any proposed origin, decide [what counts as a life]({{ '/what-receives-measure/' | relative_url }}) and how much weight each history gets. Multiply each weight by the chance that the history supplies our evidence, then divide by the total surviving weight if it is finite and positive.
+
+Even if a model made a trillion lives like ours, that headcount alone would leave our odds of being among them open.
 
 [^everett-measure]: Charles T. Sebens and Sean M. Carroll, [“Self-Locating Uncertainty and the Origin of Probability in Everettian Quantum Mechanics”](https://arxiv.org/abs/1405.7577) (2014), argue for a particular Everettian probability rule.

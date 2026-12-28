@@ -1161,6 +1161,7 @@ private def views : List View := [
       "short-lived-civilizations",
       "inconspicuous-civilizations",
       "hidden-aliens",
+      "baxter-planetarium",
       "fermi-constraint"] },
   { id := "simulation-argument", title := "Are You Living in a Computer Simulation?",
     description := "Bostrom's population argument, the assumptions that drive it, and why its disjunction is not proof of the Simulation Hypothesis.",

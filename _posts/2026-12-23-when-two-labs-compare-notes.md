@@ -11,7 +11,7 @@ tags:
 
 Two labs open boxes at the same time. Each finds a black or white card. After enough trials, black and white look equally likely in either lab.
 
-A shared script for separate labs can be caught by comparing their records.
+A simulation that ran each lab separately, sharing only a script, would be caught.
 
 Suppose a coin decides the first color. The second box can always match it or always show the opposite. Either notebook looks the same under both rules. [Once the labs compare records](#argument-map?node=joint-record-access){:.mapped-claim}, one pair tells them which rule they had.
 

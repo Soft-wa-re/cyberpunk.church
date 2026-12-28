@@ -30,7 +30,7 @@ A **world supplied only as far as we can reach** could give us the same photogra
 
 ## What would change the answer?
 
-Ordinary days count against snapshots that rarely continue. The paired records count against worlds where labs run separately from a shared script. Replay, forecasts, and Nurseries still owe predictions about which lives they produce and what those lives see. [Worlds that agree on every test we can make leave us no way to tell them apart](#argument-map?node=checkpoint-sufficiency){:.mapped-claim}.
+Ordinary days count against snapshots that rarely continue. The paired records count against worlds where each lab runs on its own and the labs share only a script. Replay, forecasts, and Nurseries still owe predictions about which lives they produce and what those lives see. [Worlds that agree on every test we can make leave us no way to tell them apart](#argument-map?node=checkpoint-sufficiency){:.mapped-claim}.
 
 The observation I would put most weight on is [a real change in what we can access that follows a safety rule specified in advance](#argument-map?node=deployment-gating){:.mapped-claim}. We would need to know what access was withheld, what evidence of safe behavior would release it, and why ordinary changes in our technology or institutions seldom produce that pattern. If the change followed the stated rule, it would favor that Alignment Nursery over rivals that expected no such gate. If access failed to change when the rule said it should, that version would lose ground.
 

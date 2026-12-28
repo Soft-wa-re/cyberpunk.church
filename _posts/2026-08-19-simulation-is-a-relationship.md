@@ -15,6 +15,8 @@ A swing takes longer to come back when it hangs from a longer rope. Two people c
 
 Where could this world have come from? One possibility is that another process runs it. Before we can ask whether that is so, we need to say what it would mean.
 
+The **Created** ask what could have produced the world they observe. The **Creators** ask what worlds they could bring into existence. One civilization can be both.
+
 ## Five relationships that should not be collapsed
 
 - **Causal ancestry.** A black hole might give rise to another universe. It would be a cause of that universe [even if it never had to run it](#argument-map?node=causal-ancestry-not-simulation){:.mapped-claim}.

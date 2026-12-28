@@ -131,6 +131,7 @@
     "short-lived-civilizations",
     "inconspicuous-civilizations",
     "hidden-aliens",
+    "baxter-planetarium",
     "fermi-constraint"],
    "id": "where-is-everybody",
    "description":
@@ -462,6 +463,7 @@
   {"title": "The Island Universe",
    "nodes":
    ["reachable-world-scenery",
+    "baxter-planetarium",
     "uneven-quantum-fidelity",
     "island-factorization",
     "correlated-islands",
@@ -722,6 +724,19 @@
    "id": "garriga-vilenkin-2001",
    "authors": ["Jaume Garriga", "Alexander Vilenkin"],
    "anchors": ["observer-multiplicity", "continued-coherence"]},
+  {"year": 2001,
+   "view": "the-island-universe",
+   "venue": "Journal of the British Interplanetary Society 54, 210–216",
+   "url":
+   "https://bis-space.com/shop/product/the-planetarium-hypothesis-a-resolution-of-the-fermi-paradox/",
+   "topic": "Computation and simulation",
+   "title": "The Planetarium Hypothesis: A Resolution of the Fermi Paradox",
+   "question":
+   "Could spreading out strain a simulation that makes the sky look empty?",
+   "note": "Review based on the publisher’s abstract.",
+   "id": "baxter-2001",
+   "authors": ["Stephen Baxter"],
+   "anchors": ["baxter-planetarium"]},
   {"year": 2012,
    "view": "branching-universe",
    "venue":
@@ -2117,6 +2132,19 @@
     "belief": {"value": "Strong conclusion", "type": "qualitative"}},
    "body":
    "The argument constrains a combination of beliefs, depends on substantial premises, and does not select which branch is true or estimate arbitrary creators in unknown realities."},
+  {"type": "hypothesis",
+   "title": "An artificial universe could explain an apparently empty sky",
+   "sources":
+   [{"url":
+     "https://bis-space.com/shop/product/the-planetarium-hypothesis-a-resolution-of-the-fermi-paradox/",
+     "title":
+     "Stephen Baxter (2001), The Planetarium Hypothesis: A Resolution of the Fermi Paradox",
+     "paper": "baxter-2001",
+     "note": "Review based on the publisher’s abstract."}],
+   "id": "baxter-planetarium",
+   "epistemics": {"status": "open", "confidence": "low"},
+   "body":
+   "Baxter proposes an artificial universe designed to appear empty. In the publisher’s abstract he estimates that a perfect simulation of a coherent human culture spanning about 100 light-years would exceed any generator’s capacity."},
   {"type": "conclusion",
    "title": "Relative replication determines which share grows",
    "sources":

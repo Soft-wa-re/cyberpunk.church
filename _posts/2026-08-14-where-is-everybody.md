@@ -41,7 +41,7 @@ Several bottlenecks can matter at once. Life could be uncommon, technological in
 
 The [fast-frontier calculation]({{ '/what-would-a-fast-frontier-look-like/' | relative_url }}) separates the time at which observers could recognize expansion from the time at which it could reach them.
 
-A quiet sky can count as evidence about our makers only if an account of our origin tells us what sky we would expect to see. An account that says our makers keep other civilizations out of view would have to explain why they would do that. It would also have to compete with ordinary settlement histories in which we see no neighbors anyway. If both accounts expect the same quiet sky, seeing it gives us no reason to choose between them.
+[Stephen Baxter’s planetarium hypothesis]({{ '/research/baxter-2001/' | relative_url }}) proposes that our sky looks empty because we live in an artificial universe designed to give us that impression. A quiet sky can count as evidence about our makers only if an account of our origin tells us what sky we would expect to see. An account that says our makers keep other civilizations out of view would have to explain why they would do that. It would also have to compete with ordinary settlement histories in which we see no neighbors anyway. If both accounts expect the same quiet sky, seeing it gives us no reason to choose between them.
 
 The same darkness could reflect what is out there or what we get to see. Is this sky all there is?
 
