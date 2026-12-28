@@ -1,0 +1,23 @@
+scripts/research_library.rb
+  s_4c414fbab68540::t_138e5abbf5050a 3-6
+Research/EverettianSimulation.md
+  s_4c414fbab68540::t_6fb73cc4c2567e 41,89
+scripts/Proofs.lean
+  s_4c414fbab68540::t_213350b094f706 10-13,15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "53dd428d4e054f22c00e651e42556bf978b11113",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
