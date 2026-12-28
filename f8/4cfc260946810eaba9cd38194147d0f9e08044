@@ -1,0 +1,51 @@
+_posts/2026-12-23-when-evidence-beats-multiplicity.md
+  s_4c414fbab68540::t_fcdb3b54a4488c 10,14,16,18,20,22,24,26
+  s_4c414fbab68540::t_88b9dffe5df592 12
+_posts/2026-12-23-when-two-labs-compare-notes.md
+  s_4c414fbab68540::t_0a242d9757620c 34-37,40
+Research/README.md
+  s_4c414fbab68540::t_a0bfe0ffa0524f 71-82
+_posts/2026-08-14-where-is-everybody.md
+  s_4c414fbab68540::t_f8e40915ab5c2d 42,46
+  s_4c414fbab68540::t_ba6c6e8c3fb34f 13-15,35-36,44
+  s_4c414fbab68540::t_6a84c494fa6e5b 19
+  s_4c414fbab68540::t_6951c067d8f453 43
+Research/Literature.lean
+  s_4c414fbab68540::t_a0bfe0ffa0524f 143-151,306
+  s_4c414fbab68540::t_f8e40915ab5c2d 2
+_posts/2026-12-23-which-observers-count.md
+  s_4c414fbab68540::t_809a467049428d 12
+  s_4c414fbab68540::t_fcdb3b54a4488c 10,14,16,18,20
+_posts/2026-12-23-which-reports-reach-the-observer.md
+  s_4c414fbab68540::t_fcdb3b54a4488c 12,16,18,22,24,26,28
+  s_4c414fbab68540::t_809a467049428d 14,20
+_posts/2026-08-20-when-worlds-make-worlds.md
+  s_4c414fbab68540::t_f8e40915ab5c2d 69
+  s_4c414fbab68540::t_ba6c6e8c3fb34f 16-17,57,73,81-83,85
+Research/Cosmology.lean
+  s_4c414fbab68540::t_f8e40915ab5c2d 37,412
+_data/library.json
+  s_4c414fbab68540::t_0b529af9adb07e 3-11,294-295,1506-1529
+AGENTS.md
+  s_4c414fbab68540::t_ed6842afb90981 9
+_research/kipping-2020.md
+  s_4c414fbab68540::t_f8e40915ab5c2d 15-26
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_0b529af9adb07e 285,389-390,2224-2244,2539
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f84cfc260946810eaba9cd38194147d0f9e08044",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
