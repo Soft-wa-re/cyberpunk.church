@@ -47,3 +47,5 @@ Suppose an external census gives one ticket to each time step. A visible result 
 [Lean checks this cutoff error for every finite reversible world and every bounded, state-based report weight.](#argument-map?node=periodic-observer-census){:.mapped-claim} If a period has *P* steps and the census stops after *T* steps, the difference between the observed fraction and the cycle average is less than *P/T* for positive *T*. Each full cycle contributes its exact average. The partial cycle has fewer than *P* steps and contributes at most one unit per step.
 
 An infinite total count thus admits a stable frequency in this model. The result uses equal steps as the sampling unit and a fixed rule for which states match. A census that weights some intervals by longer experienced duration, counts only distinct histories, or lets eligibility depend on an external clock needs an additional rule. The reversible update supplies the repeated sequence. The census convention supplies the odds.
+
+[Next — Can a Solar System Simulate a Planet? →]({{ '/can-a-solar-system-simulate-a-planet/' | relative_url }})
