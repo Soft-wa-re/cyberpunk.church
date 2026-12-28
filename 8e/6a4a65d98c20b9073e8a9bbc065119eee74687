@@ -1,0 +1,25 @@
+_posts/2026-12-23-can-you-simulate-a-world-backward.md
+  s_4c414fbab68540::t_29da4853d7480c 5
+_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md
+  s_4c414fbab68540::t_9d36954b2ac5e5 68-69
+_posts/2026-12-23-where-does-erased-information-go.md
+  s_4c414fbab68540::t_e93b8971b23852 50-51
+_posts/2026-12-23-which-reports-reach-the-observer.md
+  s_4c414fbab68540::t_76e0cee630c811 5,33-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8e6a4a65d98c20b9073e8a9bbc065119eee74687",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
