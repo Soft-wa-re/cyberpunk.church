@@ -2,7 +2,7 @@
 layout: post
 title: "Can You Simulate a World Backward?"
 section: "Computational Cosmology"
-order: 11
+order: 12
 argument_graph: epistemic-map
 argument_graph_view: can-you-simulate-a-world-backward
 ---

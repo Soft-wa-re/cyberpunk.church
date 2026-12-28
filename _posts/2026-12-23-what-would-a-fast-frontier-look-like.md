@@ -23,7 +23,7 @@ Measure distance *D* in light-years and speed *v* as a fraction of light speed. 
 
 The query and reply take two further light crossings. Even with instantaneous responses, [the reply arrives strictly before the front exactly when the front travels below one third of light speed](#argument-map?node=front-warning-window){:.mapped-claim}. At one third, they arrive together. Doubling the distance doubles all three times and leaves their order unchanged.
 
-The cutoff is about this particular exchange. A message sent before launch could give more notice. A front that only becomes recognizable late could give less. A changing speed, moving endpoints, or cosmological expansion needs a different calculation. The Lean result isolates the timing for this stationary model.
+The cutoff is about this particular exchange. A message sent before launch could give more notice. A front that only becomes recognizable late could give less. A changing speed, moving endpoints, or cosmological expansion needs a different calculation. The timing result is for this stationary model.
 
 ## What a quiet sky can tell us
 
@@ -39,7 +39,7 @@ Now suppose both civilizations launch toward each other at the same time, each a
 
 The moving front can learn sooner. It heads toward the other launch signal, so at 0.8 times light speed it receives that signal after about 27.8 years. That leaves about 3.5 years in the home frame before the fronts meet. Some decisions could be made during that window at the front itself. A fresh plan from home cannot arrive in time.
 
-[Lean separates three deadlines in this two-front model.](#argument-map?node=two-front-computation-window){:.mapped-claim} Let *a* and *b* be the speeds as fractions of light speed. News reaches either origin before the meeting exactly when *a + b < 1*. News reaches the left front before the meeting whenever *b < 1*. For instructions sent from the left home world **after it sees the right launch** to arrive before the meeting, we need *2a + b < 1*, even if computing the instructions takes no time. For equal speeds of 0.4, both homes see the launches in time, but the message to the meeting point arrives at year 75, after the fronts meet at year 62.5.
+Let *a* and *b* be the speeds as fractions of light speed. [News reaches either origin before the meeting exactly when *a + b < 1*. News reaches the left front before the meeting whenever *b < 1*. For instructions sent from the left home world **after it sees the right launch** to arrive before the meeting, we need *2a + b < 1*, even if computing the instructions takes no time.](#argument-map?node=two-front-computation-window){:.mapped-claim} For equal speeds of 0.4, both homes see the launches in time, but the message to the meeting point arrives at year 75, after the fronts meet at year 62.5.
 
 This gives the location of computing a role in the explanation. A large installation at home could still train models or prepare policies before launch. A frontier that needs to respond to new observations may have to carry those models and enough local computing power to use them. The timing alone does not say how much computing is useful. Earlier signals, different departure times, and different trajectories can change the available window. [Olson on first-mover advantage and meeting boundaries](https://arxiv.org/abs/1608.07522)
 

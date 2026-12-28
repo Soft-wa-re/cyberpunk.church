@@ -24,7 +24,7 @@ What happened to the other two thunderstorms?
 
 [Both rules agree on three independent runs.](#argument-map?node=past-counts){:.mapped-claim} The disagreement concerns the person who watched the storm before the file was saved.
 
-Suppose there is also one observer elsewhere watching an indistinguishable storm. Give that observer one unit of weight. In the shared design, the first group holds half the total under execution counting and three quarters under path counting.
+Suppose there is also one observer elsewhere watching an indistinguishable storm. Give that observer one unit of weight. In the shared design, the observer in the shared-midnight experiments gets one unit under execution counting and three under path counting. That gives the experiments half the combined weight under the first rule and three quarters under the second.
 
 ## Can better evidence settle it?
 

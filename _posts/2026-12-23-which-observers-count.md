@@ -44,6 +44,6 @@ If every replay preserves the side of the door too, each archived witness contri
 
 Suppose one of the twenty simulated witnesses was inside, compared with five of the ten originals. Among everyone who remembers the escape, two thirds are simulated. Among those who remember it **from inside**, only one sixth are.
 
-For a reader with the finer evidence, the coarse majority has reversed. The authors’ no-defeater premise matters because the replay was faithful only at the coarser level.
+For a reader with the finer evidence, the coarse majority has reversed. Bostrom and Kulczycki’s patch assumes that we have no further evidence that would let us tell we are original. They call this the no-defeater premise. Here, remembering that we stood inside favors the original group. Remembering that we stood outside favors the simulated group, which has 19 of the 24 witnesses on that side.
 
 [Next — When Evidence Beats Multiplicity →]({{ '/when-evidence-beats-multiplicity/' | relative_url }})

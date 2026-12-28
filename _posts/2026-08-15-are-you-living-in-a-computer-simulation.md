@@ -76,7 +76,7 @@ The Fermi Paradox has a similarly limited role. An apparently unclaimed galaxy m
 
 ## What if we are not the ancestors?
 
-The usual simulation story imagines future descendants reconstructing beings like themselves. But perhaps the inhabitants are not reconstructions at all.
+The usual simulation story imagines future descendants reconstructing beings like themselves. But perhaps the inhabitants are new minds, developed in a world built for them.
 
 That is no longer Bostrom's ancestor-simulation argument. His population estimates cannot simply be carried over: we do not know how many such minds would be created, whether they belong in our reference class, or why their creators would make them.
 
