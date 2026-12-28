@@ -33,7 +33,7 @@ Suppose instead that we keep sharing and assign exactly one unit to each indepen
 
 ## Yesterday and today
 
-A census, observer-time, and a measure of whole trajectories answer different questions. [Our proposed unit of measure, the observer history]({{ '/what-receives-measure/' | relative_url }}) needs a rule for how to weight the possibilities that extend a shared past.
+A census, observer-time, and a measure of whole trajectories answer different questions. If we choose to count [connected observer histories]({{ '/what-receives-measure/' | relative_url }}), we still need weights for the continuations of a shared past.
 
 Suppose yesterday's history has weight one. Today we distinguish two mutually exclusive continuations within the same model, with weights ¼ and ¾. Both include yesterday. For evidence already available yesterday with likelihood *L*, their combined contribution is
 

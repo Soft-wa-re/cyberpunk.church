@@ -11,9 +11,9 @@ tags:
 
 Could we run a quantum world backward one frame at a time and choose what happens in the frames we care about?
 
-For a closed quantum world with known unitary evolution, a complete state fixes one past. We can choose which frame to look at. Its contents are fixed. Our records only specify part of the present state, so working backward from them means comparing the different pasts that could have left those records. [Preskill, §2.1](https://www.preskill.caltech.edu/ph219/chap2_15.pdf#page=6)
+For a closed world with known reversible quantum laws, a complete state fixes one past. We can choose which frame to look at. Its contents are fixed. Our records describe only part of the present state, so working backward means comparing the pasts that could have left them. [Preskill, §2.1](https://www.preskill.caltech.edu/ph219/chap2_15.pdf#page=6)
 
-A measurement with two possible outcomes illustrates the distinction. In a unitary description, the complete state after the measurement includes both outcomes and their records. Reversing the full state undoes the measurement interaction. Reversing a selected outcome starts from a different state, with the other alternative missing. It need not recover the state we originally measured.
+In a reversible description of a measurement, the complete state retains both alternatives and their records. Reversing it undoes the measurement. Starting from one outcome alone can give a different past. [The catalogue proposal]({{ '/the-architecture-of-many-worlds/' | relative_url }}) changes the premise by supposing that some continuations never run.
 
 ## Which past fits the record?
 

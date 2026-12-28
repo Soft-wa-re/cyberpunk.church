@@ -22,56 +22,30 @@ Applied to our origins, this becomes [the hypothesis that we are artificial cons
 
 ## The broad Nursery
 
-Not every simulation is a nursery.
-
-A weather model is not a nursery. Neither is a video game populated by characters with no experience. An ancestor simulation may contain conscious minds, but its purpose could be reconstructing history rather than producing new minds. An artificial world could also be a habitat, prison, experiment, museum, or entertainment.
-
 A minimal AI Nursery requires three things:
 
 1. Some inhabitants are artificial conscious minds.
 2. Another intelligence constructed or selected their environment for their development.
 3. Development inside that environment materially contributes to what those minds become.
 
-The third condition does most of the work. If the inhabitants enter complete and leave unchanged, the environment is a container. A nursery exists because experience matters.
-
-The broad concept does not specify what development is for. The creators might want capability, culture, novelty, companionship, labor, research, or outcomes for which we have no name.
-
-It does require conscious inhabitants. We have no accepted test for artificial consciousness and no evidence that present AI systems are conscious. If consciousness depends on a process that cannot be engineered, the Nursery fails at its foundation. If consciousness has implementable functional requirements, that removes one obstacle without showing that we satisfy them.[^ai-consciousness]
+The third condition does most of the work. If the inhabitants enter complete and leave unchanged, the environment is a container. A nursery exists because experience matters. It can serve many purposes, but it needs conscious inhabitants. Whether consciousness can be engineered remains open.[^ai-consciousness]
 
 ## The strict Alignment Nursery
 
-The **Alignment Nursery Hypothesis** is narrower:
+[An Alignment Nursery also uses development to establish whether its inhabitants are safe enough for greater freedom, capability, or access](#argument-map?node=alignment-hypothesis){:.mapped-claim}. It has a gate. What an inhabitant is allowed to do next depends on the safety evidence. Whether the test needs to be [kept hidden]({{ '/why-wouldnt-they-tell-us/' | relative_url }}) is a separate question.
 
-> [An Alignment Nursery uses a rich environment both to develop or refine artificial minds and to establish that they are safe enough before granting them greater freedom, capability, or access.](#argument-map?node=alignment-hypothesis){:.mapped-claim}
-
-[Safety is a defining purpose of the strict Alignment Nursery and one reason a creator might pay for a rich developmental environment.](#argument-map?node=safety-investment-pressure){:.mapped-claim}
-
-A powerful intelligence can create enormous value, but capability also raises the cost of error. An agent with more autonomy, better tools, wider access, and a longer time horizon can do more good and more harm. If deployment could expose a civilization to irreversible loss, spending extraordinary resources before deployment may be rational.
-
-Our own safety frameworks already express a weak form of this pressure. Frontier developers define capability thresholds that trigger stronger evaluation, safeguards, security, or deployment restrictions.[^preparedness][^frontier-safety] That does not show that our world is a Nursery. It shows that some developers treat higher capability as a reason to require stronger assurance.
-
-A gate changes which freedom, capability, tools, or access the inhabitants receive based on the safety evidence.
+[The more a builder could lose by deploying an unsafe mind, the more it may be willing to spend to find out how that mind behaves](#argument-map?node=safety-investment-pressure){:.mapped-claim}. [Are We Building AI Nurseries?]({{ '/are-we-building-ai-nurseries/' | relative_url }}) examines what our own training worlds and evaluations can show.
 
 ## Why use a world?
 
 Why would a capable creator not simply specify the finished mind and inspect it directly?
 
-A world becomes useful only if construction and inspection leave important uncertainty. A designer may know how to create capable minds without knowing how those minds will generalize, what they will do under power, or whether their apparent values survive unfamiliar conditions.
+A world becomes useful only if construction and inspection leave important uncertainty. A designer may know how to create a capable mind without knowing what it will do with power or whether its values will hold up in unfamiliar conditions. An environment can develop the mind through experience, put it in situations a short test might miss, and make later access depend on what it does.
 
-An environment can then perform three roles:
+[The same experience can develop a mind and provide evidence about it](#argument-map?node=joint-development-evaluation){:.mapped-claim}. If a separate test could give the same assurance cheaply, there would be less reason to build a world for the job. An evaluator could also use a naturally formed world and decide what access its inhabitants receive afterward.
 
-- **Development:** experience builds or refines capabilities and dispositions.
-- **Revelation:** unfamiliar situations expose properties that short, recognizable tests miss.
-- **Selection:** different developmental outcomes receive different access or futures.
-
-[The same experience can develop a mind and provide evidence about it.](#argument-map?node=joint-development-evaluation){:.mapped-claim} Reusing an environment can save the cost of a separate test when both give comparable evidence under the builder's constraints. Explaining [the apparent scale of our world]({{ '/is-our-world-nursery-shaped/' | relative_url }}) takes a further argument.
-
-The engineering rationale weakens if capable and trustworthy minds can be directly designed and verified. It strengthens if increasingly capable systems continue to require rich experience and if short inspections fail to predict their behavior under novel, consequential conditions.
-
-A strict Nursery needs varied situations, persistent consequences, and a gate tied to safety evidence. The evaluator could select a naturally formed environment and control access to what comes after it. Whether an agent must be kept unaware of the evaluation or of the world’s origin is [a further question]({{ '/why-wouldnt-they-tell-us/' | relative_url }}).
+For our own origins, the question is whether experience here contributes to what we become in a way somebody set out to produce. That still leaves [the scale of the world to explain]({{ '/is-our-world-nursery-shaped/' | relative_url }}) and, in a strict Nursery, a gate we would have some way to recognize.
 
 ## Notes
 
 [^ai-consciousness]: Patrick Butlin et al., [“Consciousness in Artificial Intelligence: Insights from the Science of Consciousness”](https://arxiv.org/abs/2308.08708) (2023).
-[^preparedness]: OpenAI, [“Our updated Preparedness Framework”](https://openai.com/index/updating-our-preparedness-framework/) (2025). The framework connects high-risk capabilities to safeguards and deployment decisions.
-[^frontier-safety]: Google DeepMind, [“Introducing the Frontier Safety Framework”](https://deepmind.google/blog/introducing-the-frontier-safety-framework/) (2024). The framework links critical capability levels to evaluations and stronger deployment mitigations.

@@ -1280,6 +1280,7 @@ private def views : List View := [
       "alignment-hypothesis",
       "deployment-gating",
       "reachable-world-scenery",
+      "worlds-as-history-search",
       "bell-coordination",
       "checkpoint-sufficiency"] },
   { id := "how-would-we-keep-score", title := "How Would We Keep Score?",

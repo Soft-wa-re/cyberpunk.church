@@ -264,6 +264,7 @@
     "alignment-hypothesis",
     "deployment-gating",
     "reachable-world-scenery",
+    "worlds-as-history-search",
     "bell-coordination",
     "checkpoint-sufficiency"],
    "id": "where-should-we-expect-to-be",

@@ -26,9 +26,11 @@ A **Nursery** would give its inhabitants an environment in which experience matt
 
 A **world supplied only as far as we can reach** could give us the same photographs and the same Moon rocks on landing. The records would still have to fit each other. In [the paired records from Bell experiments](#argument-map?node=bell-coordination){:.mapped-claim}, our world gives correlations that two labs working separately from a shared script cannot reproduce under the tests’ assumptions. An island that matches a more extensive world on every test we can make leaves no detectable edge. An island could also be someone’s replay or Nursery. The reach of a world and the purpose it serves are different questions.
 
+[The catalogue of quantum histories]({{ '/the-architecture-of-many-worlds/' | relative_url }}) offers a further possibility. If only some histories are ever run, [our records could reveal the choice only if it changed the odds of something we can check](#argument-map?node=worlds-as-history-search){:.mapped-claim}, such as how often two labs get matching results.
+
 ## What would change the answer?
 
-Some versions are in trouble already. A snapshot that rarely continues has to account for the next ordinary day. A world made of separately scripted labs has to answer for the paired records. Other accounts still owe us a prediction about which lives they produce, which sky those lives see, or why their world looks so large. [Accounts that agree on every observation we can make leave us no test from inside](#argument-map?node=checkpoint-sufficiency){:.mapped-claim}.
+Ordinary days count against snapshots that rarely continue. The paired records count against worlds where labs run separately from a shared script. Replay, forecasts, and Nurseries still owe predictions about which lives they produce and what those lives see. [Worlds that agree on every test we can make leave us no way to tell them apart](#argument-map?node=checkpoint-sufficiency){:.mapped-claim}.
 
 The observation I would put most weight on is [a real change in what we can access that follows a safety rule specified in advance](#argument-map?node=deployment-gating){:.mapped-claim}. We would need to know what access was withheld, what evidence of safe behavior would release it, and why ordinary changes in our technology or institutions seldom produce that pattern. If the change followed the stated rule, it would favor that Alignment Nursery over rivals that expected no such gate. If access failed to change when the rule said it should, that version would lose ground.
 

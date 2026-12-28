@@ -25,4 +25,4 @@ If both groups start with some weight, the simulated share falls whenever a smal
 
 Would observers in historical replays often see a quiet sky at our stage of technological development? How often would observers in worlds built for development see cosmic structure on the scale we do? How often would observers in forecasts of a particular event have decades of mutually consistent records available to check?
 
-We don’t know those rates or the corresponding rates among originals. To learn where we fit, we need accounts that say how often observers with our evidence would be present and [which reports would actually reach them]({{ '/which-reports-reach-the-observer/' | relative_url }}).
+One fact about our world could outweigh a vast population of replays. We need the rates in both groups before we can say which way it moves our odds.
