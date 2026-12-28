@@ -1,5 +1,7 @@
 # Cyberpunk Church review notes
 
+> **Historical record.** This review keeps the essay numbers used at the time. Numbering changed after the split of *Why Here? Why Now?*
+
 Dec 28, 2026 · AI review guided by some of the author’s comments
 
 The author’s own reading pass is still ahead. We are fixing known problems before that pass. The missions below are drafts. The author has confirmed only the direction of essays 3, 4, 18, and 20.
