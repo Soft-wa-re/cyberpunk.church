@@ -486,7 +486,7 @@
     "feedback-probe-budget"],
    "id": "in-defense-of-simulating-with-quantum-mechanics",
    "description":
-   "When can a simulated world approximate one region while keeping its future interactions faithful?"},
+   "When can locality, records, or limited entanglement let us omit detail while preserving the available experiments?"},
   {"title": "The Branching Universe",
    "nodes":
    ["emergent-branches",

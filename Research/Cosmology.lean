@@ -443,7 +443,7 @@ def views : List View := [
       "recursive-observer-reproduction"] },
   { id := "in-defense-of-simulating-with-quantum-mechanics",
     title := "In Defense of Simulating with Quantum Mechanics",
-    description := "When can a simulated world approximate one region while keeping its future interactions faithful?",
+    description := "When can locality, records, or limited entanglement let us omit detail while preserving the available experiments?",
     nodes := ["uneven-quantum-fidelity", "phase-memory", "fragment-records", "coefficient-sign",
       "record-cone", "emergent-branches", "checkpoint-sufficiency", "description-execution-distinction",
       "joint-record-access", "bell-coordination", "feedback-probe-budget"] }

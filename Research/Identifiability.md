@@ -44,7 +44,11 @@ Equivalent laws for a designated experimenter do not by themselves identify the 
 
 The [research checkpoint](../otherQuestions.md) records the bounded record-access comparison as the first task to revisit after author review.
 
-The pulse result gives a baseline with one intervention and one reader. [When Two Labs Compare Notes](../_posts/2026-12-23-when-two-labs-compare-notes.md) adds two equally weighted record laws with equal local marginals and opposite joint outcomes. The Lean comparison specifies exactly when a receiver on an integer line can collect both records. A midpoint receiver attains the earliest joint test with simultaneous emission and unit signal speed.
+The pulse result gives a baseline with one intervention and one reader. [When Two Labs Compare Notes](../_posts/2026-12-23-when-two-labs-compare-notes.md) adds two equally weighted record laws with equal local marginals and opposite joint outcomes.
+
+### When the records can meet
+
+Put two labs *D* sites apart on an integer line. They read their cards simultaneously and send the results one site per step. A colleague who receives a record only through these signals can get both by time *h* exactly when *D ≤ 2h*. If the labs are eight sites apart, a midpoint receiver can compare the cards after four steps. Each lab has to wait eight steps to compare them at its own site. The result assumes that the signals are the receiver’s only information about the trial. [Joint-record meeting proof](https://cyberpunk.church/when-two-labs-compare-notes/#Research.jointRecordMeeting)
 
 ### Readout errors and joint tests
 

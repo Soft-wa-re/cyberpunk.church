@@ -10,7 +10,7 @@ Confidence reflects the AI review’s assessment of the evidence for the intende
 | 2 | Are You Living in a Computer Simulation? | Created | High | Bostrom’s numbers apply to us only if we are replays of our makers’ ancestors; if we are new minds, they do not carry over. |
 | 3 | The Architecture of Many Worlds | Created | Medium | \* The quantum world we see has the structure a catalogue of histories would have, and an operator choosing from it would show up only if it chose by outcomes we can measure. |
 | 4 | The Island Universe | Created | High | \* Our observations are consistent with a world supplied only as far as we can check, so every extension of our reach tests where it ends. |
-| 5 | When Two Labs Compare Notes | Created | Medium | Comparing records has let us reject a picture of our world in which each lab answers only from instructions fixed in advance and its own independently chosen setting. |
+| 5 | When Two Labs Compare Notes | Created | Medium | Comparing notes showed that the two labs cannot be explained as separate processes following a shared script. |
 | 6 | More Copies Are Not More Probability | Architecture | High | A headcount of observers gives nobody odds about who they are until we fix a unit and a weighting. |
 | 7 | What Receives Measure? | Architecture | High | Same mission as 6. |
 | 8 | Continued Coherence and the Snapshot Problem | Created | High | Each ordinary day is evidence that we are not a momentary snapshot, and no evidence that we are not simulated. |
