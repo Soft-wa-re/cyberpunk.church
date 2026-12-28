@@ -17,7 +17,7 @@ This works because we prepared the hidden register. Start with a one in that reg
 
 Suppose every complete state has a predecessor and every visible state is the projection of some complete state. Pick any visible output you like. Take a complete state that displays it and run one step backward. The previous complete state projects to a visible state that reaches the target output, provided the visible law applies to every complete state.
 
-[Lean verifies the consequence.](#argument-map?node=visible-reset-memory){:.mapped-claim} A visible law that holds across that whole space must also reach every visible state. A reset that only outputs zero cannot satisfy that requirement when the visible space also contains one. The swap evades this by realizing reset only for preparations with a blank hidden register.
+[A visible law that holds across that whole space must also reach every visible state.](#argument-map?node=visible-reset-memory){:.mapped-claim} A reset that only outputs zero cannot satisfy that requirement when the visible space also contains one. The swap evades this by realizing reset only for preparations with a blank hidden register.
 
 ## The old value has to fit somewhere
 
@@ -34,7 +34,7 @@ This is also a limit on working backward from a visible endpoint. Seeing the scr
 
 ## Can the records keep accumulating forever?
 
-Close the system, including the registers that receive old values. Suppose it has exactly *N* possible complete states and a fixed injective update. In the first *N* + 1 snapshots some two states have to agree. Since the update is injective, undo the same number of steps from both snapshots. One reaches the start and the other reaches the same state later. [Lean checks that the system returns to its starting state within N steps.](#argument-map?node=finite-recurrence-arrow){:.mapped-claim}
+Close the system, including the registers that receive old values. Suppose it has exactly *N* possible complete states and a fixed injective update. In the first *N* + 1 snapshots some two states have to agree. Since the update is injective, undo the same number of steps from both snapshots. One reaches the start and the other reaches the same state later. [The system returns to its starting state within *N* steps.](#argument-map?node=finite-recurrence-arrow){:.mapped-claim}
 
 Pick any score that depends on the complete state, such as the number of registers that contain a saved record according to a fixed rule. If the score rises on the first step, it must fall at some step before or on the return. The initial and final score are the same. A diary stored inside the system returns to its initial state too. An external clock or archive can track the cycles, but including it in the model changes the complete state space whose recurrence we need to analyze.
 
@@ -44,7 +44,7 @@ This is a discrete version of the recurrence objection in statistical mechanics.
 
 Suppose an external census gives one ticket to each time step. A visible result matches our evidence on two steps of a five-step cycle. Counting through 1,000 complete cycles gives 2,000 matches among 5,000 tickets. Stopping a few steps into the next cycle changes those counts. It cannot change the ratio much, because only the last partial cycle can differ from the average.
 
-[Lean checks this cutoff error for every finite reversible world and every bounded, state-based report weight.](#argument-map?node=periodic-observer-census){:.mapped-claim} If a period has *P* steps and the census stops after *T* steps, the difference between the observed fraction and the cycle average is less than *P/T* for positive *T*. Each full cycle contributes its exact average. The partial cycle has fewer than *P* steps and contributes at most one unit per step.
+With a bounded, state-based report weight, if a period has *P* steps and the census stops after *T* steps, [the difference between the observed fraction and the cycle average is less than *P/T* for positive *T*.](#argument-map?node=periodic-observer-census){:.mapped-claim} Each full cycle contributes its exact average. The partial cycle has fewer than *P* steps and contributes at most one unit per step.
 
 An infinite total count thus admits a stable frequency in this model. The result uses equal steps as the sampling unit and a fixed rule for which states match. A census that weights some intervals by longer experienced duration, counts only distinct histories, or lets eligibility depend on an external clock needs an additional rule. The reversible update supplies the repeated sequence. The census convention supplies the odds.
 

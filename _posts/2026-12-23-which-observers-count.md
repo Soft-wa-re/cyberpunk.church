@@ -34,7 +34,7 @@ The simulated group has a strict majority whenever
 
     (N − 1) × PfA > QC
 
-This is our finite sufficient condition. When the simulated count equals the guaranteed minimum, the inequality is also necessary. If the inequality fails, extra copies beyond the guaranteed minimum might still be enough.
+This is our finite sufficient condition. When the simulated count equals the guaranteed minimum, the inequality is also necessary. If the inequality fails, extra copies beyond the guaranteed minimum might still be enough. The library explains [what Lean checks]({{ '/research/' | relative_url }}#what-lean-checks) in a counting argument like this one.
 
 ## A detail we left out
 

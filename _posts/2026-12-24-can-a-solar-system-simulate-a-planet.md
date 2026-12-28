@@ -66,7 +66,7 @@ Price the complete hypothetical workload at a round 10<sup>30</sup> useful opera
 
 For the solar-powered case, allocate a round 10<sup>27</sup> kilograms to quantum hardware at an illustrative 10<sup>18</sup> usable logical qubits per kilogram, giving 10<sup>45</sup> qubits. With the same 10<sup>−18</sup> joules per logical gate and full sunlight, the direct workload is short by about **seven orders of magnitude in memory and 22 in gate rate**. Even the 10% mass-conversion scenario at those engineering parameters is short by about four orders in memory and thirteen in rate. For the latter to fit on its power budget alone would take roughly 6 × 10<sup>−32</sup> joules per useful gate or less. The Lloyd ceiling lies above the chosen direct workload, so it cannot exclude an Earth-scale quantum simulation. An architecture would have to deliver the required useful gates, hold the joint state, and coordinate the work. A 1 AU link alone takes roughly eight minutes at light speed, so high aggregate gate rate is useful only if the algorithm keeps most time-critical work local.
 
-[Lean checks both resource tests and the numerical workload comparison.](#argument-map?node=solar-simulation-capacity){:.mapped-claim} Throughput and live state are both necessary in the model. An aggregate resource surplus cannot rescue an implementation that needs tightly coupled updates faster than its hardware can communicate.
+[Throughput and live state are both necessary in the model.](#argument-map?node=solar-simulation-capacity){:.mapped-claim} An aggregate resource surplus cannot rescue an implementation that needs tightly coupled updates faster than its hardware can communicate.
 
 ### A thousand minds and a shared world
 

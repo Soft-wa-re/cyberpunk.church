@@ -53,6 +53,6 @@ Here `mu_model` supplies the pre-evidence weights. The likelihood controls how m
 
 ## When copies change the odds
 
-Copying every class by the same factor preserves its share. Giving one class more weight per original can shift the odds. The [Differential Multiplicity Principle]({{ '/the-differential-multiplicity-principle/' | relative_url }}) gives the exact test for a specified class. First we need to decide [what receives measure]({{ '/what-receives-measure/' | relative_url }}).
+Copying every class by the same factor preserves its share. Giving one class more weight per original can shift the odds. The [Differential Multiplicity Principle]({{ '/the-differential-multiplicity-principle/' | relative_url }}) gives the exact test for a specified class. The research library explains [what Lean checks]({{ '/research/' | relative_url }}#what-lean-checks). First we need to decide [what receives measure]({{ '/what-receives-measure/' | relative_url }}).
 
 [^everett-measure]: Charles T. Sebens and Sean M. Carroll, [“Self-Locating Uncertainty and the Origin of Probability in Everettian Quantum Mechanics”](https://arxiv.org/abs/1405.7577) (2014), argue for a particular Everettian probability rule.

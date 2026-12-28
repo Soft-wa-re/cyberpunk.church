@@ -20,7 +20,7 @@ Bostrom argues for a conditional trilemma. Under his premises, at least one of t
 
 The possibilities can overlap, and the argument does not assign each of them a one-in-three probability. It says we cannot confidently deny all three at once.
 
-If enough civilizations survive and run enough faithful copies, simulated observers can dominate the relevant population. The original calculation used a common ancestral population in both terms. [Bostrom and Kulczycki’s correction]({{ '/research/bostrom-kulczycki-2011/' | relative_url }}) shows how unequal populations can skew that estimate and states the extra conditions for two repairs.
+If enough civilizations survive and run enough faithful copies, simulated observers can dominate the relevant population. The original calculation used a common ancestral population in both terms. [Bostrom and Kulczycki’s correction]({{ '/research/bostrom-kulczycki-2011/' | relative_url }}) shows how unequal populations can skew that estimate and states the extra conditions for two repairs. The library explains [what Lean checks]({{ '/research/' | relative_url }}#what-lean-checks) in the formal versions of those results.
 
 ## What has to be true
 

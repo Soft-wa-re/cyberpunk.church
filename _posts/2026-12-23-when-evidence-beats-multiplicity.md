@@ -26,7 +26,7 @@ When at least one ticket survives, we can ask two distinct questions.
 
 At one match per thousand simulated observers in our example, the two groups tie. At one per hundred, the simulated group loses most of its tickets and still wins comfortably.
 
-If neither group contains a match, the sampling model assigns the observation zero likelihood and Lean returns no conditional share.
+If neither group contains a match, the sampling model assigns the observation zero likelihood and the conditional share is undefined.
 
 ## A second draw
 
