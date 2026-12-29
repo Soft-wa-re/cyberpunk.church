@@ -37,17 +37,17 @@ These are [distinctions to investigate](#argument-map?node=layers-of-possibility
 
 ## What does a computer add?
 
-There are infinitely many lengths we could give the rope in our equation. We can calculate a period for every one of them. Which of those swings is moving?
+Suppose we finish the mathematics of that afternoon. We have the swing, the child, the pull of the ropes on her hands and everything that goes on in her brain. Is there already somebody who feels the pull?
 
-In the park there’s a particular rope under tension. The child leans back, the seat moves under her and she feels the pull in her arms. Here we have what physicists call a **physical realization** of the pendulum. We can go to the park and give it a push.
+On one account, yes. If the right relationships are there in the mathematics, the child has her afternoon. Nobody needs to discover the equations, let alone run them.
 
-Between the equation and the park lies the question we started with. Suppose we could finish the mathematics. Include the child, the person pushing her and every physical detail of the afternoon. Is there already somebody who feels that pull?
+Take the strongest version of **Many Maths**. Every admissible mathematical structure exists. If one of those structures describes an Everettian universe, it already contains **Many Worlds**. The children in its different histories can remember different afternoons. A computer could help us find out what happened to them. What would it add for them?
 
-Now run the description on a computer. The position of the swing and the pull on the ropes are represented by physical states of the machine. We arrange things so that one state brings about the next according to the laws of the world we described. The computer [implements those laws](#argument-map?node=simulation-relational){:.mapped-claim}. We call the process doing the work the **host**, and the world it runs a **simulation**.
+On the other account, something has to **happen**. There must be a physical process in which the pull on the child’s hands can make her tighten her grip. Perhaps the ropes and hands themselves do the work. Perhaps states of a computer stand for the ropes and hands, and one state brings about the next according to the laws we wrote down.
 
-Give the swing a harder push in the program. Now it goes higher and the child can tighten her grip. A film of the same afternoon would play on unchanged. [David Chalmers](https://consc.net/papers/computation.html) argues that the way the parts of a system respond to one another matters to whether it can have a mind.
+In that case the computer [implements the world of the swing](#argument-map?node=simulation-relational){:.mapped-claim}. We call it the **host**. Whether the right [causal organization](https://consc.net/papers/computation.html) would be enough to give the child a point of view is itself an open question.
 
-What did starting the computer add **for her**? If the mathematical structure suffices, she was already on the swing. If what matters is a physical process with the right causal organization, turning the machine on might give her an afternoon she would otherwise never have had.
+Notice what happens to our question about origins if the first account is right. Even granting every admissible structure a place in reality, we still have to say what makes a structure admissible, which structures have inhabitants and how much weight to give their experiences. That last rule is called a **measure**. A list of everything that happens gives us no such rule for finding our place in it.
 
 ## Attended and unattended worlds
 
@@ -69,20 +69,20 @@ Start in the park and ask what runs this world. If we find a host, ask the same 
 
 On that definition the unattended daughter could be base. It has an ancestor and no host. If the same process happens in many black holes, we could have many base worlds.
 
-Could the inquiry go on forever? Imagine a world for every integer. World 1 runs world 2. World 0 runs world 1. World −1 runs world 0. Keep going in both directions and [there is no first world](#argument-map?node=base-may-not-exist){:.mapped-claim}. We can draw that family tree. Whether it could support even one afternoon in the park is another question.
+Even a perfect reproduction can have a different origin. Suppose A runs B, B runs C and C runs a world identical in structure to A. Call that last world A\*. We’ve described how A\* came about. We haven’t explained the origin of A or shown that C caused its own ancestor.
 
-Give ourselves the simplest case instead. There is exactly one base world. How many children in it are having an afternoon like ours? How many are having one in the worlds it runs?
+If mathematical existence suffices, Many Maths itself could be the foundation. If experience requires a physical process, we might begin with [one or more independent roots](#argument-map?node=base-may-not-exist){:.mapped-claim}. Perhaps the laws of one of them allow an extraordinary amount of computation for very little energy.
 
-[Being upstream settles neither count](#argument-map?node=base-no-anthropic-privilege){:.mapped-claim}. Even with both numbers in hand we would need a reason to [turn a count of lives into odds about our own]({{ '/more-copies-are-not-more-probability/' | relative_url }}).
+**If we are base, what is supposed to make being base probable?**
 
-> If we are base, what is supposed to make being base probable?
+Suppose we’d tried to guess the simplest possible home for an observer before we had telescopes or quantum mechanics. Would we have guessed a universe billions of years old, filled with galaxies, where even the best possible preparation of a photon can leave us with odds for where it will arrive?
+
+There’s a good reason to take simplicity seriously. A short set of laws can explain a great many observations at once. But which is simpler, a small world or a short rule that produces an enormous one?
+
+We could give a simpler theory better odds before we look at the evidence. Those starting odds are called a *prior*. Suppose our favorite theory has one fundamental world and a very simple way for its inhabitants to make millions more. [Why would a preference for that theory favor someone in the first world](#argument-map?node=base-no-anthropic-privilege){:.mapped-claim}? We still need a way to [weigh the lives across all those worlds]({{ '/more-copies-are-not-more-probability/' | relative_url }}).
 
 ## The host's physics is not the child's physics
 
 Changing the gravity in the program leaves the weight of the computer alone. [Our physics could likewise differ from the physics of a host](#argument-map?node=host-child-laws){:.mapped-claim}. Our world could be prohibitively expensive to run here and cheap to run there.
 
-We trust the laws we test here far enough to apply them to Jupiter, to distant galaxies and to light from the early universe. We are on less familiar ground inside a black hole or before the Big Bang, if there was a before.
-
-If somebody runs this world, Jupiter’s gravity reaches the swing. How much of Jupiter did they have to calculate to get the motion of the swing right?
-
-There’s a question we can ask even before we know what does the calculating. Take away our particles, our forces, even the stars. Could a world with very different laws still share our peculiar way of combining the things that might happen next?
+When we estimate how many worlds like ours a civilization could afford, whose laws are we using to price the work? We have good reasons to apply the gravity we measure at the swing to Jupiter. We have no comparable measurement of what it costs elsewhere to calculate the pull of Jupiter on that swing.
