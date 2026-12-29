@@ -1,0 +1,52 @@
+_posts/2026-08-19-simulation-is-a-relationship.md
+  s_4c414fbab68540::t_84e4d5a677f728 42,44,50-59,61-62,68-69,71-72,74-76,84
+  s_4c414fbab68540::t_20132d07506edb 86,88
+  s_4c414fbab68540::t_5a69706bd983a5 32,40,46,48,60,70,82
+  s_4c414fbab68540::t_b3a569f4ac28e5 83
+_posts/2026-12-23-the-island-universe.md
+  s_4c414fbab68540::t_2cd84102e6bd71 4,13,19,21,23,27,35,41-43,48,50,53-58,60
+  s_4c414fbab68540::t_71a1f715fde464 63,65
+  s_4c414fbab68540::t_d16e4de952f43e 25,29,31,33,37,51-52,71
+  s_4c414fbab68540::t_f8fc60060a4dc8 45-47,49,59,61,69,73,75,77,79
+  s_4c414fbab68540::t_b7cbcf5f25b9b7 44
+_research/chiribella-et-al-2011.md
+  s_4c414fbab68540::t_413d27f3a97310 3,5,7-33
+_posts/2026-12-23-the-architecture-of-many-worlds.md
+  s_4c414fbab68540::t_4e885d386e7e24 47,83,85-86,98
+  s_4c414fbab68540::t_52b5a1aed0643d 21,75,87-88,94,108,112
+  s_4c414fbab68540::t_c4c6e3b329a1cb 31,67,73,81,118
+  s_4c414fbab68540::t_550a6449cec5f8 35,43
+  s_4c414fbab68540::t_63c4aafad12459 13-18,20,22-23,29,33,37,39,41,44-46,48-53,57-63,65,69-72,74,76-80,82,84,89-93,95-97,106,120
+  s_4c414fbab68540::t_10173ff592c299 19,27,102,114-116
+  s_4c414fbab68540::t_47f119415d3cf7 32
+  s_4c414fbab68540::t_332213d260dd48 34
+  s_4c414fbab68540::t_3e06b67eb351c7 113
+missions.md
+  s_4c414fbab68540::t_a3efb971e74f04 5-7,15-17
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_ff7b2303a5f258 60,498,1498,2260,3107,3115
+otherQuestions.md
+  s_4c414fbab68540::t_cdb2c753392524 3,11-13,19,39-41,71-73
+Research/Cosmology.lean
+  s_4c414fbab68540::t_cb5d35f58908b8 204-205,471
+Research/Literature.lean
+  s_4c414fbab68540::t_540da59669e7ed 133
+Research/Map.lean
+  s_4c414fbab68540::t_84edf8f61b0b13 248,1101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7e30d50ab6f3679a55a59f635c529b622413b981",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
