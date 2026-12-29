@@ -8,26 +8,38 @@ argument_graph: epistemic-map
 argument_graph_view: the-island-universe
 ---
 
-A detector has been running all night in an empty lab. In the morning, someone opens the log and sees that it registered a pulse at 2:14. Later, a colleague checks an independent instrument to see whether it picked up the same pulse. By then two people can compare what they saw and ask what happened while they were asleep.
+A detector has been running all night in an empty lab. At breakfast a physicist opens the log on her phone. There was a pulse at 2:14. She calls a colleague who has a second instrument across town.
 
-[What if becoming aware of a result is what makes a simulation work out the history needed to supply it?](#argument-map?node=reachable-world-scenery){:.mapped-claim}
+Suppose we’re living in a simulation. [What if the next moment of conscious experience determines how much of the past has to be calculated?](#argument-map?node=reachable-world-scenery){:.mapped-claim}
 
-## The past we wake up with
+## What woke her up?
 
-Suppose a created world starts this morning with a few hundred conscious inhabitants. They wake up with memories, messages on their phones, and people who remember seeing them yesterday. The world begins from a common state that already contains those traces. Its apparent past can be much longer than the time it has been running. [A saved starting point might be reused across runs]({{ '/the-price-of-another-world/' | relative_url }}), if the state needed to start the runs can be supplied again.
+Give the detector an alarm. Suppose it wakes the physicist as soon as the pulse arrives. Now the calculation has to reach her at 2:14.
 
-Now suppose that, once the world starts, the operator uses quantum mechanics to hold open possible continuations. [The catalogue of histories]({{ '/the-architecture-of-many-worlds/' | relative_url }}) gives weights to alternatives whose records stay distinct in the experiments we can do. For alternatives that could still interfere, the operator has to keep enough information to reproduce that interference. The conjecture here is that **conscious experience decides when the operator has to work a history out**. When the reader sees 2:14, the operator supplies that result and enough of a compatible history to support it. There may never be a need to run the rest of the lab’s night in detail.
+Disconnect the alarm. Suppose for a moment that the only way the pulse can affect anyone is through the log. Now the calculation of the pulse can wait until breakfast. If she deletes the log unread and nothing else ever depends on the result, that calculation can go undone forever.
 
-The second reader puts a new demand on the history. What they see has to fit the first time stamp, the behaviour of the second instrument, and how often the two readings should agree. The operator can supply more detail as they investigate. [A saved description that answers one question can fail when someone asks another](#argument-map?node=checkpoint-sufficiency){:.mapped-claim}. An account that gets the correlations wrong could give the shortcut away when the two readers compare notes. [When Two Labs Compare Notes]({{ '/when-two-labs-compare-notes/' | relative_url }})
+The difference between the two nights is a wire.
 
-## What goes on the bill?
+That’s the idea behind **just-in-time simulation**. Start with one of us. To carry her through the next moment, follow the causes of that moment back to what has already been worked out. Then run the missing physics forward. Include what happens in her body, what reaches her from outside it and what she does in response. As soon as she makes the call, her next few minutes depend on what happens at the other end.
 
-Under the illustrative prices in [the Solar System essay]({{ '/can-a-solar-system-simulate-a-planet/' | relative_url }}), 100 to 1,000 brain models would draw 100 kilowatts to one megawatt. That is the price of running those models at the assumed rate. The operator also has to supply the world they encounter, including the responses of people outside the group, maintain the quantum description, and find histories that fit what the inhabitants have already experienced.
+Nobody running the simulation has to guess whether she’ll make the call. They run her up to the decision. If she calls, they have work to do before the other end picks up. If the colleague has already called her, they owe her that interruption either way.
 
-The possible saving comes from doing some of that work once and some only when needed. The morning state can already carry evidence of a long past. An unused continuation can remain a possibility without becoming another history the operator has to run. The saving could disappear if keeping the alternatives available takes as much work as running the world in detail, or if producing a history that fits the accumulated records is too expensive. [In Defense of Simulating with Quantum Mechanics]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }})
+The pulse still precedes the call. What changes is the order in which another world does the work.
+
+## How far back?
+
+Suppose the simulation has [a saved state from midnight]({{ '/the-price-of-another-world/' | relative_url }}). If that state can be copied, many runs can share the work of getting there. But where did it come from? If an earlier run got us to midnight, somebody paid for that run. [Starting a life with memories of a past nobody lived]({{ '/continued-coherence-and-the-snapshot-problem/' | relative_url }}) is a different bet. We can try the shortcut even if yesterday really happened.
+
+A hundred people could open the same log. One pulse would account for all hundred copies. Each person’s reaction still has to happen. And the colleague across town has something much more interesting than another copy. His detector was pointed at the same patch of sky.
+
+That changes our assumption about the log. If a common event produced both readings, the calculation has to include its effects on both instruments. [A state that suffices for the first reading can fail on the second](#argument-map?node=checkpoint-sufficiency){:.mapped-claim}. With the right experiment, [comparing records can rule out some ways of running two labs separately]({{ '/when-two-labs-compare-notes/' | relative_url }}).
 
 ## Where the island ends
 
-People watching a far shore from an island can draw the cliffs long before anyone lands. After the crossing, what the crew finds has to fit those old drawings. Stephen Baxter’s [planetarium hypothesis](#argument-map?node=baxter-planetarium){:.mapped-claim} gives that idea a scale. He estimated that a perfect simulation of a coherent human culture spanning about 100 light-years would exceed any generator’s capacity. [Baxter’s planetarium hypothesis]({{ '/research/baxter-2001/' | relative_url }})
+People on an island can spend centuries drawing the cliffs on a far shore. Landing gives them a new way to check their drawings. Stephen Baxter’s [planetarium hypothesis](#argument-map?node=baxter-planetarium){:.mapped-claim} puts a limit on how far that can go. He estimated that a perfect simulation of a coherent human culture spanning about 100 light-years would exceed any generator’s capacity. [Baxter’s planetarium hypothesis]({{ '/research/baxter-2001/' | relative_url }})
 
-Here the island can grow while everyone stays home. Opening a log brings part of the night within reach. Comparing two logs brings their shared history within reach. If that process always produces the records we would see in a world that had run in full, the records alone give us no way to tell which world we inhabit. To see whether one like ours could be run this way, we need to know how much unresolved history a single new experience can bring onto the bill.
+Our island can grow before we get out of bed. We can reach into last night with a phone. We can also put an instrument to work that will wake us only if a million earlier events add up a certain way. Now even **sleeping through the night** can require an answer about all million.
+
+Our conjecture is that quantum mechanics lets whoever runs this world keep alternatives open and calculate the effects we need exactly, just in time. The extra assumption is that our conscious lives set the deadlines. Ordinary quantum mechanics gives no special job to the physicist waking up.
+
+[Which alternatives can stay open?]({{ '/the-architecture-of-many-worlds/' | relative_url }}) And [how much work can that actually save?]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#the-third-reading) If our decisions keep bringing more of the world into play, the expensive part of a life like ours might be the freedom to decide what to look at next.

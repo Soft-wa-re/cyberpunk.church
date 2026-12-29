@@ -2,14 +2,14 @@
 
 These draft missions come from an [AI review](review-notes.md) guided by some of the author’s comments. The author’s own reading pass is still ahead. We are fixing known problems before that pass. The author has confirmed only the direction of essays 3, 4, 18, and 20.
 
-Confidence reflects the AI review’s assessment of the evidence for the intended direction. Read each mission as “We will establish that…”. A \* marks a mission the current text does not yet support.
+Confidence reflects the AI review’s assessment of the evidence for the intended direction. The revised mission and viewpoint for 21 are proposals based on the author’s one-reader question. Read each mission as “We will establish that…”. A \* marks a mission the current text does not yet support.
 
 | # | Essay | Intended viewpoint | Confidence | Mission |
 | --- | --- | --- | --- | --- |
 | 1 | Simulation Is a Relationship | Architecture | High | Being simulated is a relation between two processes, separate from being caused, contained, designed or controlled. |
 | 2 | Are You Living in a Computer Simulation? | Created | High | Bostrom’s numbers apply to us only if we are replays of our makers’ ancestors; if we are new minds, they do not carry over. |
-| 3 | The Island Universe | Created | High | If conscious experience brings histories into computation as needed, how much work would it take to sustain our lives and keep our records in agreement? |
-| 4 | The Architecture of Many Worlds | Created | Medium | If only selected quantum histories are run, we can detect a selection policy that changes the statistics of records we can compare. |
+| 3 | The Island Universe | Created | High | If a simulation follows the causes of our next experience just in time, a choice we make or an alarm we set can bring a new part of the past into the calculation. |
+| 4 | The Architecture of Many Worlds | Created | Medium | Interference constrains when the host could choose a single history. We could detect a choice that changes the odds of records we can compare. |
 | 5 | When Two Labs Compare Notes | Created | Medium | A simulation that ran each lab separately, sharing only a script, would be caught. |
 | 6 | More Copies Are Not More Probability | Architecture | High | The same observer headcount can favor opposite answers about our origins when we change how the observers are weighted. |
 | 7 | What Receives Measure? | Architecture | High | Counting a person, a moment, or a separately run copy as one answers different questions, especially when two lives share a past. |
@@ -23,10 +23,10 @@ Confidence reflects the AI review’s assessment of the evidence for the intende
 | 15 | The Differential Multiplicity Principle | Architecture | High | Copying changes a group’s share exactly when its average multiplier differs from everyone else’s. |
 | 16 | The Reproductive Advantage of Physical Laws | Created | High | \* The laws we observe could be common because worlds like ours get made, not because worlds like ours make more. |
 | 17 | The Price of Another World | Creator | High | Branching from a saved past is cheaper than rerunning it whenever the shared work exceeds the overhead, so worlds with shared pasts are the economical ones to run. |
-| 18 | In Defense of Simulating with Quantum Mechanics | Architecture | High | Locality, records and limited entanglement each say what can be left uncalculated without a given experiment noticing, and joint experiments say what cannot. |
+| 18 | In Defense of Simulating with Quantum Mechanics | Architecture | High | An exact calculation can skip work even for entangled systems. A decision to compare one more record can call all that work back in. |
 | 19 | Where Does Erased Information Go? | Architecture | Low | In a reversible world, resetting n visible bits needs at least n hidden bits if the old value can be recovered. |
 | 20 | Can You Simulate a World Backward? | Architecture | High | \* A complete quantum state has exactly one past, but a partial one has many, and choosing among them step by step requires an assumption about how the world began. |
-| 21 | Can a Solar System Simulate a Planet? | Creator | High | At the prices used here, one solar system could run a coarse Earth but not an atom-by-atom one, so if something with our physics and those resources made us, it approximated us. |
+| 21 | Can a Solar System Simulate a Planet? | Created | Unrated | A solar budget that falls short of a direct Earth calculation can cover an exact local experiment. Sustaining a reader in our world would require a bound on how much of the past keeps coming into play. |
 | 22 | Where Is Everybody? | Created | High | The quiet sky tells us about our neighbors, and about our makers only if a model of our origin predicts which sky we would see. |
 | 23 | What Would a Fast Frontier Look Like? | Architecture | Low | Seeing an expanding civilization, hearing back from it and being reached by it are separate events, and a reply wins only below one third of light speed. |
 | 24 | How Much of a Rival Must We Simulate? | Created | Medium | A useful forecast need not contain anyone, and our timing would favor the forecast idea only if it put observers like us near outside decisions more often than ordinary history does. |

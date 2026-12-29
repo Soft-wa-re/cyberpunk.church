@@ -339,14 +339,16 @@
    "When do repeated histories save work, and what else would connect work to measure?"},
   {"title": "Can a Solar System Simulate a Planet?",
    "nodes":
-   ["solar-simulation-capacity",
+   ["local-circuit-budget",
+    "reachable-world-scenery",
+    "solar-simulation-capacity",
     "solar-checkpoint-native-comparison",
     "checkpoint-savings",
     "physical-reproduction-cost",
     "uneven-quantum-fidelity"],
    "id": "can-a-solar-system-simulate-a-planet",
    "description":
-   "A thousand-year compute projection and the costs of coarse and direct quantum models of a planet."},
+   "How much work reaches one reader in a local circuit, compared with two ways to run a planet."},
   {"title": "Where Does Erased Information Go?",
    "nodes":
    ["visible-reset-memory",
@@ -463,6 +465,8 @@
   {"title": "The Island Universe",
    "nodes":
    ["reachable-world-scenery",
+    "third-reading",
+    "local-circuit-budget",
     "baxter-planetarium",
     "uneven-quantum-fidelity",
     "island-factorization",
@@ -506,7 +510,10 @@
    "description": "Follow two child types across a finite genealogy."},
   {"title": "In Defense of Simulating with Quantum Mechanics",
    "nodes":
-   ["uneven-quantum-fidelity",
+   ["third-reading",
+    "reachable-world-scenery",
+    "local-circuit-budget",
+    "uneven-quantum-fidelity",
     "phase-memory",
     "fragment-records",
     "coefficient-sign",
@@ -2957,10 +2964,44 @@
    "epistemics":
    {"status": "open",
     "cruxes":
-    ["How much unresolved history can a new experience require, and when is preserving those alternatives cheaper than running their dynamics in detail?"],
+    ["Can a host sustain the process that gives rise to a life, including the cost of preparing its initial state and carrying forward everything that can affect later decisions?"],
     "confidence": "low"},
    "body":
-   "A created world could start from a common state with memories and records. Its operator would retain a quantum description of weighted continuations and supply a compatible history as outcomes enter conscious experience. Deferred details must remain compatible with earlier records and the statistics of joint observations. The cost of carrying the quantum description and supplying compatible histories is open."},
+   "Suppose a host computes the causes needed for the next experience of a particular inhabitant just in time. Starting from the state already available, it must evolve every relevant interaction exactly, including indirect effects, correlations and the consequences of choices made along the way. Conscious experience setting the deadline is an extra hypothesis. The proposal does not require an invented past or a rule favoring particular outcomes."},
+  {"type": "conclusion",
+   "title": "A third reading can bring every switch into the calculation",
+   "sources":
+   [{"url": "https://arxiv.org/pdf/1009.6126#page=2",
+     "title": "Monz et al., 14-qubit entanglement: creation and coherence",
+     "note":
+     "Experimental use of parity to probe coherence. The switches and the access calculation are our example."}],
+   "id": "third-reading",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "Fixed measurement basis, arbitrary settings, no cached parity or other information about them. This counts lookups for the specified records, not total simulation work.",
+    "confidence": "high"},
+   "body":
+   "In the ideal three-qubit GHZ example, any two recorded outputs are uniform together. The parity of all three equals the parity of the phase switches. Sampling a pair needs no switch lookups. Completing it exactly for every setting needs every switch if access is by individual classical reads alone."},
+  {"type": "conclusion",
+   "title": "A finite region can reproduce an exact local experiment",
+   "sources":
+   [{"url": "https://arxiv.org/pdf/0707.1454#page=9",
+     "title": "Evenbly and Vidal, Algorithms for entanglement renormalization",
+     "note":
+     "Exact cancellation outside a past causal cone in a particular network. The grid budget is our illustration."},
+    {"url": "https://arxiv.org/pdf/2106.11974#page=25",
+     "title": "Ciccarello et al., Quantum collision models",
+     "note":
+     "A separate model where independent incoming systems interact once and can be traced out."}],
+   "id": "local-circuit-budget",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "At most one gate per site per layer. All preparation and control obey the same locality rule. The numerical comparison checks work and live qubits only.",
+    "confidence": "high"},
+   "body":
+   "In a d-dimensional nearest-neighbor circuit starting from independent zeros, a box of side b + 2D suffices for all local interactions in a central block of side b through D layers. At most D times the box volume in gate slots suffices. The comparison prices this schedule, not the cheapest possible calculation or a human life."},
   {"type": "conclusion",
    "title": "Repeated labels may be insufficient to resume a world",
    "proofs":
@@ -4650,6 +4691,32 @@
    "Each local output factors through that island's input by the shared label criterion.",
    "id": "island-factorization-depends-on-checkpoint-sufficiency",
    "from": "island-factorization"},
+  {"type": "explains",
+   "to": "third-reading",
+   "id": "joint-access-explains-third-reading",
+   "from": "joint-record-access"},
+  {"type": "explains",
+   "to": "reachable-world-scenery",
+   "note":
+   "An exact saving for a restricted set of readings can disappear when an alarm uses the joint result.",
+   "id": "third-reading-explains-deferred-work",
+   "from": "third-reading"},
+  {"type": "explains",
+   "to": "local-circuit-budget",
+   "note":
+   "The checked deterministic example illustrates locality. The quantum circuit calculation is separate.",
+   "id": "cone-explains-local-circuit-budget",
+   "from": "record-cone"},
+  {"type": "explains",
+   "to": "reachable-world-scenery",
+   "id": "local-circuit-budget-explains-deferred-work",
+   "from": "local-circuit-budget"},
+  {"type": "explains",
+   "to": "local-circuit-budget",
+   "note":
+   "The same assumed resources provide a comparison budget. The host need not share our physics.",
+   "id": "local-circuit-budget-uses-solar-comparison",
+   "from": "solar-simulation-capacity"},
   {"type": "explains",
    "to": "reachable-world-scenery",
    "note":

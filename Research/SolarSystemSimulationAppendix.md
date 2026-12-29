@@ -1,6 +1,40 @@
 # Solar System simulation budget appendix
 
-Worked details for [Can a Solar System Simulate a Planet?](../_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md). The numerical bounds use specified workloads and engineering assumptions. [SolarCompute.lean](SolarCompute.lean) checks the finite arithmetic.
+Worked details for [Can a Solar System Simulate a Planet?](../_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md). The numerical bounds use specified workloads and engineering assumptions. [SolarCompute.lean](SolarCompute.lean) checks the capacity criteria, rounded planetary examples and projection. The following local circuit example is a separate calculation on paper.
+
+## One reader
+
+Use a grid of qubits with a fixed schedule of disjoint one-site and nearest-neighbor two-site gates per layer. Start from independent zeros. Include the gates that prepare memories, incoming signals and the reader. Decisions can control later operations locally. A remote controller with free access to the whole grid would invalidate the count.
+
+For the first *D* layers, retain the block the reader occupies (side *b*) and *D* extra sites on each side in every direction. A gate crossing the outer boundary at layer one could first change a site *D* steps from the block. It has only *D − 1* layers left, so no influence can arrive. Later crossings have even less time. Equivalently, propagate an observable backward through the circuit. Disjoint gates cancel against their inverses. Each remaining layer widens its support by at most one site on each side. Include the record wires and any feedback in this calculation to obtain the joint law of successive decisions. [Evenbly and Vidal, Fig. 12](https://arxiv.org/pdf/0707.1454#page=9) use this cancellation in a different network.
+
+A simple implementation spends at most *(b + 2D)ᵈ* live circuit qubits and *D(b + 2D)ᵈ* gate slots in *d* dimensions. It can execute the quantum circuit directly. No classical table of amplitudes is assumed. For a budget of *G* gates and *Q* qubits, the entire rectangular schedule fits when
+
+    (b + 2D)ᵈ ≤ min(Q, floor(G / D))      for D > 0.
+
+This tests a reservation of one slot per site per layer. Failing it leaves other schedules open. The qubit count covers the modeled circuit. Host control, error correction, communication, cooling and serial speed must be provided at the assumed effective prices or charged separately.
+
+At the essay’s rounded sunlight and gate price, *G* = 3.83 × 10<sup>42</sup> per 10 ms, with *Q* = 10<sup>45</sup>. At *D* = 10<sup>13</sup>, the work limit allows 3.83 × 10<sup>29</sup> sites per layer. A cube of that many sites is only about 7.26 × 10<sup>9</sup> sites across. The padding alone would need 2 × 10<sup>13</sup>. At *D* = *b* = 10<sup>10</sup>, a cube of side 3 × 10<sup>10</sup> fits both limits. These clocks define different circuits. Slowing a fixed physical model by dropping steps would require a separate exact derivation.
+
+Keep the second clock fixed at 10<sup>12</sup> layers per second and the central block at 10<sup>10</sup> sites across. Compare total reservations from the same initial state, with equal elapsed time inside and outside.
+
+| Duration | Box width | Reserved gate slots | Solar gate budget |
+| --- | ---: | ---: | ---: |
+| 10 ms | 3 × 10<sup>10</sup> | 2.70 × 10<sup>41</sup> | 3.83 × 10<sup>42</sup> |
+| 30 ms | 7 × 10<sup>10</sup> | 1.029 × 10<sup>43</sup> | 1.149 × 10<sup>43</sup> |
+| 40 ms | 9 × 10<sup>10</sup> | 2.916 × 10<sup>43</sup> | 1.532 × 10<sup>43</sup> |
+
+The change of verdict concerns these reserved slots. A circuit that actually uses fewer gates can fit after the reservation fails.
+
+### The next decision
+
+For an on-demand implementation, follow the inputs of each requested event backward, including control wires, until reaching already executed gates or initial inputs. Execute the new gates in causal order. Keep the joint state on wires that could be used later, including outputs entangled with the reader. A gate that has not yet run may act on a retained wire tomorrow. The wire may have to wait for it. This is a change in execution order on disjoint wires. It needs no copies of unknown quantum states.
+
+For a realized sequence of requests let *Cᵢ* contain all the gates needed by request *i* in that circuit. If the necessary outputs are retained, the new gates at step *i* are those in *Cᵢ* outside the union of the earlier sets. Add the cost of finding, storing and delivering them. This is an achievable gate count under the stated access and storage assumptions. It can overcount work that cancels algebraically, as in [the lamp experiment](../_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md#the-third-reading). Budgets for every possible choice require checking every allowed sequence. Expected work needs a distribution over choices.
+
+The rectangular schedule protects its center only through the chosen horizon. For a fixed central cube in a large three-dimensional grid, the leading term of the reservation is 8*D*⁴. The box cannot be restarted at each decision without preparing the correct new boundary state. A contrasting case is the [basic collision model, equations 4.5–4.7](https://arxiv.org/pdf/2106.11974#page=25). Fresh independent particles each interact once and never influence the retained system again. Discarding each outgoing particle gives exact reduced dynamics and fixed work per encounter for fixed gates. Include the supply of fresh particles and disposal of spent ones. A later interaction with an outgoing particle can invalidate this reduction.
+
+Whether any of these circuits sustains a conscious reader with our experiences is an additional physical and philosophical premise. No value of *b* or *D* for that task is inferred from body mass, sensory bandwidth or the time window.
 
 ## A millennium of doublings
 
