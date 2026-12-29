@@ -1,0 +1,62 @@
+_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md
+  s_4c414fbab68540::t_bc9293a508c023 4,13,15,17,19,27,30-33,36-38,40,42,52,54
+  s_4c414fbab68540::t_ce64b6399879af 61-64,75
+  s_4c414fbab68540::t_001197c727efa3 29,55-57,65-67,73
+  s_4c414fbab68540::t_a7c81444edbd3f 21,23,25,35,39,41,43-51,53,58-60,74
+_posts/2026-12-28-where-should-we-expect-to-be.md
+  s_4c414fbab68540::t_ce64b6399879af 28
+  s_4c414fbab68540::t_3da971a1f94857 27,29
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_4c414fbab68540::t_3da971a1f94857 28,30,41,53-57,63-65
+  s_4c414fbab68540::t_ce64b6399879af 71
+  s_4c414fbab68540::t_833f236b20760c 18,20,22,24,26,36-40,46,48,58-60,62,69
+  s_4c414fbab68540::t_001197c727efa3 32,34,43,61,67,70
+  s_4c414fbab68540::t_c86a6ab07c1b97 42,44-45,47,49-52,66,68
+_posts/2026-08-19-simulation-is-a-relationship.md
+  s_4c414fbab68540::t_ce64b6399879af 52
+_posts/2026-12-23-the-architecture-of-many-worlds.md
+  s_4c414fbab68540::t_833f236b20760c 13,19
+  s_4c414fbab68540::t_8246cecdd5a185 15-18,20-23
+  s_4c414fbab68540::t_d80aaf830cf678 11,31,39
+_posts/2026-12-23-the-island-universe.md
+  s_4c414fbab68540::t_8246cecdd5a185 11,13,15,21,23,29,32-34,39-41,45
+  s_4c414fbab68540::t_ce64b6399879af 43
+  s_4c414fbab68540::t_3da971a1f94857 19
+  s_4c414fbab68540::t_1bdb3693645d05 17,25,27-28,30-31,35,42
+_posts/2026-08-25-is-our-world-nursery-shaped.md
+  s_4c414fbab68540::t_ce64b6399879af 45
+index.html
+  s_4c414fbab68540::t_41849f3a5fe89c 16-17
+  s_4c414fbab68540::t_8246cecdd5a185 11-12
+  s_4c414fbab68540::t_3da971a1f94857 19,22
+  s_4c414fbab68540::t_8915f1d4d602b7 13-15,18,20-21
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_004e9be9761952 342-344,351,468-469,513-516,2967,2970-3004,4694-4719
+missions.md
+  s_4c414fbab68540::t_c45262128615b1 29
+  s_4c414fbab68540::t_3da971a1f94857 5,11-12,26
+otherQuestions.md
+  s_4c414fbab68540::t_3da971a1f94857 35-36
+outline.md
+  s_4c414fbab68540::t_3da971a1f94857 7-8,29
+Research/SolarSystemSimulationAppendix.md
+  s_4c414fbab68540::t_c45262128615b1 3-37
+Research/Cosmology.lean
+  s_4c414fbab68540::t_24c17e2f1bcc4f 205,207-225,385-397,427-428,472,487
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7dad70a700407b0608423869284d2d67f7484530",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
