@@ -2,7 +2,7 @@
 layout: post
 title: "Simulation Is a Relationship"
 date: "2026-08-19"
-section: "The Creators and the Created"
+section: "What Has to Exist?"
 order: 1
 argument_graph: epistemic-map
 argument_graph_view: simulation-is-relational
@@ -11,44 +11,62 @@ tags:
   - Anthropics
 ---
 
-A swing takes longer to come back when it hangs from a longer rope. Two people can try this in different places and find the same pattern. Learning the rule tells us what the swing will do. It leaves open how there came to be a world with that rule at all.
+A swing takes longer to come back when it hangs from a longer rope. We can write down an equation for the period, change the strength of gravity and work out how long the same swing would take on another planet.
 
-We trust physical laws well beyond the place where we test them. We use the same laws on Jupiter and in distant galaxies, to read light from the early universe and to imagine its far future. We’re less certain what those laws say about the inside of a black hole or a time before the Big Bang, if there was one.
+How much more mathematics would it take to get somebody on the swing?
 
-The **Created** ask what could have produced the world they observe. The **Creators** ask what worlds they could bring into existence. One civilization can be both.
+There are two ways to take that question seriously. How much would we have to specify before the description included a person with a point of view? And if we ever finished the description, would we have to **do** anything with it?
 
-## How could worlds differ?
+## Many Maths, Many Physics, Many Worlds, Many Agents
 
-- **Different mathematics.** Could entire worlds be described by fundamentally different mathematical structures? It is open what would make such a structure a world.
-- **Different physics.** Worlds could have different laws or physical constants. Lee Smolin proposed that black holes give rise to daughter universes with slightly different constants. If they inherit changes this way, constants that favor black-hole formation could become more common among descendants. That would make the parent a cause of the daughter universe [without having to run it](#argument-map?node=causal-ancestry-not-simulation){:.mapped-claim}. [Smolin on cosmological natural selection](https://arxiv.org/abs/hep-th/0612185)
-- **Many worlds.** In the Everett picture, different outcomes can all occur in branches of one evolving quantum state. Those histories can differ while the rules that govern them stay the same. [The Architecture of Many Worlds]({{ '/the-architecture-of-many-worlds/' | relative_url }})
+Take the most extravagant possibility first. In [Max Tegmark’s Mathematical Universe Hypothesis](https://arxiv.org/abs/0704.0646), our physical reality *is* a mathematical structure. An inhabitant could be a self-aware part of that structure. Asking what machine runs the universe might make as much sense as asking which machine keeps the integers in order.
 
-These possibilities can overlap. A universe with different constants could have branching histories of its own.
+There is a considerable distance between the observation that mathematics describes nature beautifully and the claim that there is nothing more to nature. There is another step from identifying this world with a structure to granting physical existence to a whole collection of structures. And even a collection containing everything we could ever observe would leave us wondering why we observe **this**.
 
-## Five relationships that should not be collapsed
+It helps to separate four questions.
 
-- **Causal ancestry.** A seed gives rise to a tree, which then grows through processes of its own.
-- **Containment.** A pond in a greenhouse sits inside a larger structure. The walls can enclose it without deciding what the fish do.
-- **Implementation.** A computer runs an artificial pond by updating its water, plants, and fish according to the pond’s rules.
-- **Design.** An engineer chooses what goes into a sealed terrarium, then leaves it to develop on its own.
-- **Control.** Someone who had no part in building that terrarium can later change what grows there by heating it from outside.
+**Many Maths.** Which structures are possible? Different equations can describe the same relationship. A catalogue that counts every change of coordinates as another universe will be very large for a very bad reason.
 
-[A world is simulated when another process carries out the changes that make up its history](#argument-map?node=simulation-relational){:.mapped-claim}. That process is its **host**. A host could run a world with different constants or run several continuations from a shared past. Whether somebody chose to rerun a history or supply only a moment with apparent memories is a further question about what the host actually runs.
+**Many Physics.** Which relationships are laws of nature? Two theories can use the same mathematics and disagree about which particles exist and how they interact. Even after we specify the laws and constants, we can ask how the universe began and what conditions constrain its history.
+
+**Many Worlds.** What can happen under those rules? There might be several allowed histories and only one actual history. On an Everettian reading of quantum mechanics, there can be many histories within a single evolving state. Even a unique evolution of that state could contain many people with different records of what happened.
+
+**Many Agents.** Who is there to see it? Two children can ride the same swing, each watching the other. One physical history already contains more than one point of view. Conversely, what either child remembers of that afternoon could fit any number of histories.
+
+These are [distinctions to investigate](#argument-map?node=layers-of-possibility){:.mapped-claim}. Which of these steps, if any, requires something beyond mathematics?
+
+## What does a computer add?
+
+Write a program that describes a world, prove a fact about its inhabitants, then leave it on a disk. Tomorrow, run it.
+
+If the structure alone suffices, what did pressing *Run* add to the lives of those inhabitants? If execution matters, what did the computer do for them that the proof did not?
+
+One proposed answer concerns **causal organization**. A recording can show a child reaching out to stop the swing. Change the position of the swing and the recording plays on. An implementation of the child and the swing should respond to the change. [David Chalmers](https://consc.net/papers/computation.html) defends a role for that kind of organization in explaining minds. Whether the right organization suffices for experience is one of the largest bets in this book.
+
+Call a world simulated when [another process carries out its dynamics](#argument-map?node=simulation-relational){:.mapped-claim}. That process is its **host**. We could learn every law governing the swing and still be missing precisely that fact about the world it swings in. The host could be our universe. It could also be the universe in which somebody runs ours.
+
+Five relationships come apart here.
+
+- **Ancestry.** In [Smolin’s proposal](https://arxiv.org/abs/hep-th/0612185), a black hole can give rise to a daughter universe. The parent [need never compute the daughter](#argument-map?node=causal-ancestry-not-simulation){:.mapped-claim}.
+- **Containment.** A laboratory can enclose a colony of organisms.
+- **Implementation.** A computer can carry out the dynamics of a simulated colony.
+- **Design.** An experimenter can choose the colony’s initial conditions and walk away.
+- **Control.** Somebody who had nothing to do with its creation can intervene later.
+
+When we ask what could have produced the world we inhabit, we take the perspective of **the Created**. Our answer might involve no intelligence at all. When we ask what worlds and minds could emerge from ours, we take the perspective of **the Creators**. One civilization can be both. Questions about the rules relating these possibilities belong to **Architecture**.
 
 ## “Base” is not a probability rule
 
-A **base** world has no host in the model we are considering. It could still have been brought into existence by an earlier process. [Being upstream gives its inhabitants no automatic advantage in the count](#argument-map?node=base-no-anthropic-privilege){:.mapped-claim}.
+A **base** world has no host in the particular account we are considering. It might have a natural parent. There could be several roots, or [no first world](#argument-map?node=base-may-not-exist){:.mapped-claim}. Give every world numbered *n* a host numbered *n* − 1, and let the numbers run through all the integers. Every world has a host. Nobody gets to go first. Writing down that family tree is easy. Explaining how it could sustain even one swing is another matter.
 
-If civilizations make conscious lives in great numbers, many of the observers who see a world like ours could live in worlds somebody runs. If making such lives is expensive or impossible, the balance could go the other way. We would need to say which lives enter the comparison and how much each one counts.
+Even if there is a first world, [being first gives its inhabitants no automatic advantage in the count](#argument-map?node=base-no-anthropic-privilege){:.mapped-claim}.
 
 > If we are base, what is supposed to make being base probable?
 
-There might be several worlds without hosts, or [every world might have a host with a host of its own](#argument-map?node=base-may-not-exist){:.mapped-claim}. The existence of a single starting point is itself a question.
-
 ## The host's physics is not the child's physics
 
-The water in an artificial pond follows rules that differ from those governing the computer it runs on. Likewise, [the physics we observe need not be the physics of a possible host](#argument-map?node=host-child-laws){:.mapped-claim}. What we learn about energy or time here tells us what builders here can work with. Applying those limits to another world would take a reason to think its laws and resources are comparable.
+Changing the gravity in the program leaves the weight of the computer alone. [Our physics could likewise differ from the physics of a host](#argument-map?node=host-child-laws){:.mapped-claim}. A world that is prohibitively expensive to calculate with our physics might be cheap to run under theirs. Even if somebody designed our world, they might have had very good reasons to give us laws that make it hard to build another.
 
-If somebody runs our world, did they have to run all of Jupiter for us to time a swing here? Jupiter’s gravity reaches us. That gives us a reason to include its pull in a precise calculation. It leaves open how much of the weather on Jupiter we would have to work out to get that pull right. [The Island Universe]({{ '/the-island-universe/' | relative_url }}) takes that question seriously for one person going about her day.
+We trust the laws we test here far enough to apply them to Jupiter, to distant galaxies and to light from the early universe. We are on less familiar ground inside a black hole or before the Big Bang, if there was a before. How far does that trust extend? Could a world with different particles, forces and history still have something as peculiar as quantum interference?
 
-[Bostrom’s Simulation Argument]({{ '/are-you-living-in-a-computer-simulation/' | relative_url }}) approaches our origins from the other side. If civilizations can bring worlds into existence, what would they actually make, and when would that change where we should expect to find ourselves?
+And suppose somebody really did run this world. Jupiter’s gravity reaches the swing. How much of Jupiter did they have to calculate to get the motion of that swing exactly right?

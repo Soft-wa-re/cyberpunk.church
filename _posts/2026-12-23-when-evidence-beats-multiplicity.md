@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "When Evidence Beats Multiplicity"
-section: "Existence, Measure and Evidence"
-order: 10
+section: "When Realities Reproduce"
 argument_graph: epistemic-map
 argument_graph_view: when-evidence-beats-multiplicity
 ---

@@ -24,7 +24,15 @@ Keep the second clock fixed at 10<sup>12</sup> layers per second and the central
 | 30 ms | 7 × 10<sup>10</sup> | 1.029 × 10<sup>43</sup> | 1.149 × 10<sup>43</sup> |
 | 40 ms | 9 × 10<sup>10</sup> | 2.916 × 10<sup>43</sup> | 1.532 × 10<sup>43</sup> |
 
-The change of verdict concerns these reserved slots. A circuit that actually uses fewer gates can fit after the reservation fails.
+### The same experiment with shrinking boxes
+
+For layer *t* = 1, …, *D*, reserve a slot for each output site within *D − t* lattice steps of the central block, using a cube to cover that set. Execute every gate with at least one output in the cube, including gates whose other output falls outside. Their inputs fit inside the preceding cube because each gate reaches at most one site away. Gates are disjoint within a layer. This counts each required gate at least once, including those that bring control signals and intermediate records into the block. The construction assumes a fixed horizon and the same initial state. Keep all wires if necessary within the original memory allowance.
+
+    S = sum over r = 0, …, D−1 of (b + 2r)³
+      = Db³ + 3b²D(D−1) + 2bD(D−1)(2D−1) + 2D²(D−1)²
+      ≤ ((b + 2D)⁴ − b⁴) / 8
+
+The upper bound integrates an increasing function from 0 to *D*. At *b* = 10¹⁰, *D* = 4 × 10¹⁰, the sum is approximately 8.20 × 10⁴² slots. The outer cube has 7.29 × 10³² sites. At *D* = 10¹⁰ the sum is approximately 1.00 × 10⁴¹. For fixed *b*, the leading term is 2*D*⁴, compared with 8*D*⁴ in the full box. Neither reservation is a lower bound. The sunlight comparison totals energy over an interval. It does not guarantee the instantaneous power, energy storage, parallelism or synchronization required to execute the early layers.
 
 ### The next decision
 

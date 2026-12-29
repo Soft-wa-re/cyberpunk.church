@@ -1,11 +1,11 @@
 # Editorial guardrails
 
-[review-notes.md](review-notes.md) is an AI review guided by some of the author’s comments. The author’s own reading pass is still ahead. These edits address known problems before that pass. Use [missions.md](missions.md) for draft viewpoints and missions. The author has confirmed only the direction of essays 3, 4, 18, and 20.
+Read [the outline](outline.md) for the questions guiding the book and [missions.md](missions.md) for draft editorial choices. [review-notes.md](review-notes.md) preserves an earlier AI review and earlier numbering. The author previously confirmed the direction of essays 3, 4, 18 and 20 in that numbering. Do not assume approval of a draft, example, priority or conclusion.
 
-- **Created.** We are the subject. What could have produced the reality we observe, and what could we tell from inside? This is the book’s main question.
-- **Architecture.** The mathematics holds whoever is asking. Explain what the result means for the Created, and for the Creators where that adds something. The readings can be part of the prose. Give the Created reading at least as much substance as the reading for the Creators.
-- **Creator.** We are the builder. Say what the result tells us about our own origins and state any assumption needed to make that connection.
+- **The Created.** What could have produced the reality we observe? What might its nature tell us about our origins and our position, including in accounts with no maker?
+- **Architecture.** Which mathematical, physical, computational or philosophical principles connect possible realities?
+- **The Creators.** What minds and realities could emerge from ours? Explain the assumptions behind any inference from a construction to our own origins.
 
-Before finishing an essay, ask what question it answers. In a Created essay, that question is about the world we observe and where it could have come from. Don’t add a builder’s view to balance a Created essay.
+Before finishing an essay, ask what question it investigates. A Created essay asks about the world we observe and where it could have come from. Don’t add a builder’s view just for balance. In an Architecture essay, give the implications for inhabitants as much care as the implications for builders. Let the argument determine which perspectives it needs. Preserve the questions that matter even where a proof or test is out of reach. Keep mathematical representation, physical realization, computational execution and conscious experience distinct.
 
-Flag any inference about the author’s intent, any proposed new claim, and any proposed deletion of an open question for the author’s review.
+Distinguish a conjecture from a finding, and a consequence of a model from evidence for that model. Flag inferences about the author’s intent, proposed claims and any proposed deletion of open questions for author review.

@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "Which Reports Reach the Observer?"
-section: "Existence, Measure and Evidence"
-order: 11
+section: "The Purpose of Worlds"
 argument_graph: epistemic-map
 argument_graph_view: which-reports-reach-the-observer
 tags:

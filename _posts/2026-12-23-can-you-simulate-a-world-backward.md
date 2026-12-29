@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "Can You Simulate a World Backward?"
-section: "The Physics of Creation"
-order: 20
+section: "Whose History?"
 argument_graph: epistemic-map
 argument_graph_view: can-you-simulate-a-world-backward
 tags:

@@ -3,7 +3,7 @@ layout: post
 title: "Are We Building AI Nurseries?"
 date: "2026-08-24"
 section: "The Purpose of Worlds"
-order: 27
+order: 16
 argument_graph: epistemic-map
 argument_graph_view: are-we-building-ai-nurseries
 tags:
@@ -30,7 +30,11 @@ A realistic setting can also expose behavior that a familiar test misses. OpenAI
 
 These results give [a reason to test whether more realistic settings predict behavior better](#argument-map?node=evaluation-realism-pressure){:.mapped-claim}. They also give us a way to check. Compare a compact test and a realistic setting on whether they predict later behavior, and ask how much the improvement costs.
 
-This is evidence about what one civilization does when it builds AI. It establishes neither consciousness in those agents nor anything about our own origin.
+## Did the result change anyone’s mind?
+
+A developer can publish [a framework for withholding capabilities](https://openai.com/index/updating-our-preparedness-framework/) and still never encounter a decision it changes. To establish that a safety gate operated, look for a case where access was delayed, narrowed or refused because the evidence fell short. To credit the training world, ask whether evidence from that world changed the decision beyond what a short test would have done.
+
+There is a striking asymmetry in what we can learn here. We can inspect the design of these environments and ask whether the people who paid for them got their money’s worth. The further claim that anybody in them has an inner life is much harder. And knowing why one civilization builds environments for AI gives us no direct observation of the origin of our own.
 
 ## Notes
 

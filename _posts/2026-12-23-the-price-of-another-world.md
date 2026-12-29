@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "The Price of Another World"
-section: "The Physics of Creation"
-order: 17
+section: "Whose History?"
 argument_graph: epistemic-map
 argument_graph_view: the-price-of-another-world
 ---

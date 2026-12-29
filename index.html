@@ -3,23 +3,21 @@ layout: default
 ---
 
 <div class="home">
-  {% assign book = site.posts | sort: "order" %}
+  {% assign book = site.posts | where_exp: "post", "post.order" | sort: "order" %}
+  {% assign studies = site.posts | where_exp: "post", "post.order == nil" | sort: "title" %}
   {% assign chapters = book | group_by: "section" %}
   {% assign first = book | first %}
   <section class="home__section">
-    <h2>What could have produced our world?</h2>
-    <p>A friend sends a link. You read the message, put the phone down and get on with your day. Or you open it, find a mistake and write back. By lunchtime two people are arguing about an experiment that took place before either of them was born.</p>
-    <p>If someone is running our world, how much of the universe did it take to get us into that argument?</p>
-    <p>That’s a question for <strong>the Created</strong>. We live here. What could have made a world like this one, and what could we tell from inside?</p>
-    <p>Start the book with <a href="{{ first.url | relative_url }}">{{ first.title | escape }}</a>.</p>
+    <h2>How much of a universe does it take to make a person?</h2>
+    <p>It took this universe billions of years to produce a civilization that could ask the question. If we ever learn how to make an artificial conscious mind, how long will it take us to make the next one?</p>
+    <p>Suppose the minds we make can make minds of their own. Given enough time, where in that family of realities should we expect to find ourselves?</p>
+    <p>Start with <a href="{{ first.url | relative_url }}">{{ first.title | escape }}</a> or <a href="#contents">browse the book</a>.</p>
   </section>
   <section class="home__section" aria-labelledby="what-ifs">
     <h2 id="what-ifs">What if?</h2>
-    <p>What if a simulation could start with <a href="{{ '/the-island-universe/' | relative_url }}">one person’s next experience</a> and work back to the causes it needs? A message you never open can still wake you up.</p>
-    <p>What if <a href="{{ '/the-architecture-of-many-worlds/' | relative_url }}">quantum mechanics</a> lets it keep alternatives open until it needs a particular result? In a thought experiment, <a href="{{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#the-third-reading">a third reading</a> makes the difference between skipping a million switches and having to check every one.</p>
-    <p>Could those savings put a life like ours <a href="{{ '/can-a-solar-system-simulate-a-planet/' | relative_url }}#ten-milliseconds">within the reach of one solar system</a>? And if somebody could afford to make new minds, <a href="{{ '/is-our-world-nursery-shaped/' | relative_url }}">why give them so much universe</a>?</p>
-    <p>Turn the question around and we’re <strong>the Creators</strong>. <a href="{{ '/are-we-building-ai-nurseries/' | relative_url }}">We already build worlds for AI</a>. What would it <a href="{{ '/the-price-of-another-world/' | relative_url }}">cost</a> for someone to grow up in one of them and ask where <em>they</em> came from?</p>
-    <p>In <a href="{{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}">Lee Smolin’s proposal</a>, black holes give birth to universes. If <a href="{{ '/when-worlds-make-worlds/' | relative_url }}">worlds can make worlds</a>, <a href="{{ '/where-should-we-expect-to-be/' | relative_url }}">where should we expect to be</a>?</p>
+    <p>From the perspective of <strong>the Created</strong>, we have one example of a world to work from. Even here, <a href="{{ '/the-architecture-of-many-worlds/' | relative_url }}">two possible histories can interfere</a>. Could worlds with entirely different physics share that architecture? Could <a href="{{ '/the-island-universe/' | relative_url }}">one conscious life</a> determine how much of a history ever has to be calculated?</p>
+    <p>As <strong>the Creators</strong>, we already <a href="{{ '/are-we-building-ai-nurseries/' | relative_url }}">build worlds for artificial agents</a>. How much reality could intelligence bring into existence? If a civilization could run a million futures from one shared past, <a href="{{ '/how-many-times-did-yesterday-happen/' | relative_url }}">how many people lived through yesterday?</a></p>
+    <p>Those questions meet in <a href="{{ '/when-worlds-make-worlds/' | relative_url }}">the reproduction of realities</a>. If some worlds produce far more lives than others, could that help explain <a href="{{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}">why these laws</a>, <a href="{{ '/why-here-why-now/' | relative_url }}">why now</a> and <a href="{{ '/why-arent-we-in-the-populated-era/' | relative_url }}">why this apparently empty sky</a>?</p>
     <p><a href="{{ '/research/' | relative_url }}">Research library</a> · <a href="{{ site.argument_map.url | relative_url }}">Argument map</a> · <a href="{{ '/how-would-we-keep-score/' | relative_url }}">How Would We Keep Score?</a></p>
   </section>
   <nav aria-labelledby="contents">
@@ -31,10 +29,20 @@ layout: default
           {% for post in chapter.items %}
             <li>
               <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-              {% if post.tags contains 'Worked model' %}<small>· Worked model</small>{% endif %}
             </li>
           {% endfor %}
         </ol>
+        {% assign related = studies | where: "section", chapter.name %}
+        {% if related.size > 0 %}
+          <details>
+            <summary>Supporting studies ({{ related.size }})</summary>
+            <ul>
+              {% for post in related %}
+                <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+              {% endfor %}
+            </ul>
+          </details>
+        {% endif %}
       </section>
     {% endfor %}
   </nav>

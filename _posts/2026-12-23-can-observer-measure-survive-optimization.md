@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "Can Observer Measure Survive Optimization?"
-section: "Reproductive Reality"
-order: 13
+section: "Whose History?"
 argument_graph: epistemic-map
 argument_graph_view: can-observer-measure-survive-optimization
 tags:

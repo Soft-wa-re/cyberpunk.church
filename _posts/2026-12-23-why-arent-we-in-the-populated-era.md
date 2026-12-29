@@ -2,14 +2,14 @@
 layout: post
 title: "Why Aren’t We in the Populated Era?"
 section: "Civilization and Cosmic Silence"
-order: 25
+order: 14
 argument_graph: epistemic-map
 argument_graph_view: why-arent-we-in-the-populated-era
 ---
 
-In a census with a thousand mature originals for every early original, replay has a steep price. If replay makes seeing an early sky the majority experience, **more than 99.9% of the observers who see that sky must be simulated**.
+Imagine a census with a thousand people in settled space for every person who sees an early sky like ours. Count each person once before adding any replays. If replay makes seeing an early sky the majority experience, **more than 99.9% of the observers who see that sky must be simulated**.
 
-That is what replay would have to accomplish to explain why observers like us see an early sky in this model. A resource limit could put it out of reach.
+We’ve set a high bar. Replay could make our early sky less surprising long before it made it typical. Could a civilization afford enough replay to put us in the majority?
 
 ## How many early observers would replay have to add?
 
@@ -25,6 +25,14 @@ The resource limit that matters is how many [qualifying observer histories](#arg
 
 Recursion cannot make up every shortfall. Suppose the first replay generation spends 100 work units and each subsequent one spends at most four fifths as much. [The cumulative work ceiling]({{ '/when-worlds-make-worlds/' | relative_url }}) is 500 units. If each unit of work can add at most one unit of newly counted early measure, [replay adds at most 500 units at any depth](#argument-map?node=replay-yield-ceiling){:.mapped-claim}. One early original unit plus those replays still falls short of a thousand mature units. A cap on active simulations alone would not give this work bound.
 
-## Why do we see an early sky?
+## When the replay continues
 
-To know whether replay explains our early sky, we would need to compare how many eligible observers live in the early and mature eras with how many observers with evidence like ours mature civilizations would actually create in replays.
+What if the simulations run on into a populated era? Let *L* be the weight of those additional late observers. The early group now has a majority exactly when
+
+    R − L > M − E
+
+A perfect replay of the entire original history, with the same weights, preserves the early fraction exactly. Do it a trillion times and we have a trillion times as many witnesses to an early sky. We have made that sky no more typical.
+
+This is where the purpose of the world matters. A historian stopping at the launch of the first probe could change the fraction. A historian interested in the settlement of the galaxy might make the puzzle worse.
+
+Two numbers would make this a useful test of our own position. How far would early observers be outnumbered in the original history? How much of that gap would the replays actually close, after including the later population they also create?

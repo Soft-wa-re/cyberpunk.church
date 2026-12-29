@@ -2,7 +2,6 @@
 layout: post
 title: "Why Wouldn't They Tell Us?"
 section: "The Purpose of Worlds"
-order: 29
 argument_graph: epistemic-map
 argument_graph_view: why-wouldnt-they-tell-us
 tags:
