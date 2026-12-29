@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "Who Counts as a Witness?"
-section: "Existence, Measure and Evidence"
-order: 9
+section: "When Realities Reproduce"
 argument_graph: epistemic-map
 argument_graph_view: which-observers-count
 ---

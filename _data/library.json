@@ -154,6 +154,12 @@
     "Cosmology and multiplicity": [
       "garriga-vilenkin-2001"
     ],
+    "Mathematics, physics and realization": [
+      "tegmark-2007",
+      "chiribella-et-al-2011",
+      "pollock-et-al-2018",
+      "vidal-2008"
+    ],
     "The branching universe": [
       "wallace-2012",
       "touil-2024",
@@ -531,6 +537,109 @@
       "related": [],
       "focus": "baxter-planetarium"
     },
+    "tegmark-2007": {
+      "year": 2007,
+      "view": "simulation-is-relational",
+      "venue": "arXiv · version 2",
+      "url": "https://arxiv.org/abs/0704.0646",
+      "topic": "Mathematics, physics and realization",
+      "title": "The Mathematical Universe",
+      "question": "Could physical existence consist in being a mathematical structure?",
+      "note": "The external reality argument and the proposal of self-aware substructures.",
+      "id": "tegmark-2007",
+      "authors": [
+        "Max Tegmark"
+      ],
+      "anchors": [
+        "mathematical-universe"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "simulation-is-relational"
+      ],
+      "related": [],
+      "focus": "mathematical-universe"
+    },
+    "chiribella-et-al-2011": {
+      "year": 2011,
+      "view": "the-architecture-of-many-worlds",
+      "venue": "arXiv · version 3",
+      "url": "https://arxiv.org/abs/1011.6451",
+      "topic": "Mathematics, physics and realization",
+      "title": "Informational derivation of Quantum Theory",
+      "question": "Which operational assumptions recover quantum structure?",
+      "note": "The reconstruction uses a particular set of axioms, including purification.",
+      "id": "chiribella-et-al-2011",
+      "authors": [
+        "G. Chiribella",
+        "G. M. D’Ariano",
+        "P. Perinotti"
+      ],
+      "anchors": [
+        "quantum-reconstruction"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-architecture-of-many-worlds"
+      ],
+      "related": [],
+      "focus": "quantum-reconstruction"
+    },
+    "pollock-et-al-2018": {
+      "year": 2018,
+      "view": "in-defense-of-simulating-with-quantum-mechanics",
+      "venue": "arXiv · 1801.09811",
+      "url": "https://arxiv.org/abs/1801.09811",
+      "topic": "Mathematics, physics and realization",
+      "title": "Operational Markov condition for quantum processes",
+      "question": "When can an intervention reveal memory of earlier interactions?",
+      "note": "Operational test for memory in a quantum process.",
+      "id": "pollock-et-al-2018",
+      "authors": [
+        "Felix A. Pollock",
+        "César Rodríguez-Rosario",
+        "Thomas Frauenheim",
+        "Mauro Paternostro",
+        "Kavan Modi"
+      ],
+      "anchors": [
+        "intervention-memory"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-island-universe",
+        "in-defense-of-simulating-with-quantum-mechanics"
+      ],
+      "related": [],
+      "focus": "intervention-memory"
+    },
+    "vidal-2008": {
+      "year": 2008,
+      "view": "when-worlds-make-worlds",
+      "venue": "arXiv · 0803.1087",
+      "url": "https://arxiv.org/abs/0803.1087",
+      "topic": "Mathematics, physics and realization",
+      "title": "The Future of Scientific Simulations: from Artificial Life to Artificial Cosmogenesis",
+      "question": "What would turn a simulation of cosmic evolution into a new universe?",
+      "note": "Speculative philosophical proposals concerning intelligent participation in cosmogenesis.",
+      "id": "vidal-2008",
+      "authors": [
+        "Clément Vidal"
+      ],
+      "anchors": [
+        "artificial-cosmogenesis"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "when-worlds-make-worlds"
+      ],
+      "related": [],
+      "focus": "artificial-cosmogenesis"
+    },
     "wallace-2012": {
       "year": 2012,
       "view": "branching-universe",
@@ -698,6 +807,7 @@
         "Research.signObstruction"
       ],
       "article_views": [
+        "when-worlds-make-worlds",
         "the-price-of-another-world",
         "branching-universe"
       ],

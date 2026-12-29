@@ -86,9 +86,60 @@ private def baxter : Paper :=
     question := "Could spreading out strain a simulation that makes the sky look empty?",
     anchors := ["baxter-planetarium"] }
 
-def papers : List Paper := [bostrom, patch, kipping, hierarchy, branching, pieri, wolpert, regions, baxter]
+private def tegmark : Paper :=
+  { id := "tegmark-2007", title := "The Mathematical Universe", authors := ["Max Tegmark"],
+    year := 2007, venue := "arXiv · version 2", url := "https://arxiv.org/abs/0704.0646",
+    topic := "Mathematics, physics and realization", view := "simulation-is-relational",
+    question := "Could physical existence consist in being a mathematical structure?",
+    note := "The external reality argument and the proposal of self-aware substructures.",
+    anchors := ["mathematical-universe"] }
+
+private def reconstruction : Paper :=
+  { id := "chiribella-et-al-2011", title := "Informational derivation of Quantum Theory",
+    authors := ["G. Chiribella", "G. M. D’Ariano", "P. Perinotti"],
+    year := 2011, venue := "arXiv · version 3", url := "https://arxiv.org/abs/1011.6451",
+    topic := "Mathematics, physics and realization", view := "the-architecture-of-many-worlds",
+    question := "Which operational assumptions recover quantum structure?",
+    note := "The reconstruction uses a particular set of axioms, including purification.",
+    anchors := ["quantum-reconstruction"] }
+
+private def processMemory : Paper :=
+  { id := "pollock-et-al-2018", title := "Operational Markov condition for quantum processes",
+    authors := ["Felix A. Pollock", "César Rodríguez-Rosario", "Thomas Frauenheim", "Mauro Paternostro", "Kavan Modi"],
+    year := 2018, venue := "arXiv · 1801.09811", url := "https://arxiv.org/abs/1801.09811",
+    topic := "Mathematics, physics and realization", view := "in-defense-of-simulating-with-quantum-mechanics",
+    question := "When can an intervention reveal memory of earlier interactions?",
+    note := "Operational test for memory in a quantum process.",
+    anchors := ["intervention-memory"] }
+
+private def cosmogenesis : Paper :=
+  { id := "vidal-2008", title := "The Future of Scientific Simulations: from Artificial Life to Artificial Cosmogenesis",
+    authors := ["Clément Vidal"], year := 2008, venue := "arXiv · 0803.1087",
+    url := "https://arxiv.org/abs/0803.1087", topic := "Mathematics, physics and realization",
+    view := "when-worlds-make-worlds", anchors := ["artificial-cosmogenesis"],
+    question := "What would turn a simulation of cosmic evolution into a new universe?",
+    note := "Speculative philosophical proposals concerning intelligent participation in cosmogenesis." }
+
+def papers : List Paper := [bostrom, patch, kipping, hierarchy, branching, pieri, wolpert, regions, baxter,
+  tegmark, reconstruction, processMemory, cosmogenesis]
 
 def nodes : List Node := [
+  { id := "mathematical-universe", type := .hypothesis,
+    title := "Tegmark identifies physical reality with a mathematical structure",
+    body := "On this view a self-aware part of a structure could be an inhabitant. What makes a part conscious and how to weight possible observers remain disputed.",
+    epistemics := { status := .open, confidence := .low }, sources? := some [tegmark.cite] },
+  { id := "quantum-reconstruction", type := .claim,
+    title := "Information principles can constrain the form of physical theory",
+    body := "Chiribella, D’Ariano and Perinotti recover quantum theory under operational axioms including purification. Applying those premises to other possible worlds would require further justification.",
+    epistemics := { status := .accepted, confidence := .high }, sources? := some [reconstruction.cite] },
+  { id := "intervention-memory", type := .claim,
+    title := "A sequence of interventions can reveal memory absent from a local state",
+    body := "Correlations with an environment may affect future experiments. Which memory is detectable depends on the available operations and records.",
+    epistemics := { status := .accepted, confidence := .high }, sources? := some [processMemory.cite] },
+  { id := "artificial-cosmogenesis", type := .hypothesis,
+    title := "Intelligence might participate in cosmic reproduction",
+    body := "Vidal considers simulating cosmic evolution and the further possibility of producing a universe. A physical transition, an implementation and the presence of observers are separate questions.",
+    epistemics := { status := .open, confidence := .low }, sources? := some [cosmogenesis.cite] },
   { id := "baxter-planetarium", type := .hypothesis,
     title := "An artificial universe could explain an apparently empty sky",
     body := "Baxter proposes an artificial universe designed to appear empty. In the publisher’s abstract he estimates that a perfect simulation of a coherent human culture spanning about 100 light-years would exceed any generator’s capacity.",
@@ -256,6 +307,10 @@ def nodes : List Node := [
 ]
 
 def edges : List Edge := [
+  { id := "structure-raises-realization", «from» := "mathematical-universe", to := "layers-of-possibility", type := .explains },
+  { id := "reconstruction-frames-conjecture", «from» := "quantum-reconstruction", to := "quantum-architecture-conjecture", type := .explains },
+  { id := "interventions-constrain-deferral", «from» := "intervention-memory", to := "reachable-world-scenery", type := .explains },
+  { id := "cosmogenesis-illustrates-reproduction", «from» := "artificial-cosmogenesis", to := "world-reproduction", type := .explains },
   { id := "efficiency-uses-weighted-bound",
     «from» := "execution-efficiency-bound", to := "weighted-descendant-ceiling", type := .«depends-on» },
   { id := "efficiency-explains-resource-cost",

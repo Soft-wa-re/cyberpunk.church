@@ -3,7 +3,7 @@ layout: post
 title: "Is Our World Nursery-Shaped?"
 date: "2026-08-25"
 section: "The Purpose of Worlds"
-order: 30
+order: 18
 argument_graph: epistemic-map
 argument_graph_view: is-our-world-nursery-shaped
 tags:
@@ -47,6 +47,14 @@ The cost objection is strongest against a model in which the apparent scale requ
 The Alignment Nursery has one answer. [If a rich environment is already needed to produce or refine the minds, it can also be used to gather safety evidence.](#argument-map?node=joint-development-evaluation){:.mapped-claim} That explains why a builder might reuse the environment. It leaves open how much of the observed scale and history either task requires.
 
 In an ordinary cosmological account, the wider universe is part of the process that produced our local conditions. [The apparent excess scale remains an objection to the Nursery until its model explains why inhabitants should see a world like this.](#argument-map?node=excess-world){:.mapped-claim} A Nursery model might show that a smaller world would lose something necessary for development, or show how its generative process would naturally yield the same apparent scale. A model that predicts a much smaller observed world fares worse on this evidence. A model silent about size still owes an explanation and supplies no likelihood for the comparison.
+
+## What would a cheaper world leave out?
+
+Even if galaxies were free, suffering would remain.
+
+Suppose a smaller world, a shorter childhood or a less brutal evolutionary history would develop equally capable minds. A creator concerned with the welfare of those minds would have a reason to choose it. A designer interested only in performance might have quite different priorities. Before explaining a particular hardship as a lesson, ask who was supposed to learn it, whether the victim ever had the opportunity, and what a less destructive lesson would have failed to teach.
+
+This objection depends on the purpose and values we attribute to the creator. It bears especially hard on a benevolent Nursery. A hypothesis that allows every conceivable motive can accommodate any amount of suffering at the price of predicting almost nothing.
 
 ## What would discriminate?
 

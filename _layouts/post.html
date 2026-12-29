@@ -2,12 +2,12 @@
 layout: default
 ---
 
-{% if page.section %}<p><a href="{{ '/' | relative_url }}#{{ page.section | slugify }}">{{ page.section | escape }}</a></p>{% endif %}
+{% if page.section %}<p>{% unless page.order %}Supporting study · {% endunless %}<a href="{{ '/' | relative_url }}#{{ page.section | slugify }}">{{ page.section | escape }}</a></p>{% endif %}
 <h1>{{ page.title | escape }}</h1>
 
 {{content}}
 
-{% assign book = site.posts | sort: "order" %}
+{% assign book = site.posts | where_exp: "post", "post.order" | sort: "order" %}
 {% for post in book %}
   {% if post.url == page.url %}
     <nav aria-label="Book navigation">

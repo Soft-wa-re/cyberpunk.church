@@ -2,7 +2,7 @@
 
 An evolving book using Jekyll and the Hacker theme. [Research/Map.lean](Research/Map.lean) assembles the canonical argument graph, including [literature nodes and views](Research/Literature.lean). Lean exports schema v1 JSON for the existing Cytoscape inspector and deterministic layout. Ruby checks article references and writes or compares the export.
 
-The book starts with a question about the Created. What could have produced our world, and what could we tell from inside it? The Creators take up the same relationship from the other side by asking what worlds could emerge from ours. [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) opens the book, and [Where Should We Expect to Be?](_posts/2026-12-28-where-should-we-expect-to-be.md) closes it by comparing what different origins would lead us to see. The homepage gives the book order and shorter reading routes. The [outline](outline.md) and [research notes](Research/README.md) explain how the chapters and mathematics fit together.
+How little reality could sustain one point of view? How much could intelligence bring into existence? [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) opens with the relation between mathematical structure and lived experience. [Where Should We Expect to Be?](_posts/2026-12-28-where-should-we-expect-to-be.md) asks what the reproduction of realities could mean for our own position. See the [outline](outline.md), [essay questions](missions.md), [research checkpoint](otherQuestions.md) and [technical notes](Research/README.md).
 
 ## Set up and build
 
@@ -66,7 +66,7 @@ Lean resolves the declaration names and supplies compiler-recorded source ranges
 
 ## Publish an essay
 
-Set `section` to the chapter name and give `order` a unique number in the book's sequence. Keep each chapter contiguous in that sequence. The homepage groups the sorted essays by chapter. Previous, next, and related-article links also use the same order. Use the `Worked model` tag for technical studies that readers can consult separately. Keep the dated filename stable when editing a display title to preserve the URL.
+Set `section` to the chapter name. Give main readings a unique numeric `order` and keep each chapter contiguous. The homepage and previous and next links use that sequence. Omit `order` for a supporting study and use an existing chapter’s exact `section` name so it appears alongside the main readings. Tags do not affect navigation. Keep the dated filename stable when editing a display title to preserve the URL.
 
 For the argument map, add a view with `id`, `title`, `description` and a nonempty `nodes` list. Every edge with both endpoints in that list appears automatically. Include these fields using your view ID.
 

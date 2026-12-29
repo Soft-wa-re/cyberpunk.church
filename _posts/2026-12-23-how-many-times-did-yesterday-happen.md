@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "How Many Times Did Yesterday Happen?"
-section: "Reproductive Reality"
-order: 12
+section: "Whose History?"
+order: 8
 argument_graph: epistemic-map
 argument_graph_view: how-many-times-did-yesterday-happen
 ---
@@ -32,4 +32,16 @@ Evidence equally common in both groups [leaves each answer unchanged]({{ '/when-
 
 There is a further wrinkle. If the researchers decide tomorrow to add a fourth experiment, path counting assigns yesterday another unit. Execution counting leaves yesterday alone.
 
-That change need not imply a signal travelling into the past. A person counting complete histories is asking a different question from a person counting events that already happened. To use either count in a self-location argument, specify whether the observer is sampled from executions or from completed paths. The researchers' choice of schedule leaves that rule open.
+That change need not send a signal into the past. It does make the weight assigned to my present experience depend on a research grant that might be approved next year.
+
+## What did we buy?
+
+Let the cost of running yesterday be *P*. Saving, copying and recovering a classical state at midnight costs *O* in total. Three independent runs cost two extra yesterdays. If the continuations cost the same either way, the [saving is 2P − O](#argument-map?node=checkpoint-savings){:.mapped-claim}. The [technical comparison]({{ '/the-price-of-another-world/' | relative_url }}) explains what has to survive at midnight and why we cannot simply clone an arbitrary unknown quantum state.
+
+Suppose I insist on three things. Combining two identical executions that serve the same two futures should leave yesterday’s weight alone. Adding a second future to a single execution should also leave yesterday alone. And running two separate copies should count for more than running one.
+
+Follow the first two instructions. Two executions serving two futures count as much as one execution serving two futures. That counts as much as one execution serving one future. We have contradicted the third instruction.
+
+[The conflict is exact for a rule that knows only how many executions and paths there are.]({{ '/can-observer-measure-survive-optimization/' | relative_url }}) Something has to give. Perhaps shared execution really does eliminate a person. Perhaps our unit is a complete life and a later fork really does change the census. Perhaps two people can occupy different positions in a calculation even when the machine performs only one update. Then we owe an account of what distinguishes those positions.
+
+It is tempting to use the economy of a shared past to argue that people like us should be very common. The part that made the economy possible was the decision to run yesterday only once. How many of **us** did that save?

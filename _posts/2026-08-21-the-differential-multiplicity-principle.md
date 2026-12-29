@@ -2,8 +2,7 @@
 layout: post
 title: "The Differential Multiplicity Principle"
 date: "2026-08-21"
-section: "Reproductive Reality"
-order: 15
+section: "When Realities Reproduce"
 argument_graph: epistemic-map
 argument_graph_view: differential-multiplicity
 tags:
@@ -24,8 +23,10 @@ When `A` and its complement both have positive mass, the share of `A` is multipl
 
 Independence is stronger than needed. Take four equally weighted cases with multipliers 1 and 3 inside `A`, and 2 and 2 outside. The multiplier tells us which side a case belongs to, yet each side keeps half the mass.
 
+For readers familiar with evolutionary biology, take membership in *A* as a zero-or-one trait. Its change under faithful copying is the covariance of that trait with the multiplier, divided by the mean multiplier. This is the selection term in the [Price equation](https://gardner.wp.st-andrews.ac.uk/files/2015/05/Gardner_2008.pdf#page=2). The application here concerns the laws experienced by observers. If the children can have different laws, transmission enters the comparison too.
+
 ## What changes when worlds reproduce?
 
 [Different laws may affect which worlds can produce observers.](#argument-map?node=variable-law-fertility){:.mapped-claim} A builder can also choose to make worlds unlike its own. The [reproduction kernel]({{ '/when-worlds-make-worlds/' | relative_url }}) tracks where those new lives appear.
 
-[Reproduction can change which laws are common among descendants](#argument-map?node=observer-weighted-law-selection){:.mapped-claim} while leaving the starting mix fixed. The [next essay]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}) compares construction with [Smolin’s natural analogue](#argument-map?node=smolin-reproduction-analogy){:.mapped-claim}. Even a universe full of descendants could leave our odds of seeing particular laws unchanged if the histories matching our evidence grow by the same factor under every set of laws.
+[Reproduction can change which laws are common among descendants](#argument-map?node=observer-weighted-law-selection){:.mapped-claim} while leaving the starting mix fixed. The [comparison of physical laws]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}) compares construction with [Smolin’s natural analogue](#argument-map?node=smolin-reproduction-analogy){:.mapped-claim}. Even a universe full of descendants could leave our odds of seeing particular laws unchanged if the histories matching our evidence grow by the same factor under every set of laws.

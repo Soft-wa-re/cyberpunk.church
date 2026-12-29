@@ -1,8 +1,7 @@
 ---
 layout: post
 title: "Where Does Erased Information Go?"
-section: "The Physics of Creation"
-order: 19
+section: "What Has to Exist?"
 argument_graph: epistemic-map
 argument_graph_view: where-does-erased-information-go
 tags:

@@ -2,7 +2,6 @@
 layout: post
 title: "What Would a Fast Frontier Look Like?"
 section: "Civilization and Cosmic Silence"
-order: 23
 argument_graph: epistemic-map
 argument_graph_view: what-would-a-fast-frontier-look-like
 ---
