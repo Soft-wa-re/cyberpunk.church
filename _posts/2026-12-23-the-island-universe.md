@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Island Universe"
-description: "Could conscious experience determine which parts of our world have to be computed?"
+description: "Could a host use our conscious lives to decide which parts of a world to calculate and when?"
 section: "What Has to Exist?"
 order: 3
 argument_graph: epistemic-map
@@ -10,52 +10,70 @@ argument_graph_view: the-island-universe
 
 A detector has been running all night in an empty lab. At breakfast a physicist opens the log on her phone. There was a pulse at 2:14. She calls a colleague who has a second instrument across town.
 
-Suppose we’re living in a simulation. [What if the next moment of conscious experience determines how much of the past has to be calculated?](#argument-map?node=reachable-world-scenery){:.mapped-claim}
+Suppose we live in an [attended world]({{ '/simulation-is-a-relationship/' | relative_url }}#attended-and-unattended-worlds). [Could whoever runs it use our conscious lives to decide which parts of the world to calculate, and when?](#argument-map?node=reachable-world-scenery){:.mapped-claim}
 
 ## What woke her up?
 
 Give the detector an alarm. Suppose it wakes the physicist as soon as the pulse arrives. Now the calculation has to reach her at 2:14.
 
-Disconnect the alarm. Suppose the only consequence of the pulse is an entry in a log, and the rest of the night can be worked out independently of that entry. Now the calculation of the pulse can wait until breakfast. If she deletes the log unread and nothing else ever depends on the result, that calculation can go undone forever.
+Disconnect the alarm. Suppose the only consequence of the pulse is an entry in the log, and the rest of the night can be worked out independently of that entry. Now the calculation of the pulse can wait until breakfast. If she deletes the log unread and nothing else ever depends on the result, that calculation can go undone forever.
 
-The difference between the two nights is a wire. In a real laboratory, finding out whether the pulse could affect the sleeper by some other route might itself take most of the night’s calculation.
+The difference between the two nights is a wire.
 
-That’s the idea behind **just-in-time simulation**. Start with one of us. To carry her through the next moment, follow the causes of that moment back to what has already been worked out. Then run the missing physics forward. Include what happens in her body, what reaches her from outside it and what she does in response. As soon as she makes the call, her next few minutes depend on what happens at the other end.
+In the first case the world comes looking for her. In the second she goes looking for it. A host that simply waits for her to ask a question will let her sleep through the alarm.
 
-Nobody running the simulation has to guess whether she’ll make the call. They run her up to the decision. If she calls, they have work to do before the other end picks up. If the colleague has already called her, they owe her that interruption either way.
+Now leave the alarm connected on a night when it never rings. Before the physicist can sleep through to morning, the host has to get the silence right. How much of the night’s physics did it have to calculate just to do that?
 
-The pulse still precedes the call. What changes is the order in which another world does the work.
+## Whose morning?
 
-## Does it matter that she’s conscious?
+In a **just-in-time simulation** the host could start with the people whose lives it has chosen to sustain. Work backward from the next moment of each life to find what it depends on. Work forward through the missing causes in time for their effects to arrive.
 
-Disconnect the alarm again. This time the pulse turns a telescope. A second pulse will be recorded only if the telescope is pointing in the right direction.
+[Campbell and colleagues](https://arxiv.org/abs/1703.00058) make a distinction between a machine detecting something and the information reaching a player in a simulation. Here the physicist herself is part of the calculation. Keeping her alive through the night, dreams and all, is part of the job. On this proposal consciousness gives the host a way to set priorities. The detector works by the same physics whether she’s awake or asleep.
 
-The physicist sleeps. Must the calculation happen at 2:14?
+Suppose the pulse turns a telescope that records a second event an hour later. With the alarm disconnected, the telescope still has to turn at 2:14 **in her history**. If the whole sequence stays isolated until breakfast, the host could calculate it then, in order.
 
-The telescope has to turn at 2:14 **in her history**. If the entire sequence stays isolated until breakfast, the host could run the night’s observations then, in order. If the moving telescope obscures a star somebody else is watching, the first astronomer to notice the eclipse may have set the deadline for both of them.
+Now give the other physicist the night shift. He sees the first reading, sends a command to turn the telescope back and calls her to say what he’s done.
 
-[Campbell and colleagues](https://arxiv.org/abs/1703.00058) have proposed a distinction between machine detection and information becoming available to an observer. Our question is what follows if the host must actually sustain the people having the experiences, including the physicist asleep at home. It has to carry her through the night. It cannot ask her in advance which observations she’ll care about tomorrow. The process by which she decides is part of the work.
-
-There are two conjectures worth keeping apart. The host could choose conscious lives as the things it wants to sustain. Or consciousness itself could play a part in settling physical outcomes. The alarm illustrates the first idea. A detector can [destroy visible interference]({{ '/the-architecture-of-many-worlds/' | relative_url }}) in a room with nobody in it. The second idea owes us an account of that room.
+The first reading was due when **he** saw it. His decision changes where the telescope will be pointing an hour later. And before she’s made a single inquiry, his call has brought his night into hers.
 
 ## How far back?
 
-Suppose the simulation has [a saved state from midnight]({{ '/the-price-of-another-world/' | relative_url }}). If that state can be copied, many runs can share the work of getting there. But where did it come from? If an earlier run got us to midnight, somebody paid for that run. [Starting a life with memories of a past nobody lived]({{ '/continued-coherence-and-the-snapshot-problem/' | relative_url }}) is a different bet. We can try the shortcut even if yesterday really happened.
+Where did the host get the night shift, the telescope or the friendship that makes a call at that hour forgivable?
 
-A hundred people could open the same log. One pulse would account for all hundred copies. Each person’s reaction still has to happen. And the colleague across town has something much more interesting than another copy. His detector was pointed at the same patch of sky.
+**An executed world.** Start earlier and let the physics run. Yesterday’s conversation, the decision to work late and the alignment of the instruments all have a common past. If [a saved state from midnight]({{ '/the-price-of-another-world/' | relative_url }}) carries everything that can still matter, the host can pick up there. Somebody has already done the work of getting to midnight.
 
-That changes our assumption about the log. If a common event produced both readings, the calculation has to include its effects on both instruments. [A state that suffices for the first reading can fail on the second](#argument-map?node=checkpoint-sufficiency){:.mapped-claim}. With the right experiment, [comparing records can rule out some ways of running two labs separately]({{ '/when-two-labs-compare-notes/' | relative_url }}).
+**A generated world.** Start at midnight. Imagine an AI capable of constructing a physical state for the town, complete with working instruments, two people who remember yesterday’s conversation and a message on both phones arranging the shift. Perhaps [neither of them lived through yesterday]({{ '/continued-coherence-and-the-snapshot-problem/' | relative_url }}). How much of yesterday can the host leave open? A word neither friend remembers might survive on a recording. A word they both remember might have changed what one of them did next. The present has to support the lives that go on from here, including any attempt to investigate yesterday.
+
+**A hybrid world.** Suppose the two physicists have been living and working together for years. Last month they ordered a new instrument from overseas. Could the host generate the factory and its history when the order goes in, then run the instrument in full detail from the day it’s switched on? The model number is in a catalogue they already own. A serial number may be on a customs form. The calibration may depend on a standard in another lab. If the host takes the factory from one earlier history and the town from another, what has to agree at the join?
+
+A generator might be able to supply the instrument without ever calculating a day on the factory floor. Even its flaws would have to occur at the right rates for that factory and model. Would generating it faithfully still be cheaper?
+
+## The hundred and third photon
+
+Here’s a small version of that problem. Use the two labs for a calibration run. Send a hundred photons, one at a time, into a balanced splitter. One output leads to each lab. Assume independent trials, no losses and perfect detectors. [Grangier, Roger and Aspect](https://courses.physics.illinois.edu/phys513/sp2019/reading/week1/GrangierSinglePhoton1986.pdf) studied the tendency of a single photon to give a detection on only one side of a splitter. In our ideal experiment exactly one detector clicks on each trial.
+
+Generate the first log. It shows 52 clicks. Generate the second independently. It shows 51. Both look perfectly respectable until the physicists get on the phone.
+
+Even changing 51 to 48 might leave a mess. What if both detectors claim photon number seven?
+
+Suppose the host is free to generate both logs and so far only the totals matter. Draw one number with the odds of getting that many heads in a hundred fair coin tosses. Say the night physicist gets 52. His colleague gets 48.
+
+If they later ask **which** photons arrived, pick 52 of the hundred trial numbers at random for him and give her the rest. Every set of 52 is equally likely, just as it would be if we’d tossed the coins and counted 52 heads. We can get the exact distribution of paired logs without settling a single trial number in advance.
+
+Now suppose the night physicist wired his detector to turn the telescope if it clicked on trial seven. He’s already spent an hour looking at the star it turned toward. Number seven is spoken for. If his total is 52, that leaves 51 clicks to place among the other 99 trials. [The totals alone no longer suffice.](#argument-map?node=checkpoint-sufficiency){:.mapped-claim}
+
+There’s a harder question about the same shortcut. Who spent that hour looking at the star? A host that starts with his memory of it has solved a different problem from one that carried him through the hour.
 
 ## Where the island ends
 
-People on an island can spend centuries drawing the cliffs on a far shore. While they only look, an exact calculation of what reaches the island might suffice. Once they land they can drill through the cliff and compare its geology with the sediments that have washed up on their own beach for centuries. The new demands reach backward as well as outward.
+Imagine a host generating an island in an ocean it’s been running for centuries. It could generate the ocean too, then start calculating each wave in detail as it approaches the harbour. Either way, the tide gauge had better agree with yesterday’s harbour records. If water flows inland, it has to come from somewhere. Energy and momentum crossing the shore have to balance under the world’s conservation laws.
 
-Suppose our island extends to every place we can visit, in person or by probe. Beyond it there might be only the sources of the effects that reach us. Calling the rest *scenery* leaves the hard question open. How much of the inaccessible shore is already required to account for what washes up here?
+The boundary can be harder to draw in a quantum world. Give each lab one of [the two photons in the quantum eraser]({{ '/the-architecture-of-many-worlds/' | relative_url }}#what-counts-as-a-record). A pair of lists of clicks for one experiment may be useless if the physicists can still choose how to measure the photons. If the host discards the relation between the two photons after getting the first lab’s odds right, where will the two interference patterns come from when the labs sort their results? [Some ways of running the labs separately already fail in our world.]({{ '/when-two-labs-compare-notes/' | relative_url }})
 
-Stephen Baxter’s [planetarium hypothesis](#argument-map?node=baxter-planetarium){:.mapped-claim} puts a limit on how far that can go. He estimated that a perfect simulation of a coherent human culture spanning about 100 light-years would exceed any generator’s capacity. [Baxter’s planetarium hypothesis]({{ '/research/baxter-2001/' | relative_url }})
+Suppose our island extends wherever we can go or send a probe. A far shore we see through a telescope might cost only what it takes to calculate the light and other effects reaching us. The day we land, we can drill into the cliffs and compare the rock with sediments that have washed up on our beach for centuries. Our reach extends backward as well as outward.
 
-Our island can grow before we get out of bed. We can reach into last night with a phone. We can also put an instrument to work that will wake us only if a million earlier events add up a certain way. Now even **sleeping through the night** can require an answer about all million.
+Stephen Baxter’s [planetarium hypothesis](#argument-map?node=baxter-planetarium){:.mapped-claim} proposes an artificial universe made to look empty. How far could we spread before a perfect simulation ran out of resources? [Baxter estimated]({{ '/research/baxter-2001/' | relative_url }}) that a coherent human culture spanning about 100 light-years would exceed any conceivable generator’s capacity.
 
-The strongest version of the conjecture asks for the exact physics our lives depend on. The host can defer a calculation only if it keeps the means to do it, including any quantum correlations that a subsequent experiment could reveal. The past light cone sets an outer boundary on causal influence in a relativistic world. Which parts inside that boundary have to be computed is a different problem.
+We can also extend our reach without leaving home. A physicist connects a wire to an alarm. Her phone never rings.
 
-[How much work can that actually save?]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#the-third-reading) If our decisions keep bringing more of the world into play, the expensive part of a life like ours might be the freedom to decide what to look at next.
+[How much of the world did she just put to work while she slept?]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#the-third-reading)

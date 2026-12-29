@@ -130,7 +130,7 @@ def nodes : List Node := [
     epistemics := { status := .open, confidence := .low }, sources? := some [tegmark.cite] },
   { id := "quantum-reconstruction", type := .claim,
     title := "Information principles can constrain the form of physical theory",
-    body := "Chiribella, D’Ariano and Perinotti recover quantum theory under operational axioms including purification. Applying those premises to other possible worlds would require further justification.",
+    body := "Chiribella, D’Ariano and Perinotti recover finite-dimensional complex quantum theory from five operational axioms plus purification in their framework. Classical probability satisfies the five alone. The result leaves open which dynamics a world follows and whether other realities would meet these requirements.",
     epistemics := { status := .accepted, confidence := .high }, sources? := some [reconstruction.cite] },
   { id := "intervention-memory", type := .claim,
     title := "A sequence of interventions can reveal memory absent from a local state",
