@@ -2,7 +2,9 @@
 
 These are editorial proposals for author review. The [earlier review](review-notes.md) records a previous AI assessment, including its old numbering. Its confidence ratings were estimates of editorial intent. They do not measure support for a hypothesis.
 
-The author supplied the four levels of possibility, three perspectives, the two questions about minimum and maximum reality, the quantum “What If?” conjecture, the consciousness conjecture and the question of our position in a reproductive structure. The arrangement below, examples, proposed tests and reading priorities are editorial choices. A question can earn a place without a settled answer. The perspective names the starting point of the inquiry.
+The author supplied the four levels of possibility, three perspectives, the two questions about minimum and maximum reality, the idea of quantum possibilities as a catalogue of histories, the proposal that a host could prioritize conscious lives when scheduling work and the question of our position in a reproductive structure. The arrangement below, examples, proposed tests and reading priorities are editorial choices. A question can earn a place without a settled answer. The perspective names the starting point of the inquiry.
+
+The author has reviewed the opening three essays and reread the first two. The latest revisions await approval. “Attended” and “unattended” name two motivating cases. The role of consciousness here is a choice an operator could make about what to sustain. It implies no new law of measurement.
 
 The numbers follow the main reading path. The unnumbered studies are available beside their chapters and at their original addresses. [Outline and gap analysis](outline.md)
 
@@ -10,9 +12,9 @@ The numbers follow the main reading path. The unnumbered studies are available b
 
 | Reading | Perspective | Question |
 | --- | --- | --- |
-| 1. [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) | Architecture | Which differences between mathematical descriptions, laws, histories and points of view amount to differences in what exists? |
-| 2. [The Architecture of Many Worlds](_posts/2026-12-23-the-architecture-of-many-worlds.md) | Architecture | How much of the quantum rule for combining alternatives could survive a change of physics? What would pursuing only some histories change? |
-| 3. [The Island Universe](_posts/2026-12-23-the-island-universe.md) | Created | Could my next experience set the deadline for computing a part of my past? What would an unattended instrument change? |
+| 1. [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) | Architecture | Does mathematical existence suffice for experience, or must something implement the world? Why would either answer make us likely to live at the foundation? |
+| 2. [The Architecture of Many Worlds](_posts/2026-12-23-the-architecture-of-many-worlds.md) | Architecture | How much of the quantum catalogue must be calculated to sustain one coherent history? Use the quantum eraser to ask what can wait and which correlations must survive. |
+| 3. [The Island Universe](_posts/2026-12-23-the-island-universe.md) | Created | Could a host run our world just in time for the lives we lead? What must executed, generated and hybrid histories preserve when an inquiry or an incoming event brings lives together? |
 | 4. [In Defense of Simulating with Quantum Mechanics](_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md) | Architecture | Which distinctions can one physicist, a second laboratory or a dispersed civilization force a calculation to preserve? |
 | 5. [Can a Solar System Simulate a Planet?](_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md) | Created | Under the stated host physics, what work can one bound for a reader who can keep asking new questions? |
 | Study · [When Two Labs Compare Notes](_posts/2026-12-23-when-two-labs-compare-notes.md) | Created | Which explanations of our joint records fail a Bell test, and which assumptions let the test bite? |

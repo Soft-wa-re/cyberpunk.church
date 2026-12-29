@@ -245,7 +245,7 @@ private def worlds : List Node := [
 
   { id := "worlds-as-history-search", type := .hypothesis,
     title := "Constructed worlds could serve as search or inference environments over histories",
-    body := "A creator might use a world-generator to explore variations on a history or omit detail that inhabitants cannot test. In one speculative quantum catalogue model, distinguishable records define weighted continuations. Pursuing one supplies the next state, and unpursued histories are never run. Selection can be detected only through a change in the probabilities of accessible records or their correlations.",
+    body := "A creator might use a world-generator to explore variations on a history or omit detail that inhabitants cannot test. In one speculative quantum catalogue model, recorded alternatives serve as weighted continuations once their interference can no longer affect any available experiment. Pursuing one supplies the next state, and unpursued histories are never run. Selection can be detected only through a change in the probabilities of accessible records or their correlations.",
     epistemics := { status := .open, confidence := .low,
                     belief? := some (.qualitative "Speculative candidate purpose"),
                     cruxes? := some ["Whether a universe-scale environment provides useful access to outcomes that cheaper models cannot supply.", "Whether generated histories are sampled, searched, physically instantiated, or merely represented."] } },
@@ -1098,7 +1098,7 @@ private def views : List View := [
       "coherence-neutral-persistent",
       "boltzmann-snapshot-problem"] },
   { id := "simulation-is-relational", title := "Simulation Is a Relationship",
-    description := "The shared foundation for what worlds can produce and what inhabitants can infer about their origins.",
+    description := "What execution adds to a description, how a world could depend on its parent, and what being base would mean.",
     nodes := [
       "simulation-relational",
       "layers-of-possibility", "mathematical-universe", "quantum-architecture-conjecture", "measure-target-question",

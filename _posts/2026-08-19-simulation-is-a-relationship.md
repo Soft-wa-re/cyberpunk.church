@@ -29,7 +29,7 @@ It helps to separate four questions.
 
 **Many Physics.** Which relationships are laws of nature? Two theories can use the same mathematics and disagree about which particles exist and how they interact. Even after we specify the laws and constants, we can ask how the universe began and what conditions constrain its history.
 
-**Many Worlds.** What can happen under those rules? There might be several allowed histories and only one actual history. On an Everettian reading of quantum mechanics, there can be many histories within a single evolving state. Even a unique evolution of that state could contain many people with different records of what happened.
+**Many Worlds.** What can happen under those rules? There might be several allowed histories and only one actual history. Hugh Everett proposed a stranger possibility. A single quantum state could evolve in a perfectly definite way and still contain many histories, each with its own records of what happened.
 
 **Many Agents.** Who is there to see it? Two children can ride the same swing, each watching the other. One physical history already contains more than one point of view. Conversely, what either child remembers of that afternoon could fit any number of histories.
 
@@ -37,36 +37,52 @@ These are [distinctions to investigate](#argument-map?node=layers-of-possibility
 
 ## What does a computer add?
 
-Write a program that describes a world, prove a fact about its inhabitants, then leave it on a disk. Tomorrow, run it.
+Suppose we finish the mathematics of that afternoon. We have the swing, the child, the pull of the ropes on her hands and everything that goes on in her brain. Is there already somebody who feels the pull?
 
-If the structure alone suffices, what did pressing *Run* add to the lives of those inhabitants? If execution matters, what did the computer do for them that the proof did not?
+On one account, yes. If the right relationships are there in the mathematics, the child has her afternoon. Nobody needs to discover the equations, let alone run them.
 
-One proposed answer concerns **causal organization**. A recording can show a child reaching out to stop the swing. Change the position of the swing and the recording plays on. An implementation of the child and the swing should respond to the change. [David Chalmers](https://consc.net/papers/computation.html) defends a role for that kind of organization in explaining minds. Whether the right organization suffices for experience is one of the largest bets in this book.
+Take the strongest version of **Many Maths**. Every admissible mathematical structure exists. If one of those structures describes an Everettian universe, it already contains **Many Worlds**. The children in its different histories can remember different afternoons. A computer could help us find out what happened to them. What would it add for them?
 
-Call a world simulated when [another process carries out its dynamics](#argument-map?node=simulation-relational){:.mapped-claim}. That process is its **host**. We could learn every law governing the swing and still be missing precisely that fact about the world it swings in. The host could be our universe. It could also be the universe in which somebody runs ours.
+On the other account, something has to **happen**. There must be a physical process in which the pull on the child’s hands can make her tighten her grip. Perhaps the ropes and hands themselves do the work. Perhaps states of a computer stand for the ropes and hands, and one state brings about the next according to the laws we wrote down.
 
-Five relationships come apart here.
+In that case the computer [implements the world of the swing](#argument-map?node=simulation-relational){:.mapped-claim}. We call it the **host**. Whether the right [causal organization](https://consc.net/papers/computation.html) would be enough to give the child a point of view is itself an open question.
 
-- **Ancestry.** In [Smolin’s proposal](https://arxiv.org/abs/hep-th/0612185), a black hole can give rise to a daughter universe. The parent [need never compute the daughter](#argument-map?node=causal-ancestry-not-simulation){:.mapped-claim}.
-- **Containment.** A laboratory can enclose a colony of organisms.
-- **Implementation.** A computer can carry out the dynamics of a simulated colony.
-- **Design.** An experimenter can choose the colony’s initial conditions and walk away.
-- **Control.** Somebody who had nothing to do with its creation can intervene later.
+Notice what happens to our question about origins if the first account is right. Even granting every admissible structure a place in reality, we still have to say what makes a structure admissible, which structures have inhabitants and how much weight to give their experiences. That last rule is called a **measure**. A list of everything that happens gives us no such rule for finding our place in it.
+
+## Attended and unattended worlds
+
+Suppose one universe can give rise to another. How long does the daughter need its parent?
+
+In [Lee Smolin’s proposal](https://arxiv.org/abs/hep-th/0612185), a black hole can give rise to a daughter universe. Imagine that from then on the daughter evolves under its own laws. Its parent gave it a beginning and [need never compute another moment of its history](#argument-map?node=causal-ancestry-not-simulation){:.mapped-claim}. Call this an **unattended** world. Even if a civilization deliberately set the process in motion, the world could go on without it.
+
+Now imagine that our afternoon in the park takes place in an **attended** world. Somewhere a machine is still doing the work. Its operators might have chosen the laws and initial conditions. They might even be able to stop the calculation or change its course. They could also have left it running long after the last of them lost interest.
+
+Imagine switching off every computer in the parent universe. In the first story the swing keeps moving. In the second we have just stopped the process that moved it.
+
+These are two possibilities among others. Knowing who started a world would still leave us asking what keeps it going and who, if anyone, can intervene.
 
 When we ask what could have produced the world we inhabit, we take the perspective of **the Created**. Our answer might involve no intelligence at all. When we ask what worlds and minds could emerge from ours, we take the perspective of **the Creators**. One civilization can be both. Questions about the rules relating these possibilities belong to **Architecture**.
 
 ## “Base” is not a probability rule
 
-A **base** world has no host in the particular account we are considering. It might have a natural parent. There could be several roots, or [no first world](#argument-map?node=base-may-not-exist){:.mapped-claim}. Give every world numbered *n* a host numbered *n* − 1, and let the numbers run through all the integers. Every world has a host. Nobody gets to go first. Writing down that family tree is easy. Explaining how it could sustain even one swing is another matter.
+Start in the park and ask what runs this world. If we find a host, ask the same question about its world. A world where that inquiry ends because nothing else implements it is what we’ll call **base**.
 
-Even if there is a first world, [being first gives its inhabitants no automatic advantage in the count](#argument-map?node=base-no-anthropic-privilege){:.mapped-claim}.
+On that definition the unattended daughter could be base. It has an ancestor and no host. If the same process happens in many black holes, we could have many base worlds.
 
-> If we are base, what is supposed to make being base probable?
+Even a perfect reproduction can have a different origin. Suppose A runs B, B runs C and C runs a world identical in structure to A. Call that last world A\*. We’ve described how A\* came about. We haven’t explained the origin of A or shown that C caused its own ancestor.
+
+If mathematical existence suffices, Many Maths itself could be the foundation. If experience requires a physical process, we might begin with [one or more independent roots](#argument-map?node=base-may-not-exist){:.mapped-claim}. Perhaps the laws of one of them allow an extraordinary amount of computation for very little energy.
+
+**If we are base, what is supposed to make being base probable?**
+
+Suppose we’d tried to guess the simplest possible home for an observer before we had telescopes or quantum mechanics. Would we have guessed a universe billions of years old, filled with galaxies, where even the best possible preparation of a photon can leave us with odds for where it will arrive?
+
+There’s a good reason to take simplicity seriously. A short set of laws can explain a great many observations at once. But which is simpler, a small world or a short rule that produces an enormous one?
+
+We could give a simpler theory better odds before we look at the evidence. Those starting odds are called a *prior*. Suppose our favorite theory has one fundamental world and a very simple way for its inhabitants to make millions more. [Why would a preference for that theory favor someone in the first world](#argument-map?node=base-no-anthropic-privilege){:.mapped-claim}? We still need a way to [weigh the lives across all those worlds]({{ '/more-copies-are-not-more-probability/' | relative_url }}).
 
 ## The host's physics is not the child's physics
 
-Changing the gravity in the program leaves the weight of the computer alone. [Our physics could likewise differ from the physics of a host](#argument-map?node=host-child-laws){:.mapped-claim}. A world that is prohibitively expensive to calculate with our physics might be cheap to run under theirs. Even if somebody designed our world, they might have had very good reasons to give us laws that make it hard to build another.
+Changing the gravity in the program leaves the weight of the computer alone. [Our physics could likewise differ from the physics of a host](#argument-map?node=host-child-laws){:.mapped-claim}. Our world could be prohibitively expensive to run here and cheap to run there.
 
-We trust the laws we test here far enough to apply them to Jupiter, to distant galaxies and to light from the early universe. We are on less familiar ground inside a black hole or before the Big Bang, if there was a before. How far does that trust extend? Could a world with different particles, forces and history still have something as peculiar as quantum interference?
-
-And suppose somebody really did run this world. Jupiter’s gravity reaches the swing. How much of Jupiter did they have to calculate to get the motion of that swing exactly right?
+When we estimate how many worlds like ours a civilization could afford, whose laws are we using to price the work? We have good reasons to apply the gravity we measure at the swing to Jupiter. We have no comparable measurement of what it costs elsewhere to calculate the pull of Jupiter on that swing.
