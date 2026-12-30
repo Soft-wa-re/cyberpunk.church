@@ -34,6 +34,8 @@ Now suppose the same budget goes into variations of the years in which civilizat
 
 This policy could change our expected place in history. It could also leave it untouched. [A useful forecast can be empty of people](#argument-map?node=competition-observer-gap){:.mapped-claim}. A million continuations of a shared past might add nobody to the morning before the decision. The question that matters is [how much additional life](#argument-map?node=limits-of-creation){:.mapped-claim} each project produces [with evidence like ours](#argument-map?node=matching-histories){:.mapped-claim}. In the [early-sky comparison]({{ '/why-arent-we-in-the-populated-era/' | relative_url }}), the excess of new early lives over new late ones has to overcome the original deficit to make our era the majority experience.
 
+We can now follow the mark on the [laboratory wall]({{ '/the-architecture-of-many-worlds/' | relative_url }}) all the way to this census. Could a second observer have checked it? If so, price a world that lets her make the check. Would an investigator spend the saving on more observers, longer lives or more answers about an empty room? Only then ask what fraction of the people in those worlds would remember a sky like ours.
+
 ## Why this world?
 
 A natural genealogy could favor laws that produce daughter universes. An intelligence could give its children laws under which no daughter universe will ever be born. And if the mathematical relationships alone suffice for experience, the population in question might already include every one of those histories. What does running a calculation add to that population? We have come back to the first question of the book.

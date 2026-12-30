@@ -27,6 +27,16 @@ In the [Differential Multiplicity Principle]({{ '/the-differential-multiplicity-
 
 [Clément Vidal](https://arxiv.org/abs/1002.3905) considers intelligence in cosmological selection. [Jeffrey Shainline](https://arxiv.org/abs/1912.06518) asks whether physical parameters might favor technologies capable of producing new singularities. These proposals give intelligence a role even if nobody ever simulates a universe.
 
+## Could a cheap law make itself common?
+
+Imagine two kinds of world with the [overnight laboratories]({{ '/the-island-universe/' | relative_url }}#the-bill-for-the-night). In one, a distant record can never return during the study. In the other, the laws bring it back every morning. Give the builder 220 units for each kind, after reserving the cost of the investigators and all other necessities for up to twenty runs apiece.
+
+The first kind costs eight units for the logs and three to keep the calculation ready. The second can use the ordinary twenty-unit full run. The builder can afford twenty of the first kind and eleven of the second. If she fills both budgets and each run adds one equally weighted witness, the first kind takes **20 of 31** places among those witnesses.
+
+That advantage disappears if both kinds can keep the distant instrument isolated. It can reverse if the builder values laboratories precisely because they bring back samples. And if the evidence defining our group includes seeing the returned record, none of those twenty witnesses qualifies. [A saving enters the census](#argument-map?node=schedule-yield){:.mapped-claim} through the work actually commissioned and the people it sustains.
+
+We could get the same figures under identical laws simply by turning a mirror around in one lab. To attribute the difference to a law, hold the preparation and the investigators’ freedom to act fixed, then show that changing the law changes the price of satisfying them.
+
 ## A reason to build a sterile world
 
 Imagine a civilization interested in the origin of life. It runs each history until the first appearance of a technological species, then starts another. Even if the inhabitants reach our stage, their worlds will never produce a descendant. Increase the research budget and the population of observers in those terminal worlds can increase.

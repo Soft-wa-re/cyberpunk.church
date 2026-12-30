@@ -34,6 +34,12 @@ There is a further wrinkle. If the researchers decide tomorrow to add a fourth e
 
 That change need not send a signal into the past. It does make the weight assigned to my present experience depend on a research grant that might be approved next year.
 
+## What if the storm branches on its own?
+
+Let a quantum detector decide whether a floodgate opens. Suppose the two records have Born weights ¼ and ¾. In an [Everettian account]({{ '/the-architecture-of-many-worlds/' | relative_url }}#who-sees-the-result) both futures can contain somebody who remembers yesterday’s storm. We can assign yesterday one unit and divide it between those two continuations. When a later photograph distinguishes a hundred different water levels, [summing their weights back up]({{ '/can-observer-measure-survive-optimization/' | relative_url }}) still gives the same yesterday.
+
+Now suppose the flood destroys a workshop where five new minds would otherwise come to life. The weights of the floodgate outcomes can stay exactly the same while the future population changes drastically. We need an account of who comes into existence **within** each outcome before the quantum weights tell us where a new observer might wake up.
+
 ## What did we buy?
 
 Let the cost of running yesterday be *P*. Saving, copying and recovering a classical state at midnight costs *O* in total. Three independent runs cost two extra yesterdays. If the continuations cost the same either way, the [saving is 2P − O](#argument-map?node=checkpoint-savings){:.mapped-claim}. The [technical comparison]({{ '/the-price-of-another-world/' | relative_url }}) explains what has to survive at midnight and why we cannot simply clone an arbitrary unknown quantum state.
