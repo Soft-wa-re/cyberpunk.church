@@ -1,0 +1,31 @@
+_data/library.json
+  s_53cc4932ab8a3a::t_e801dbf4172706 69-71,99-102,2425-2494
+Research/README.md
+  s_53cc4932ab8a3a::t_67c0272effefb3 13-14
+assets/argument-graphs/epistemic-map.json
+  s_53cc4932ab8a3a::t_e801dbf4172706 356-357,404-405,452-453,486-488,538-540,3123-3167,4707-4733
+Research/EverettianSimulation.md
+  s_53cc4932ab8a3a::t_67c0272effefb3 57-79
+Research/Demand.lean
+  s_53cc4932ab8a3a::t_9ff937b2570df2 76,129,131-162
+  s_53cc4932ab8a3a::t_510ade7278a857 1-75,77-128,130,163-164
+Research/Cosmology.lean
+  s_53cc4932ab8a3a::t_659e384ff2b8c1 2,209-212,214-223,225-228,291-298,457,473,491,501,516
+  s_53cc4932ab8a3a::t_e801dbf4172706 213,224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "01ec0dc9f36ca5812da36900e3d238f1ef67dc62",
+  "prompts": {},
+  "sessions": {
+    "s_53cc4932ab8a3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c50b-9e84-7121-a77a-d72230fe6c78",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
