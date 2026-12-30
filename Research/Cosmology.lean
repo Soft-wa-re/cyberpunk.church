@@ -1,4 +1,5 @@
 import Research.Model
+import Research.Demand
 import Research.AdaptiveCheckpoint
 import Research.Identifiability
 import Research.RecordNoise
@@ -205,6 +206,26 @@ def nodes : List Node := [
     body := "An attended world could give priority to sustaining conscious points of view. The host must account for both chosen inquiries and events that reach inhabitants unbidden. An exact implementation must preserve the relevant physical behavior, joint records and consequences of later interventions, whether it evolves an earlier state, generates a consistent present or combines the two. The scheduling proposal leaves the measurement laws alone.",
     epistemics := { status := .open, confidence := .low,
                     cruxes? := some ["Can a host sustain the process that gives rise to a life, including the cost of preparing its initial state and carrying forward everything that can affect later decisions?"] } },
+  { id := "demand-schedule", type := .conclusion, article? := some "the-island-universe",
+    title := "A backward slice preserves the requested logs",
+    body := "For a finite list of deterministic single-output gates, trace the requested wires backward through writes. Running the retained gates once reproduces the whole requested list on every input. Savings are strict exactly when the sum of skipped costs exceeds added overhead. A later comparison can consume the entire margin.",
+    epistemics := { status := .accepted, confidence := .high,
+                    premises? := some "All dependencies are declared, including random inputs and side effects. Costs are additive. The slice need not be minimal." },
+    proofs? := some [
+      ⟨``Research.Demand.sameRecords, .abstraction, "Preserve all requested records together"⟩,
+      ⟨``Research.Demand.workPartition, .abstraction, "Account for every gate once"⟩,
+      ⟨``Research.Demand.cheaper, .extension, "Charge for finding and maintaining the slice"⟩,
+      ⟨``Research.Demand.nightWork, .synthesis, "Price two logs and a returning comparison"⟩] },
+  { id := "quantum-demand", type := .conclusion,
+    article? := some "in-defense-of-simulating-with-quantum-mechanics",
+    title := "A later comparison can set a minimum recovery rate",
+    body := "Remote real splitters preserve a local row weight. For a Bell pair read in X, a fair first bit and the retained sign reproduce every stop-or-continue policy. Ask only after a lit first lamp. If a fraction r of all trials consult the sign and the rest guess blind when asked, the best worst-case transcript error is (1/2 − r)/2.",
+    epistemics := { status := .accepted, confidence := .high,
+                    premises? := some "Two possible signs. Accurate first marginal, 0 ≤ r ≤ 1/2, sign-independent access and no other information. Only two requested outcomes exchange probability mass." },
+    proofs? := some [
+      ⟨``Research.Demand.skipRemote, .restricted, "Cancel remote mixing in a local probability"⟩,
+      ⟨``Research.Demand.adaptivePair, .synthesis, "Compare the full stopped or completed record law"⟩,
+      ⟨``Research.Demand.recoveryThreshold, .extension, "Find the sharp error on the two-lit event"⟩] },
   { id := "third-reading", type := .conclusion,
     title := "A third reading can bring every switch into the calculation",
     body := "In the ideal three-qubit GHZ example, any two recorded outputs are uniform together. The parity of all three equals the parity of the phase switches. Sampling a pair needs no switch lookups. Completing it exactly for every setting needs every switch if access is by individual classical reads alone.",
@@ -267,6 +288,14 @@ def nodes : List Node := [
 ]
 
 def edges : List Edge := [
+  { id := "schedule-informs-deferral", «from» := "demand-schedule", to := "reachable-world-scenery", type := .explains },
+  { id := "schedule-prices-sharing", «from» := "demand-schedule", to := "checkpoint-savings", type := .explains },
+  { id := "schedule-informs-grid", «from» := "demand-schedule", to := "local-circuit-budget", type := .explains,
+    note? := some "The grid needs a separate argument for quantum channels." },
+  { id := "quantum-demand-uses-joint-law", «from» := "quantum-demand", to := "joint-record-access", type := .«depends-on» },
+  { id := "recovery-prices-fidelity", «from» := "quantum-demand", to := "uneven-quantum-fidelity", type := .explains },
+  { id := "quantum-demand-informs-deferral", «from» := "quantum-demand", to := "demand-schedule", type := .explains,
+    note? := some "Compare tasks on a fixed circuit with tasks on its observable probability law." },
   { id := "solar-capacity-informs-reproduction-cost",
     «from» := "solar-simulation-capacity", to := "physical-reproduction-cost", type := .explains },
   { id := "solar-capacity-informs-uneven-fidelity",
@@ -425,7 +454,7 @@ def edges : List Edge := [
 def views : List View := [
   { id := "can-a-solar-system-simulate-a-planet", title := "Can a Solar System Simulate a Planet?",
     description := "How much work reaches one reader in a local circuit, compared with two ways to run a planet.",
-    nodes := ["local-circuit-budget", "independent-record-capacity", "checkpoint-sufficiency", "reachable-world-scenery", "solar-simulation-capacity", "solar-checkpoint-native-comparison", "checkpoint-savings",
+    nodes := ["demand-schedule", "local-circuit-budget", "independent-record-capacity", "checkpoint-sufficiency", "reachable-world-scenery", "solar-simulation-capacity", "solar-checkpoint-native-comparison", "checkpoint-savings",
       "physical-reproduction-cost", "uneven-quantum-fidelity"] },
   { id := "where-does-erased-information-go", title := "Where Does Erased Information Go?",
     description := "Where reversible dynamics leave information that a visible reset appears to discard.",
@@ -441,7 +470,7 @@ def views : List View := [
       "faithful-evidence", "matching-histories"] },
   { id := "when-two-labs-compare-notes", title := "When Two Labs Compare Notes",
     description := "How paired records let a Bell test reject explanations based on advance local instructions.",
-    nodes := ["joint-record-access", "bell-coordination", "joint-record-noise", "correlated-islands", "uneven-quantum-fidelity",
+    nodes := ["quantum-demand", "joint-record-access", "bell-coordination", "joint-record-noise", "correlated-islands", "uneven-quantum-fidelity",
       "checkpoint-sufficiency", "record-cone"] },
   { id := "which-observers-count", title := "Who Counts as a Witness?",
     description := "From ancestral populations to evidence-matched groups.",
@@ -459,7 +488,7 @@ def views : List View := [
       "branch-allocation", "checkpoint-savings"] },
   { id := "the-price-of-another-world", title := "The Price of Another World",
     description := "What a saved state must retain, what sharing can save, and why cost alone does not determine observer weight.",
-    nodes := ["work-without-measure", "archive-budget", "past-counts", "checkpoint-savings", "checkpoint-sufficiency",
+    nodes := ["demand-schedule", "work-without-measure", "archive-budget", "past-counts", "checkpoint-savings", "checkpoint-sufficiency",
       "alternative-futures", "cost-frequency-premise", "physical-reproduction-cost", "branch-allocation",
       "description-execution-distinction"] },
   { id := "can-observer-measure-survive-optimization", title := "Can Observer Measure Survive Optimization?",
@@ -469,7 +498,7 @@ def views : List View := [
       "observer-history-measure", "measure-rule-unsettled", "branch-allocation"] },
   { id := "the-island-universe", title := "The Island Universe",
     description := "What a host prioritizing conscious lives must preserve across executed, generated and hybrid histories.",
-    nodes := ["reachable-world-scenery", "intervention-memory", "third-reading", "local-circuit-budget", "baxter-planetarium", "uneven-quantum-fidelity", "island-factorization", "correlated-islands", "checkpoint-sufficiency", "description-execution-distinction",
+    nodes := ["demand-schedule", "quantum-demand", "reachable-world-scenery", "intervention-memory", "third-reading", "local-circuit-budget", "baxter-planetarium", "uneven-quantum-fidelity", "island-factorization", "correlated-islands", "checkpoint-sufficiency", "description-execution-distinction",
       "self-simulation-prerequisites", "spatial-seed-limit", "repeating-pasts"] },
   { id := "the-architecture-of-many-worlds", title := "The Architecture of Many Worlds",
     description := "Which quantum principles could survive a change of dynamics, and when selection would affect the records we see.",
@@ -484,7 +513,7 @@ def views : List View := [
   { id := "in-defense-of-simulating-with-quantum-mechanics",
     title := "In Defense of Simulating with Quantum Mechanics",
     description := "When can locality, records, or limited entanglement let us omit detail while preserving the available experiments?",
-    nodes := ["third-reading", "intervention-memory", "reachable-world-scenery", "local-circuit-budget", "uneven-quantum-fidelity", "phase-memory", "fragment-records", "coefficient-sign",
+    nodes := ["quantum-demand", "demand-schedule", "third-reading", "intervention-memory", "reachable-world-scenery", "local-circuit-budget", "uneven-quantum-fidelity", "phase-memory", "fragment-records", "coefficient-sign",
       "record-cone", "emergent-branches", "checkpoint-sufficiency", "description-execution-distinction",
       "joint-record-access", "bell-coordination", "feedback-probe-budget"] }
 ]

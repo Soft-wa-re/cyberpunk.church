@@ -66,6 +66,9 @@
     "in-defense-of-simulating-with-quantum-mechanics": [
       "Research.chshLocalBound",
       "Research.chshCoordinationBound",
+      "Research.Demand.skipRemote",
+      "Research.Demand.adaptivePair",
+      "Research.Demand.recoveryThreshold",
       "Research.adaptiveSelectedBit"
     ],
     "which-observers-count": [
@@ -93,6 +96,10 @@
       "Research.islandEvolution",
       "Research.diagonalBlindSpot",
       "Research.remotePulseComparison",
+      "Research.Demand.sameRecords",
+      "Research.Demand.workPartition",
+      "Research.Demand.cheaper",
+      "Research.Demand.nightWork",
       "Research.spatialDiversityLimit"
     ],
     "the-reproductive-advantage-of-physical-laws": [
@@ -2413,6 +2420,76 @@
       "kind": "synthesis",
       "label": "Our synthesis",
       "claim": "correlated-islands",
+      "papers": []
+    },
+    "Research.Demand.sameRecords": {
+      "code": "/-- For demand-schedule. Even duplicate and overlapping requests agree\njointly, for each initial state, including any supplied random tape. -/\ntheorem sameRecords (gs : List (Gate α)) (asks : List Nat) (s : Nat → α) :\n    asks.map (run s (slice gs asks).1) = asks.map (run s gs) := by\n  suffices ∀ i ∈ asks, run s (slice gs asks).1 i = run s gs i from\n    List.map_congr_left this\n  induction gs generalizing asks with\n  | nil => intro i _; rfl\n  | cons g gs ih =>\n    intro i hi\n    simp only [slice, run]\n    split\n    · let inputs := g.reads ++ asks.filter (· != g.out)\n      change write g (run s (slice gs inputs).1) i = _\n      unfold write\n      split\n      · exact congrArg g.compute (List.map_congr_left fun j hj =>\n          ih inputs j (List.mem_append_left _ hj))\n      · rename_i ne\n        exact ih inputs i (List.mem_append_right _ (by simp [hi, ne]))\n    · rename_i absent\n      have ne : i ≠ g.out := fun eq => absent (eq ▸ hi)\n      simpa only [write, if_neg ne] using ih asks i hi",
+      "file": "Research/Demand.lean",
+      "summary": "Preserve all requested records together",
+      "name": "Research.Demand.sameRecords",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "demand-schedule",
+      "papers": []
+    },
+    "Research.Demand.workPartition": {
+      "code": "/-- For demand-schedule. The price of the omitted gates is exactly\nthe margin available for discovery, caching and recovery. -/\ntheorem workPartition (gs : List (Gate α)) (asks : List Nat) :\n    work (slice gs asks).1 + (slice gs asks).2 = work gs := by\n  induction gs generalizing asks with\n  | nil => rfl\n  | cons g gs ih =>\n    simp only [slice]\n    split\n    · specialize ih (g.reads ++ asks.filter (· != g.out))\n      simp only [work, List.map_cons, List.sum_cons] at *\n      omega\n    · specialize ih asks\n      simp only [work, List.map_cons, List.sum_cons] at *\n      omega",
+      "file": "Research/Demand.lean",
+      "summary": "Account for every gate once",
+      "name": "Research.Demand.workPartition",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "demand-schedule",
+      "papers": []
+    },
+    "Research.Demand.cheaper": {
+      "code": "/-- For demand-schedule. Strict savings require a positive net margin. -/\ntheorem cheaper (gs : List (Gate α)) (asks : List Nat) (overhead : Nat) :\n    work (slice gs asks).1 + overhead < work gs ↔ overhead < (slice gs asks).2 := by\n  have := workPartition gs asks\n  omega",
+      "file": "Research/Demand.lean",
+      "summary": "Charge for finding and maintaining the slice",
+      "name": "Research.Demand.cheaper",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "demand-schedule",
+      "papers": []
+    },
+    "Research.Demand.nightWork": {
+      "code": "/-- For demand-schedule. Two separate log requests duplicate preparation.\nThe later comparison brings the entire omitted chain back into scope. -/\ntheorem nightWork :\n    work night = 20 ∧ work (slice night [2]).1 + work (slice night [3]).1 = 12 ∧\n    work (slice night [2,3]).1 = 8 ∧ work (slice night [2,3,5]).1 = 20 := by\n  decide +kernel",
+      "file": "Research/Demand.lean",
+      "summary": "Price two logs and a returning comparison",
+      "name": "Research.Demand.nightWork",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "demand-schedule",
+      "papers": []
+    },
+    "Research.Demand.skipRemote": {
+      "code": "/-- For quantum-demand. Any number of remote splitter operations drop\nout of this marginal, including for a non-product amplitude table. -/\ntheorem skipRemote (p : Rat × Rat) (steps : Nat) :\n    weight (evolve splitter p steps) = weight p := by\n  induction steps with\n  | zero => rfl\n  | succ n ih =>\n    rw [evolve, ← ih]\n    exact (reversibleSplitter _ _).2",
+      "file": "Research/Demand.lean",
+      "summary": "Cancel remote mixing in a local probability",
+      "name": "Research.Demand.skipRemote",
+      "kind": "restricted",
+      "label": "Restricted model",
+      "claim": "quantum-demand",
+      "papers": []
+    },
+    "Research.Demand.adaptivePair": {
+      "code": "/-- For quantum-demand. Draw one fair local bit. Read the supplied sign\nonly on requests for the second bit. This checks every feedback rule for\nthis basis, without assigning results for incompatible measurements. -/\ntheorem adaptivePair (ask : Bool → Bool) (phase left : Bool) (right : Option Bool) :\n    eagerLaw ask phase left right = delayedLaw ask phase left right := by\n  unfold eagerLaw delayedLaw\n  cases ask left <;> cases phase <;> cases left <;> rcases right with _ | (_ | _) <;>\n    decide +kernel",
+      "file": "Research/Demand.lean",
+      "summary": "Compare the full stopped or completed record law",
+      "name": "Research.Demand.adaptivePair",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "quantum-demand",
+      "papers": []
+    },
+    "Research.Demand.recoveryThreshold": {
+      "code": "/-- For quantum-demand. Only the two requested atoms change, with\nopposite errors, so the lit-pair error is also full transcript TV.\nA fair blind guess attains the minimum. -/\ntheorem recoveryThreshold (r ε : Rat) (hi : r ≤ 1/2) :\n    (∃ g : Rat, 0 ≤ g ∧ g ≤ 1/2 - r ∧ ∀ phase : Bool,\n      let target := eagerLaw id phase true (some true)\n      target - ε ≤ litPair r g phase ∧ litPair r g phase ≤ target + ε) ↔\n      1/2 - r ≤ 2*ε := by\n  have pos : eagerLaw id false true (some true) = 1/2 := by decide +kernel\n  have neg : eagerLaw id true true (some true) = 0 := by decide +kernel\n  constructor\n  · rintro ⟨g, _, _, ok⟩\n    have a := (ok false).1\n    have b := (ok true).2\n    simp [pos, neg, litPair] at a b\n    grind\n  · intro bound\n    let g := (1/2 - r)/2\n    have twice : 2*g = 1/2 - r := by\n      unfold g\n      rw [Rat.mul_comm, Rat.div_mul_cancel (by decide)]\n    refine ⟨g, by grind, by grind, ?_⟩\n    intro phase\n    cases phase <;> simp [pos, neg, litPair] <;> grind",
+      "file": "Research/Demand.lean",
+      "summary": "Find the sharp error on the two-lit event",
+      "name": "Research.Demand.recoveryThreshold",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "quantum-demand",
       "papers": []
     },
     "Research.labelFactorization": {
