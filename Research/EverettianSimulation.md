@@ -81,6 +81,64 @@ Now ask only on a lit first lamp. Charge for consulting the sign on a fraction r
 
 The restriction to a hidden classical sign makes this a two-input guessing problem. [Bisio and colleagues](https://arxiv.org/abs/1112.3853) minimize the coherent memory of a strategy allowing classical memory. Their resource could be zero for our supplied classical label even when consulting the archive is expensive. [Toner and Bacon](https://arxiv.org/abs/quant-ph/0304076) simulate local projective measurements of a Bell pair using shared randomness and one bit of communication. Our central decoder has the first result and one fixed basis. Its lookup rate is neither a bound on the dimension of quantum memory nor a communication bound for separated players.
 
+## The returning partner
+
+A precise candidate for causal lazy evaluation is to retain a joint description at a cut through the interactions, plus immutable input handles, pending messages with earliest delivery times, and the dated controls and records since the cut. Treat a scheduled physical effect, including a feedback decision or an alarm, as a demand. Advance a region only up to a certified lower bound on the next incoming effect. Trace missing inputs of due operations back to that cut. Merge identical subcomputations with the same inputs, controls and random source identity. Rejoin regions by applying their interaction to the joint state, including environmental memory. Invalidate dependent predictions when controls change. Never invalidate an already delivered result. A graph of possible influences alone gives neither the state nor the correct correlations.
+
+A known gate list permits a backward pass. In an evolving network, maintain a queue of next contacts and update the affected bounds on each action. If discovering whether a contact occurs needs the whole hidden evolution, do it and charge it. A saved source can replace live state only if it permits recovery consistent with every committed effect by the next deadline. Otherwise keep the state. Only discard distinctions invisible to all remaining permitted interventions. Host work can cross a simulated timestamp in either direction under these rules. An operator choosing which lives to include sets the target before this procedure starts.
+
+### One preparation, three targets
+
+Prepare (|00⟩ + |11⟩)/√2. A classical controller holds an immutable string of n arbitrary switches. Its record predates the trial. Each one applies Z to the travelling second qubit in an isolated delay line. These commute with the first measurement. Record the first X outcome a in a pointer and a durable copy. Absorption can end the first qubit’s role. A controller reads the copy and issues stop, X or Z for the returning partner. The command becomes available only after the copy. On stop dump the partner into an inaccessible sink. Otherwise seal the result b and send identical copies to two readers, one of whom compares with a. No outcome-dependent leakage from the line, lost messages, later coherent control of the records or further uses of the sink are allowed. Both readers share a single measurement. The trial ends after acknowledgement. The policy family contains all nine functions from a to the three actions. The implementation gets the actual command, never a policy table in advance.
+
+For **one observable**, a is fair without reading a switch. For **adaptive transcripts**, let s be the switch parity. With a recorded, the unnormalized partner vector is (1, (−1)^(a+s))/2. Squaring after the chosen basis change gives these joint masses for a fixed a.
+
+| Command | Additional record | Joint mass |
+| --- | --- | ---: |
+| Stop | absent | 1/2 |
+| X | b = a XOR s | 1/2 |
+| Z | either b | 1/4 each |
+
+All other atoms vanish. The committed copies and command are deterministic functions of this row and the policy. These are sequential measurements with classical communication, unlike a spacelike CHSH test. A central sampler has the command and access to the switch source. No Bell-local hidden instruction claim follows.
+
+For **full dynamics**, keep the coherent sum over a of |a⟩pointer |a⟩archive times that unnormalized partner vector, including apparatus remnants in the record states. Implement the policy reversibly with a command register, rotate only the X readout branch, correlate the result with both blank registers and retain the sink on stop. This is an isometry on the initialized subspace. The copy operation acts on orthogonal pointer labels. Erasing just the pointer leaves the archive, which still suppresses local cross terms. Recombining requires control of every distinguishing remnant. Sampling one a omits the other development. Even if neither branch orders X, a simulation promising the final joint state must preserve its phase or an exact way to reconstruct it. A quantum host can accumulate the Z gates on the flying qubit, paying coherent storage and control. No classical checkpoint for an unknown input is presumed. The classical prices below do not price this target.
+
+### Auditable comparison
+
+[Return.lean](Return.lean) uses the same parity rule as the [adaptive pair](Demand.lean). `sameLog` couples eager and online records pathwise. `resume` justifies replacing a prefix by its parity. `bornAtoms` enumerates the second fair coin on a representative one-bit word for each parity and each action. Every word acts through this same parity. `wrongCoin` gives the two-lit discrepancy. `deadline` and `saving` check the serial and batch arithmetic. The link to ideal measurement and the lower bound below are arguments on paper.
+
+Run `bundle exec ruby test/return_lab.rb` (also in `npm test`). The [harness](../test/return_lab.rb) propagates signed amplitudes through each switch separately and squares them with exact rational denominators. It compares complete logs over four equiprobable tapes, 256 fixed words, nine policies and nine prefix lengths, 20,736 comparisons. Read callbacks count ordered accesses before and after the command. The independent-coin shortcut C has total variation p/2 for X request probability p. It reproduces the unconditional single-lamp marginals for always-X but gives the wrong parity half the time. On X only after a lit first lamp, its two-lit mass is 1/4 instead of 1/2 for even parity. Conditional on X the error is 1/2. Gating the call further on an independent rare permission reduces total error in proportion without improving conditional reliability. This last extension is analytic. Sorting by b likewise changes conditional statistics without changing a. A wrong a can cancel the call entirely, beyond repair by later refinement.
+
+All schedules use one classical host with a serial read port. A read unit includes fetching one switch and folding it into a bit. Use these illustrative reservations per trial, including unused slots, for every schedule.
+
+| Shared charge | Units |
+| --- | ---: |
+| Prepare the known pair model and reserve the fair tape | 2 |
+| Acquire source ID and verify the fixed isolation interval | 2 |
+| Run the controller, dispatch the action and check its dependencies | 2 |
+| Hold the input archive, accumulator and durable logs through acknowledgement | 3 |
+| Distribute both copies, compare and retire the trial | 3 |
+
+The archive is an existing external input, common to all three. The reservation is for n = 8. No quantum memory or conscious agents run on this host. The only agents priced are finite controllers. A uses one streaming parity pass before the command, with no per-tick updates or history tree. B reads k switches beforehand, pins a versioned continuation (two extra units for saving, checking and releasing the cursor and lease), and pays one extra unit to reopen it on X. No invalidation inside an immutable trial. A new trial gets a fresh ID. At k = n B uses A directly. C skips all reads and costs 12 but fails. These tariffs are assumptions. The harness measures accesses and applies tariffs, not elapsed time or energy.
+
+With d serial read slots after dispatch **net of** reserved resumption and delivery time, and room for n earlier reads, use k = max(0,n−d). For exact X on every word, each switch must be known by delivery. Flip any unread bit on a fixed tape. The trace and answer stay unchanged while the required parity flips. Thus if X remains possible, even a stopping trial needs at least k early reads. This excludes auxiliary summaries and simultaneous reads. For k < n, expected B cost is 12 + k + p(n−k) + 2 + p, against A’s 20. The worst X costs 23. Saving requires (1−p)(n−k) > 2+p. A flexible implementation can always decline to defer.
+
+| d | p | B mean | Interpretation |
+| ---: | ---: | ---: | --- |
+| 8 | 0 | 14 | No suffix needed |
+| 8 | 1/2 | 18.5 | Strict saving |
+| 3 | 1/2 | 21 | Five early reads erase the advantage |
+| 8 | 1 | 23 | Every suffix returns |
+| 0 | any | 20 | Use A |
+
+A stronger baseline can keep the same source open and wait for the command too. With identical retention charges it matches B exactly. With a free retained cursor it beats B. The gain is against mandatory early materialization, never against every efficient simulator. If parity is supplied cheaply, substitute its actual price. If switches are generated privately and only parity ever matters, one fair bit suffices for independent fair switches. That trick breaks agreement with an external archive. If even one unattended device needs parity before the command, charge all reads early.
+
+### From a work budget to a census
+
+At d = 8 use the policy X on lit, Z otherwise. With 740 units A guarantees 37 trials. Forty B trials cost 560 + 9 times the X count. They fit exactly at 20 calls and overrun above that. Reserving for worst case buys only 32. A hard-budget alternative starts B only with at least 23 units remaining. For integer balance w, its expected completions satisfy F(w) = 0 below 23 and F(w) = 1 + (F(w−14)+F(w−23))/2 otherwise, assuming independent preparations. This rule never borrows against an unrealized quiet future. The [exact check](../test/return_lab.rb) also tests the resulting advantage at 740.
+
+An operator could fund extra trials, extend one investigation or send the surplus elsewhere. To turn trials into a census, suppose each completed run adds one distinct eligible life and reserve an additional L per run for its realization. Replace 14, 20 and 23 by those costs plus L and re-solve the budget. With fixed reference weight R and equal weights the share for realized count m is m/(m+R). Averaging this fraction over budgets differs from inserting an average m. The Differential Multiplicity Principle compares resulting multipliers. It chooses neither L nor eligibility. Extra copies of the same log could add zero. For an Everett target we need a new cost and a measure over inhabitants within weighted alternatives.
+
 ## The thousand-mind budget and gravity
 
 At one simulated second per host second, let r be useful operations per mind per second, e the effective host joules per operation, and P_shared the power to run the shared exterior, instruments, recovery from checkpoints, and overhead. Let f be the fraction of solar luminosity delivered as useful power to the workload. Under the linear resident cost assumption,
