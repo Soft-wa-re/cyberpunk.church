@@ -1,0 +1,63 @@
+_research/pollock-et-al-2018.md
+  s_53cc4932ab8a3a::t_73603b129cea2e 5-6
+test/argument_graph_test.rb
+  s_53cc4932ab8a3a::t_73603b129cea2e 83,85-94
+  s_53cc4932ab8a3a::t_41323df14fbc61 84
+_data/library.json
+  s_53cc4932ab8a3a::t_3bd44c5b1816ff 170-189,564-569,619-625,651,655-661,688-1155,1250
+assets/argument-graphs/epistemic-map.json
+  s_53cc4932ab8a3a::t_3bd44c5b1816ff 356-359,374-376,409-411,459-461,495-499,519-523,555-560,853-1048,2924-3066,3547-3550,3552,5070-5141
+_research/vidal-2003.md
+  s_53cc4932ab8a3a::t_73603b129cea2e 16-17
+Research/BranchingUniverse.md
+  s_53cc4932ab8a3a::t_73603b129cea2e 3,49-65
+  s_53cc4932ab8a3a::t_8e9db635441365 66
+Research/Cosmology.lean
+  s_53cc4932ab8a3a::t_d87b98d59ba4bb 15-143,145-189,417,464-499,666-667,671-672,684-685,703-704,714-715,719-720,731-732
+Research/Map.lean
+  s_53cc4932ab8a3a::t_e8ee79681b0fe4 1341
+_research/barrett-et-al-2019.md
+  s_53cc4932ab8a3a::t_8800e367c25dca 1-7
+_research/bravyi-et-al-2022.md
+  s_53cc4932ab8a3a::t_d5150394bf27ba 1-7
+_research/campbell-et-al-2017.md
+  s_53cc4932ab8a3a::t_17400137d900b2 1-7
+_research/coopmans-et-al-2021.md
+  s_53cc4932ab8a3a::t_f8d1774ad6dbfb 1-7
+_research/cortes-smolin-2014.md
+  s_53cc4932ab8a3a::t_7700076ef158fe 1-7
+_research/di-biagio-rovelli-2021.md
+  s_53cc4932ab8a3a::t_17b6d42e78a6fc 1-7
+_research/di-biagio-rovelli-2025.md
+  s_53cc4932ab8a3a::t_5c43d9f4a31fd1 1-7
+_research/evenbly-vidal-2009.md
+  s_53cc4932ab8a3a::t_279e654217db1f 1-7
+_research/evenbly-vidal-2014.md
+  s_53cc4932ab8a3a::t_2d702338c42560 1-7
+_research/ma-et-al-2013.md
+  s_53cc4932ab8a3a::t_6a22ea4e5a0e96 1-7
+_research/markov-shi-2008.md
+  s_53cc4932ab8a3a::t_aa2fa26a62ffb5 1-7
+_research/misra-1986.md
+  s_53cc4932ab8a3a::t_f9970e48e9cd55 1-7
+_research/ormrod-barrett-2024.md
+  s_53cc4932ab8a3a::t_330cf01c530199 1-7
+_research/rovelli-1996.md
+  s_53cc4932ab8a3a::t_fbaa6fa480ddee 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f4ef4c4ce803d7bd87a385b7b9bdd2ddfeff0a66",
+  "prompts": {},
+  "sessions": {
+    "s_53cc4932ab8a3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c50b-9e84-7121-a77a-d72230fe6c78",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
