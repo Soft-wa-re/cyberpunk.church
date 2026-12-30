@@ -31,12 +31,12 @@
 
   <text x="100" y="151"
         font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace"
-        font-size="23" fill="#7d867e">Questions about intelligence, civilization, and reality.</text>
+        font-size="23" fill="#7d867e">Quantum mechanics, conscious lives and the worlds we could make.</text>
 
   <!-- Body / terminal prompt -->
   <text x="100" y="286"
         font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace"
-        font-size="26" fill="#59b7ff">Where is Everybody? →</text>
+        font-size="26" fill="#59b7ff">The Architecture of Many Worlds →</text>
 
   <text x="100" y="380"
         font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace"

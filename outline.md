@@ -8,6 +8,12 @@
 
 The questions meet when a way of doing less work changes how many lives we think have occurred. This is a proposed organizing argument, open to challenge. It leaves room for a reality with no host, natural parenthood, mathematical existence without execution, or a family with no first member.
 
+## What the laboratories let us ask
+
+Start with the physical world. A grain in a wall can record where a photon landed while preserving no record of the slit. Later choices determine which records can meet. Use that precise constraint to compare implementations, including a world whose physical dynamics sustain many histories without an operator. The [schedule and recovery study](Research/EverettianSimulation.md#what-a-later-comparison-costs) prices access to a record. [The literature comparison](Research/BranchingUniverse.md#what-is-already-implemented) asks which techniques already work.
+
+Follow the same cost into the population argument. Start with a person free to bring a record back. Price a second person, a second continuation and an independent run separately. Decide who lives in each before applying the Differential Multiplicity Principle. Finally let the civilization choose what to do with the saving. Better forecasts could spare a voyage or make one possible. Either choice can leave the sky quiet for reasons unrelated to our origins.
+
 ## A map of possibilities
 
 **Many Maths** asks which structures are possible and when two descriptions pick out the same structure. **Many Physics** asks which structures supply the laws, dynamics, constants and boundary conditions of a physical model. **Many Worlds** asks which histories that model admits and which, if any, occur. **Many Agents** asks who lives through them. These distinctions organize questions. They imply neither four independently existing multiverses nor a unique way of passing from one level to the next. A shared physical history can contain several inhabitants. An inhabitant’s evidence can fit several histories.
@@ -39,7 +45,7 @@ The **Created** ask about our nature, position and origins, including origins wi
 | At the start of this pass | Response and remaining gap |
 | --- | --- |
 | The taxonomy of worlds omitted the step to a subject. | Test each transition in the opening. There is still no agreed criterion for experience. |
-| The quantum conjecture survived in the [graph](Research/Map.lean) and notes while the essay concentrated on branch selection. | Restore composition across dynamics. Separate observed interference, Everett and the proposed catalogue. Which principles might force quantum structure? |
+| The quantum conjecture in the [graph](Research/Map.lean) had less space than branch selection. | The wall leads to composition, relative facts, Everett and a sampled catalogue. Which principles might force quantum structure? |
 | The [intervention results](Research/Identifiability.md) were stronger than the connection to the reader’s freedom to investigate. | Use a second agent and a returning record to put pressure on exact deferral. A bound for an open-ended human life remains missing. |
 | The [sharing conflict](Research/Branching.lean) and [replay limit](Research/ReplayYield.lean) were developed in isolation. | Evaluate work and new experience on the same production schedule. A justified measure could still reverse the conclusion. |
 | The technology essays split a proposed mechanism into isolated observations. | Reconnect development, evaluation and access. Look for contrary evidence and for purposes outside alignment. |

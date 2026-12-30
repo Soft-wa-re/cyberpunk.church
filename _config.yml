@@ -7,15 +7,15 @@
 
 # Site settings
 title: Cyberpunk Church
-description: Questions about intelligence, civilization, and reality.
+description: Quantum mechanics, conscious lives and the worlds we could make.
 url: "https://cyberpunk.church"
 google_analytics: G-3QR2M1PYHS
 include: []
 
 # Featured social-card copy for the homepage.
 featured:
-  text: Where is Everybody? →
-  url: /where-is-everybody/
+  text: The Architecture of Many Worlds →
+  url: /the-architecture-of-many-worlds/
 social_card:
   tagline: passing obsessions, taken slightly too seriously.
   prompt: follow the rabbit hole_

@@ -4,6 +4,8 @@ An evolving book using Jekyll and the Hacker theme. [Research/Map.lean](Research
 
 How little reality could sustain one point of view? How much could intelligence bring into existence? [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) opens with the relation between mathematical structure and lived experience. [Where Should We Expect to Be?](_posts/2026-12-28-where-should-we-expect-to-be.md) asks what the reproduction of realities could mean for our own position. See the [outline](outline.md), [essay questions](missions.md), [research checkpoint](otherQuestions.md) and [technical notes](Research/README.md).
 
+[The wall and the two laboratories](_posts/2026-12-23-the-architecture-of-many-worlds.md) introduce the quantum architecture question. [The technical comparison](Research/EverettianSimulation.md#what-a-later-comparison-costs) connects the circuit proofs to the price of preserving a later choice. [Research precedents](Research/BranchingUniverse.md#what-is-already-implemented) distinguish established algorithms from the proposed application to inhabited worlds.
+
 ## Set up and build
 
 Use Node.js, Ruby with Bundler, librsvg for the social card, and Elan for Lean. On macOS, from the repository root, run
