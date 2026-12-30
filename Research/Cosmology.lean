@@ -12,7 +12,181 @@ import Research.SolarCompute
 
 namespace Research.Cosmology
 
+private def relational : Paper :=
+  { id := "rovelli-1996", title := "Relational Quantum Mechanics",
+    authors := ["Carlo Rovelli"], year := 1996, venue := "International Journal of Theoretical Physics 35, 1637",
+    url := "https://arxiv.org/abs/quant-ph/9609002",
+    note := "§III, especially the comparison of the system and the pointer.",
+    topic := "Quantum events and records", view := "the-architecture-of-many-worlds",
+    question := "Whose interaction gives a measurement record its meaning?",
+    anchors := ["relative-events"] }
+
+private def stability : Paper :=
+  { id := "di-biagio-rovelli-2021", title := "Stable Facts, Relative Facts",
+    authors := ["Andrea Di Biagio", "Carlo Rovelli"], year := 2021, venue := "Foundations of Physics 51, 30",
+    url := "https://arxiv.org/abs/2006.15543",
+    note := "Equations (1)–(2) and the discussion of stability under decoherence.",
+    topic := "Quantum events and records", view := "the-architecture-of-many-worlds",
+    question := "When can later predictions use ordinary alternatives?",
+    anchors := ["stable-records"] }
+
+private def relativeInfo : Paper :=
+  { id := "di-biagio-rovelli-2025", title := "Relative Information, Relative Facts",
+    authors := ["Andrea Di Biagio", "Carlo Rovelli"], year := 2025, venue := "arXiv:2510.11349 · first posted 2025",
+    url := "https://arxiv.org/abs/2510.11349",
+    note := "Version 2, revised February 2026. Relative information and the discussion of approximate facts.",
+    topic := "Quantum events and records", view := "the-architecture-of-many-worlds",
+    question := "What can count as a fact for a particular physical system?",
+    anchors := ["relative-events"] }
+
+private def ormrod : Paper :=
+  { id := "ormrod-barrett-2024", title := "Quantum Influences and Event Relativity",
+    authors := ["Nick Ormrod", "Jonathan Barrett"], year := 2024, venue := "arXiv:2401.18005",
+    url := "https://arxiv.org/abs/2401.18005",
+    note := "Definitions 1–3, Theorem 1 and the interpretive postulate around Eq. (12).",
+    topic := "Quantum events and records", view := "the-architecture-of-many-worlds",
+    question := "Can the interactions in a circuit help select which histories make sense together?",
+    anchors := ["relative-events"] }
+
+private def eraser : Paper :=
+  { id := "ma-et-al-2013", title := "Quantum Erasure with Causally Disconnected Choice",
+    authors := ["Xiao-song Ma", "Johannes Kofler", "Angie Qarry", "Nuray Tetik", "Thomas Scheidl", "Rupert Ursin", "Sven Ramelow", "Thomas Herbst", "Lothar Ratschbacher", "Alessandro Fedrizzi", "Thomas Jennewein", "Anton Zeilinger"], year := 2013, venue := "PNAS 110, 1221–1226",
+    url := "https://arxiv.org/abs/1206.6578",
+    note := "Figures 2–4. The conditional probabilities in the essay idealize the apparatus.",
+    topic := "Quantum events and records", view := "the-architecture-of-many-worlds",
+    question := "Which log contains the fringe?",
+    anchors := ["eraser-records"] }
+
+private def campbell : Paper :=
+  { id := "campbell-et-al-2017", title := "On Testing the Simulation Theory",
+    authors := ["Tom Campbell", "Houman Owhadi", "Joe Sauvageau", "David Watkinson"], year := 2017, venue := "arXiv:1703.00058",
+    url := "https://arxiv.org/abs/1703.00058",
+    note := "Sections 4.4–4.5. Proposed experiments and conditional predictions.",
+    topic := "Causal order and simulation", view := "the-island-universe",
+    question := "Does delaying calculation entail a change in the data?",
+    anchors := ["availability-test"] }
+
+private def events : Paper :=
+  { id := "cortes-smolin-2014", title := "The Universe as a Process of Unique Events",
+    authors := ["Marina Cortês", "Lee Smolin"], year := 2014, venue := "Physical Review D 90, 084007",
+    url := "https://arxiv.org/abs/1307.6167",
+    note := "Energetic causal sets and the numerical model in one space dimension.",
+    topic := "Causal order and simulation", view := "the-island-universe",
+    question := "What if the order of creation belongs to the physics itself?",
+    anchors := ["event-order"] }
+
+private def misra : Paper :=
+  { id := "misra-1986", title := "Distributed Discrete-Event Simulation",
+    authors := ["Jayadev Misra"], year := 1986, venue := "ACM Computing Surveys 18, 39–65",
+    url := "https://homepage.cs.uiowa.edu/~ghosh/MisraSim.pdf",
+    note := "Dependency order, deadlock and null messages.",
+    topic := "Causal order and simulation", view := "the-island-universe",
+    question := "When is it safe to advance a quiet laboratory clock?",
+    anchors := ["event-order"] }
+
+private def netsquid : Paper :=
+  { id := "coopmans-et-al-2021", title := "NetSquid, a NETwork Simulator for QUantum Information using Discrete events",
+    authors := ["Tim Coopmans", "Robert Knegjens", "Axel Dahlberg", "David Maier", "Loek Nijsten", "Julio de Oliveira Filho", "Martijn Papendrecht", "Julian Rabbie", "Filip Rozpędek", "Matthew Skrzypczyk", "Leon Wubben", "Walter de Jong", "Damian Podareanu", "Ariana Torres-Knoop", "David Elkouss", "Stephanie Wehner"], year := 2021, venue := "Communications Physics 4, 164",
+    url := "https://www.nature.com/articles/s42005-021-00647-8",
+    note := "Network modelling example, panels d–f, and the section on scalable simulation.",
+    topic := "Causal order and simulation", view := "the-island-universe",
+    question := "Can a quantum simulator wait until memory is accessed?",
+    anchors := ["access-update"] }
+
+private def causal : Paper :=
+  { id := "barrett-et-al-2019", title := "Quantum Causal Models",
+    authors := ["Jonathan Barrett", "Robin Lorenz", "Ognyan Oreshkov"], year := 2019, venue := "arXiv:1906.10726 · first posted 2019",
+    url := "https://arxiv.org/abs/1906.10726",
+    note := "§§4.2–4.3, especially Theorem 4.3 on unitary channel factorization.",
+    topic := "Quantum computation and access", view := "in-defense-of-simulating-with-quantum-mechanics",
+    question := "When can a circuit input influence an output?",
+    anchors := ["quantum-influence"] }
+
+private def mera : Paper :=
+  { id := "evenbly-vidal-2009", title := "Algorithms for Entanglement Renormalization",
+    authors := ["G. Evenbly", "G. Vidal"], year := 2009, venue := "Physical Review B 79, 144108",
+    url := "https://arxiv.org/abs/0707.1454",
+    note := "Sections II–III, especially Fig. 5 and local expectation values.",
+    topic := "Quantum computation and access", view := "in-defense-of-simulating-with-quantum-mechanics",
+    question := "Why can a local observable cost so little in a MERA?",
+    anchors := ["contraction-cost"] }
+
+private def branchMera : Paper :=
+  { id := "evenbly-vidal-2014", title := "Class of Highly Entangled Many-Body States that can be Efficiently Simulated",
+    authors := ["G. Evenbly", "G. Vidal"], year := 2014, venue := "Physical Review Letters 112, 240502",
+    url := "https://doi.org/10.1103/PhysRevLett.112.240502",
+    note := "Author preprint arXiv:1210.1895, Lemmas 1–2 and numerical entanglement scaling.",
+    topic := "Quantum computation and access", view := "in-defense-of-simulating-with-quantum-mechanics",
+    question := "Can strong entanglement coexist with cheap local predictions?",
+    anchors := ["contraction-cost"] }
+
+private def treewidth : Paper :=
+  { id := "markov-shi-2008", title := "Simulating Quantum Computation by Contracting Tensor Networks",
+    authors := ["Igor L. Markov", "Yaoyun Shi"], year := 2008, venue := "SIAM Journal on Computing 38, 963–981",
+    url := "https://arxiv.org/abs/quant-ph/0511069",
+    note := "Theorem 1.1 and the relation of contraction complexity to line-graph treewidth.",
+    topic := "Quantum computation and access", view := "in-defense-of-simulating-with-quantum-mechanics",
+    question := "What makes the surviving circuit expensive?",
+    anchors := ["contraction-cost"] }
+
+private def sampling : Paper :=
+  { id := "bravyi-et-al-2022", title := "How to Simulate Quantum Measurement without Computing Marginals",
+    authors := ["Sergey Bravyi", "David Gosset", "Yinchen Liu"], year := 2022, venue := "arXiv:2112.08499 · version 2",
+    url := "https://arxiv.org/abs/2112.08499",
+    note := "Algorithm 2 and the appendix on adaptive measurements.",
+    topic := "Quantum computation and access", view := "in-defense-of-simulating-with-quantum-mechanics",
+    question := "Must we compute a whole marginal to draw a sample?",
+    anchors := ["sampling-cost"] }
+
+def papers : List Paper := [relational, stability, relativeInfo, ormrod, eraser, campbell, events,
+  misra, netsquid, causal, mera, branchMera, treewidth, sampling]
+
 def nodes : List Node := [
+  { id := "relative-events", type := .claim,
+    title := "Relational accounts specify an event relative to other systems",
+    body := "Rovelli describes outcomes relative to interacting systems. Di Biagio and Rovelli use information about particular variables. Ormrod and Barrett select consistent histories relative to collections of subsystems. These distinct proposals give no computational saving by themselves.",
+    epistemics := { status := .accepted, confidence := .high },
+    sources? := some [relational.cite, relativeInfo.cite, ormrod.cite] },
+  { id := "stable-records", type := .claim,
+    title := "Stability depends on what can still be measured",
+    body := "Ordinary addition of alternatives can be accurate for a restricted laboratory after decoherence. A larger laboratory could regain access to interference. An approximation needs a tolerance for the actual comparisons.",
+    epistemics := { status := .accepted, confidence := .high },
+    sources? := some [stability.cite] },
+  { id := "eraser-records", type := .evidence,
+    title := "Sorting paired records exposes complementary fringes",
+    body := "Ma and colleagues obtained conditional interference with the remote basis choice spacelike separated from the interference event. Sorting by the remote result does not change the unsorted local log.",
+    epistemics := { status := .accepted, confidence := .high },
+    sources? := some [eraser.cite] },
+  { id := "availability-test", type := .hypothesis,
+    title := "Could making data available change observed statistics?",
+    body := "Campbell and colleagues propose testing a rendering rule tied to available information. A predicted bias between independently chosen settings and screen positions would go beyond evaluating a fixed joint law on demand.",
+    epistemics := { status := .open, confidence := .low },
+    sources? := some [campbell.cite] },
+  { id := "event-order", type := .claim,
+    title := "The order of physical events and the order of calculation can differ",
+    body := "A discrete-event simulator must respect dependencies, including evidence that no earlier message can arrive. In an event-growth theory the rule choosing the next event can itself be physical. Changing that rule can change the history.",
+    epistemics := { status := .accepted, confidence := .high },
+    sources? := some [events.cite, misra.cite] },
+  { id := "access-update", type := .evidence,
+    title := "Quantum memory noise can be applied on access",
+    body := "NetSquid tracks simulated waiting time and updates a qubit when used. A valid elapsed-time channel must include every relevant effect of the wait, including any shared memory needed on return.",
+    epistemics := { status := .accepted, confidence := .high },
+    sources? := some [netsquid.cite] },
+  { id := "quantum-influence", type := .claim,
+    title := "A common preparation need not be a later signal",
+    body := "Unitary causal models relate influence to the input dependence of output channels. Pruning an operation for one marginal does not license independent sampling of two correlated outputs.",
+    epistemics := { status := .accepted, confidence := .high },
+    sources? := some [causal.cite] },
+  { id := "contraction-cost", type := .claim,
+    title := "Network structure controls the cost of a local prediction",
+    body := "Isometries can cancel outside a cone. Its surviving parts can sometimes be evaluated efficiently even in highly entangled states. For bounded gate size, small treewidth gives another sufficient classical regime.",
+    epistemics := { status := .accepted, confidence := .high },
+    sources? := some [mera.cite, branchMera.cite, treewidth.cite] },
+  { id := "sampling-cost", type := .claim,
+    title := "A sample can be cheaper than successive marginal calculations",
+    body := "Gate-by-gate sampling uses amplitudes for circuit prefixes to resample affected bits. It requires efficient access to those amplitudes for a fast simulation. A temporary bit string need never become a physical record.",
+    epistemics := { status := .accepted, confidence := .high },
+    sources? := some [sampling.cite] },
   { id := "solar-simulation-capacity", type := .conclusion,
     article? := some "can-a-solar-system-simulate-a-planet",
     title := "Planet capacity depends on the workload and the resource that runs out first",
@@ -240,8 +414,7 @@ def nodes : List Node := [
     epistemics := { status := .accepted, confidence := .high,
                     premises? := some "At most one gate per site per layer. All preparation and control obey the same locality rule. The numerical comparison checks work and live qubits only." },
     sources? := some [
-      { title := "Evenbly and Vidal, Algorithms for entanglement renormalization", url := "https://arxiv.org/pdf/0707.1454#page=9",
-        note? := some "Exact cancellation outside a past causal cone in a particular network. The grid budget is our illustration." },
+      mera.cite,
       { title := "Ciccarello et al., Quantum collision models", url := "https://arxiv.org/pdf/2106.11974#page=25",
         note? := some "A separate model where independent incoming systems interact once and can be traced out." }] },
   { id := "checkpoint-sufficiency", type := .conclusion, article? := some "the-price-of-another-world",
@@ -288,6 +461,42 @@ def nodes : List Node := [
 ]
 
 def edges : List Edge := [
+  { id := "relative-events-to-stable-records",
+    «from» := "relative-events", to := "stable-records", type := .explains },
+  { id := "relative-events-to-emergent-branches",
+    «from» := "relative-events", to := "emergent-branches", type := .«alternative-to» },
+  { id := "stable-records-to-fragment-records",
+    «from» := "stable-records", to := "fragment-records", type := .explains },
+  { id := "stable-records-to-uneven-quantum-fidelity",
+    «from» := "stable-records", to := "uneven-quantum-fidelity", type := .explains },
+  { id := "eraser-records-to-phase-memory",
+    «from» := "eraser-records", to := "phase-memory", type := .explains },
+  { id := "eraser-records-to-availability-test",
+    «from» := "eraser-records", to := "availability-test", type := .explains },
+  { id := "eraser-records-to-joint-record-access",
+    «from» := "eraser-records", to := "joint-record-access", type := .explains },
+  { id := "availability-test-to-reachable-world-scenery",
+    «from» := "availability-test", to := "reachable-world-scenery", type := .explains },
+  { id := "event-order-to-demand-schedule",
+    «from» := "event-order", to := "demand-schedule", type := .explains },
+  { id := "access-update-to-event-order",
+    «from» := "access-update", to := "event-order", type := .explains },
+  { id := "access-update-to-intervention-memory",
+    «from» := "access-update", to := "intervention-memory", type := .explains },
+  { id := "quantum-influence-to-quantum-demand",
+    «from» := "quantum-influence", to := "quantum-demand", type := .explains },
+  { id := "quantum-influence-to-bell-coordination",
+    «from» := "quantum-influence", to := "bell-coordination", type := .explains },
+  { id := "contraction-cost-to-coefficient-sign",
+    «from» := "contraction-cost", to := "coefficient-sign", type := .explains },
+  { id := "contraction-cost-to-local-circuit-budget",
+    «from» := "contraction-cost", to := "local-circuit-budget", type := .explains },
+  { id := "sampling-cost-to-quantum-demand",
+    «from» := "sampling-cost", to := "quantum-demand", type := .explains },
+  { id := "sampling-cost-to-contraction-cost",
+    «from» := "sampling-cost", to := "contraction-cost", type := .explains },
+  { id := "sampling-cost-to-work-without-measure",
+    «from» := "sampling-cost", to := "work-without-measure", type := .explains },
   { id := "schedule-informs-deferral", «from» := "demand-schedule", to := "reachable-world-scenery", type := .explains },
   { id := "schedule-prices-sharing", «from» := "demand-schedule", to := "checkpoint-savings", type := .explains },
   { id := "schedule-informs-grid", «from» := "demand-schedule", to := "local-circuit-budget", type := .explains,
@@ -454,11 +663,13 @@ def edges : List Edge := [
 def views : List View := [
   { id := "can-a-solar-system-simulate-a-planet", title := "Can a Solar System Simulate a Planet?",
     description := "How much work reaches one reader in a local circuit, compared with two ways to run a planet.",
-    nodes := ["demand-schedule", "local-circuit-budget", "independent-record-capacity", "checkpoint-sufficiency", "reachable-world-scenery", "solar-simulation-capacity", "solar-checkpoint-native-comparison", "checkpoint-savings",
+    nodes := ["access-update", "intervention-memory", "contraction-cost",
+      "demand-schedule", "local-circuit-budget", "independent-record-capacity", "checkpoint-sufficiency", "reachable-world-scenery", "solar-simulation-capacity", "solar-checkpoint-native-comparison", "checkpoint-savings",
       "physical-reproduction-cost", "uneven-quantum-fidelity"] },
   { id := "where-does-erased-information-go", title := "Where Does Erased Information Go?",
     description := "Where reversible dynamics leave information that a visible reset appears to discard.",
-    nodes := ["visible-reset-memory", "finite-recurrence-arrow", "periodic-observer-census",
+    nodes := ["stable-records", "fragment-records",
+      "visible-reset-memory", "finite-recurrence-arrow", "periodic-observer-census",
       "observer-history-measure", "independent-record-capacity", "endpoint-weights",
       "uneven-quantum-fidelity", "checkpoint-sufficiency"] },
   { id := "which-reports-reach-the-observer", title := "Which Reports Reach the Observer?",
@@ -470,7 +681,8 @@ def views : List View := [
       "faithful-evidence", "matching-histories"] },
   { id := "when-two-labs-compare-notes", title := "When Two Labs Compare Notes",
     description := "How paired records let a Bell test reject explanations based on advance local instructions.",
-    nodes := ["quantum-demand", "joint-record-access", "bell-coordination", "joint-record-noise", "correlated-islands", "uneven-quantum-fidelity",
+    nodes := ["quantum-influence", "eraser-records",
+      "quantum-demand", "joint-record-access", "bell-coordination", "joint-record-noise", "correlated-islands", "uneven-quantum-fidelity",
       "checkpoint-sufficiency", "record-cone"] },
   { id := "which-observers-count", title := "Who Counts as a Witness?",
     description := "From ancestral populations to evidence-matched groups.",
@@ -488,7 +700,8 @@ def views : List View := [
       "branch-allocation", "checkpoint-savings"] },
   { id := "the-price-of-another-world", title := "The Price of Another World",
     description := "What a saved state must retain, what sharing can save, and why cost alone does not determine observer weight.",
-    nodes := ["demand-schedule", "work-without-measure", "archive-budget", "past-counts", "checkpoint-savings", "checkpoint-sufficiency",
+    nodes := ["sampling-cost", "quantum-demand",
+      "demand-schedule", "work-without-measure", "archive-budget", "past-counts", "checkpoint-savings", "checkpoint-sufficiency",
       "alternative-futures", "cost-frequency-premise", "physical-reproduction-cost", "branch-allocation",
       "description-execution-distinction"] },
   { id := "can-observer-measure-survive-optimization", title := "Can Observer Measure Survive Optimization?",
@@ -498,11 +711,13 @@ def views : List View := [
       "observer-history-measure", "measure-rule-unsettled", "branch-allocation"] },
   { id := "the-island-universe", title := "The Island Universe",
     description := "What a host prioritizing conscious lives must preserve across executed, generated and hybrid histories.",
-    nodes := ["demand-schedule", "quantum-demand", "reachable-world-scenery", "intervention-memory", "third-reading", "local-circuit-budget", "baxter-planetarium", "uneven-quantum-fidelity", "island-factorization", "correlated-islands", "checkpoint-sufficiency", "description-execution-distinction",
+    nodes := ["access-update", "event-order", "availability-test", "eraser-records",
+      "demand-schedule", "quantum-demand", "reachable-world-scenery", "intervention-memory", "third-reading", "local-circuit-budget", "baxter-planetarium", "uneven-quantum-fidelity", "island-factorization", "correlated-islands", "checkpoint-sufficiency", "description-execution-distinction",
       "self-simulation-prerequisites", "spatial-seed-limit", "repeating-pasts"] },
   { id := "the-architecture-of-many-worlds", title := "The Architecture of Many Worlds",
     description := "Which quantum principles could survive a change of dynamics, and when selection would affect the records we see.",
-    nodes := ["quantum-architecture-conjecture", "quantum-reconstruction", "layers-of-possibility", "quantum-history-space", "path-integral-history-weighting",
+    nodes := ["eraser-records", "relative-events", "stable-records", "availability-test",
+      "quantum-architecture-conjecture", "quantum-reconstruction", "layers-of-possibility", "quantum-history-space", "path-integral-history-weighting",
       "phase-memory", "emergent-branches", "fragment-records", "formal-machinery-not-design-evidence",
       "worlds-as-history-search", "simulation-relational", "host-child-laws"] },
   { id := "the-reproductive-advantage-of-physical-laws", title := "The Reproductive Advantage of Physical Laws",
@@ -513,7 +728,8 @@ def views : List View := [
   { id := "in-defense-of-simulating-with-quantum-mechanics",
     title := "In Defense of Simulating with Quantum Mechanics",
     description := "When can locality, records, or limited entanglement let us omit detail while preserving the available experiments?",
-    nodes := ["quantum-demand", "demand-schedule", "third-reading", "intervention-memory", "reachable-world-scenery", "local-circuit-budget", "uneven-quantum-fidelity", "phase-memory", "fragment-records", "coefficient-sign",
+    nodes := ["quantum-influence", "contraction-cost", "sampling-cost", "access-update", "stable-records",
+      "quantum-demand", "demand-schedule", "third-reading", "intervention-memory", "reachable-world-scenery", "local-circuit-budget", "uneven-quantum-fidelity", "phase-memory", "fragment-records", "coefficient-sign",
       "record-cone", "emergent-branches", "checkpoint-sufficiency", "description-execution-distinction",
       "joint-record-access", "bell-coordination", "feedback-probe-budget"] }
 ]

@@ -80,6 +80,18 @@ class ResearchLibraryTest < Minitest::Test
     assert_empty library["proofs"].fetch("Research.generationBudget")["papers"]
   end
 
+  def test_demand_models_belong_to_the_essays
+    library = ResearchLibrary.build(@graph, sources: PROOF_SOURCES)
+    { "the-island-universe" => "Research.Demand.sameRecords",
+      "in-defense-of-simulating-with-quantum-mechanics" => "Research.Demand.recoveryThreshold" }.each do |slug, name|
+      assert_includes library.fetch("articles").fetch(slug), name
+      assert_empty library.fetch("proofs").fetch(name).fetch("papers")
+    end
+    paper = library.fetch("papers").fetch("ma-et-al-2013")
+    assert_equal "eraser-records", paper.fetch("focus")
+    assert_includes paper.fetch("article_views"), "the-architecture-of-many-worlds"
+  end
+
   def test_checkpoint_proofs_are_shared_by_the_paper_and_article
     library = ResearchLibrary.build(@graph, sources: PROOF_SOURCES)
     paper = library["papers"].fetch("schwitzgebel-2013").fetch("proofs")
