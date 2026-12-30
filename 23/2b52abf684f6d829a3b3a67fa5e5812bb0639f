@@ -1,0 +1,31 @@
+otherQuestions.md
+  s_53cc4932ab8a3a::t_288a4f26c7bea8 9-11,35,39
+cyberpunk-church-og.svg
+  s_53cc4932ab8a3a::t_288a4f26c7bea8 34,39
+outline.md
+  s_53cc4932ab8a3a::t_288a4f26c7bea8 11-16,48
+README.md
+  s_53cc4932ab8a3a::t_288a4f26c7bea8 7-8
+index.html
+  s_53cc4932ab8a3a::t_288a4f26c7bea8 12-14,18-20
+missions.md
+  s_53cc4932ab8a3a::t_288a4f26c7bea8 9-10,18,20
+_config.yml
+  s_53cc4932ab8a3a::t_288a4f26c7bea8 10,17-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "232b52abf684f6d829a3b3a67fa5e5812bb0639f",
+  "prompts": {},
+  "sessions": {
+    "s_53cc4932ab8a3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c50b-9e84-7121-a77a-d72230fe6c78",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
