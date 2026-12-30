@@ -10,6 +10,8 @@ The two questions start from different inputs. For construction, specify the res
 
 ## Current architectural research
 
+[What a later comparison costs](EverettianSimulation.md#what-a-later-comparison-costs) indexes the seven results in [Demand](Demand.lean), namespace `Research.Demand`. The classical circuit is executable. The two restricted quantum examples use [Architecture](Architecture.lean) for the splitter and the Bell probabilities. The general channel argument and the online workload estimates are on paper.
+
 [The Creators and the Created](EverettianSimulation.md) connects operational fidelity, the thousand-brain workload, gravitational constraints, and observer-history measure to the adaptive checkpoint model.
 
 [The Branching Universe](BranchingUniverse.md) reviews the physics, maps four architectures, and documents the original results in [Architecture](Architecture.lean). The Everettian note above frames a joint test of checkpoint accuracy and feedback under restricted access. The product-record and residual-interference results give a separate way to test how correlations affect a coarse model.
