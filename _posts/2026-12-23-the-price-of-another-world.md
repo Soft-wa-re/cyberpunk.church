@@ -42,7 +42,13 @@ Suppose the three researchers change the weather in town at midnight. All three 
 
 There is a catch even with an ordinary coin. If the researchers want three independent trials of a telescope with a random fault, giving everyone the same fault will spoil their estimate of how often the results disagree. We could share the calculation of the fault rate and draw three times. If instead they are arguing over what a **particular** telescope recorded last night, three independent draws would spoil the experiment.
 
-In a quantum version a distant reading can look the same in every run and still have [different correlations with the town](#argument-map?node=quantum-demand){:.mapped-claim}. Share the recipe for the joint odds when it applies. Share an actual answer only when the experiment calls for the same record. Bring the astronomer into the experiment and we have one more question. How many nights did she spend at the telescope?
+For a quantum telescope we might share a recipe for calculating joint odds while needing different answers in different runs. A distant reading can look equally random each time and have a different relation to a record in town.
+
+The [returning pair](#argument-map?node=returning-pair){:.mapped-claim} puts a number on the difference. A budget of 740 units pays for 37 full passes at twenty each. The alternative costs fourteen or twenty-three with equal chances. Forty trials fit if at most twenty expensive calls come in. Promising forty in advance would be reckless. Only 32 are guaranteed.
+
+There’s a middle course. Start another trial whenever we still have twenty-three units. Subtract the actual bill after each call. Working back from balances below twenty-three, where no more trials fit, average the answers for the two possible remaining balances and add one for the trial just completed. With independent trials that gives **about 39.36 completed experiments on average**. We can do a little better. With twenty-two units left we could still afford a full pass. At each balance, before seeing the next lamp, choose the affordable method with the better expected return. The average rises to **39.59**. The worst case still gives 32. A mission that needs 37 answers for certain should buy the full passes.
+
+Bring the astronomer into the experiment and we have another expense. What would we have to add to each bill for her to live through the night? If we share the calculation, how many nights did she spend at the telescope?
 
 ## What gets bought?
 

@@ -14,6 +14,8 @@ Start with the physical world. A grain in a wall can record where a photon lande
 
 Follow the same cost into the population argument. Start with a person free to bring a record back. Price a second person, a second continuation and an independent run separately. Decide who lives in each before applying the Differential Multiplicity Principle. Finally let the civilization choose what to do with the saving. Better forecasts could spare a voyage or make one possible. Either choice can leave the sky quiet for reasons unrelated to our origins.
 
+[The returning partner](Research/EverettianSimulation.md#the-returning-partner) carries one trial through the book. The island supplies the scheduling rule, the laboratory tests it against alternative measurements and the price study spends a finite budget. Follow [the evidence at each step](Research/BranchingUniverse.md#what-supports-the-returning-pair-proposal) before inferring a population or a reason to stay home.
+
 ## A map of possibilities
 
 **Many Maths** asks which structures are possible and when two descriptions pick out the same structure. **Many Physics** asks which structures supply the laws, dynamics, constants and boundary conditions of a physical model. **Many Worlds** asks which histories that model admits and which, if any, occur. **Many Agents** asks who lives through them. These distinctions organize questions. They imply neither four independently existing multiverses nor a unique way of passing from one level to the next. A shared physical history can contain several inhabitants. An inhabitant’s evidence can fit several histories.

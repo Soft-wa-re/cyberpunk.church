@@ -27,6 +27,8 @@ For readers familiar with evolutionary biology, take membership in *A* as a zero
 
 Consider the [two laboratory budgets]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}#could-a-cheap-law-make-itself-common). Start with eleven runs of each kind. A cheaper way of supplying the records raises one side to twenty. Its multiplier is 20/11 if each run contributes the same eligible observer weight. If all nine extra runs are calculations of the same empty room, its observer multiplier is one. [The distinction matters before we normalize.](#argument-map?node=schedule-yield){:.mapped-claim}
 
+Try charging the [returning laboratory]({{ '/the-price-of-another-world/' | relative_url }}#can-two-histories-share-tomorrow) ten extra units per trial on the assumption that this buys one new conscious investigator. The same 740 units now buy 24 full passes or about 25.53 lives on average if the operator chooses schedules to maximize completions. Put 24 other people in each census. Draw a batch first, then a person uniformly inside it. Averaging the laboratory’s share over the possible batches raises its chance from 50% to about 51.53%. Spend the saving on better instruments for the original people instead and the headcount advantage disappears. The price of a life and the operator’s aim were both guesses.
+
 ## What changes when worlds reproduce?
 
 [Different laws may affect which worlds can produce observers.](#argument-map?node=variable-law-fertility){:.mapped-claim} A builder can also choose to make worlds unlike its own. The [reproduction kernel]({{ '/when-worlds-make-worlds/' | relative_url }}) tracks where those new lives appear.

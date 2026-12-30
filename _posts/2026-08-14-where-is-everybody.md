@@ -41,7 +41,9 @@ Imagine an engineer with a choice between launching another ship and using its p
 
 Which way does that push the launch? If she wants to find out how societies develop, [an experiment at home could take the ship’s place](#argument-map?node=historical-substitution){:.mapped-claim}. If she wants to know which ship will survive, [the forecasts could make launch more attractive]({{ '/how-much-of-a-civilization-must-we-simulate/' | relative_url }}). If the cities themselves matter to her, a second star could power more of them. Even a growing **fraction** of resources devoted to computation can leave a growing fleet.
 
-Those stories suggest looking for different things. Holding the number and ages of civilizations fixed, substitution should reduce the number of distant settlements per home system. A power-hungry home system might still radiate conspicuous waste heat. A fleet carrying computers could spread that heat across many stars. We would need searches sensitive to those different distributions, and a reason even the most expansionist lineages would turn inward, before the cities could explain our quiet neighbourhood.
+The [laboratory budget]({{ '/the-price-of-another-world/' | relative_url }}#can-two-histories-share-tomorrow) offers a small reason two planners might disagree. A historian can welcome the prospect of nearly forty experiments on average. A mission that needs 37 answers before departure may prefer the guaranteed schedule. If the historian spends every saving on more histories, no industrial capacity need return to the shipyard.
+
+Holding the number and ages of civilizations fixed, substitution should reduce the number of distant settlements per home system. A power-hungry home system might still radiate conspicuous waste heat. A fleet carrying computers could spread that heat across many stars. We would need searches sensitive to those different distributions, and a reason even the most expansionist lineages would turn inward, before the cities could explain our quiet neighbourhood.
 
 ## What a quiet sky constrains
 
