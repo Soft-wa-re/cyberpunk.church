@@ -92,15 +92,31 @@ Prepare two qubits as an equal sum of 00 and 11, or as their difference. Send on
 
 ## How often must we get the sign back?
 
-Give the physicist a rule. Read the first lamp. Only if it lights, ask the other lab to uncover its lamp too. Give our computer access to the sign of the preparation in a sealed file. How often does it have to open the file?
+Send the travelling qubit down a delay line past eight switches. Each can reverse the sign, just as in the three-lamp experiment. Start with the plus pair. Another laboratory keeps the settings. Our computer can read them one at a time.
 
-Toss a fair coin for the first lamp. On a dark result we’re finished. On a lit result look up the sign. Light the other lamp for plus and leave it dark for minus. [This gives exactly the right records](#argument-map?node=quantum-demand){:.mapped-claim}. It works just as well if the physicist changes her mind about which result should trigger the call. It costs half a lookup on average under her original rule. We still have to keep the file.
+The physicist measures the first qubit with the splitter and copies the lamp reading into a permanent log. A controller reads the copy. Only now does it tell the returning instrument what to do.
 
-Suppose we want to open it less often. Keep the first coin fair and decide whether to pay for a lookup without any clue to the sign. On calls where we guess, every answer is wrong for one of the two preparations. A fair guess splits the risk evenly. We can check our luck by counting trials where **both** lamps lit. For plus that should be half of all trials. For minus it should never happen.
+* **Stop.** Let the partner disappear into a sealed absorber.
+* **Read directly.** Leave out the splitter. Either answer is equally likely, whatever the first lamp showed.
+* **Mix and read.** Put in the splitter. An even number of reversals means the lamps agree. An odd number means they disagree.
 
-If we guess on ten trials in a hundred, the better we do on one preparation, the worse we do on the other. The best we can promise for both is an error of five percentage points in the long run. To stay within **one percentage point** we can guess on at most two trials in a hundred. We need the sign on 48 of the 50 calls we expect. Anyone checking only the calls will see twice the error we quoted for all trials.
+Two people each get a copy of the second answer if there is one. Nobody needs to retrieve the photon absorbed at the first lamp. The returning particle is its partner.
 
-The same rule can make two very different machines attractive. If the file is a short preparation recipe, we can afford to call it up on demand. If the only surviving source is a fragile quantum memory, we may have to protect it every night just in case. And if somebody in the second lab already saw the lamp, her own record is due even on the nights when nobody calls.
+Here’s a way to run the experiment. Toss a fair coin for the first lamp and commit the result. Wait for the command. For a direct reading toss a fresh coin. For a mixed reading fetch the settings, work out whether the number of reversals is odd and use the first log to finish the pair. Send the **same** answer to both readers.
+
+[We checked all nine rules](#argument-map?node=returning-pair){:.mapped-claim} the controller could use, three choices after dark and three after light. The computer can respond without knowing the rule. Always using a second coin looks convincing until the readers compare notes. With even parity and a mixed reading only after light, both lamps should light in half of all trials. Two coins give a quarter.
+
+### The cost of waiting
+
+Let the controller mix after light and read directly after dark. Give the computer twelve units per trial for setup, keeping the archive available, checking when signals can arrive, running the controller and delivering the records. Charge one more per switch. A computer that works out the sign in advance can do it in a single pass with one running bit. Both readers together cost **twenty**.
+
+Suppose suspending the calculation costs two extra units and reopening it costs one. With time to fetch all eight switches after the call, a direct reading costs fourteen and a mixed reading costs twenty-three. That averages **eighteen and a half**. A computer that already waits for the call can do just as well.
+
+Now give the computer time for only three switch reads after the call. Any unread switch could reverse the answer. It has to read five before it knows what the physicist will ask. Even the direct reading now costs nineteen. The average rises to twenty-one. We’d do better to calculate the sign in advance.
+
+What if we tolerate mistakes? Keep the first coin fair. On calls where we have no clue to the sign, a fair guess splits the risk evenly between the two preparations. To keep the chance of two lights within one percentage point of the right value for **either** sign, we can guess on at most two trials in a hundred. [We need the sign on at least 96% of calls.](#argument-map?node=quantum-demand){:.mapped-claim} Anyone checking only the calls sees twice the error quoted for all trials.
+
+These prices buy a sequence of records. To sustain [both versions of the laboratory]({{ '/the-architecture-of-many-worlds/' | relative_url }}#who-sees-the-result), carry the first lamp, its copy and the controller through the evolution together. In one history the apparatus mixes the returning qubit. In the other it reads directly. The half of the trials on which our program got to skip the switches has no obvious counterpart in the cost of evolving that whole state.
 
 ## Which machine would we use?
 

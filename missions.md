@@ -8,6 +8,8 @@ The author has reviewed the opening three essays and reread the first two. The l
 
 **For author review, 29 December.** The research direction now starts with observed quantum dependencies. The proposed opening gives Everettian evolution its own implementation target alongside the catalogue. The paper comparisons, the night’s prices, the one-percent tolerance and the twenty-versus-eleven census are editorial examples. Please review the conjecture that a practical saving could persist as investigators expand their reach, and the choice to carry that example into law selection and the Fermi question. The homepage replaces the “What if?” list with a route through the same questions. The swing, the possibility of sufficient mathematical existence, the attended and unattended cases, the nursery and the question of timing remain in the book. No essay or open question is proposed for removal. Earlier outlines remain as alternatives.
 
+**Returning-pair revision for author review.** The island now leads with physical consequences and treats prioritizing consciousness as one possible policy. The two-lamp lookup becomes a returning partner with a choice of measurement. The older sign-only result remains the error comparison. The new tariffs, admission rule and suggested extension to a census are illustrative proposals. Keep open whether the astronomer lives once or several times when a computation is shared, and whether a fragile quantum memory could replace a classical recipe. No open question or essay is proposed for deletion.
+
 The numbers follow the main reading path. The unnumbered studies are available beside their chapters and at their original addresses. [Outline and gap analysis](outline.md)
 
 ## What Has to Exist?

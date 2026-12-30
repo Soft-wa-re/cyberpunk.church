@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Island Universe"
-description: "Could a host use our conscious lives to decide which parts of a world to calculate and when?"
+description: "Which effects make a calculation due, and who might a host choose to sustain?"
 section: "What Has to Exist?"
 order: 3
 argument_graph: epistemic-map
@@ -10,7 +10,17 @@ argument_graph_view: the-island-universe
 
 A detector has been running all night in an empty lab. At breakfast a physicist opens the log on her phone. There was a pulse at 2:14. She calls a colleague who has a second instrument across town.
 
-Suppose we live in an [attended world]({{ '/simulation-is-a-relationship/' | relative_url }}#attended-and-unattended-worlds). [Could whoever runs it use our conscious lives to decide which parts of the world to calculate, and when?](#argument-map?node=reachable-world-scenery){:.mapped-claim}
+How much of the night had to happen for those two people to have this conversation?
+
+## What makes work due?
+
+Imagine running the town on a computer. Give each instrument a clock and a list of things it can affect next. A sealed instrument might send nothing out until a timed shutter opens. Leave its calculation at midnight, with the starting state and instructions for advancing it. Meanwhile another instrument can keep the whole town busy.
+
+When the shutter opens, work back from the light that comes out. Which earlier settings, incoming signals and stored readings can change it? Find the last point where we have them all. Run the missing steps from there, once for everyone who needs the same result. If two instruments shared a source, keep what we know about them **together**. When the beams meet, two lists of plausible readings may be useless.
+
+The shutter gives us something valuable for free in this example. We know when to come back. If a pulse inside the box can open it early, we need to predict the pulse, keep the detector running or find some other way to guarantee silence. That’s part of the cost of finding out what can wait.
+
+A computer could finish calculating the town’s midnight long after it has worked out somebody else’s breakfast. The clocks, messages and memories **inside** the town still have to fit together. An operator of an [attended world]({{ '/simulation-is-a-relationship/' | relative_url }}#attended-and-unattended-worlds) might [give conscious lives priority](#argument-map?node=reachable-world-scenery){:.mapped-claim}. Even then, a wire can decide when the calculation is due.
 
 ## What woke her up?
 
@@ -25,8 +35,6 @@ In the first case the world comes looking for her. In the second she goes lookin
 Now leave the alarm connected on a night when it never rings. Before the physicist can sleep through to morning, the host has to get the silence right. How much of the night’s physics did it have to calculate just to do that?
 
 ## Whose morning?
-
-In a **just-in-time simulation** the host could start with the people whose lives it has chosen to sustain. Work backward from the next moment of each life to find what it depends on. Work forward through the missing causes in time for their effects to arrive.
 
 [Campbell and colleagues]({{ '/research/campbell-et-al-2017/' | relative_url }}) make a distinction between a machine detecting something and the information reaching a player in a simulation. Here the physicist herself is part of the calculation. Keeping her alive through the night, dreams and all, is part of the job. On this proposal consciousness gives the host a way to set priorities. The detector works by the same physics whether she’s awake or asleep.
 

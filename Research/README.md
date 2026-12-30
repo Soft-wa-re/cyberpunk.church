@@ -16,6 +16,8 @@ The two questions start from different inputs. For construction, specify the res
 
 [The Branching Universe](BranchingUniverse.md) reviews the physics, maps four architectures, and documents the original results in [Architecture](Architecture.lean). The Everettian note above frames a joint test of checkpoint accuracy and feedback under restricted access. The product-record and residual-interference results give a separate way to test how correlations affect a coarse model.
 
+[The returning partner](EverettianSimulation.md#the-returning-partner) joins acquisition, adaptive readout, record copies and a budget. [Return.lean](Return.lean) contains the `Research.ReturnLab` proofs. Run `bundle exec ruby test/return_lab.rb` for the independent amplitude and admission checks. [Evidence and proposed tests](BranchingUniverse.md#what-supports-the-returning-pair-proposal) distinguish the premises from the results.
+
 ## Reading the mathematics
 
 `share part total` is rational division. Use positive totals and parts between zero and the total for population shares. For a probability interpretation, specify the sampled unit, reference class, selection weights and evidence. Running a computation twice, instantiating two conscious observers and doubling probability mass are three separate claims. The proofs establish none of those identifications.

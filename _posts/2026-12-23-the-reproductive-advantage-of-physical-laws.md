@@ -37,6 +37,8 @@ That advantage disappears if both kinds can keep the distant instrument isolated
 
 We could get the same figures under identical laws simply by turning a mirror around in one lab. To attribute the difference to a law, hold the preparation and the investigators’ freedom to act fixed, then show that changing the law changes the price of satisfying them.
 
+The [740-unit experiment]({{ '/the-price-of-another-world/' | relative_url }}#can-two-histories-share-tomorrow) makes the trap sharper. The same physics supports 37 prepaid trials or about 39.59 on average if the builder can choose the schedule before each trial. Shorten the notice before comparison and the advantage can disappear. A law limiting signal speed could change that notice. Moving the detector could do it too. Compare the two laws with the same apparatus, allowed actions and host budget before attributing any advantage to physics.
+
 ## A reason to build a sterile world
 
 Imagine a civilization interested in the origin of life. It runs each history until the first appearance of a technological species, then starts another. Even if the inhabitants reach our stage, their worlds will never produce a descendant. Increase the research budget and the population of observers in those terminal worlds can increase.
