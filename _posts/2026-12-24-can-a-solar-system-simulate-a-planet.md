@@ -52,6 +52,14 @@ For a fixed region in an unbounded grid, both reservations eventually grow like 
 
 Can the cost per second stay level? Imagine a stream of fresh particles passing through a lab. Each arrives independently, interacts once and leaves forever. The lab carries the effects forward. In [this quantum model](https://arxiv.org/pdf/2106.11974#page=25) we can stop following each departing particle and still get exact predictions for the lab, even if the particle leaves entangled with it. With fixed work per encounter, twice the time costs twice the work. Put a mirror in the path and we may need the particle back.
 
+### How much notice does the mirror give us?
+
+Send the particle on a ten-millisecond round trip. Let a reader close a shutter to keep it out, or leave it open to admit it. Suppose a computer can recover the returning state from a known preparation and intervening controls in three milliseconds of host time. For this example the two clocks run at the same rate.
+
+If the shutter setting is fixed four milliseconds before arrival, the computer can wait for that decision. If the reader can change it until the last millisecond, the computer has to begin recovery while the shutter may still close. A rare request can force work on every trial. Keeping the joint state live would avoid that scramble if the host can afford the memory.
+
+What if the outgoing particle was entangled with a qubit the reader kept? A fresh particle with the right local odds may fail the [paired test]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#how-often-must-we-get-the-sign-back). The three milliseconds have to buy a recovery that also fits the reader’s intervening actions. In some preparations there may be no such recovery from the information left behind.
+
 <details markdown="1">
 <summary>How a thousand minds, a coarse Earth and a planet of atoms compare</summary>
 

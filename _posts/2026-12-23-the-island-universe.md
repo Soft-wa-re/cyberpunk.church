@@ -28,13 +28,32 @@ Now leave the alarm connected on a night when it never rings. Before the physici
 
 In a **just-in-time simulation** the host could start with the people whose lives it has chosen to sustain. Work backward from the next moment of each life to find what it depends on. Work forward through the missing causes in time for their effects to arrive.
 
-[Campbell and colleagues](https://arxiv.org/abs/1703.00058) make a distinction between a machine detecting something and the information reaching a player in a simulation. Here the physicist herself is part of the calculation. Keeping her alive through the night, dreams and all, is part of the job. On this proposal consciousness gives the host a way to set priorities. The detector works by the same physics whether she’s awake or asleep.
+[Campbell and colleagues]({{ '/research/campbell-et-al-2017/' | relative_url }}) make a distinction between a machine detecting something and the information reaching a player in a simulation. Here the physicist herself is part of the calculation. Keeping her alive through the night, dreams and all, is part of the job. On this proposal consciousness gives the host a way to set priorities. The detector works by the same physics whether she’s awake or asleep.
 
 Suppose the pulse turns a telescope that records a second event an hour later. With the alarm disconnected, the telescope still has to turn at 2:14 **in her history**. If the whole sequence stays isolated until breakfast, the host could calculate it then, in order.
 
 Now give the other physicist the night shift. He sees the first reading, sends a command to turn the telescope back and calls her to say what he’s done.
 
 The first reading was due when **he** saw it. His decision changes where the telescope will be pointing an hour later. And before she’s made a single inquiry, his call has brought his night into hers.
+
+## The bill for the night
+
+Put the detector on a computer and give its work a price. Four units to calculate the pulse. Two apiece to write a copy in each lab. A remote instrument takes nine more to combine its copy with another reading. Comparing its answer with the first lab’s log costs three.
+
+| What the physicists ask for | Work |
+| --- | ---: |
+| The first log | 6 |
+| Both logs, starting over for each | 12 |
+| Both logs, calculating the pulse once | 8 |
+| Both logs and the comparison | 20 |
+
+This is **causal lazy evaluation**. Start with the records due to the inhabitants, follow their dependencies back to what’s already known and do the missing work in order. [In this finite model](#argument-map?node=demand-schedule){:.mapped-claim} the two logs agree with a full run for every input. Think of the money we saved on the pulse and the money we saved on the instrument separately. Even if both logs are always opened, we can share the pulse. The instrument’s twelve units of work, including the comparison, may simply come due later.
+
+Suppose keeping the sources ready and finding the right work costs three extra units every night. If the physicists ask for the comparison three mornings out of four, that’s eight for the logs, three in overhead and an average of nine for the comparison. We’ve spent the full twenty. If they ask every morning we’ve made things worse.
+
+There’s a way to lose even on a cheap night. Suppose the second lab is about to send an early warning. Before advancing the town clock to breakfast, a computer responsible for the town needs some assurance that no such warning can still arrive before breakfast. [Distributed simulations]({{ '/research/misra-1986/' | relative_url }}) sometimes send a message promising exactly that. How much of the instrument’s work must the second lab do before it can make the promise?
+
+What if the detector’s past helps decide which event happens next anywhere in the world? [Cortês and Smolin]({{ '/research/cortes-smolin-2014/' | relative_url }}) explore laws that choose new events by comparing causal pasts. Under a rule like that, we might have to examine the island just to learn whether it can stay isolated.
 
 ## How far back?
 

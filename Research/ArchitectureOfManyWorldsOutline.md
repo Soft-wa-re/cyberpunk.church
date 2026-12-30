@@ -1,6 +1,8 @@
 # The Architecture of Many Worlds — unpublished outline
 
-For a future revision of [essay 3](../_posts/2026-12-23-the-architecture-of-many-worlds.md). **Question.** If quantum probabilities describe a catalogue of possible next histories and only some are pursued, what could we tell from inside one?
+Earlier selection proposal for [The Architecture of Many Worlds](../_posts/2026-12-23-the-architecture-of-many-worlds.md). **Question.** If quantum probabilities describe a catalogue of possible next histories and only some are pursued, what could we tell from inside one?
+
+The current essay begins with the wall and develops Everett before considering selection. The following plan records the single-history alternative for review.
 
 1. **Start with the interferometer.** Two coherent paths can recombine, so they cannot be treated as independent catalogue entries with ordinary probabilities at that point. Place the proposed choices where stable records distinguish the alternatives to the accuracy relevant for available tests. Explain what later interference could reveal if that separation failed.
 2. **State the model.** The catalogue gives possible next records and their quantum probabilities given the history so far. For this proposal, unpursued histories are never run. Each pursued continuation supplies the next state and record, and the catalogue is updated from there. This is a selection model for a world with quantum dynamics. Keep it distinct from Everett’s account, in which the state evolves unitarily and branching describes its emergent structure. Use [Daley’s trajectory review, §III.A](https://arxiv.org/pdf/1405.6694#page=10) for a concrete method that samples with the physical probabilities. Use [Choosing Quantum Histories](ChoosingQuantumHistories.md) for the proposed extra choice.

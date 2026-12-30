@@ -29,7 +29,13 @@ Suppose the planet runs on a quantum circuit. Draw a line back from the first re
 
 That gives us a recipe. Run those operations forward in order. An operation on a separate wire with no route back into the reading can wait. Quantum systems can be *entangled*, so that even a complete description of each part on its own leaves out facts about the pair. Even then, an ordinary reversible operation on the other wire alone leaves the odds here exactly unchanged. We still need the earlier work that entangled them. And we may need that other wire tomorrow. In a reversible calculation [even a record we erased can survive elsewhere]({{ '/where-does-erased-information-go/' | relative_url }}).
 
-This is one way to do [just-in-time calculation]({{ '/the-island-universe/' | relative_url }}). The [local rule in the argument map](#argument-map?node=record-cone){:.mapped-claim} shows how far an influence can travel in a fixed number of steps. [Evenbly and Vidal](https://arxiv.org/pdf/0707.1454#page=9) show operations outside a calculation dropping out exactly in a particular quantum network. Some continuous quantum models give only [a small error beyond a certain distance](https://arxiv.org/abs/1912.08854). That weaker result won’t buy us exact answers.
+This is one way to do [just-in-time calculation]({{ '/the-island-universe/' | relative_url }}). The [local rule in the argument map](#argument-map?node=record-cone){:.mapped-claim} shows how far an influence can travel in a fixed number of steps. [Evenbly and Vidal]({{ '/research/evenbly-vidal-2009/' | relative_url }}) show operations outside a calculation dropping out exactly in a particular quantum network. Some continuous quantum models give only [a small error beyond a certain distance](https://arxiv.org/abs/1912.08854). That weaker result won’t buy us exact answers.
+
+### Let the clock run
+
+There’s a working version of this idea in [NetSquid]({{ '/research/coopmans-et-al-2021/' | relative_url }}), a simulator of quantum networks. Put a qubit in memory. Leave it there while a message crosses town. When the program next uses the qubit it can apply the noise accumulated during the wait. The longer the trip, the worse the memory can be, even though the computer left it alone.
+
+This saves repeated updates if the whole wait has a cheap description. Now let the same wandering magnetic field affect two memories. Draw the disturbance independently for each and both may pass every check in isolation. Bring them together and we might discover that the disturbances were supposed to cancel in the difference. We could retain a common description of the field, or calculate its joint effect on both memories. The right unit to put aside for later has grown.
 
 ## The third reading
 
@@ -84,13 +90,33 @@ A hundred independent interferometers can be described one device at a time. Whe
 
 Prepare two qubits as an equal sum of 00 and 11, or as their difference. Send one out to the mirror and keep the other in the lab. When the traveler returns, use the same splitters and lamps as before. Now the even row is 00 and 11, and the odd row is 01 and 10. Each lamp looks equally random either way. [For these two preparations the paired readings tell us which state we had](#argument-map?node=joint-record-access){:.mapped-claim}. If a shortcut merges the two states, it has to give one probability for agreement. The true probabilities are zero and one, so that shortcut misses by at least one half for one of the states. [When Two Labs Compare Notes]({{ '/when-two-labs-compare-notes/' | relative_url }}) shows how the Delft team used paired records to test a concrete account of our world.
 
+## How often must we get the sign back?
+
+Give the physicist a rule. Read the first lamp. Only if it lights, ask the other lab to uncover its lamp too. Give our computer access to the sign of the preparation in a sealed file. How often does it have to open the file?
+
+Toss a fair coin for the first lamp. On a dark result we’re finished. On a lit result look up the sign. Light the other lamp for plus and leave it dark for minus. [This gives exactly the right records](#argument-map?node=quantum-demand){:.mapped-claim}. It works just as well if the physicist changes her mind about which result should trigger the call. It costs half a lookup on average under her original rule. We still have to keep the file.
+
+Suppose we want to open it less often. Keep the first coin fair and decide whether to pay for a lookup without any clue to the sign. On calls where we guess, every answer is wrong for one of the two preparations. A fair guess splits the risk evenly. We can check our luck by counting trials where **both** lamps lit. For plus that should be half of all trials. For minus it should never happen.
+
+If we guess on ten trials in a hundred, the better we do on one preparation, the worse we do on the other. The best we can promise for both is an error of five percentage points in the long run. To stay within **one percentage point** we can guess on at most two trials in a hundred. We need the sign on 48 of the 50 calls we expect. Anyone checking only the calls will see twice the error we quoted for all trials.
+
+The same rule can make two very different machines attractive. If the file is a short preparation recipe, we can afford to call it up on demand. If the only surviving source is a fragile quantum memory, we may have to protect it every night just in case. And if somebody in the second lab already saw the lamp, her own record is due even on the nights when nobody calls.
+
+## Which machine would we use?
+
+A quantum computer can keep the two qubits together in one state and carry out the actual measurement when asked. A classical computer could use the coin and file for this experiment. Give the labs more settings and that little recipe can fail. We could then calculate the required amplitudes from the circuit. [Bravyi, Gosset and Liu]({{ '/research/bravyi-et-al-2022/' | relative_url }}) give a way to draw a sample by revising bits as each gate is added. Those bits can change during the calculation. A number already written into a physicist’s notebook has to be treated as part of the experiment.
+
+Even a small remaining circuit can be costly to calculate. Summing over the internal wires can leave a large table of possibilities along the cut between the part we’ve done and the part still to come. [Markov and Shi]({{ '/research/markov-shi-2008/' | relative_url }}) relate the cost to how narrow we can keep those cuts. And [Evenbly and Vidal]({{ '/research/evenbly-vidal-2014/' | relative_url }}) give a striking exception to the intuition that heavy entanglement always makes the job hard. In their branching network a local prediction can be cheap because the same smaller calculations recur. There is no reason for a pair of distant experimenters to confine themselves to that cheap question.
+
 ## An island with two shores
 
 Send the second laboratory to another star. For fifty years a result recorded fifty light-years away cannot reach us by any ordinary signal. If the scientists there are among the people whose lives are being run, their measurements already matter to them. Local work on their side has its own deadlines. A radio transmission can later bring the two archives together. Any correlations required by their common preparation must survive the separation.
 
 A civilization expands its reach in another way every time it builds an instrument that can decide for itself what to examine next. There can be far more active inquiries than conscious investigators. In a computation that follows actual causes, several inquiries can share earlier work. What matters is the union of the histories they call on, including the cost of keeping correlations available.
 
-Back on the island, the first date might prompt a second assay. [What the experimenters can do next](https://arxiv.org/abs/1801.09811) decides which correlations the calculation must preserve. [Varying the accuracy from place to place](#argument-map?node=uneven-quantum-fidelity){:.mapped-claim} is a separate proposal. The [Solar System calculation]({{ '/can-a-solar-system-simulate-a-planet/' | relative_url }}#ten-milliseconds) compares two ways of doing an exact calculation for a region of a model world.
+Back on the island, the first date might prompt a second assay. Suppose an unusual date is precisely what prompts the test. A method that almost always gets the first date right could still get nearly every follow-up wrong. To vary the detail safely, we could bound the chance of a mistake at each step **given what the scientists have seen**, and add those allowances over the investigation. Before they try a finer test, recover the relevant state from a saved preparation and the choices since then. Once an inaccurate date has persuaded them to throw a crystal away, extra precision tomorrow comes too late.
+
+[What the experimenters can do next]({{ '/research/pollock-et-al-2018/' | relative_url }}) decides which correlations the calculation must preserve. [Varying the accuracy from place to place](#argument-map?node=uneven-quantum-fidelity){:.mapped-claim} is a separate proposal. The [Solar System calculation]({{ '/can-a-solar-system-simulate-a-planet/' | relative_url }}#ten-milliseconds) compares two ways of doing an exact calculation for a region of a model world.
 
 If our world works this way, we can bring a great deal of its past into the calculation by deciding to compare two samples. How much of a planet’s history did we just ask for when we brought home a rock?
 
