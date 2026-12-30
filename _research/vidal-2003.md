@@ -13,4 +13,6 @@ All four basis outcomes have the same squared magnitudes in either table. Only t
 
 This is a small example of representation cost. It gives no lower bound for all possible simulation algorithms. Even a compact description can require a long sequence of updates.
 
+[Branching MERA]({{ '/research/evenbly-vidal-2014/' | relative_url }}) supplies an important comparison. Efficient local predictions can survive extensive entanglement in a differently organized network.
+
 **Open question.** Which cuts stay inexpensive throughout the evolution of a system with many environmental records?

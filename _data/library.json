@@ -167,6 +167,26 @@
       "pollock-et-al-2018",
       "vidal-2008"
     ],
+    "Quantum events and records": [
+      "rovelli-1996",
+      "di-biagio-rovelli-2021",
+      "di-biagio-rovelli-2025",
+      "ormrod-barrett-2024",
+      "ma-et-al-2013"
+    ],
+    "Causal order and simulation": [
+      "campbell-et-al-2017",
+      "cortes-smolin-2014",
+      "misra-1986",
+      "coopmans-et-al-2021"
+    ],
+    "Quantum computation and access": [
+      "barrett-et-al-2019",
+      "evenbly-vidal-2009",
+      "evenbly-vidal-2014",
+      "markov-shi-2008",
+      "bravyi-et-al-2022"
+    ],
     "The branching universe": [
       "wallace-2012",
       "touil-2024",
@@ -541,7 +561,12 @@
         "where-is-everybody",
         "the-island-universe"
       ],
-      "related": [],
+      "related": [
+        "campbell-et-al-2017",
+        "cortes-smolin-2014",
+        "misra-1986",
+        "coopmans-et-al-2021"
+      ],
       "focus": "baxter-planetarium"
     },
     "tegmark-2007": {
@@ -591,7 +616,13 @@
       "article_views": [
         "the-architecture-of-many-worlds"
       ],
-      "related": [],
+      "related": [
+        "rovelli-1996",
+        "di-biagio-rovelli-2021",
+        "di-biagio-rovelli-2025",
+        "ormrod-barrett-2024",
+        "ma-et-al-2013"
+      ],
       "focus": "quantum-reconstruction"
     },
     "pollock-et-al-2018": {
@@ -617,10 +648,17 @@
       "status": "Reviewed · No Lean proof",
       "proofs": [],
       "article_views": [
+        "can-a-solar-system-simulate-a-planet",
         "the-island-universe",
         "in-defense-of-simulating-with-quantum-mechanics"
       ],
-      "related": [],
+      "related": [
+        "barrett-et-al-2019",
+        "evenbly-vidal-2009",
+        "evenbly-vidal-2014",
+        "markov-shi-2008",
+        "bravyi-et-al-2022"
+      ],
       "focus": "intervention-memory"
     },
     "vidal-2008": {
@@ -646,6 +684,474 @@
       ],
       "related": [],
       "focus": "artificial-cosmogenesis"
+    },
+    "rovelli-1996": {
+      "year": 1996,
+      "view": "the-architecture-of-many-worlds",
+      "venue": "International Journal of Theoretical Physics 35, 1637",
+      "url": "https://arxiv.org/abs/quant-ph/9609002",
+      "topic": "Quantum events and records",
+      "title": "Relational Quantum Mechanics",
+      "question": "Whose interaction gives a measurement record its meaning?",
+      "note": "§III, especially the comparison of the system and the pointer.",
+      "id": "rovelli-1996",
+      "authors": [
+        "Carlo Rovelli"
+      ],
+      "anchors": [
+        "relative-events"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-architecture-of-many-worlds"
+      ],
+      "related": [
+        "chiribella-et-al-2011",
+        "di-biagio-rovelli-2021",
+        "di-biagio-rovelli-2025",
+        "ormrod-barrett-2024",
+        "ma-et-al-2013"
+      ],
+      "focus": "relative-events"
+    },
+    "di-biagio-rovelli-2021": {
+      "year": 2021,
+      "view": "the-architecture-of-many-worlds",
+      "venue": "Foundations of Physics 51, 30",
+      "url": "https://arxiv.org/abs/2006.15543",
+      "topic": "Quantum events and records",
+      "title": "Stable Facts, Relative Facts",
+      "question": "When can later predictions use ordinary alternatives?",
+      "note": "Equations (1)–(2) and the discussion of stability under decoherence.",
+      "id": "di-biagio-rovelli-2021",
+      "authors": [
+        "Andrea Di Biagio",
+        "Carlo Rovelli"
+      ],
+      "anchors": [
+        "stable-records"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-does-erased-information-go",
+        "the-architecture-of-many-worlds",
+        "in-defense-of-simulating-with-quantum-mechanics"
+      ],
+      "related": [
+        "chiribella-et-al-2011",
+        "rovelli-1996",
+        "di-biagio-rovelli-2025",
+        "ormrod-barrett-2024",
+        "ma-et-al-2013"
+      ],
+      "focus": "stable-records"
+    },
+    "di-biagio-rovelli-2025": {
+      "year": 2025,
+      "view": "the-architecture-of-many-worlds",
+      "venue": "arXiv:2510.11349 · first posted 2025",
+      "url": "https://arxiv.org/abs/2510.11349",
+      "topic": "Quantum events and records",
+      "title": "Relative Information, Relative Facts",
+      "question": "What can count as a fact for a particular physical system?",
+      "note": "Version 2, revised February 2026. Relative information and the discussion of approximate facts.",
+      "id": "di-biagio-rovelli-2025",
+      "authors": [
+        "Andrea Di Biagio",
+        "Carlo Rovelli"
+      ],
+      "anchors": [
+        "relative-events"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-architecture-of-many-worlds"
+      ],
+      "related": [
+        "chiribella-et-al-2011",
+        "rovelli-1996",
+        "di-biagio-rovelli-2021",
+        "ormrod-barrett-2024",
+        "ma-et-al-2013"
+      ],
+      "focus": "relative-events"
+    },
+    "ormrod-barrett-2024": {
+      "year": 2024,
+      "view": "the-architecture-of-many-worlds",
+      "venue": "arXiv:2401.18005",
+      "url": "https://arxiv.org/abs/2401.18005",
+      "topic": "Quantum events and records",
+      "title": "Quantum Influences and Event Relativity",
+      "question": "Can the interactions in a circuit help select which histories make sense together?",
+      "note": "Definitions 1–3, Theorem 1 and the interpretive postulate around Eq. (12).",
+      "id": "ormrod-barrett-2024",
+      "authors": [
+        "Nick Ormrod",
+        "Jonathan Barrett"
+      ],
+      "anchors": [
+        "relative-events"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-architecture-of-many-worlds"
+      ],
+      "related": [
+        "chiribella-et-al-2011",
+        "rovelli-1996",
+        "di-biagio-rovelli-2021",
+        "di-biagio-rovelli-2025",
+        "ma-et-al-2013"
+      ],
+      "focus": "relative-events"
+    },
+    "ma-et-al-2013": {
+      "year": 2013,
+      "view": "the-architecture-of-many-worlds",
+      "venue": "PNAS 110, 1221–1226",
+      "url": "https://arxiv.org/abs/1206.6578",
+      "topic": "Quantum events and records",
+      "title": "Quantum Erasure with Causally Disconnected Choice",
+      "question": "Which log contains the fringe?",
+      "note": "Figures 2–4. The conditional probabilities in the essay idealize the apparatus.",
+      "id": "ma-et-al-2013",
+      "authors": [
+        "Xiao-song Ma",
+        "Johannes Kofler",
+        "Angie Qarry",
+        "Nuray Tetik",
+        "Thomas Scheidl",
+        "Rupert Ursin",
+        "Sven Ramelow",
+        "Thomas Herbst",
+        "Lothar Ratschbacher",
+        "Alessandro Fedrizzi",
+        "Thomas Jennewein",
+        "Anton Zeilinger"
+      ],
+      "anchors": [
+        "eraser-records"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "when-two-labs-compare-notes",
+        "the-island-universe",
+        "the-architecture-of-many-worlds"
+      ],
+      "related": [
+        "chiribella-et-al-2011",
+        "rovelli-1996",
+        "di-biagio-rovelli-2021",
+        "di-biagio-rovelli-2025",
+        "ormrod-barrett-2024"
+      ],
+      "focus": "eraser-records"
+    },
+    "campbell-et-al-2017": {
+      "year": 2017,
+      "view": "the-island-universe",
+      "venue": "arXiv:1703.00058",
+      "url": "https://arxiv.org/abs/1703.00058",
+      "topic": "Causal order and simulation",
+      "title": "On Testing the Simulation Theory",
+      "question": "Does delaying calculation entail a change in the data?",
+      "note": "Sections 4.4–4.5. Proposed experiments and conditional predictions.",
+      "id": "campbell-et-al-2017",
+      "authors": [
+        "Tom Campbell",
+        "Houman Owhadi",
+        "Joe Sauvageau",
+        "David Watkinson"
+      ],
+      "anchors": [
+        "availability-test"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-island-universe",
+        "the-architecture-of-many-worlds"
+      ],
+      "related": [
+        "baxter-2001",
+        "cortes-smolin-2014",
+        "misra-1986",
+        "coopmans-et-al-2021"
+      ],
+      "focus": "availability-test"
+    },
+    "cortes-smolin-2014": {
+      "year": 2014,
+      "view": "the-island-universe",
+      "venue": "Physical Review D 90, 084007",
+      "url": "https://arxiv.org/abs/1307.6167",
+      "topic": "Causal order and simulation",
+      "title": "The Universe as a Process of Unique Events",
+      "question": "What if the order of creation belongs to the physics itself?",
+      "note": "Energetic causal sets and the numerical model in one space dimension.",
+      "id": "cortes-smolin-2014",
+      "authors": [
+        "Marina Cortês",
+        "Lee Smolin"
+      ],
+      "anchors": [
+        "event-order"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-island-universe"
+      ],
+      "related": [
+        "baxter-2001",
+        "campbell-et-al-2017",
+        "misra-1986",
+        "coopmans-et-al-2021"
+      ],
+      "focus": "event-order"
+    },
+    "misra-1986": {
+      "year": 1986,
+      "view": "the-island-universe",
+      "venue": "ACM Computing Surveys 18, 39–65",
+      "url": "https://homepage.cs.uiowa.edu/~ghosh/MisraSim.pdf",
+      "topic": "Causal order and simulation",
+      "title": "Distributed Discrete-Event Simulation",
+      "question": "When is it safe to advance a quiet laboratory clock?",
+      "note": "Dependency order, deadlock and null messages.",
+      "id": "misra-1986",
+      "authors": [
+        "Jayadev Misra"
+      ],
+      "anchors": [
+        "event-order"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-island-universe"
+      ],
+      "related": [
+        "baxter-2001",
+        "campbell-et-al-2017",
+        "cortes-smolin-2014",
+        "coopmans-et-al-2021"
+      ],
+      "focus": "event-order"
+    },
+    "coopmans-et-al-2021": {
+      "year": 2021,
+      "view": "the-island-universe",
+      "venue": "Communications Physics 4, 164",
+      "url": "https://www.nature.com/articles/s42005-021-00647-8",
+      "topic": "Causal order and simulation",
+      "title": "NetSquid, a NETwork Simulator for QUantum Information using Discrete events",
+      "question": "Can a quantum simulator wait until memory is accessed?",
+      "note": "Network modelling example, panels d–f, and the section on scalable simulation.",
+      "id": "coopmans-et-al-2021",
+      "authors": [
+        "Tim Coopmans",
+        "Robert Knegjens",
+        "Axel Dahlberg",
+        "David Maier",
+        "Loek Nijsten",
+        "Julio de Oliveira Filho",
+        "Martijn Papendrecht",
+        "Julian Rabbie",
+        "Filip Rozpędek",
+        "Matthew Skrzypczyk",
+        "Leon Wubben",
+        "Walter de Jong",
+        "Damian Podareanu",
+        "Ariana Torres-Knoop",
+        "David Elkouss",
+        "Stephanie Wehner"
+      ],
+      "anchors": [
+        "access-update"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "can-a-solar-system-simulate-a-planet",
+        "the-island-universe",
+        "in-defense-of-simulating-with-quantum-mechanics"
+      ],
+      "related": [
+        "baxter-2001",
+        "campbell-et-al-2017",
+        "cortes-smolin-2014",
+        "misra-1986"
+      ],
+      "focus": "access-update"
+    },
+    "barrett-et-al-2019": {
+      "year": 2019,
+      "view": "in-defense-of-simulating-with-quantum-mechanics",
+      "venue": "arXiv:1906.10726 · first posted 2019",
+      "url": "https://arxiv.org/abs/1906.10726",
+      "topic": "Quantum computation and access",
+      "title": "Quantum Causal Models",
+      "question": "When can a circuit input influence an output?",
+      "note": "§§4.2–4.3, especially Theorem 4.3 on unitary channel factorization.",
+      "id": "barrett-et-al-2019",
+      "authors": [
+        "Jonathan Barrett",
+        "Robin Lorenz",
+        "Ognyan Oreshkov"
+      ],
+      "anchors": [
+        "quantum-influence"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "when-two-labs-compare-notes",
+        "in-defense-of-simulating-with-quantum-mechanics"
+      ],
+      "related": [
+        "pollock-et-al-2018",
+        "evenbly-vidal-2009",
+        "evenbly-vidal-2014",
+        "markov-shi-2008",
+        "bravyi-et-al-2022"
+      ],
+      "focus": "quantum-influence"
+    },
+    "evenbly-vidal-2009": {
+      "year": 2009,
+      "view": "in-defense-of-simulating-with-quantum-mechanics",
+      "venue": "Physical Review B 79, 144108",
+      "url": "https://arxiv.org/abs/0707.1454",
+      "topic": "Quantum computation and access",
+      "title": "Algorithms for Entanglement Renormalization",
+      "question": "Why can a local observable cost so little in a MERA?",
+      "note": "Sections II–III, especially Fig. 5 and local expectation values.",
+      "id": "evenbly-vidal-2009",
+      "authors": [
+        "G. Evenbly",
+        "G. Vidal"
+      ],
+      "anchors": [
+        "contraction-cost"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "can-a-solar-system-simulate-a-planet",
+        "in-defense-of-simulating-with-quantum-mechanics"
+      ],
+      "related": [
+        "pollock-et-al-2018",
+        "barrett-et-al-2019",
+        "evenbly-vidal-2014",
+        "markov-shi-2008",
+        "bravyi-et-al-2022"
+      ],
+      "focus": "contraction-cost"
+    },
+    "evenbly-vidal-2014": {
+      "year": 2014,
+      "view": "in-defense-of-simulating-with-quantum-mechanics",
+      "venue": "Physical Review Letters 112, 240502",
+      "url": "https://doi.org/10.1103/PhysRevLett.112.240502",
+      "topic": "Quantum computation and access",
+      "title": "Class of Highly Entangled Many-Body States that can be Efficiently Simulated",
+      "question": "Can strong entanglement coexist with cheap local predictions?",
+      "note": "Author preprint arXiv:1210.1895, Lemmas 1–2 and numerical entanglement scaling.",
+      "id": "evenbly-vidal-2014",
+      "authors": [
+        "G. Evenbly",
+        "G. Vidal"
+      ],
+      "anchors": [
+        "contraction-cost"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "can-a-solar-system-simulate-a-planet",
+        "in-defense-of-simulating-with-quantum-mechanics"
+      ],
+      "related": [
+        "pollock-et-al-2018",
+        "barrett-et-al-2019",
+        "evenbly-vidal-2009",
+        "markov-shi-2008",
+        "bravyi-et-al-2022"
+      ],
+      "focus": "contraction-cost"
+    },
+    "markov-shi-2008": {
+      "year": 2008,
+      "view": "in-defense-of-simulating-with-quantum-mechanics",
+      "venue": "SIAM Journal on Computing 38, 963–981",
+      "url": "https://arxiv.org/abs/quant-ph/0511069",
+      "topic": "Quantum computation and access",
+      "title": "Simulating Quantum Computation by Contracting Tensor Networks",
+      "question": "What makes the surviving circuit expensive?",
+      "note": "Theorem 1.1 and the relation of contraction complexity to line-graph treewidth.",
+      "id": "markov-shi-2008",
+      "authors": [
+        "Igor L. Markov",
+        "Yaoyun Shi"
+      ],
+      "anchors": [
+        "contraction-cost"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "can-a-solar-system-simulate-a-planet",
+        "in-defense-of-simulating-with-quantum-mechanics"
+      ],
+      "related": [
+        "pollock-et-al-2018",
+        "barrett-et-al-2019",
+        "evenbly-vidal-2009",
+        "evenbly-vidal-2014",
+        "bravyi-et-al-2022"
+      ],
+      "focus": "contraction-cost"
+    },
+    "bravyi-et-al-2022": {
+      "year": 2022,
+      "view": "in-defense-of-simulating-with-quantum-mechanics",
+      "venue": "arXiv:2112.08499 · version 2",
+      "url": "https://arxiv.org/abs/2112.08499",
+      "topic": "Quantum computation and access",
+      "title": "How to Simulate Quantum Measurement without Computing Marginals",
+      "question": "Must we compute a whole marginal to draw a sample?",
+      "note": "Algorithm 2 and the appendix on adaptive measurements.",
+      "id": "bravyi-et-al-2022",
+      "authors": [
+        "Sergey Bravyi",
+        "David Gosset",
+        "Yinchen Liu"
+      ],
+      "anchors": [
+        "sampling-cost"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-price-of-another-world",
+        "in-defense-of-simulating-with-quantum-mechanics"
+      ],
+      "related": [
+        "pollock-et-al-2018",
+        "barrett-et-al-2019",
+        "evenbly-vidal-2009",
+        "evenbly-vidal-2014",
+        "markov-shi-2008"
+      ],
+      "focus": "sampling-cost"
     },
     "wallace-2012": {
       "year": 2012,
@@ -741,6 +1247,7 @@
         "Research.redundancyFront"
       ],
       "article_views": [
+        "where-does-erased-information-go",
         "the-architecture-of-many-worlds",
         "in-defense-of-simulating-with-quantum-mechanics",
         "branching-universe"

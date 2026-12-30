@@ -1338,7 +1338,7 @@ def graph : Graph where
   id := "epistemic-map"
   title := "Cyberpunk Church Epistemic Map"
   description := "What worlds and civilizations could bring into existence, what inhabitants can infer about their origins, and the assumptions that connect these questions."
-  papers := Literature.papers ++ BranchingUniverse.papers ++ InterstellarCompetition.papers
+  papers := Literature.papers ++ Cosmology.papers ++ BranchingUniverse.papers ++ InterstellarCompetition.papers
   nodes := measure ++ reproduction ++ worlds ++ nurseries ++ evaluation ++ fermi ++ simulation ++ Literature.nodes ++ Cosmology.nodes ++ BranchingUniverse.nodes ++ InterstellarCompetition.nodes
   edges := edges ++ Literature.edges ++ Cosmology.edges ++ BranchingUniverse.edges ++ InterstellarCompetition.edges
   views := views ++ Literature.views ++ Cosmology.views ++ [BranchingUniverse.view, InterstellarCompetition.view,
