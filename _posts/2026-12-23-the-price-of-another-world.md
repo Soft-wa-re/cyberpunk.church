@@ -36,6 +36,14 @@ Suppose three weather archives use only two labels for their pasts. Two must sha
 
 Imagine a line of bits starting at site zero. Each site's next value depends only on sites up to *r* away, so the first *h* steps of readings at site zero require only the initial bits through site *hr*. For a rule that relays each bit one site to the left per step, site zero reads a new starting bit each time, including its own at time zero. An exact checkpoint for the first *h* steps must distinguish all 2<sup>h + 1</sup> patterns of those bits. This gives the information needed for that readout. Other experiments can need different records.
 
+## Can two histories share tomorrow?
+
+Suppose the three researchers change the weather in town at midnight. All three ask for the same reading from a distant telescope at one in the morning. If the instrument began in the same state and nothing from town could reach it by one, we could calculate the reading once. The [two logs on the island](#argument-map?node=demand-schedule){:.mapped-claim} show how to charge shared work even after other parts of the histories have diverged.
+
+There is a catch even with an ordinary coin. If the researchers want three independent trials of a telescope with a random fault, giving everyone the same fault will spoil their estimate of how often the results disagree. We could share the calculation of the fault rate and draw three times. If instead they are arguing over what a **particular** telescope recorded last night, three independent draws would spoil the experiment.
+
+In a quantum version a distant reading can look the same in every run and still have [different correlations with the town](#argument-map?node=quantum-demand){:.mapped-claim}. Share the recipe for the joint odds when it applies. Share an actual answer only when the experiment calls for the same record. Bring the astronomer into the experiment and we have one more question. How many nights did she spend at the telescope?
+
 ## What gets bought?
 
 Suppose each of three experiments costs ten units after midnight, reaching midnight costs forty, and storage costs eight. Running the experiments from scratch costs 150. Sharing the past leaves room in that budget for **three extra jobs at 24 each**. If the three original outcomes must be recovered from their labels alone, a one-bit label with values 0 and 1 is too small. [Both the work budget and the archive must suffice.](#argument-map?node=archive-budget){:.mapped-claim}

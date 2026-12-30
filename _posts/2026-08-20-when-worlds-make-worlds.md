@@ -35,6 +35,14 @@ The two quantities must refer to the **same change** in what gets run. Give a th
 
 If no feasible plan produces more than *Y* units of new weight per unit of work, [a budget of *W* can add at most *YW*](#argument-map?node=limits-of-creation){:.mapped-claim}. This requires a bound that survives reuse, including projects that share setup costs. We do not have such a bound for minds like ours. Even if we did, maximum output and actual production could be very far apart.
 
+## One machine on Monday, three on Tuesday
+
+Return to the [two physicists who inherit different laboratory records]({{ '/the-architecture-of-many-worlds/' | relative_url }}#who-sees-the-result). Suppose the two alternatives have equal Born weight. In one the lab creates one new mind. In the other it creates three. Give every new mind a unit within its history and multiply by that history’s Born weight. The lab has added half a unit on one side and one and a half on the other. **Three quarters** of the new weight belongs to the second history.
+
+We could instead choose a history by its Born weight and then choose one new mind there. Now the second history gets **half**. Either rule leaves the physicist’s detector odds alone. They disagree about whom we are sampling. Splitting the second history into a thousand finer descriptions of a dust grain need change neither answer.
+
+A machine that samples one continuation can reproduce the average yield of two units under the first rule across many trials. On a particular run it supplies either one mind or three. A machine that sustains the whole branching evolution owes every one of those minds a future in its own history. [Which task did we price?](#argument-map?node=schedule-yield){:.mapped-claim}
+
 ## How much comes back in the next generation?
 
 Now fix a rule for counting experience. In a world that produces only worlds of its own kind, write *R* for the expected weight of the first generation of children per unit of parent weight. If the same rate applies at every generation, one unit at the root gives

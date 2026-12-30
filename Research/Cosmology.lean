@@ -722,7 +722,7 @@ def views : List View := [
       "worlds-as-history-search", "simulation-relational", "host-child-laws"] },
   { id := "the-reproductive-advantage-of-physical-laws", title := "The Reproductive Advantage of Physical Laws",
     description := "Which laws spread through fertility, and which become common because parents produce children unlike themselves?",
-    nodes := ["type-selection", "architecture-budget", "mutual-reproduction-capacity", "reproduction-kernel", "two-class-replication",
+    nodes := ["schedule-yield", "demand-schedule", "type-selection", "architecture-budget", "mutual-reproduction-capacity", "reproduction-kernel", "two-class-replication",
       "observer-weighted-law-selection", "smolin-reproduction-analogy", "variable-law-fertility", "differential-multiplicity",
       "recursive-observer-reproduction"] },
   { id := "in-defense-of-simulating-with-quantum-mechanics",

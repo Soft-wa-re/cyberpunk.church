@@ -100,6 +100,12 @@ private def reproduction : List Node := [
     epistemics := { status := .open, confidence := .low,
                     cruxes? := some ["Could two descriptions encode the same physics?", "What would make an implemented process a conscious subject?"] } },
 
+  { id := "schedule-yield", type := .hypothesis,
+    title := "Can cheaper quantum experiments change who is common?",
+    body := "Fewer evaluations can fund extra inhabited histories if they preserve the required interventions, release a binding resource and lead to additional eligible experience. A refinement of Born weights alone supplies no extra past mass. Selection also depends on which descendants are built and on their evidence.",
+    epistemics := { status := .open, confidence := .low,
+                    cruxes? := some ["Does the saving persist when investigators can bring records back?", "Which new runs contain distinct lives under a defensible measure?"] } },
+
   { id := "limits-of-creation", type := .question,
     title := "How much additional experience can a civilization produce?",
     body := "For a specified project, compare additional observer weight with the chosen evidence to the additional work on the same schedule. Shared histories, the observer measure and the allocation of scarce resources can change the answer. The minimum needed to sustain a life need not determine the cost of making another.",
@@ -711,6 +717,12 @@ private def simulation : List Node := [
 ]
 
 private def edges : List Edge := [
+  { id := "schedule-yield-uses-work", «from» := "demand-schedule", to := "schedule-yield", type := .explains },
+  { id := "schedule-yield-uses-access", «from» := "quantum-demand", to := "schedule-yield", type := .explains },
+  { id := "schedule-yield-uses-refinement", «from» := "prefix-refinement", to := "schedule-yield", type := .explains },
+  { id := "yield-informs-multiplicity", «from» := "schedule-yield", to := "differential-multiplicity", type := .explains },
+  { id := "yield-informs-offspring", «from» := "schedule-yield", to := "reproduction-kernel", type := .explains },
+  { id := "yield-informs-expansion", «from» := "schedule-yield", to := "historical-substitution", type := .explains },
   { id := "realization-frames-implementation", «from» := "layers-of-possibility", to := "simulation-relational", type := .explains },
   { id := "realization-frames-architecture", «from» := "layers-of-possibility", to := "quantum-architecture-conjecture", type := .explains },
   { id := "realization-frames-measure", «from» := "layers-of-possibility", to := "measure-target-question", type := .explains },
@@ -1113,6 +1125,7 @@ private def views : List View := [
   { id := "when-worlds-make-worlds", title := "When Worlds Make Worlds",
     description := "The competition between simulated-observer replication and physical reproduction cost, represented by a measure-weighted reproduction kernel.",
     nodes := [
+      "schedule-yield", "demand-schedule", "quantum-demand", "prefix-refinement",
       "world-reproduction",
       "limits-of-creation", "work-without-measure", "replay-yield-ceiling", "artificial-cosmogenesis",
       "reproduction-kernel",
@@ -1130,6 +1143,7 @@ private def views : List View := [
   { id := "differential-multiplicity", title := "The Differential Multiplicity Principle",
     description := "When equal mean multipliers preserve a group’s share and what changes if parents can produce worlds with different laws.",
     nodes := [
+      "schedule-yield", "demand-schedule", "quantum-demand", "prefix-refinement",
       "differential-multiplicity",
       "neutral-multiplicity",
       "two-class-replication",
@@ -1172,6 +1186,7 @@ private def views : List View := [
   { id := "where-is-everybody", title := "Where Is Everybody?",
     description := "The observation, assumptions, objections, and broad hypotheses behind the absence of an obvious extraterrestrial civilization.",
     nodes := [
+      "historical-substitution", "schedule-yield",
       "fermi-question",
       "technosignature-absence",
       "limited-search",

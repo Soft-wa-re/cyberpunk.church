@@ -25,6 +25,8 @@ Independence is stronger than needed. Take four equally weighted cases with mult
 
 For readers familiar with evolutionary biology, take membership in *A* as a zero-or-one trait. Its change under faithful copying is the covariance of that trait with the multiplier, divided by the mean multiplier. This is the selection term in the [Price equation](https://gardner.wp.st-andrews.ac.uk/files/2015/05/Gardner_2008.pdf#page=2). The application here concerns the laws experienced by observers. If the children can have different laws, transmission enters the comparison too.
 
+Consider the [two laboratory budgets]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}#could-a-cheap-law-make-itself-common). Start with eleven runs of each kind. A cheaper way of supplying the records raises one side to twenty. Its multiplier is 20/11 if each run contributes the same eligible observer weight. If all nine extra runs are calculations of the same empty room, its observer multiplier is one. [The distinction matters before we normalize.](#argument-map?node=schedule-yield){:.mapped-claim}
+
 ## What changes when worlds reproduce?
 
 [Different laws may affect which worlds can produce observers.](#argument-map?node=variable-law-fertility){:.mapped-claim} A builder can also choose to make worlds unlike its own. The [reproduction kernel]({{ '/when-worlds-make-worlds/' | relative_url }}) tracks where those new lives appear.
