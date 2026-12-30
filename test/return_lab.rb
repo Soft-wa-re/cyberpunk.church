@@ -105,3 +105,35 @@ expected = Array.new(741, 0)
 end
 raise "no expected gain" unless expected.last > 740.div(20)
 puts "740 units, safe admission: #{expected.last.to_f.round(4)} expected completions"
+
+# Choose before seeing this trial's lamp. Keep the complete distribution
+# for the mean-maximizing policy so that conditioning is a separate step.
+def production(budget, life_cost)
+  eager, low, high = [20, 14, 23].map { |price| price + life_cost }
+  best = Array.new(budget+1, 0)
+  laws = Array.new(budget+1) { { 0 => 1 } }
+  (eager..budget).each do |w|
+    next_balances = [w-eager]
+    if w >= high && best[w-low] + best[w-high] > 2 * best[w-eager]
+      next_balances = [w-low, w-high]
+    end
+    law = Hash.new(0)
+    next_balances.each do |balance|
+      laws[balance].each { |m,p| law[m+1] += Rational(p, next_balances.size) }
+    end
+    raise "bad distribution" unless law.values.sum == 1
+    laws[w] = law
+    best[w] = law.sum { |m,p| m*p }
+    raise "dominated decision" if best[w] < w.div(eager)
+    raise "infeasible guarantee" if law.keys.min > w.div(eager)
+  end
+  [best.last, laws.last]
+end
+
+mean, law = production(740, 0)
+raise "no improvement" unless mean > expected.last
+puts "740 units, adaptive admission: #{mean.to_f.round(4)} expected, #{law.keys.min} guaranteed"
+lives, census = production(740, 10)
+share = census.sum { |m,p| p * Rational(m, m+24) }
+raise "conditional census" unless lives > 24 && share > Rational(1,2) && share < lives/(lives+24)
+puts "Assumed cost 10 per life: #{lives.to_f.round(4)} expected, mean share #{share.to_f.round(6)}"
