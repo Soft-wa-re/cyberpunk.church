@@ -66,6 +66,12 @@
     "in-defense-of-simulating-with-quantum-mechanics": [
       "Research.chshLocalBound",
       "Research.chshCoordinationBound",
+      "Research.ReturnLab.sameLog",
+      "Research.ReturnLab.bornAtoms",
+      "Research.ReturnLab.wrongCoin",
+      "Research.ReturnLab.resume",
+      "Research.ReturnLab.deadline",
+      "Research.ReturnLab.saving",
       "Research.Demand.skipRemote",
       "Research.Demand.adaptivePair",
       "Research.Demand.recoveryThreshold",
@@ -2967,6 +2973,66 @@
       "kind": "synthesis",
       "label": "Our synthesis",
       "claim": "demand-schedule",
+      "papers": []
+    },
+    "Research.ReturnLab.sameLog": {
+      "code": "/-- For returning-pair. Pathwise equality for every supplied switch\nstring implies equality in distribution under any common tape law. -/\ntheorem sameLog (bits : List Bool) (policy : Policy) (a coin : Bool) :\n    let out := online bits policy a coin\n    out = eager bits policy a coin ∧ out.archive = a ∧\n    out.first = a ∧ out.localCopy = out.remoteCopy := by\n  unfold online eager\n  cases policy a <;> simp [commitLog]",
+      "file": "Research/Return.lean",
+      "summary": "Keep the first record and both copies for every policy",
+      "name": "Research.ReturnLab.sameLog",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "returning-pair",
+      "papers": []
+    },
+    "Research.ReturnLab.bornAtoms": {
+      "code": "/-- For returning-pair. The action may be selected independently at\neach first record. No joint values for both bases are measured. -/\ntheorem bornAtoms (phase a : Bool) (c : Action) (b : Option Bool) :\n    born phase a c b = atom phase a c b := by\n  cases phase <;> cases a <;> cases c <;> rcases b with _ | (_ | _) <;> decide +kernel",
+      "file": "Research/Return.lean",
+      "summary": "Compare tape samples with the Born weights for each action",
+      "name": "Research.ReturnLab.bornAtoms",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "returning-pair",
+      "papers": []
+    },
+    "Research.ReturnLab.wrongCoin": {
+      "code": "/-- For returning-pair. For even parity and X only on a lit first\nrecord, the independent coin loses a quarter on the two-lit event. -/\ntheorem wrongCoin :\n    born false true .x (some true) - atom false true .z (some true) = 1/4 := by\n  decide +kernel",
+      "file": "Research/Return.lean",
+      "summary": "Price the error of an independent second coin",
+      "name": "Research.ReturnLab.wrongCoin",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "returning-pair",
+      "papers": []
+    },
+    "Research.ReturnLab.resume": {
+      "code": "/-- For returning-pair. Any precomputed prefix can be resumed from its\none-bit parity and an immutable suffix. -/\ntheorem resume (pre rest : List Bool) :\n    parity (pre ++ rest) = rest.foldl xor (parity pre) := by\n  simp [parity, List.foldl_append]",
+      "file": "Research/Return.lean",
+      "summary": "Resume the phase calculation from a prefix",
+      "name": "Research.ReturnLab.resume",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "returning-pair",
+      "papers": []
+    },
+    "Research.ReturnLab.deadline": {
+      "code": "/-- For returning-pair. A fixed prefix k is read before the choice.\nAn X request needs the entire remaining suffix exactly once. -/\ntheorem deadline (n k d : Nat) (valid : k ≤ n) :\n    (reads n k .x ≤ k+d ↔ n-d ≤ k) ∧ reads n k .x = n ∧\n    reads n k .z = k ∧ reads n k .stop = k := by\n  simp [reads]\n  omega",
+      "file": "Research/Return.lean",
+      "summary": "Determine the minimum prefix for a serial deadline",
+      "name": "Research.ReturnLab.deadline",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "returning-pair",
+      "papers": []
+    },
+    "Research.ReturnLab.saving": {
+      "code": "/-- For returning-pair. Across a batch, only non-X trials avoid the\nsuffix. Extra costs include retention and resumption in read units. -/\ntheorem saving (n k common overhead hits misses : Nat) (valid : k ≤ n) :\n    common + hits*n + misses*k + overhead < common + (hits+misses)*n ↔\n      overhead < misses*(n-k) := by\n  rw [Nat.add_mul, Nat.mul_sub]\n  have := Nat.mul_le_mul_left misses valid\n  omega",
+      "file": "Research/Return.lean",
+      "summary": "Compare total batch charges after overhead",
+      "name": "Research.ReturnLab.saving",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "returning-pair",
       "papers": []
     },
     "Research.Demand.skipRemote": {

@@ -1,5 +1,5 @@
 import Research.Model
-import Research.Demand
+import Research.Return
 import Research.AdaptiveCheckpoint
 import Research.Identifiability
 import Research.RecordNoise
@@ -390,6 +390,19 @@ def nodes : List Node := [
       ⟨``Research.Demand.workPartition, .abstraction, "Account for every gate once"⟩,
       ⟨``Research.Demand.cheaper, .extension, "Charge for finding and maintaining the slice"⟩,
       ⟨``Research.Demand.nightWork, .synthesis, "Price two logs and a returning comparison"⟩] },
+  { id := "returning-pair", type := .conclusion,
+    article? := some "in-defense-of-simulating-with-quantum-mechanics",
+    title := "A returning partner puts a deadline on deferred work",
+    body := "An X record controls a later stop, X or Z choice on its partner. One shared answer preserves both copies. Under serial access to fixed phase switches, only non-X trials save suffix reads. A tight deadline forces prefetch even on trials that stop.",
+    epistemics := { status := .accepted, confidence := .high,
+                    premises? := some "Ideal Bell preparation, isolated phase gates, classical controls and transcripts. No coherent access to the archive or free parity summary." },
+    proofs? := some [
+      ⟨``Research.ReturnLab.sameLog, .synthesis, "Keep the first record and both copies for every policy"⟩,
+      ⟨``Research.ReturnLab.bornAtoms, .abstraction, "Compare tape samples with the Born weights for each action"⟩,
+      ⟨``Research.ReturnLab.wrongCoin, .counterexample, "Price the error of an independent second coin"⟩,
+      ⟨``Research.ReturnLab.resume, .extension, "Resume the phase calculation from a prefix"⟩,
+      ⟨``Research.ReturnLab.deadline, .extension, "Determine the minimum prefix for a serial deadline"⟩,
+      ⟨``Research.ReturnLab.saving, .extension, "Compare total batch charges after overhead"⟩] },
   { id := "quantum-demand", type := .conclusion,
     article? := some "in-defense-of-simulating-with-quantum-mechanics",
     title := "A later comparison can set a minimum recovery rate",
@@ -461,6 +474,9 @@ def nodes : List Node := [
 ]
 
 def edges : List Edge := [
+  { id := "return-extends-pair", «from» := "returning-pair", to := "quantum-demand", type := .explains },
+  { id := "return-prices-yield", «from» := "returning-pair", to := "schedule-yield", type := .explains },
+  { id := "return-tests-slice", «from» := "returning-pair", to := "demand-schedule", type := .explains },
   { id := "relative-events-to-stable-records",
     «from» := "relative-events", to := "stable-records", type := .explains },
   { id := "relative-events-to-emergent-branches",
@@ -664,7 +680,7 @@ def views : List View := [
   { id := "can-a-solar-system-simulate-a-planet", title := "Can a Solar System Simulate a Planet?",
     description := "How much work reaches one reader in a local circuit, compared with two ways to run a planet.",
     nodes := ["access-update", "intervention-memory", "contraction-cost",
-      "demand-schedule", "local-circuit-budget", "independent-record-capacity", "checkpoint-sufficiency", "reachable-world-scenery", "solar-simulation-capacity", "solar-checkpoint-native-comparison", "checkpoint-savings",
+      "returning-pair", "demand-schedule", "local-circuit-budget", "independent-record-capacity", "checkpoint-sufficiency", "reachable-world-scenery", "solar-simulation-capacity", "solar-checkpoint-native-comparison", "checkpoint-savings",
       "physical-reproduction-cost", "uneven-quantum-fidelity"] },
   { id := "where-does-erased-information-go", title := "Where Does Erased Information Go?",
     description := "Where reversible dynamics leave information that a visible reset appears to discard.",
@@ -681,7 +697,7 @@ def views : List View := [
       "faithful-evidence", "matching-histories"] },
   { id := "when-two-labs-compare-notes", title := "When Two Labs Compare Notes",
     description := "How paired records let a Bell test reject explanations based on advance local instructions.",
-    nodes := ["quantum-influence", "eraser-records",
+    nodes := ["returning-pair", "quantum-influence", "eraser-records",
       "quantum-demand", "joint-record-access", "bell-coordination", "joint-record-noise", "correlated-islands", "uneven-quantum-fidelity",
       "checkpoint-sufficiency", "record-cone"] },
   { id := "which-observers-count", title := "Who Counts as a Witness?",
@@ -701,7 +717,7 @@ def views : List View := [
   { id := "the-price-of-another-world", title := "The Price of Another World",
     description := "What a saved state must retain, what sharing can save, and why cost alone does not determine observer weight.",
     nodes := ["sampling-cost", "quantum-demand",
-      "demand-schedule", "work-without-measure", "archive-budget", "past-counts", "checkpoint-savings", "checkpoint-sufficiency",
+      "returning-pair", "demand-schedule", "work-without-measure", "archive-budget", "past-counts", "checkpoint-savings", "checkpoint-sufficiency",
       "alternative-futures", "cost-frequency-premise", "physical-reproduction-cost", "branch-allocation",
       "description-execution-distinction"] },
   { id := "can-observer-measure-survive-optimization", title := "Can Observer Measure Survive Optimization?",
@@ -712,7 +728,7 @@ def views : List View := [
   { id := "the-island-universe", title := "The Island Universe",
     description := "What a host prioritizing conscious lives must preserve across executed, generated and hybrid histories.",
     nodes := ["access-update", "event-order", "availability-test", "eraser-records",
-      "demand-schedule", "quantum-demand", "reachable-world-scenery", "intervention-memory", "third-reading", "local-circuit-budget", "baxter-planetarium", "uneven-quantum-fidelity", "island-factorization", "correlated-islands", "checkpoint-sufficiency", "description-execution-distinction",
+      "returning-pair", "demand-schedule", "quantum-demand", "reachable-world-scenery", "intervention-memory", "third-reading", "local-circuit-budget", "baxter-planetarium", "uneven-quantum-fidelity", "island-factorization", "correlated-islands", "checkpoint-sufficiency", "description-execution-distinction",
       "self-simulation-prerequisites", "spatial-seed-limit", "repeating-pasts"] },
   { id := "the-architecture-of-many-worlds", title := "The Architecture of Many Worlds",
     description := "Which quantum principles could survive a change of dynamics, and when selection would affect the records we see.",
@@ -722,14 +738,14 @@ def views : List View := [
       "worlds-as-history-search", "simulation-relational", "host-child-laws"] },
   { id := "the-reproductive-advantage-of-physical-laws", title := "The Reproductive Advantage of Physical Laws",
     description := "Which laws spread through fertility, and which become common because parents produce children unlike themselves?",
-    nodes := ["schedule-yield", "demand-schedule", "type-selection", "architecture-budget", "mutual-reproduction-capacity", "reproduction-kernel", "two-class-replication",
+    nodes := ["schedule-yield", "returning-pair", "demand-schedule", "type-selection", "architecture-budget", "mutual-reproduction-capacity", "reproduction-kernel", "two-class-replication",
       "observer-weighted-law-selection", "smolin-reproduction-analogy", "variable-law-fertility", "differential-multiplicity",
       "recursive-observer-reproduction"] },
   { id := "in-defense-of-simulating-with-quantum-mechanics",
     title := "In Defense of Simulating with Quantum Mechanics",
     description := "When can locality, records, or limited entanglement let us omit detail while preserving the available experiments?",
     nodes := ["quantum-influence", "contraction-cost", "sampling-cost", "access-update", "stable-records",
-      "quantum-demand", "demand-schedule", "third-reading", "intervention-memory", "reachable-world-scenery", "local-circuit-budget", "uneven-quantum-fidelity", "phase-memory", "fragment-records", "coefficient-sign",
+      "quantum-demand", "returning-pair", "demand-schedule", "third-reading", "intervention-memory", "reachable-world-scenery", "local-circuit-budget", "uneven-quantum-fidelity", "phase-memory", "fragment-records", "coefficient-sign",
       "record-cone", "emergent-branches", "checkpoint-sufficiency", "description-execution-distinction",
       "joint-record-access", "bell-coordination", "feedback-probe-budget"] }
 ]
