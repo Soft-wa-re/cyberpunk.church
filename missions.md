@@ -6,6 +6,8 @@ The author supplied the four levels of possibility, three perspectives, the two 
 
 The author has reviewed the opening three essays and reread the first two. The latest revisions await approval. “Attended” and “unattended” name two motivating cases. The role of consciousness here is a choice an operator could make about what to sustain. It implies no new law of measurement.
 
+**For author review, 29 December.** The research direction now starts with observed quantum dependencies. The proposed opening gives Everettian evolution its own implementation target alongside the catalogue. The paper comparisons, the night’s prices, the one-percent tolerance and the twenty-versus-eleven census are editorial examples. Please review the conjecture that a practical saving could persist as investigators expand their reach, and the choice to carry that example into law selection and the Fermi question. The homepage replaces the “What if?” list with a route through the same questions. The swing, the possibility of sufficient mathematical existence, the attended and unattended cases, the nursery and the question of timing remain in the book. No essay or open question is proposed for removal. Earlier outlines remain as alternatives.
+
 The numbers follow the main reading path. The unnumbered studies are available beside their chapters and at their original addresses. [Outline and gap analysis](outline.md)
 
 ## What Has to Exist?
@@ -13,9 +15,9 @@ The numbers follow the main reading path. The unnumbered studies are available b
 | Reading | Perspective | Question |
 | --- | --- | --- |
 | 1. [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) | Architecture | Does mathematical existence suffice for experience, or must something implement the world? Why would either answer make us likely to live at the foundation? |
-| 2. [The Architecture of Many Worlds](_posts/2026-12-23-the-architecture-of-many-worlds.md) | Architecture | How much of the quantum catalogue must be calculated to sustain one coherent history? Use the quantum eraser to ask what can wait and which correlations must survive. |
+| 2. [The Architecture of Many Worlds](_posts/2026-12-23-the-architecture-of-many-worlds.md) | Architecture | What can the wall record? What would it take to sustain the full branching state, and what could wait if we wanted only one history? |
 | 3. [The Island Universe](_posts/2026-12-23-the-island-universe.md) | Created | Could a host run our world just in time for the lives we lead? What must executed, generated and hybrid histories preserve when an inquiry or an incoming event brings lives together? |
-| 4. [In Defense of Simulating with Quantum Mechanics](_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md) | Architecture | Which distinctions can one physicist, a second laboratory or a dispersed civilization force a calculation to preserve? |
+| 4. [In Defense of Simulating with Quantum Mechanics](_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md) | Architecture | How often must a calculation recover a correlation when the first result decides who asks for the second? What changes as a civilization extends its reach? |
 | 5. [Can a Solar System Simulate a Planet?](_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md) | Created | Under the stated host physics, what work can one bound for a reader who can keep asking new questions? |
 | Study · [When Two Labs Compare Notes](_posts/2026-12-23-when-two-labs-compare-notes.md) | Created | Which explanations of our joint records fail a Bell test, and which assumptions let the test bite? |
 | Study · [Where Does Erased Information Go?](_posts/2026-12-23-where-does-erased-information-go.md) | Architecture | Where could the old information go if a reset were part of a reversible evolution? |
