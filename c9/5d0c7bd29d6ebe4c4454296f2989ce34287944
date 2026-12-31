@@ -1,0 +1,24 @@
+Research/Map.lean
+  h_b4e8fce3b624b4 1233-1243
+_posts/2026-08-22-what-is-an-ai-nursery.md
+  h_b4e8fce3b624b4 39
+_posts/2026-08-25-is-our-world-nursery-shaped.md
+  h_b4e8fce3b624b4 39
+_posts/2026-12-23-which-reports-reach-the-observer.md
+  h_b4e8fce3b624b4 27
+_posts/2026-12-28-why-wouldnt-they-tell-us.md
+  h_b4e8fce3b624b4 1-28
+assets/argument-graphs/epistemic-map.json
+  h_b4e8fce3b624b4 201-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c95d0c7bd29d6ebe4c4454296f2989ce34287944",
+  "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
