@@ -17,3 +17,4 @@ node_modules
 .ruby-version
 *.gem
 profiles/node_modules
+/.lake/

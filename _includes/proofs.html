@@ -1,0 +1,21 @@
+{% if include.names.size > 0 %}
+  <h2 id="proofs">Inspect the mathematics</h2>
+  <p>Expand a result to read its complete proof.</p>
+  {% for name in include.names %}
+    {% assign proof = site.data.library.proofs[name] %}
+    <details class="proof" id="{{ name }}">
+      <summary><span>{{ proof.label }}</span> {{ proof.summary | escape }}</summary>
+      <p>{{ proof.file }} · <a class="mapped-claim" href="#argument-map?node={{ proof.claim }}">Locate claim in graph</a></p>
+      {% if proof.kind == "synthesis" and proof.papers.size > 1 %}
+        <p>Other entries using this proof
+          {% for other in proof.papers %}
+            {% unless other == include.paper %}
+              <a href="{{ '/research/' | append: other | append: '/' | relative_url }}#{{ name }}">{{ site.data.library.papers[other].authors | join: " & " | escape }} ({{ site.data.library.papers[other].year }})</a>
+            {% endunless %}
+          {% endfor %}
+        </p>
+      {% endif %}
+      <pre tabindex="0"><code>{{ proof.code | escape }}</code></pre>
+    </details>
+  {% endfor %}
+{% endif %}

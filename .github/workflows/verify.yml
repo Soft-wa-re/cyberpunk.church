@@ -1,0 +1,42 @@
+name: Verify research atlas
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    env:
+      SOCIAL_CARD_PORTABLE: '1'
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.2'
+          bundler-cache: true
+      - name: Install Lean and the card renderer
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y elan librsvg2-bin fonts-liberation
+          elan toolchain install "$(cat lean-toolchain)"
+          expected="$(sed 's/.*:v//' lean-toolchain)"
+          lean --version | grep -F "version ${expected},"
+      - run: npm ci
+      - name: Check Lean, theorem dependencies, site data, and layouts
+        run: npm test
+      - name: Build the production website
+        run: |
+          JEKYLL_ENV=production npm run build
+          git diff --exit-code -- assets/argument-graphs _data/library.json assets/js/argument-graph.js cyberpunk-church-og.svg
+          test -s _site/index.html
+          test -s _site/research/index.html
+          test -s _site/argument-map/index.html

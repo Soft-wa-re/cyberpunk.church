@@ -4,12 +4,6 @@
 @import 'jekyll-theme-hacker';
 @import 'argument-graph';
 
-.home__map-link {
-  padding-top: 18px;
-  margin-top: 48px;
-  border-top: 1px dashed rgba(181, 232, 83, 0.32);
-}
-
 .home__section + .home__section {
   margin-top: 48px;
 }
@@ -19,11 +13,53 @@
 
   li {
     padding-left: 8px;
-    margin-bottom: 24px;
+    margin-bottom: 0.55em;
   }
-
-  h3 {
-    margin-bottom: 2px;
-  }
-
 }
+
+.library, .paper-copy, .research-links {
+  max-width: 76ch;
+  overflow-wrap: anywhere;
+
+  h2 { margin-top: 2em; }
+  .byline, small, nav, li span {
+    color: #b9b9b9;
+    font-size: 0.9em;
+  }
+}
+
+.library {
+  ol { padding-left: 2em; }
+  li { padding-left: 0.5em; margin: 0 0 2em; }
+  li::marker { color: #b5e853; }
+  h3, li p { margin: 0.25em 0; }
+}
+
+.research-links {
+  li { margin: 0 0 1em; }
+  li span { display: block; }
+}
+
+.paper-copy {
+  nav { margin-bottom: 1.6em; }
+  pre { overflow: auto; }
+  .proof {
+    border-bottom: 1px dashed rgba(181, 232, 83, 0.32);
+    summary { padding: 0.85em 0; cursor: pointer; }
+    summary span { color: #b5e853; display: inline-block; margin-right: 0.6em; }
+    summary:hover, summary:focus { color: #63c0f5; }
+    p { font-size: 0.9em; }
+    &:target { border-color: #63c0f5; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+  }
+}
+
+.paper-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 1.5em;
+  padding: 1em 0;
+  border-block: 1px dashed rgba(181, 232, 83, 0.32);
+}
+
+.argument-graph__source-list a { overflow-wrap: anywhere; }

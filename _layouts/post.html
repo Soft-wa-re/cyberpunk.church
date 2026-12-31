@@ -2,13 +2,33 @@
 layout: default
 ---
 
-<h1>{{ page.title }}</h1>
-
-<!-- <p class="view">by {{ page.author | default: site.author }}</p> -->
+<h1>{{ page.title | escape }}</h1>
 
 {{content}}
 
 {% if page.argument_graph %}
+  <p><a href="{{ '/research/' | relative_url }}#what-lean-checks">How to read the Lean proofs</a></p>
+  {% assign article_proofs = site.data.library.articles[page.argument_graph_view] %}
+  {% if article_proofs %}
+    <div class="paper-copy">
+      {% include proofs.html names=article_proofs %}
+    </div>
+  {% endif %}
+  {% capture readings %}
+    {% for pair in site.data.library.papers %}
+      {% assign paper = pair[1] %}
+      {% if paper.article_views contains page.argument_graph_view %}
+        {% include research-link.html paper=paper %}
+      {% endif %}
+    {% endfor %}
+  {% endcapture %}
+  {% assign readings = readings | strip %}
+  {% if readings != empty %}
+    <section class="research-links">
+      <h2><a href="{{ '/research/' | relative_url }}">Existing Research</a></h2>
+      <ul>{{ readings }}</ul>
+    </section>
+  {% endif %}
   {% include argument-graph.html graph_id=page.argument_graph view_id=page.argument_graph_view %}
 {% endif %}
 

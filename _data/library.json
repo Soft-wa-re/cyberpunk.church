@@ -1,0 +1,1820 @@
+{
+  "articles": {},
+  "topics": {
+    "Simulation and observer selection": [
+      "bostrom-2003",
+      "bostrom-kulczycki-2011",
+      "kipping-2020"
+    ],
+    "Computation and simulation": [
+      "bibeau-delisle-brassard-2021",
+      "schwitzgebel-2013",
+      "pieri-2021",
+      "wolpert-2025",
+      "baxter-2001"
+    ],
+    "Cosmology and multiplicity": [
+      "garriga-vilenkin-2001"
+    ],
+    "Mathematics, physics and realization": [
+      "tegmark-2007",
+      "chiribella-et-al-2011",
+      "pollock-et-al-2018",
+      "vidal-2008"
+    ],
+    "The branching universe": [
+      "wallace-2012",
+      "touil-2024",
+      "blume-kohout-zurek-2006",
+      "gell-mann-hartle-1998",
+      "vidal-2003",
+      "arrighi-dowek-2011",
+      "carroll-nellenback-2019"
+    ],
+    "Interstellar competition and simulation": [
+      "hanson-1998",
+      "hanson-et-al-2021",
+      "olson-2015",
+      "armstrong-sandberg-2013",
+      "sandberg-2018",
+      "fischer-avrashi-2024",
+      "tan-2026",
+      "naude-2023",
+      "howard-1966",
+      "lempert-popper-bankes-2003",
+      "peherstorfer-willcox-gunzburger-2018",
+      "barta-2024",
+      "saad-2025"
+    ]
+  },
+  "papers": {
+    "bostrom-2003": {
+      "year": 2003,
+      "view": "population-and-models",
+      "venue": "The Philosophical Quarterly 53(211), 243–255",
+      "url": "https://simulation-argument.com/simulation.pdf",
+      "topic": "Simulation and observer selection",
+      "title": "Are You Living in a Computer Simulation?",
+      "question": "How does a civilization count become an observer fraction?",
+      "note": "§IV, observer fractions. §V discusses the separate sampling premise.",
+      "id": "bostrom-2003",
+      "authors": [
+        "Nick Bostrom"
+      ],
+      "anchors": [
+        "simulation-argument",
+        "mostly-simulated"
+      ],
+      "status": "Partial formalization",
+      "proofs": [
+        "Research.originalCancellation",
+        "Research.uniformReplication",
+        "Research.shareComparison",
+        "Research.shareEquality",
+        "Research.differentialReplication",
+        "Research.equalWeightBridge",
+        "Research.averagedCounterexample"
+      ],
+      "article_views": [
+        "more-copies-are-not-more-probability",
+        "when-worlds-make-worlds",
+        "simulation-argument",
+        "population-and-models"
+      ],
+      "related": [
+        "bostrom-kulczycki-2011",
+        "kipping-2020",
+        "bibeau-delisle-brassard-2021"
+      ],
+      "focus": "common-population-estimate"
+    },
+    "bostrom-kulczycki-2011": {
+      "year": 2011,
+      "view": "population-and-models",
+      "venue": "Analysis 71(1), 54–61",
+      "url": "https://www.simulation-argument.com/patch.pdf",
+      "topic": "Simulation and observer selection",
+      "title": "A Patch for the Simulation Argument",
+      "question": "What changes when the civilizations making copies are smaller?",
+      "note": "Author PDF p. 2, two civilizations. Appendix pp. 5–7, first patch.",
+      "id": "bostrom-kulczycki-2011",
+      "authors": [
+        "Nick Bostrom",
+        "Marcin Kulczycki"
+      ],
+      "anchors": [
+        "simulation-argument",
+        "differential-multiplicity"
+      ],
+      "status": "Partial formalization",
+      "proofs": [
+        "Research.patchCounterexample",
+        "Research.patchLowerBound",
+        "Research.patchThreshold",
+        "Research.patchedDisjunction",
+        "Research.uniformReplication",
+        "Research.shareComparison",
+        "Research.shareEquality",
+        "Research.differentialReplication",
+        "Research.patchWitness",
+        "Research.equalWeightBridge",
+        "Research.averagedCounterexample"
+      ],
+      "article_views": [
+        "more-copies-are-not-more-probability",
+        "differential-multiplicity",
+        "simulation-argument",
+        "population-and-models"
+      ],
+      "related": [
+        "bostrom-2003",
+        "kipping-2020",
+        "bibeau-delisle-brassard-2021"
+      ],
+      "focus": "unequal-ancestors"
+    },
+    "kipping-2020": {
+      "year": 2020,
+      "view": "population-and-models",
+      "venue": "Universe 6(8), 109",
+      "url": "https://arxiv.org/abs/2008.12254v1",
+      "topic": "Simulation and observer selection",
+      "title": "A Bayesian Approach to the Simulation Argument",
+      "question": "How much weight should the simulation model itself receive?",
+      "note": "Equations 2 and 13–22. Existence evidence alone, equal prior odds.",
+      "id": "kipping-2020",
+      "authors": [
+        "David Kipping"
+      ],
+      "anchors": [
+        "simulation-argument",
+        "self-location"
+      ],
+      "status": "Partial formalization",
+      "proofs": [
+        "Research.equalPosterior",
+        "Research.kippingBase",
+        "Research.averageCeiling",
+        "Research.kippingGrowth",
+        "Research.posteriorCeiling",
+        "Research.posteriorWitness",
+        "Research.equalWeightBridge",
+        "Research.averagedCounterexample",
+        "Research.recursiveAverage",
+        "Research.averagedEfficiency"
+      ],
+      "article_views": [
+        "more-copies-are-not-more-probability",
+        "what-receives-measure",
+        "simulation-is-relational",
+        "simulation-argument",
+        "population-and-models"
+      ],
+      "related": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011",
+        "bibeau-delisle-brassard-2021"
+      ],
+      "focus": "finite-bayesian-ceiling"
+    },
+    "bibeau-delisle-brassard-2021": {
+      "year": 2021,
+      "view": "population-and-models",
+      "venue": "Proceedings of the Royal Society A 477, 20200658",
+      "url": "https://arxiv.org/abs/2008.09275v1",
+      "topic": "Computation and simulation",
+      "title": "Probability and consequences of living inside a computer simulation",
+      "question": "How does the cost of a simulated environment limit the population it can support?",
+      "note": "2020 preprint, equations 9, 11–16. Constant population ratio across levels.",
+      "id": "bibeau-delisle-brassard-2021",
+      "authors": [
+        "Alexandre Bibeau-Delisle",
+        "Gilles Brassard"
+      ],
+      "anchors": [
+        "abundant-compute",
+        "recursive-observer-reproduction",
+        "uneven-quantum-fidelity"
+      ],
+      "status": "Partial formalization",
+      "proofs": [
+        "Research.recursiveBound",
+        "Research.efficiencyBound",
+        "Research.recursiveAverage",
+        "Research.averagedEfficiency"
+      ],
+      "article_views": [
+        "when-worlds-make-worlds",
+        "differential-multiplicity",
+        "simulation-argument",
+        "the-island-universe",
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "interstellar-competition"
+      ],
+      "related": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011",
+        "kipping-2020"
+      ],
+      "focus": "finite-descendant-share"
+    },
+    "schwitzgebel-2013": {
+      "year": 2013,
+      "view": "history-and-work",
+      "venue": "The Splintered Mind · Essay, 15 November",
+      "url": "https://schwitzsplinters.blogspot.com/2013/11/skepticism-godzilla-and-artificial.html",
+      "topic": "Computation and simulation",
+      "title": "Skepticism, Godzilla, and the Artificial Computerized Many-Branching You",
+      "question": "When does reusing a snapshot save work?",
+      "note": "15 November, root simulation and snapshot example. The work equations are ours.",
+      "id": "schwitzgebel-2013",
+      "authors": [
+        "Eric Schwitzgebel"
+      ],
+      "anchors": [
+        "observer-history-measure",
+        "simulation-relational"
+      ],
+      "status": "Our mathematical model",
+      "proofs": [
+        "Research.checkpointCriterion",
+        "Research.checkpointBudget",
+        "Research.separatingBudget",
+        "Research.divergentContinuations"
+      ],
+      "article_views": [
+        "what-receives-measure",
+        "continued-coherence",
+        "simulation-is-relational",
+        "when-worlds-make-worlds",
+        "the-architecture-of-many-worlds"
+      ],
+      "related": [
+        "pieri-2021",
+        "wolpert-2025",
+        "garriga-vilenkin-2001"
+      ],
+      "focus": "checkpoint-savings"
+    },
+    "pieri-2021": {
+      "year": 2021,
+      "view": "history-and-work",
+      "venue": "Manuscript · 15 May",
+      "url": "https://philpapers.org/archive/PIETSA-6.pdf",
+      "topic": "Computation and simulation",
+      "title": "The Simplicity Assumption and Some Implications of the Simulation Argument for our Civilization",
+      "question": "Do cheaper simulations run more often?",
+      "note": "15 May manuscript, §2, equations 2, 4 and 5. The allocation model is heuristic.",
+      "id": "pieri-2021",
+      "authors": [
+        "Lorenzo Pieri"
+      ],
+      "anchors": [
+        "description-execution-distinction",
+        "simulation-replication-advantage"
+      ],
+      "status": "Restricted formalization",
+      "proofs": [
+        "Research.weakSimplicity"
+      ],
+      "article_views": [
+        "when-worlds-make-worlds",
+        "world-priors-and-execution",
+        "history-and-work",
+        "the-island-universe",
+        "in-defense-of-simulating-with-quantum-mechanics"
+      ],
+      "related": [
+        "schwitzgebel-2013",
+        "wolpert-2025",
+        "garriga-vilenkin-2001"
+      ],
+      "focus": "cost-frequency-premise"
+    },
+    "wolpert-2025": {
+      "year": 2025,
+      "view": "history-and-work",
+      "venue": "Journal of Physics: Complexity 6, 045010",
+      "url": "https://arxiv.org/abs/2404.16050v5",
+      "topic": "Computation and simulation",
+      "title": "What computer science has to say about the simulation hypothesis",
+      "question": "Could a universe run a simulation of itself?",
+      "note": "Journal DOI 10.1088/2632-072X/ae1e50. Revised 2026 preprint, Implications of computer science theory for the simulation hypothesis, §4 and Appendix B. No Lean translation here.",
+      "id": "wolpert-2025",
+      "authors": [
+        "David H. Wolpert"
+      ],
+      "anchors": [
+        "simulation-relational",
+        "world-reproduction"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "simulation-is-relational",
+        "when-worlds-make-worlds",
+        "the-architecture-of-many-worlds"
+      ],
+      "related": [
+        "schwitzgebel-2013",
+        "pieri-2021",
+        "garriga-vilenkin-2001"
+      ],
+      "focus": "self-simulation-prerequisites"
+    },
+    "garriga-vilenkin-2001": {
+      "year": 2001,
+      "view": "history-and-work",
+      "venue": "Physical Review D 64, 043511",
+      "url": "https://arxiv.org/abs/gr-qc/0102010v2",
+      "topic": "Cosmology and multiplicity",
+      "title": "Many worlds in one",
+      "question": "Which histories must repeat across space?",
+      "note": "Sections II–IV. We isolate counting consequences from cosmological and probabilistic premises.",
+      "id": "garriga-vilenkin-2001",
+      "authors": [
+        "Jaume Garriga",
+        "Alexander Vilenkin"
+      ],
+      "anchors": [
+        "observer-multiplicity",
+        "continued-coherence"
+      ],
+      "status": "Restricted formalization",
+      "proofs": [
+        "Research.repeatedPast",
+        "Research.somePastRecurs",
+        "Research.uniqueFirstPast",
+        "Research.divergentContinuations"
+      ],
+      "article_views": [
+        "more-copies-are-not-more-probability",
+        "continued-coherence",
+        "history-and-work"
+      ],
+      "related": [
+        "schwitzgebel-2013",
+        "pieri-2021",
+        "wolpert-2025"
+      ],
+      "focus": "repeating-pasts"
+    },
+    "baxter-2001": {
+      "year": 2001,
+      "view": "the-island-universe",
+      "venue": "Journal of the British Interplanetary Society 54, 210–216",
+      "url": "https://bis-space.com/shop/product/the-planetarium-hypothesis-a-resolution-of-the-fermi-paradox/",
+      "topic": "Computation and simulation",
+      "title": "The Planetarium Hypothesis: A Resolution of the Fermi Paradox",
+      "question": "Could spreading out strain a simulation that makes the sky look empty?",
+      "note": "Review based on the publisher’s abstract.",
+      "id": "baxter-2001",
+      "authors": [
+        "Stephen Baxter"
+      ],
+      "anchors": [
+        "baxter-planetarium"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "the-island-universe"
+      ],
+      "related": [],
+      "focus": "baxter-planetarium"
+    },
+    "tegmark-2007": {
+      "year": 2007,
+      "view": "simulation-is-relational",
+      "venue": "arXiv · version 2",
+      "url": "https://arxiv.org/abs/0704.0646",
+      "topic": "Mathematics, physics and realization",
+      "title": "The Mathematical Universe",
+      "question": "Could physical existence consist in being a mathematical structure?",
+      "note": "The external reality argument and the proposal of self-aware substructures.",
+      "id": "tegmark-2007",
+      "authors": [
+        "Max Tegmark"
+      ],
+      "anchors": [
+        "mathematical-universe"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "simulation-is-relational"
+      ],
+      "related": [],
+      "focus": "mathematical-universe"
+    },
+    "chiribella-et-al-2011": {
+      "year": 2011,
+      "view": "the-architecture-of-many-worlds",
+      "venue": "arXiv · version 3",
+      "url": "https://arxiv.org/abs/1011.6451",
+      "topic": "Mathematics, physics and realization",
+      "title": "Informational derivation of Quantum Theory",
+      "question": "Which operational assumptions recover quantum structure?",
+      "note": "The reconstruction uses a particular set of axioms, including purification.",
+      "id": "chiribella-et-al-2011",
+      "authors": [
+        "G. Chiribella",
+        "G. M. D’Ariano",
+        "P. Perinotti"
+      ],
+      "anchors": [
+        "quantum-reconstruction"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-architecture-of-many-worlds"
+      ],
+      "related": [],
+      "focus": "quantum-reconstruction"
+    },
+    "pollock-et-al-2018": {
+      "year": 2018,
+      "view": "in-defense-of-simulating-with-quantum-mechanics",
+      "venue": "arXiv · 1801.09811",
+      "url": "https://arxiv.org/abs/1801.09811",
+      "topic": "Mathematics, physics and realization",
+      "title": "Operational Markov condition for quantum processes",
+      "question": "When can an intervention reveal memory of earlier interactions?",
+      "note": "Operational test for memory in a quantum process.",
+      "id": "pollock-et-al-2018",
+      "authors": [
+        "Felix A. Pollock",
+        "César Rodríguez-Rosario",
+        "Thomas Frauenheim",
+        "Mauro Paternostro",
+        "Kavan Modi"
+      ],
+      "anchors": [
+        "intervention-memory"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-island-universe",
+        "in-defense-of-simulating-with-quantum-mechanics"
+      ],
+      "related": [],
+      "focus": "intervention-memory"
+    },
+    "vidal-2008": {
+      "year": 2008,
+      "view": "when-worlds-make-worlds",
+      "venue": "arXiv · 0803.1087",
+      "url": "https://arxiv.org/abs/0803.1087",
+      "topic": "Mathematics, physics and realization",
+      "title": "The Future of Scientific Simulations: from Artificial Life to Artificial Cosmogenesis",
+      "question": "What would turn a simulation of cosmic evolution into a new universe?",
+      "note": "Speculative philosophical proposals concerning intelligent participation in cosmogenesis.",
+      "id": "vidal-2008",
+      "authors": [
+        "Clément Vidal"
+      ],
+      "anchors": [
+        "artificial-cosmogenesis"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "when-worlds-make-worlds"
+      ],
+      "related": [],
+      "focus": "artificial-cosmogenesis"
+    },
+    "wallace-2012": {
+      "year": 2012,
+      "view": "branching-universe",
+      "venue": "Oxford University Press · Chapter 2, The Emergence of Multiplicity",
+      "url": "https://academic.oup.com/book/25622/chapter-abstract/193004385",
+      "topic": "The branching universe",
+      "title": "The Emergent Multiverse",
+      "question": "Can large-scale histories emerge from a single dynamical law?",
+      "note": "Chapter 2, publisher’s synopsis. Interpretive framework.",
+      "id": "wallace-2012",
+      "authors": [
+        "David Wallace"
+      ],
+      "anchors": [
+        "emergent-branches"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-architecture-of-many-worlds",
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "branching-universe"
+      ],
+      "related": [
+        "touil-2024",
+        "blume-kohout-zurek-2006",
+        "gell-mann-hartle-1998",
+        "vidal-2003",
+        "arrighi-dowek-2011",
+        "carroll-nellenback-2019"
+      ],
+      "focus": "emergent-branches"
+    },
+    "touil-2024": {
+      "year": 2024,
+      "view": "branching-universe",
+      "venue": "Quantum 8, 1494 · 10 October",
+      "url": "https://quantum-journal.org/papers/q-2024-10-10-1494/",
+      "topic": "The branching universe",
+      "title": "Branching States as The Emergent Structure of a Quantum Universe",
+      "question": "Which correlations constrain a state to lie near branching form?",
+      "note": "Theorem around Eq. (11), arXiv:2208.05497. The global state is pure.",
+      "id": "touil-2024",
+      "authors": [
+        "Akram Touil",
+        "Fabio Anza",
+        "Sebastian Deffner",
+        "James P. Crutchfield"
+      ],
+      "anchors": [
+        "emergent-branches"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "the-architecture-of-many-worlds",
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "branching-universe"
+      ],
+      "related": [
+        "wallace-2012",
+        "blume-kohout-zurek-2006",
+        "gell-mann-hartle-1998",
+        "vidal-2003",
+        "arrighi-dowek-2011",
+        "carroll-nellenback-2019"
+      ],
+      "focus": "emergent-branches"
+    },
+    "blume-kohout-zurek-2006": {
+      "year": 2006,
+      "view": "branching-universe",
+      "venue": "Physical Review A 73, 062310",
+      "url": "https://arxiv.org/abs/quant-ph/0505031",
+      "topic": "The branching universe",
+      "title": "Quantum Darwinism: Entanglement, Branches, and the Emergent Classicality of Redundantly Stored Quantum Information",
+      "question": "How many fragments independently carry the same information?",
+      "note": "The random and singly branching ensembles. Our decoder requires perfect recovery.",
+      "id": "blume-kohout-zurek-2006",
+      "authors": [
+        "Robin Blume-Kohout",
+        "Wojciech H. Zurek"
+      ],
+      "anchors": [
+        "fragment-records"
+      ],
+      "status": "Our mathematical model",
+      "proofs": [
+        "Research.productRecordCriterion",
+        "Research.residualInterference",
+        "Research.fragmentCapacity",
+        "Research.redundancyFront"
+      ],
+      "article_views": [
+        "the-architecture-of-many-worlds",
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "branching-universe"
+      ],
+      "related": [
+        "wallace-2012",
+        "touil-2024",
+        "gell-mann-hartle-1998",
+        "vidal-2003",
+        "arrighi-dowek-2011",
+        "carroll-nellenback-2019"
+      ],
+      "focus": "fragment-records"
+    },
+    "gell-mann-hartle-1998": {
+      "year": 1998,
+      "view": "branching-universe",
+      "venue": "Fourth Drexel Conference proceedings · preprint 1995",
+      "url": "https://arxiv.org/abs/gr-qc/9509054",
+      "topic": "The branching universe",
+      "title": "Strong Decoherence",
+      "question": "When does a later description preserve records of an earlier alternative?",
+      "note": "Conditions (1) and (2) in the abstract concern allowable extensions and persistence of records.",
+      "id": "gell-mann-hartle-1998",
+      "authors": [
+        "Murray Gell-Mann",
+        "James B. Hartle"
+      ],
+      "anchors": [
+        "phase-memory"
+      ],
+      "status": "Our mathematical model",
+      "proofs": [
+        "Research.reversibleSplitter",
+        "Research.phaseWitness",
+        "Research.survivingRecord"
+      ],
+      "article_views": [
+        "the-architecture-of-many-worlds",
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "branching-universe"
+      ],
+      "related": [
+        "wallace-2012",
+        "touil-2024",
+        "blume-kohout-zurek-2006",
+        "vidal-2003",
+        "arrighi-dowek-2011",
+        "carroll-nellenback-2019"
+      ],
+      "focus": "phase-memory"
+    },
+    "vidal-2003": {
+      "year": 2003,
+      "view": "branching-universe",
+      "venue": "Physical Review Letters 91, 147902",
+      "url": "https://arxiv.org/abs/quant-ph/0301063",
+      "topic": "The branching universe",
+      "title": "Efficient Classical Simulation of Slightly Entangled Quantum Computations",
+      "question": "What makes a quantum evolution cheap to represent classically?",
+      "note": "Preprint Eq. (4), Lemmas 1–2 and Theorem 1. The bound concerns a whole computation.",
+      "id": "vidal-2003",
+      "authors": [
+        "Guifré Vidal"
+      ],
+      "anchors": [
+        "work-without-measure"
+      ],
+      "status": "Our mathematical model",
+      "proofs": [
+        "Research.signObstruction"
+      ],
+      "article_views": [
+        "when-worlds-make-worlds",
+        "branching-universe"
+      ],
+      "related": [
+        "wallace-2012",
+        "touil-2024",
+        "blume-kohout-zurek-2006",
+        "gell-mann-hartle-1998",
+        "arrighi-dowek-2011",
+        "carroll-nellenback-2019"
+      ],
+      "focus": "coefficient-sign"
+    },
+    "arrighi-dowek-2011": {
+      "year": 2011,
+      "view": "branching-universe",
+      "venue": "arXiv:1102.1612",
+      "url": "https://arxiv.org/abs/1102.1612",
+      "topic": "The branching universe",
+      "title": "The physical Church-Turing thesis and the principles of quantum theory",
+      "question": "How far can locally stored information travel in a fixed time?",
+      "note": "§2, Gandy’s conditions, and the quantum generalization. We isolate the propagation premise.",
+      "id": "arrighi-dowek-2011",
+      "authors": [
+        "Pablo Arrighi",
+        "Gilles Dowek"
+      ],
+      "anchors": [
+        "island-factorization"
+      ],
+      "status": "Our mathematical model",
+      "proofs": [
+        "Research.propagationCone",
+        "Research.shiftBoundary",
+        "Research.recordFront",
+        "Research.redundancyFront"
+      ],
+      "article_views": [
+        "the-island-universe",
+        "branching-universe"
+      ],
+      "related": [
+        "wallace-2012",
+        "touil-2024",
+        "blume-kohout-zurek-2006",
+        "gell-mann-hartle-1998",
+        "vidal-2003",
+        "carroll-nellenback-2019"
+      ],
+      "focus": "record-cone"
+    },
+    "carroll-nellenback-2019": {
+      "year": 2019,
+      "view": "branching-universe",
+      "venue": "The Astronomical Journal 158, 117",
+      "url": "https://arxiv.org/abs/1902.04450",
+      "topic": "The branching universe",
+      "title": "The Fermi Paradox and the Aurora Effect: Exo-civilization Settlement, Expansion and Steady States",
+      "question": "Can an inhabited galaxy leave some systems unvisited?",
+      "note": "Finite settlement lifetimes and partial occupancy in the steady-state model.",
+      "id": "carroll-nellenback-2019",
+      "authors": [
+        "Jonathan Carroll-Nellenback",
+        "Adam Frank",
+        "Jason Wright",
+        "Caleb Scharf"
+      ],
+      "anchors": [
+        "fermi-question"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "branching-universe",
+        "interstellar-competition"
+      ],
+      "related": [
+        "wallace-2012",
+        "touil-2024",
+        "blume-kohout-zurek-2006",
+        "gell-mann-hartle-1998",
+        "vidal-2003",
+        "arrighi-dowek-2011"
+      ],
+      "focus": "historical-substitution"
+    },
+    "hanson-1998": {
+      "year": 1998,
+      "view": "interstellar-competition",
+      "venue": "Working paper · 1 July",
+      "url": "https://hanson.gmu.edu/filluniv.pdf",
+      "topic": "Interstellar competition and simulation",
+      "title": "Burning the Cosmic Commons: Evolutionary Strategies for Interstellar Colonization",
+      "question": "Which strategies propagate at a frontier with delayed coordination?",
+      "note": "The model selects for strategies that propagate along a frontier of resource sites under specific travel and resource assumptions.",
+      "id": "hanson-1998",
+      "authors": [
+        "Robin Hanson"
+      ],
+      "anchors": [
+        "fermi-question",
+        "historical-substitution"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "branching-universe",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "frontier-selection"
+    },
+    "hanson-et-al-2021": {
+      "year": 2021,
+      "view": "interstellar-competition",
+      "venue": "The Astrophysical Journal 922(2), 182",
+      "url": "https://arxiv.org/abs/2102.01522",
+      "topic": "Interstellar competition and simulation",
+      "title": "If Loud Aliens Explain Human Earliness, Quiet Aliens Are Also Rare",
+      "question": "How could expanding domains set a deadline for independent origins?",
+      "note": "A hard-steps birth model and a visible expanding frontier condition where and when independent civilizations emerge.",
+      "id": "hanson-et-al-2021",
+      "authors": [
+        "Robin D. Hanson",
+        "Daniel Martin",
+        "Calvin McCarter",
+        "Jonathan Paulson"
+      ],
+      "anchors": [
+        "fermi-question",
+        "historical-substitution",
+        "matching-histories"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "branching-universe",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "grabby-origin-deadline"
+    },
+    "olson-2015": {
+      "year": 2015,
+      "view": "interstellar-competition",
+      "venue": "Classical and Quantum Gravity 32, 215025",
+      "url": "https://arxiv.org/abs/1411.4359",
+      "topic": "Interstellar competition and simulation",
+      "title": "Homogeneous cosmology with aggressively expanding civilizations",
+      "question": "How do competing fronts change the unoccupied volume?",
+      "note": "The phase-transition analogy gives domain coverage, competition and visibility within a homogeneous cosmology.",
+      "id": "olson-2015",
+      "authors": [
+        "S. Jay Olson"
+      ],
+      "anchors": [
+        "fermi-question",
+        "historical-substitution"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "branching-universe",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "cosmic-expansion-fronts"
+    },
+    "armstrong-sandberg-2013": {
+      "year": 2013,
+      "view": "interstellar-competition",
+      "venue": "Acta Astronautica 89, 1–13",
+      "url": "https://doi.org/10.1016/j.actaastro.2013.04.002",
+      "topic": "Interstellar competition and simulation",
+      "title": "Eternity in six hours: Intergalactic spreading of intelligent life and sharpening the Fermi paradox",
+      "question": "What would autonomous off-world industry change about the scale of expansion?",
+      "note": "An exploratory engineering study of intergalactic expansion if probes can bootstrap local industry.",
+      "id": "armstrong-sandberg-2013",
+      "authors": [
+        "Stuart Armstrong",
+        "Anders Sandberg"
+      ],
+      "anchors": [
+        "fermi-question",
+        "historical-substitution"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "branching-universe",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "autonomous-expansion"
+    },
+    "sandberg-2018": {
+      "year": 2018,
+      "view": "interstellar-competition",
+      "venue": "Future of Humanity Institute · Technical report",
+      "url": "https://www.fhi.ox.ac.uk/wp-content/uploads/space-races-settling.pdf",
+      "topic": "Interstellar competition and simulation",
+      "title": "Space races: settling the universe fast",
+      "question": "When can waiting for resources improve a group's eventual reach?",
+      "note": "The resource model includes a transparent race between groups and a tradeoff between early departure and resource accumulation.",
+      "id": "sandberg-2018",
+      "authors": [
+        "Anders Sandberg"
+      ],
+      "anchors": [
+        "fermi-question",
+        "historical-substitution"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "branching-universe",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "expansion-race-resources"
+    },
+    "fischer-avrashi-2024": {
+      "year": 2024,
+      "view": "interstellar-competition",
+      "venue": "International Journal of Astrobiology 23, e21",
+      "url": "https://doi.org/10.1017/S1473550424000144",
+      "topic": "Interstellar competition and simulation",
+      "title": "Identifying optimal decision-making strategies and determining effective messaging to maximize the expected outcomes of potential human–extraterrestrial encounters",
+      "question": "How much can a small game say about an uncertain encounter?",
+      "note": "The authors compare decision rules in two-by-two games with assumptions about strategic similarity.",
+      "id": "fischer-avrashi-2024",
+      "authors": [
+        "Ilan Fischer",
+        "Shacked Avrashi"
+      ],
+      "anchors": [
+        "fermi-question",
+        "worlds-as-history-search"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "worlds-as-history-search",
+        "where-is-everybody",
+        "the-architecture-of-many-worlds",
+        "branching-universe",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "contact-game-models"
+    },
+    "tan-2026": {
+      "year": 2026,
+      "view": "interstellar-competition",
+      "venue": "Zenodo · Preprint, 19 September",
+      "url": "https://zenodo.org/records/22843502",
+      "topic": "Interstellar competition and simulation",
+      "title": "Strategic Temporal Opacity in Interstellar Interaction: Light-Speed Delay, Outdated Beliefs and Asynchronous Action in a Bayesian Game",
+      "question": "How much can a light-delayed signal still tell us about the sender?",
+      "note": "A two-state Markov model derives how predictive information about an interlocutor decays with the age of a signal.",
+      "id": "tan-2026",
+      "authors": [
+        "Kwan Hong Tan"
+      ],
+      "anchors": [
+        "fermi-question",
+        "worlds-as-history-search"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "worlds-as-history-search",
+        "where-is-everybody",
+        "the-architecture-of-many-worlds",
+        "branching-universe",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "stale-contact-evidence"
+    },
+    "naude-2023": {
+      "year": 2023,
+      "view": "interstellar-competition",
+      "venue": "IZA Discussion Paper No. 15924",
+      "url": "https://docs.iza.org/dp15924.pdf",
+      "topic": "Interstellar competition and simulation",
+      "title": "Extraterrestrial Artificial Intelligence: The Final Existential Risk?",
+      "question": "What changes if interacting with an expansionist civilization has existential stakes?",
+      "note": "A speculative working paper linking postbiological expansion to existential stakes in possible encounters.",
+      "id": "naude-2023",
+      "authors": [
+        "Wim Naudé"
+      ],
+      "anchors": [
+        "capability-risk",
+        "fermi-question"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "what-is-an-ai-nursery",
+        "why-here-why-now",
+        "are-we-building-ai-nurseries",
+        "is-our-world-nursery-shaped",
+        "how-would-we-keep-score",
+        "branching-universe",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "extraterrestrial-ai-stakes"
+    },
+    "howard-1966": {
+      "year": 1966,
+      "view": "interstellar-competition",
+      "venue": "IEEE Transactions on Systems Science and Cybernetics 2(1), 22–26",
+      "url": "https://doi.org/10.1109/TSSC.1966.300074",
+      "topic": "Interstellar competition and simulation",
+      "title": "Information Value Theory",
+      "question": "When would a decision maker pay for a better forecast?",
+      "note": "Information is valued by its effect on decisions and their consequences under uncertainty.",
+      "id": "howard-1966",
+      "authors": [
+        "Ronald A. Howard"
+      ],
+      "anchors": [
+        "worlds-as-history-search",
+        "uneven-quantum-fidelity"
+      ],
+      "status": "Our mathematical model",
+      "proofs": [
+        "Research.binaryRefinementGain_eq",
+        "Research.binaryRefinementWorthwhile"
+      ],
+      "article_views": [
+        "worlds-as-history-search",
+        "the-island-universe",
+        "the-architecture-of-many-worlds",
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "forecast-decision-value"
+    },
+    "lempert-popper-bankes-2003": {
+      "year": 2003,
+      "view": "interstellar-competition",
+      "venue": "RAND · MR-1626-RPC",
+      "url": "https://www.rand.org/pubs/monograph_reports/MR1626.html",
+      "topic": "Interstellar competition and simulation",
+      "title": "Shaping the Next One Hundred Years: New Methods for Quantitative, Long-Term Policy Analysis",
+      "question": "Can an ensemble guide a decision without identifying the actual future?",
+      "note": "Robust decision making compares strategies across plausible futures under deep uncertainty.",
+      "id": "lempert-popper-bankes-2003",
+      "authors": [
+        "Robert J. Lempert",
+        "Steven W. Popper",
+        "Steven C. Bankes"
+      ],
+      "anchors": [
+        "worlds-as-history-search"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "worlds-as-history-search",
+        "the-architecture-of-many-worlds",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "robust-policy-comparisons"
+    },
+    "peherstorfer-willcox-gunzburger-2018": {
+      "year": 2018,
+      "view": "interstellar-competition",
+      "venue": "SIAM Review 60(3), 550–591",
+      "url": "https://doi.org/10.1137/16M1082469",
+      "topic": "Interstellar competition and simulation",
+      "title": "Survey of Multifidelity Methods in Uncertainty Propagation, Inference, and Optimization",
+      "question": "When can inexpensive surrogates carry most of the modeling work?",
+      "note": "The surveyed methods combine models of differing cost and fidelity for a specified output.",
+      "id": "peherstorfer-willcox-gunzburger-2018",
+      "authors": [
+        "Benjamin Peherstorfer",
+        "Karen Willcox",
+        "Max Gunzburger"
+      ],
+      "anchors": [
+        "worlds-as-history-search",
+        "uneven-quantum-fidelity"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "worlds-as-history-search",
+        "the-island-universe",
+        "the-architecture-of-many-worlds",
+        "in-defense-of-simulating-with-quantum-mechanics",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "barta-2024",
+        "saad-2025"
+      ],
+      "focus": "forecast-fidelity"
+    },
+    "barta-2024": {
+      "year": 2024,
+      "view": "interstellar-competition",
+      "venue": "Manuscript · PhilPapers",
+      "url": "https://philpapers.org/rec/BARTGA-19",
+      "topic": "Interstellar competition and simulation",
+      "title": "The Grabby Alien Observer Paradox: An Anthropic Dilemma regarding the Grabby Alien Hypothesis",
+      "question": "Does a universe dominated by expanding domains also have to be dominated by observers who see them?",
+      "note": "The observer paradox and its proposed simulation response depend on how observers are counted and sampled.",
+      "id": "barta-2024",
+      "authors": [
+        "Walter Barta"
+      ],
+      "anchors": [
+        "fermi-question",
+        "matching-histories"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "branching-universe",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "saad-2025"
+      ],
+      "focus": "competition-observer-gap"
+    },
+    "saad-2025": {
+      "year": 2025,
+      "view": "interstellar-competition",
+      "venue": "Draft first posted in 2025 · Forthcoming in The Blackwell Companion to Philosophy and the Multiverse",
+      "url": "https://philarchive.org/rec/SAACEA",
+      "topic": "Interstellar competition and simulation",
+      "title": "Cosmic Earliness and Large-World Hypotheses",
+      "question": "Could an expansionist civilization's replays explain apparent earliness?",
+      "note": "Section 4.3 considers ancestor simulations run by a grabby civilization as a possible explanation for apparent cosmic earliness.",
+      "id": "saad-2025",
+      "authors": [
+        "Bradford Saad"
+      ],
+      "anchors": [
+        "fermi-question",
+        "matching-histories"
+      ],
+      "status": "Reviewed · No Lean proof",
+      "proofs": [],
+      "article_views": [
+        "where-is-everybody",
+        "branching-universe",
+        "interstellar-competition"
+      ],
+      "related": [
+        "hanson-1998",
+        "hanson-et-al-2021",
+        "olson-2015",
+        "armstrong-sandberg-2013",
+        "sandberg-2018",
+        "fischer-avrashi-2024",
+        "tan-2026",
+        "naude-2023",
+        "howard-1966",
+        "lempert-popper-bankes-2003",
+        "peherstorfer-willcox-gunzburger-2018",
+        "barta-2024"
+      ],
+      "focus": "earliness-and-replay"
+    }
+  },
+  "proofs": {
+    "Research.uniformReplication": {
+      "code": "/-- Graph node `neutral-multiplicity`, uniform scaling clause only.\nThe algebraic identity holds even without the measure interpretation. -/\ntheorem uniformReplication (part total factor : Rat) (positive : 0 < factor) :\n    share (part * factor) (total * factor) = share part total := by\n  unfold share\n  rw [Rat.div_def, Rat.inv_mul_rev, ← Rat.mul_assoc, Rat.mul_assoc part factor,\n      Rat.mul_inv_cancel factor (Rat.ne_of_gt positive), Rat.mul_one, Rat.div_def]",
+      "file": "Research/Multiplicity.lean",
+      "summary": "Explain why uniform replication preserves a share",
+      "name": "Research.uniformReplication",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "two-class-replication",
+      "papers": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.shareComparison": {
+      "code": "/-- Compare two shares by cross multiplying their parts and complements. -/\ntheorem shareComparison (s b t c : Rat) (hs : 0 < s + b) (ht : 0 < t + c) :\n    share s (s + b) < share t (t + c) ↔ s * c < t * b := by\n  unfold share\n  rw [Rat.lt_div_iff ht, Rat.div_def, Rat.mul_assoc, Rat.mul_comm (s + b)⁻¹,\n      ← Rat.mul_assoc, ← Rat.div_def, Rat.div_lt_iff hs]\n  grind",
+      "file": "Research/Multiplicity.lean",
+      "summary": "Compare shares using each class and its complement",
+      "name": "Research.shareComparison",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "two-class-replication",
+      "papers": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.shareEquality": {
+      "code": "/-- Shares agree exactly when their part and complement cross products agree. -/\ntheorem shareEquality (s b t c : Rat) (hs : 0 < s + b) (ht : 0 < t + c) :\n    share s (s + b) = share t (t + c) ↔ s * c = t * b := by\n  have up := shareComparison s b t c hs ht\n  have down := shareComparison t c s b ht hs\n  grind",
+      "file": "Research/Multiplicity.lean",
+      "summary": "Characterize when two class shares are equal",
+      "name": "Research.shareEquality",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "two-class-replication",
+      "papers": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.differentialReplication": {
+      "code": "/-- Two positive classes. Holding weights per copy fixed, the first gains share\nexactly when its replication factor is greater. -/\ntheorem differentialReplication (s b x y : Rat)\n    (hs : 0 < s) (hb : 0 < b) (hx : 0 < x) (hy : 0 < y) :\n    share s (s + b) < share (s*x) (s*x + b*y) ↔ y < x := by\n  have := Rat.mul_pos hs hx\n  have := Rat.mul_pos hb hy\n  rw [shareComparison _ _ _ _ (by grind) (by grind)]\n  rw [← Rat.mul_lt_mul_left (Rat.mul_pos hs hb) (a := y) (b := x)]\n  grind",
+      "file": "Research/Multiplicity.lean",
+      "summary": "Determine which class gains share",
+      "name": "Research.differentialReplication",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "two-class-replication",
+      "papers": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.originalCancellation": {
+      "code": "/-- Algebra of the original formula, without endorsing its common weight. -/\ntheorem originalCancellation (p runs h : Rat) (hh : 0 < h) :\n    originalFraction p runs h = share (p*runs) (p*runs + 1) := by\n  unfold originalFraction\n  simpa only [Rat.add_mul, Rat.one_mul] using uniformReplication (p*runs) (p*runs+1) h hh",
+      "file": "Research/Simulation.lean",
+      "summary": "Cancel a common ancestral population",
+      "name": "Research.originalCancellation",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "common-population-estimate",
+      "papers": [
+        "bostrom-2003"
+      ]
+    },
+    "Research.patchCounterexample": {
+      "code": "/-- Bostrom & Kulczycki (2011), p. 2 of author PDF. One producer of size X,\none nonproducer of size 3X. Common h in the old estimate cancels for any h > 0. -/\ntheorem patchCounterexample (runs x h : Rat) (hn : 0 < runs) (hx : 0 < x) (hh : 0 < h) :\n    share (runs*x) (runs*x + (3*x + x)) < originalFraction (1/2) runs h := by\n  have twice : (1/2 : Rat)*runs*2 = runs := by\n    rw [Rat.mul_comm _ runs, Rat.mul_assoc, Rat.div_mul_cancel (by decide), Rat.mul_one]\n  rw [originalCancellation _ _ _ hh, ← uniformReplication (1/2*runs) _ 2 (by decide),\n      Rat.add_mul, twice, Rat.one_mul, shareComparison]\n  · have := Rat.mul_pos hn hx\n    grind\n  · have := Rat.mul_pos hn hx\n    grind\n  · grind",
+      "file": "Research/Simulation.lean",
+      "summary": "Show why the original estimate is too high",
+      "name": "Research.patchCounterexample",
+      "kind": "publishedCounterexample",
+      "label": "Authors’ counterexample",
+      "claim": "unequal-ancestors",
+      "papers": [
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.patchLowerBound": {
+      "code": "/-- Appendix, step 2. The s producers each make at least N full copies,\nso the aggregate simulated population S is at least N*s*Hs. -/\ntheorem patchLowerBound (s n N Hs Hn S : Rat)\n    (hs : 0 < s) (hn : 0 ≤ n) (hN : 0 < N) (hp : 0 < Hs) (hq : 0 ≤ Hn)\n    (copies : N*s*Hs ≤ S) :\n    share (N*s*Hs) (N*s*Hs + (n*Hn + s*Hs)) ≤ share S (S + (n*Hn + s*Hs)) := by\n  have := Rat.mul_pos (Rat.mul_pos hN hs) hp\n  have := Rat.mul_nonneg hn hq\n  have := Rat.mul_pos hs hp\n  rw [← Rat.not_lt, shareComparison _ _ _ _ (by grind) (by grind), Rat.not_lt]\n  exact Rat.mul_le_mul_of_nonneg_right copies (by grind)",
+      "file": "Research/Simulation.lean",
+      "summary": "Bound the share from below",
+      "name": "Research.patchLowerBound",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "patched-fractions",
+      "papers": [
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.patchThreshold": {
+      "code": "/-- First patch, appendix step 3, in counts. The population disparity\nassumption is Hn/Hs ≤ N/1000000 with positive Hs, written without division. -/\ntheorem patchThreshold (s n N Hs Hn S : Rat)\n    (hs : 0 < s) (hn : 0 ≤ n) (hN : 9900 < N) (hp : 0 < Hs) (hq : 0 ≤ Hn)\n    (copies : N*s*Hs ≤ S) (gap : 1000000*Hn ≤ N*Hs)\n    (low : share S (S + (n*Hn + s*Hs)) < 99/100) : 10000*s < n := by\n  have pos : 0 < N := by grind\n  have lower := patchLowerBound s n N Hs Hn S hs hn pos hp hq copies\n  have few : share (N*s*Hs) (N*s*Hs + (n*Hn + s*Hs)) < 99/100 := by grind\n  have := Rat.mul_pos hs hp\n  have := Rat.mul_pos (Rat.mul_pos pos hs) hp\n  have := Rat.mul_nonneg hn hq\n  rw [share, Rat.lt_div_iff (by decide), Rat.div_def, Rat.mul_assoc,\n      Rat.mul_comm _ (100 : Rat), ← Rat.mul_assoc, ← Rat.div_def,\n      Rat.div_lt_iff (by grind)] at few\n  apply Classical.byContradiction\n  intro h\n  have bound := Rat.mul_le_mul_of_nonneg_right (Rat.not_lt.mp h) hq\n  have limit := Rat.mul_le_mul_of_nonneg_left gap (Rat.le_of_lt hs)\n  have large := Rat.mul_lt_mul_of_pos_right hN (Rat.mul_pos hs hp)\n  grind",
+      "file": "Research/Simulation.lean",
+      "summary": "Derive the 10,000 to one threshold",
+      "name": "Research.patchThreshold",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "patched-fractions",
+      "papers": [
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.patchedDisjunction": {
+      "code": "/-- First patch, final split. a never reach posthumanity, b reach it but\nrun fewer than N simulations. The first two alternatives are cross multiplied. -/\ntheorem patchedDisjunction (s a b N Hs Hn S : Rat)\n    (hs : 0 < s) (ha : 0 ≤ a) (hb : 0 ≤ b) (hN : 9900 < N)\n    (hp : 0 < Hs) (hq : 0 ≤ Hn) (copies : N*s*Hs ≤ S) (gap : 1000000*Hn ≤ N*Hs) :\n    100*(s+b) ≤ a+b+s ∨ 100*s ≤ s+b ∨\n      99/100 ≤ share S (S + ((a+b)*Hn + s*Hs)) := by\n  have step := patchThreshold s (a+b) N Hs Hn S hs (by grind) hN hp hq copies gap\n  by_cases low : share S (S + ((a+b)*Hn + s*Hs)) < 99/100\n  · have := step low\n    grind\n  · exact .inr (.inr (Rat.not_lt.mp low))",
+      "file": "Research/Simulation.lean",
+      "summary": "Prove the corrected three alternatives",
+      "name": "Research.patchedDisjunction",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "patched-fractions",
+      "papers": [
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.patchWitness": {
+      "code": "/-- A feasible low-share case for step 3, with equal ancestral sizes. -/\ntheorem patchWitness :\n    let s : Rat := 1\n    let n : Rat := 1000000\n    let N : Rat := 1000000\n    let Hs : Rat := 1\n    let Hn : Rat := 1\n    let S : Rat := 1000000\n    0 < s ∧ 0 ≤ n ∧ 9900 < N ∧ 0 < Hs ∧ 0 ≤ Hn ∧ N*s*Hs ≤ S ∧\n      1000000*Hn ≤ N*Hs ∧ share S (S + (n*Hn + s*Hs)) < 99/100 := by decide +kernel",
+      "file": "Research/Simulation.lean",
+      "summary": "Check a feasible low-share example",
+      "name": "Research.patchWitness",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "patched-fractions",
+      "papers": [
+        "bostrom-kulczycki-2011"
+      ]
+    },
+    "Research.equalPosterior": {
+      "code": "/-- Kipping (2020), eqs. 13 and 18–21. With equal positive prior masses\nand a common positive likelihood, normalization gives equal posteriors. -/\ntheorem equalPosterior (prior likelihood : Rat) (hp : 0 < prior) (hl : 0 < likelihood) :\n    share (prior*likelihood) (prior*likelihood + prior*likelihood) = 1/2 := by\n  have scaled := uniformReplication 1 2 _ (Rat.mul_pos hp hl)\n  rw [Rat.one_mul, show (2 : Rat)*(prior*likelihood) = prior*likelihood + prior*likelihood by grind] at scaled\n  exact scaled",
+      "file": "Research/Averaging.lean",
+      "summary": "Normalize equal prior masses and likelihoods",
+      "name": "Research.equalPosterior",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "finite-bayesian-ceiling",
+      "papers": [
+        "kipping-2020"
+      ]
+    },
+    "Research.kippingBase": {
+      "code": "/-- Kipping eq. 22, CES only. N equally weighted simulated realities and\none unsimulated root within the model that permits simulations. The left\nside is the complement of the simulation average across the two models. -/\ntheorem kippingBase (N : Rat) (hn : 0 ≤ N) :\n    1 - averagedShare (1/2) N 1 = 1/2 + 1/(2*(N+1)) := by\n  have h : 0 < N+1 := by grind\n  have a := Rat.div_mul_cancel (a := N) (Rat.ne_of_gt h)\n  have b := Rat.div_mul_cancel (a := 1) (Rat.ne_of_gt (Rat.mul_pos (by decide : (0:Rat) < 2) h))\n  have c := Rat.div_mul_cancel (a := 1) (by decide : (2:Rat) ≠ 0)\n  unfold averagedShare share\n  suffices eq : (1 - 1/2 * (N/(N+1))) * (N+1) = (1/2 + 1/(2*(N+1))) * (N+1) by\n    simpa only [Rat.mul_div_cancel (Rat.ne_of_gt h)] using congrArg (fun x => x / (N+1)) eq\n  grind",
+      "file": "Research/Averaging.lean",
+      "summary": "Compute the base probability in equation 22",
+      "name": "Research.kippingBase",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "finite-bayesian-ceiling",
+      "papers": [
+        "kipping-2020"
+      ]
+    },
+    "Research.averageCeiling": {
+      "code": "/-- The within-model share is strictly below one at every finite N. -/\ntheorem averageCeiling (w s b : Rat) (hw : 0 < w) (hs : 0 ≤ s) (hb : 0 < b) :\n    averagedShare w s b < w := by\n  have h : share s (s+b) < 1 := by\n    rw [share, Rat.div_lt_iff (by grind), Rat.one_mul]\n    grind\n  simpa only [Rat.mul_one] using Rat.mul_lt_mul_of_pos_left h hw",
+      "file": "Research/Averaging.lean",
+      "summary": "Bound the average at any positive model weight",
+      "name": "Research.averageCeiling",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "finite-bayesian-ceiling",
+      "papers": [
+        "kipping-2020"
+      ]
+    },
+    "Research.kippingGrowth": {
+      "code": "/-- Kipping's finite bound and strict growth at fixed equal posterior odds. -/\ntheorem kippingGrowth (m n : Rat) (hm : 0 ≤ m) (hmn : m < n) :\n    averagedShare (1/2) m 1 < averagedShare (1/2) n 1 ∧\n    averagedShare (1/2) n 1 < 1/2 := by\n  have half : (0 : Rat) < 1/2 := by decide +kernel\n  refine ⟨Rat.mul_lt_mul_of_pos_left ?_ half, averageCeiling _ _ _ half (by grind) (by decide)⟩\n  rw [shareComparison _ _ _ _ (by grind) (by grind), Rat.mul_one, Rat.mul_one]\n  exact hmn",
+      "file": "Research/Averaging.lean",
+      "summary": "Prove strict growth below one half",
+      "name": "Research.kippingGrowth",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "finite-bayesian-ceiling",
+      "papers": [
+        "kipping-2020"
+      ]
+    },
+    "Research.posteriorCeiling": {
+      "code": "/-- Our two-model extension. Condition prior masses using model likelihoods;\nthe alternative has no simulated members. S and B already match the evidence\ninside the simulation model. The posterior, not the prior, is the ceiling. -/\ntheorem posteriorCeiling (prior other likelihood alternative w S B : Rat)\n    (update : conditionalShare prior other likelihood alternative = some w)\n    (positive : 0 < prior*likelihood) (hs : 0 ≤ S) (hb : 0 < B) :\n    averagedShare w S B < w := by\n  apply averageCeiling _ _ _ _ hs hb\n  unfold conditionalShare at update\n  split at update\n  · obtain ⟨_,_,_,_,_,_,pos⟩ := ‹0 ≤ prior ∧ _›\n    cases update\n    rw [share, Rat.lt_div_iff pos, Rat.zero_mul]\n    exact positive\n  · contradiction",
+      "file": "Research/Evidence.lean",
+      "summary": "Apply the ceiling after updating model weights",
+      "name": "Research.posteriorCeiling",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "posterior-weight",
+      "papers": [
+        "kipping-2020"
+      ]
+    },
+    "Research.posteriorWitness": {
+      "code": "/-- A consistent pair of models: equal prior odds, likelihoods 1 and 1/4,\nand within-model share 3/4 unchanged. Averaging crosses one half. -/\ntheorem posteriorWitness :\n    conditionalShare 1 1 1 (1/4) = some (4/5) ∧\n    averagedShare (1/2) 3 1 = 3/8 ∧ averagedShare (4/5) 3 1 = 3/5 := by\n  decide +kernel",
+      "file": "Research/Evidence.lean",
+      "summary": "Cross one half by changing model likelihoods",
+      "name": "Research.posteriorWitness",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "posterior-weight",
+      "papers": [
+        "kipping-2020"
+      ]
+    },
+    "Research.equalWeightBridge": {
+      "code": "/-- Our bridge from Bostrom's common-population model to Kipping eq. 2.\nMean runs per base civilization may be rational. Interpreting this as a\nreality count additionally requires matching units and reference classes. -/\ntheorem equalWeightBridge (p runs h : Rat) (hh : 0 < h) :\n    (1/2) * originalFraction p runs h = averagedShare (1/2) (p*runs) 1 := by\n  rw [originalCancellation _ _ _ hh]\n  rfl",
+      "file": "Research/Averaging.lean",
+      "summary": "Match the two formulas under common weighting",
+      "name": "Research.equalWeightBridge",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "averaged-counting-error",
+      "papers": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011",
+        "kipping-2020"
+      ]
+    },
+    "Research.averagedCounterexample": {
+      "code": "/-- Our bridge from the patch to model averaging. Holding posterior weight\nfixed preserves the direction of the original counting error. -/\ntheorem averagedCounterexample (w runs x h : Rat) (hw : 0 < w)\n    (hn : 0 < runs) (hx : 0 < x) (hh : 0 < h) :\n    averagedShare w (runs*x) (3*x+x) < w * originalFraction (1/2) runs h :=\n  Rat.mul_lt_mul_of_pos_left (patchCounterexample runs x h hn hx hh) hw",
+      "file": "Research/Averaging.lean",
+      "summary": "Preserve the counting error under fixed weighting",
+      "name": "Research.averagedCounterexample",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "averaged-counting-error",
+      "papers": [
+        "bostrom-2003",
+        "bostrom-kulczycki-2011",
+        "kipping-2020"
+      ]
+    },
+    "Research.recursiveBound": {
+      "code": "/-- Finite proof of eq. 15. One more level adds positive mass. -/\ntheorem recursiveBound (base r : Rat) (hb : 0 < base) (hr : 0 < r) (d : Nat) :\n    0 ≤ descendants base r d ∧\n    share (descendants base r d) (descendants base r d + base) < r := by\n  induction d with\n  | zero =>\n    simp only [descendants, Rat.zero_add]\n    rw [share, Rat.div_lt_iff hb]\n    exact ⟨by decide, Rat.mul_pos hr hb⟩\n  | succ d ih =>\n    obtain ⟨nonneg, bound⟩ := ih\n    rw [share, Rat.div_lt_iff (by grind)] at bound\n    have next := Rat.mul_pos hr (show 0 < base + descendants base r d by grind)\n    have growth := Rat.mul_lt_mul_of_pos_left bound hr\n    rw [descendants, share, Rat.div_lt_iff (by grind)]\n    grind",
+      "file": "Research/Averaging.lean",
+      "summary": "Bound the simulated share at finite depth",
+      "name": "Research.recursiveBound",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "finite-descendant-share",
+      "papers": [
+        "bibeau-delisle-brassard-2021"
+      ]
+    },
+    "Research.efficiencyBound": {
+      "code": "/-- Bibeau-Delisle & Brassard, eqs. 9, 11 and 16. Combine the product\nfCiv * fDed * RCal into load. The physical overhead inequality is an input. -/\ntheorem efficiencyBound (load overhead eff : Rat) (hl : 0 < load)\n    (cost : load ≤ overhead) (he : 0 < eff) :\n    0 < load*eff/(1+overhead) ∧ load*eff/(1+overhead) < eff := by\n  have denom : 0 < 1 + overhead := by grind\n  rw [Rat.lt_div_iff denom, Rat.div_lt_iff denom, Rat.zero_mul]\n  exact ⟨Rat.mul_pos hl he, by\n    rw [Rat.mul_comm load]\n    exact Rat.mul_lt_mul_of_pos_left (by grind) he⟩",
+      "file": "Research/Averaging.lean",
+      "summary": "Bound reproduction by execution efficiency",
+      "name": "Research.efficiencyBound",
+      "kind": "translation",
+      "label": "Formal translation",
+      "claim": "finite-descendant-share",
+      "papers": [
+        "bibeau-delisle-brassard-2021"
+      ]
+    },
+    "Research.recursiveAverage": {
+      "code": "/-- Our synthesis. Apply an external model weight to a population hierarchy.\nThis is a population-weighted variant, distinct from Kipping's reality count. -/\ntheorem recursiveAverage (base r w : Rat) (hb : 0 < base) (hr : 0 < r)\n    (hw : 0 < w) (d : Nat) :\n    averagedShare w (descendants base r d) base < w*r :=\n  Rat.mul_lt_mul_of_pos_left (recursiveBound base r hb hr d).2 hw",
+      "file": "Research/Averaging.lean",
+      "summary": "Apply model uncertainty to the hierarchy",
+      "name": "Research.recursiveAverage",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "weighted-descendant-ceiling",
+      "papers": [
+        "bibeau-delisle-brassard-2021",
+        "kipping-2020"
+      ]
+    },
+    "Research.averagedEfficiency": {
+      "code": "/-- Our combined bound. No estimate of hardware efficiency or prior odds\nis built into the proof. Set w = 1 for the single-model result. -/\ntheorem averagedEfficiency (base load overhead eff w : Rat) (d : Nat)\n    (hb : 0 < base) (hl : 0 < load) (cost : load ≤ overhead)\n    (he : 0 < eff) (hw : 0 < w) :\n    averagedShare w (descendants base (load*eff/(1+overhead)) d) base < w*eff := by\n  obtain ⟨positive, bound⟩ := efficiencyBound load overhead eff hl cost he\n  have population := recursiveAverage base _ w hb positive hw d\n  have efficiency := Rat.mul_lt_mul_of_pos_left bound hw\n  grind",
+      "file": "Research/Averaging.lean",
+      "summary": "Combine the resource and model bounds",
+      "name": "Research.averagedEfficiency",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "execution-efficiency-bound",
+      "papers": [
+        "bibeau-delisle-brassard-2021",
+        "kipping-2020"
+      ]
+    },
+    "Research.checkpointCriterion": {
+      "code": "/-- Continuation costs cancel because both schedules run the same jobs.\nZero runs never produce strict savings. -/\ntheorem checkpointCriterion (past overhead : Nat) (costs : List Nat) :\n    checkpointCost past overhead costs < independentCost past costs ↔\n      overhead < (costs.length - 1) * past := by\n  cases costs with\n  | nil => simp [checkpointCost, independentCost]\n  | cons cost rest =>\n    simpa [Nat.add_comm 1] using\n      checkpointBudget past overhead 1 (cost :: rest) (by simp)",
+      "file": "Research/Histories.lean",
+      "summary": "Find strict savings with unequal continuation costs",
+      "name": "Research.checkpointCriterion",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "checkpoint-savings",
+      "papers": [
+        "schwitzgebel-2013"
+      ]
+    },
+    "Research.checkpointBudget": {
+      "code": "/-- With at least one job, the same accounting prices extra work without\nrequiring strict savings. Equality allows the expanded schedule to fit. -/\ntheorem checkpointBudget (past overhead extra : Nat) (costs : List Nat)\n    (nonempty : 0 < costs.length) :\n    checkpointCost past overhead costs + extra ≤ independentCost past costs ↔\n      overhead + extra ≤ (costs.length - 1) * past := by\n  have prefixFits : past ≤ costs.length * past := by\n    simpa using Nat.mul_le_mul_right past nonempty\n  unfold checkpointCost independentCost\n  rw [Nat.sub_mul, Nat.one_mul]\n  omega",
+      "file": "Research/Histories.lean",
+      "summary": "Price extra jobs within the original budget",
+      "name": "Research.checkpointBudget",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "checkpoint-savings",
+      "papers": [
+        "schwitzgebel-2013"
+      ]
+    },
+    "Research.separatingBudget": {
+      "code": "/-- Strict savings mean some budget admits only the shared implementation. -/\ntheorem separatingBudget (past overhead : Nat) (costs : List Nat) :\n    (∃ budget, checkpointCost past overhead costs ≤ budget ∧\n      budget < independentCost past costs) ↔ overhead < (costs.length - 1) * past := by\n  rw [← checkpointCriterion]\n  constructor\n  · rintro ⟨_, h, k⟩\n    exact Nat.lt_of_le_of_lt h k\n  · exact fun h => ⟨_, Nat.le_refl _, h⟩",
+      "file": "Research/Histories.lean",
+      "summary": "Identify when only branching fits the budget",
+      "name": "Research.separatingBudget",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "checkpoint-savings",
+      "papers": [
+        "schwitzgebel-2013"
+      ]
+    },
+    "Research.weakSimplicity": {
+      "code": "/-- Pieri (May 2021), §2, eqs. 2, 4–5. Given the weak model's\ncount ratio, a common positive normalization preserves it. Other classes\nmay be in the total. No cost law is derived from resource constraints. -/\ntheorem weakSimplicity (cheap costly total n : Rat)\n    (hc : 0 < costly) (ht : 0 < total) (ratio : cheap = n * costly) :\n    share cheap total / share costly total = n := by\n  have eq := uniformReplication cheap costly total⁻¹ (Rat.inv_pos.mpr ht)\n  have counts : cheap / costly = n := by rw [ratio, Rat.mul_div_cancel (Rat.ne_of_gt hc)]\n  unfold share at *\n  simpa only [Rat.div_def] using eq.trans counts",
+      "file": "Research/Averaging.lean",
+      "summary": "Preserve the count ratio under normalization",
+      "name": "Research.weakSimplicity",
+      "kind": "restricted",
+      "label": "Restricted model",
+      "claim": "cost-frequency-premise",
+      "papers": [
+        "pieri-2021"
+      ]
+    },
+    "Research.repeatedPast": {
+      "code": "/-- Finite analogue of Garriga & Vilenkin. Region indices are distinct,\neven if their coarse pasts agree. No physical realizability premise. -/\ntheorem repeatedPast {regions labels : Nat} (more : labels < regions)\n    (past : Fin regions → Fin labels) : ∃ i j, i ≠ j ∧ past i = past j := by\n  induction labels generalizing regions with\n  | zero => exact Fin.elim0 (past ⟨0, more⟩)\n  | succ k ih =>\n    cases regions with\n    | zero => omega\n    | succ n =>\n      let last := Fin.last n\n      by_cases hit : ∃ i : Fin n, past i.castSucc = past last\n      · obtain ⟨i, hi⟩ := hit\n        exact ⟨i.castSucc, last, by intro e; exact Nat.ne_of_lt i.isLt (congrArg Fin.val e), hi⟩\n      -- Delete the last region and close the gap left by its label.\n      have avoid (i : Fin n) : past i.castSucc ≠ past last := fun h => hit ⟨i,h⟩\n      let shrink (i : Fin n) : Fin k :=\n        ⟨if past i.castSucc < past last then (past i.castSucc).val\n         else (past i.castSucc).val - 1, by have := avoid i; split <;> omega⟩\n      obtain ⟨i,j,ne,eq⟩ := ih (regions := n) (by omega) shrink\n      refine ⟨i.castSucc, j.castSucc, fun e => ne (Fin.ext (congrArg (@Fin.val (n+1)) e)), ?_⟩\n      have := avoid i\n      have := avoid j\n      have h := congrArg Fin.val eq\n      simp only [shrink] at h\n      split at h <;> split at h <;> omega",
+      "file": "Research/Histories.lean",
+      "summary": "Find a repeated past in finitely many regions",
+      "name": "Research.repeatedPast",
+      "kind": "restricted",
+      "label": "Restricted model",
+      "claim": "repeating-pasts",
+      "papers": [
+        "garriga-vilenkin-2001"
+      ]
+    },
+    "Research.somePastRecurs": {
+      "code": "/-- Even an infinite sequence over finite labels guarantees recurrence\nof some label only. This does not single out our own history. -/\ntheorem somePastRecurs {labels : Nat} (past : Nat → Fin labels) :\n    ∃ label, ∀ cutoff, ∃ i, cutoff ≤ i ∧ past i = label := by\n  induction labels with\n  | zero => exact Fin.elim0 (past 0)\n  | succ k ih =>\n    by_cases recurs : ∀ cutoff, ∃ i, cutoff ≤ i ∧ past i = Fin.last k\n    · exact ⟨_, recurs⟩\n    have missing : ∃ cutoff, ¬∃ i, cutoff ≤ i ∧ past i = Fin.last k := by\n      exact Classical.byContradiction fun h => recurs fun c =>\n        Classical.byContradiction fun no => h ⟨c,no⟩\n    obtain ⟨c, missing⟩ := missing\n    let tail (i : Nat) : Fin k := ⟨(past (c+i)).val, by\n      have ne : past (c+i) ≠ Fin.last k := fun h => missing ⟨_, by omega, h⟩\n      have h : (past (c+i)).val ≠ k := fun e => ne (Fin.ext e)\n      omega⟩\n    obtain ⟨label, often⟩ := ih tail\n    refine ⟨label.castSucc, fun cutoff => ?_⟩\n    obtain ⟨i,hi,eq⟩ := often cutoff\n    exact ⟨c+i, by omega, Fin.ext (congrArg (@Fin.val k) eq)⟩",
+      "file": "Research/Histories.lean",
+      "summary": "Show some past recurs arbitrarily late",
+      "name": "Research.somePastRecurs",
+      "kind": "restricted",
+      "label": "Restricted model",
+      "claim": "repeating-pasts",
+      "papers": [
+        "garriga-vilenkin-2001"
+      ]
+    },
+    "Research.uniqueFirstPast": {
+      "code": "/-- A specified past can occur just once, even with infinitely many\nregions and only two labels. The first region is the designated one. -/\ntheorem uniqueFirstPast :\n    ∃ past : Nat → Fin 2, ∀ i, past i = past 0 ↔ i = 0 := by\n  refine ⟨fun i => if i = 0 then 0 else 1, fun i => ?_⟩\n  by_cases h : i = 0 <;> simp [h]",
+      "file": "Research/Histories.lean",
+      "summary": "Give a first history that never repeats",
+      "name": "Research.uniqueFirstPast",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "designated-history-limit",
+      "papers": [
+        "garriga-vilenkin-2001"
+      ]
+    },
+    "Research.divergentContinuations": {
+      "code": "/-- Our extra premise is uniqueness of complete (past, future) pairs.\nA past collision alone cannot force distinct continuations. -/\ntheorem divergentContinuations {regions labels : Nat} {α : Type}\n    (more : labels < regions) (past : Fin regions → Fin labels) (future : Fin regions → α)\n    (unique : ∀ i j, past i = past j → future i = future j → i = j) :\n    ∃ i j, i ≠ j ∧ past i = past j ∧ future i ≠ future j := by\n  obtain ⟨i,j,ne,eq⟩ := repeatedPast more past\n  exact ⟨i,j,ne,eq,fun same => ne (unique i j eq same)⟩",
+      "file": "Research/Histories.lean",
+      "summary": "Force distinct futures under an extra premise",
+      "name": "Research.divergentContinuations",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "alternative-futures",
+      "papers": [
+        "garriga-vilenkin-2001",
+        "schwitzgebel-2013"
+      ]
+    },
+    "Research.reversibleSplitter": {
+      "code": "theorem reversibleSplitter (x y : Rat) :\n    splitter (splitter (x,y)) = (x,y) ∧\n    (splitter (x,y)).1 * (splitter (x,y)).1 +\n      (splitter (x,y)).2 * (splitter (x,y)).2 = x*x + y*y := by\n  simp only [splitter, Prod.mk.injEq]\n  grind",
+      "file": "Research/Architecture.lean",
+      "summary": "Check inversion and norm preservation",
+      "name": "Research.reversibleSplitter",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "phase-memory",
+      "papers": [
+        "gell-mann-hartle-1998"
+      ]
+    },
+    "Research.phaseWitness": {
+      "code": "/-- Equal path intensities after a relative sign flip. A second mixing\nstep distinguishes them, so keeping just the intensity tree loses data. -/\ntheorem phaseWitness :\n    let p := splitter (1,0)\n    let q := (p.1, -p.2)\n    (p.1*p.1, p.2*p.2) = (q.1*q.1, q.2*q.2) ∧\n    (splitter p).2 = 0 ∧ (splitter q).2 = 24/25 := by decide +kernel",
+      "file": "Research/Architecture.lean",
+      "summary": "Recombine equal intensities with different signs",
+      "name": "Research.phaseWitness",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "phase-memory",
+      "papers": [
+        "gell-mann-hartle-1998"
+      ]
+    },
+    "Research.survivingRecord": {
+      "code": "/-- A single surviving exact decoder forbids a global merge, even if\nthe subsystem of interest has returned to the same visible state. -/\ntheorem survivingRecord {H S E : Type} (run : H → S × E) (read : E → H)\n    (correct : ∀ h, read (run h).2 = h) (a b : H) (different : a ≠ b) :\n    run a ≠ run b := by\n  have decode : Function.LeftInverse (fun p => read p.2) run := correct\n  exact fun merged => different (decode.injective merged)",
+      "file": "Research/Architecture.lean",
+      "summary": "Test a proposed merger against one surviving record",
+      "name": "Research.survivingRecord",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "phase-memory",
+      "papers": [
+        "gell-mann-hartle-1998"
+      ]
+    },
+    "Research.productRecordCriterion": {
+      "code": "/-- Two real path contributions to one output. With unit conditional\nenvironment vectors in product form, their inner product is the product\nof the individual fragment overlaps. This factorization is assumed. -/\ntheorem productRecordCriterion (a b : Rat) (ha : a ≠ 0) (hb : b ≠ 0)\n    (overlaps : List Rat) :\n    a*a + b*b + 2*a*b*(overlaps.foldr (· * ·) 1) = a*a + b*b ↔\n      (0 : Rat) ∈ overlaps := by\n  have zero : overlaps.foldr (· * ·) (1 : Rat) = 0 ↔ (0 : Rat) ∈ overlaps := by\n    induction overlaps with\n    | nil => simp\n    | cons x xs ih =>\n      simp only [List.foldr_cons, Rat.mul_eq_zero, ih, List.mem_cons]\n      grind\n  have nz : (2:Rat)*a*b ≠ 0 := by simp [Rat.mul_eq_zero,ha,hb]\n  rw [← zero, ← Rat.mul_eq_zero (a := 2*a*b) |>.trans (or_iff_right nz)]\n  grind",
+      "file": "Research/Architecture.lean",
+      "summary": "Find when the product-record cross term vanishes",
+      "name": "Research.productRecordCriterion",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "fragment-records",
+      "papers": [
+        "blume-kohout-zurek-2006"
+      ]
+    },
+    "Research.residualInterference": {
+      "code": "/-- Squared error from discarding the real cross term for product\nrecords. q bounds each squared overlap. Decay requires q < 1. -/\ntheorem residualInterference (a b q : Rat) (overlaps : List Rat)\n    (bound : ∀ x ∈ overlaps, x*x ≤ q) :\n    let term := 2*a*b*(overlaps.foldr (· * ·) 1)\n    term*term ≤ (2*a*b)*(2*a*b)*q^overlaps.length := by\n  have sq (x : Rat) : 0 ≤ x*x := by\n    by_cases h : 0 ≤ x\n    · exact Rat.mul_nonneg h h\n    have neg : 0 ≤ -x := by grind\n    have pos := Rat.mul_nonneg neg neg\n    grind\n  have estimate : (overlaps.foldr (· * ·) (1:Rat)) * (overlaps.foldr (· * ·) 1)\n      ≤ q^overlaps.length := by\n    induction overlaps with\n    | nil => simp [Rat.pow_zero, Rat.le_refl]\n    | cons x xs ih =>\n      have head := bound x (by simp)\n      have tail := ih (fun y hy => bound y (by simp [hy]))\n      let t := xs.foldr (· * ·) (1:Rat)\n      have first := Rat.mul_le_mul_of_nonneg_left head (sq t)\n      have second := Rat.mul_le_mul_of_nonneg_right tail (Rat.le_trans (sq x) head)\n      simp only [List.length_cons, List.foldr_cons, Rat.pow_succ]\n      rw [show x*t*(x*t) = t*t*(x*x) by grind]\n      exact Rat.le_trans first second\n  have scaled := Rat.mul_le_mul_of_nonneg_left estimate (sq (2*a*b))\n  dsimp only\n  have regroup (x y : Rat) : x*y*(x*y) = x*x*(y*y) := by grind\n  rw [regroup (2*a*b)]\n  exact scaled",
+      "file": "Research/Architecture.lean",
+      "summary": "Bound residual interference for imperfect product records",
+      "name": "Research.residualInterference",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "fragment-records",
+      "papers": [
+        "blume-kohout-zurek-2006"
+      ]
+    },
+    "Research.fragmentCapacity": {
+      "code": "/-- Each fragment that can independently recover all labels has to\naccommodate them, irrespective of how many other fragments exist. -/\ntheorem fragmentCapacity {histories symbols : Nat}\n    (write : Fin histories → Fin symbols) (read : Fin symbols → Fin histories)\n    (correct : ∀ h, read (write h) = h) : histories ≤ symbols := by\n  apply Nat.le_of_not_lt\n  intro excess\n  obtain ⟨i,j,ne,eq⟩ := repeatedPast excess write\n  exact ne (Function.LeftInverse.injective correct eq)",
+      "file": "Research/Architecture.lean",
+      "summary": "Bound alternatives recoverable from any single fragment",
+      "name": "Research.fragmentCapacity",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "fragment-records",
+      "papers": [
+        "blume-kohout-zurek-2006"
+      ]
+    },
+    "Research.signObstruction": {
+      "code": "/-- A single product of two real vectors gives a rank-one coefficient\ntable. Changing just a sign can violate its minor identity while preserving\nthe entire basis support and the magnitude of every entry. -/\ntheorem signObstruction :\n    (∃ x y u v : Rat, x*u = 1 ∧ x*v = 1 ∧ y*u = 1 ∧ y*v = 1) ∧\n    ¬ (∃ x y u v : Rat, x*u = 1 ∧ x*v = 1 ∧ y*u = 1 ∧ y*v = -1) := by\n  refine ⟨⟨1,1,1,1,by decide +kernel⟩, ?_⟩\n  rintro ⟨x,y,u,v,a,b,c,d⟩\n  have minor : x*u*(y*v) = x*v*(y*u) := by grind\n  rw [a,b,c,d] at minor\n  exact absurd minor (by decide +kernel)",
+      "file": "Research/Architecture.lean",
+      "summary": "Test a two-by-two product representation",
+      "name": "Research.signObstruction",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "coefficient-sign",
+      "papers": [
+        "vidal-2003"
+      ]
+    },
+    "Research.propagationCone": {
+      "code": "/-- A finite-speed update on a half-line. Agreement on the backwards\ncone suffices, even when intermediate cells exchange information. -/\ntheorem propagationCone {S : Type} (step : (Nat → S) → Nat → S) (r : Nat)\n    (locality : ∀ x y i, (∀ j, j ≤ i+r → i ≤ j+r → x j = y j) → step x i = step y i)\n    (x y : Nat → S) (n i : Nat)\n    (agree : ∀ j, j ≤ i+n*r → i ≤ j+n*r → x j = y j) :\n    evolve step x n i = evolve step y n i := by\n  induction n generalizing i with\n  | zero => exact agree i (by simp) (by simp)\n  | succ n ih =>\n    simp only [Nat.succ_mul] at agree\n    apply locality\n    intro j hj hj'\n    exact ih j fun k hk hk' => agree k (by omega) (by omega)",
+      "file": "Research/Architecture.lean",
+      "summary": "Propagate agreement on the backwards cone",
+      "name": "Research.propagationCone",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "record-cone",
+      "papers": [
+        "arrighi-dowek-2011"
+      ]
+    },
+    "Research.shiftBoundary": {
+      "code": "/-- Locality need not imply isolation. A uniform nearest-neighbor shift\ntransmits a distant input exactly at the cone boundary. -/\ntheorem shiftBoundary {S : Type} (x : Nat → S) (n i : Nat) :\n    evolve (fun s j => s (j+1)) x n i = x (i+n) := by\n  induction n generalizing i with\n  | zero => rfl\n  | succ n ih =>\n    simp only [evolve, ih]\n    congr 1\n    omega",
+      "file": "Research/Architecture.lean",
+      "summary": "Reach the cone boundary with one uniform rule",
+      "name": "Research.shiftBoundary",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "record-cone",
+      "papers": [
+        "arrighi-dowek-2011"
+      ]
+    },
+    "Research.recordFront": {
+      "code": "/-- A radius-r dynamics cannot have already delivered an independently\ndecodable bit outside its cone when only the source site differed. -/\ntheorem recordFront {S : Type} (step : (Nat → S) → Nat → S) (r : Nat)\n    (locality : ∀ x y i, (∀ j, j ≤ i+r → i ≤ j+r → x j = y j) → step x i = step y i)\n    (prepare : Bool → Nat → S) (src i n : Nat)\n    (only : ∀ j, j ≠ src → prepare false j = prepare true j)\n    (decode : S → Bool) (correct : ∀ b, decode (evolve step (prepare b) n i) = b) :\n    src ≤ i+n*r ∧ i ≤ src+n*r := by\n  apply Classical.byContradiction\n  intro outside\n  have same := propagationCone step r locality (prepare false) (prepare true) n i\n    (fun j l h => only j (by intro eq; subst j; exact outside ⟨l,h⟩))\n  exact Bool.false_ne_true ((correct false).symm.trans ((congrArg decode same).trans (correct true)))",
+      "file": "Research/Architecture.lean",
+      "summary": "Constrain the position of a perfect local decoder",
+      "name": "Research.recordFront",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "record-cone",
+      "papers": [
+        "arrighi-dowek-2011"
+      ]
+    },
+    "Research.redundancyFront": {
+      "code": "/-- Count distinct one-site readers of a bit prepared at the endpoint\nof a half-line. Each site may use its own decoder. No assumption of\nindependence between readers or of equally likely bit values is needed. -/\ntheorem redundancyFront {S : Type} (step : (Nat → S) → Nat → S) (r : Nat)\n    (locality : ∀ x y i, (∀ j, j ≤ i+r → i ≤ j+r → x j = y j) → step x i = step y i)\n    (prepare : Bool → Nat → S) (n count : Nat)\n    (only : ∀ j, j ≠ 0 → prepare false j = prepare true j)\n    (site : Fin count → Nat) (distinct : ∀ i j, site i = site j → i = j)\n    (read : Fin count → S → Bool)\n    (correct : ∀ i b, read i (evolve step (prepare b) n (site i)) = b) :\n    count ≤ n*r + 1 := by\n  have bound (i : Fin count) : site i < n*r+1 := by\n    have reach := (recordFront step r locality prepare 0 (site i) n only (read i) (correct i)).2\n    omega\n  apply Nat.le_of_not_lt\n  intro tooMany\n  obtain ⟨i,j,ne,eq⟩ := repeatedPast tooMany (fun i => ⟨site i,bound i⟩)\n  exact ne (distinct i j (congrArg Fin.val eq))",
+      "file": "Research/Architecture.lean",
+      "summary": "Combine a local cone with a count of distinct record locations",
+      "name": "Research.redundancyFront",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "redundancy-front",
+      "papers": [
+        "arrighi-dowek-2011",
+        "blume-kohout-zurek-2006"
+      ]
+    },
+    "Research.binaryRefinementGain_eq": {
+      "code": "/-- Refinement has value precisely through action disagreement. Under\n    disagreement its value is the smaller weighted loss of committing early. -/\ntheorem binaryRefinementGain_eq (first second : Int) :\n    binaryRefinementGain first second =\n      min (max 0 first + max 0 second) (max 0 (-first) + max 0 (-second)) := by\n  unfold binaryRefinementGain\n  omega",
+      "file": "Research/Forecasting.lean",
+      "summary": "Compute the value of resolving a coarse forecast into two outcomes",
+      "name": "Research.binaryRefinementGain_eq",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "forecast-decision-value",
+      "papers": [
+        "howard-1966"
+      ]
+    },
+    "Research.binaryRefinementWorthwhile": {
+      "code": "/-- A perfect refinement available by the deadline strictly beats immediate\n    commitment exactly when both kinds of premature commitment cost more. -/\ntheorem binaryRefinementWorthwhile (first second cost : Int)\n    (finish deadline : Nat) (nonnegativeCost : 0 ≤ cost) :\n    (finish ≤ deadline ∧ cost < binaryRefinementGain first second) ↔\n      finish ≤ deadline ∧\n        ((cost < first ∧ cost < -second) ∨ (cost < second ∧ cost < -first)) := by\n  rw [binaryRefinementGain_eq]\n  omega",
+      "file": "Research/Forecasting.lean",
+      "summary": "Characterize when a binary refinement pays for itself before the deadline",
+      "name": "Research.binaryRefinementWorthwhile",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "forecast-decision-value",
+      "papers": [
+        "howard-1966"
+      ]
+    }
+  }
+}
