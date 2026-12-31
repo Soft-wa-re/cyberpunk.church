@@ -1,0 +1,19 @@
+_posts/2026-08-23-why-here-why-now.md
+  s_4c414fbab68540::t_f138bfb2bb6a09 15,17,19,21,23,25,27,29,31,33,35-39,41,43,45,47,49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "669827887ef3471d4ea0cb5c90cff59fbd96a4ed",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
