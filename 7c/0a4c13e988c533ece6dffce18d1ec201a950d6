@@ -1,0 +1,26 @@
+Research/Cosmology.lean
+  h_b4e8fce3b624b4 7,35-41,301-304,435-437
+Research/Identifiability.md
+  h_b4e8fce3b624b4 53
+Research/Map.lean
+  h_b4e8fce3b624b4 980-982
+Research/ReportSelection.lean
+  h_b4e8fce3b624b4 1-61
+_data/library.json
+  h_b4e8fce3b624b4 34-37,1909-1928
+_posts/2026-12-23-which-reports-reach-the-observer.md
+  h_b4e8fce3b624b4 1-27
+assets/argument-graphs/epistemic-map.json
+  h_b4e8fce3b624b4 341-349,2705-2719,4326-4331,4677-4684
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7c0a4c13e988c533ece6dffce18d1ec201a950d6",
+  "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
