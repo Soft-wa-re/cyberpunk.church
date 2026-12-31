@@ -137,8 +137,8 @@
     "short-lived-civilizations",
     "inconspicuous-civilizations",
     "hidden-aliens",
-    "fermi-constraint",
-    "baxter-planetarium"],
+    "baxter-planetarium",
+    "fermi-constraint"],
    "id": "where-is-everybody",
    "description":
    "The observation, assumptions, objections, and broad hypotheses behind the absence of an obvious extraterrestrial civilization."},
@@ -1929,7 +1929,7 @@
    "body":
    "Technology may be too distant, old, small, unfamiliar, or deliberately concealed for present searches to identify."},
   {"type": "conclusion",
-   "title": "The empty sky constrains combinations of same-level stories",
+   "title": "The quiet sky constrains models of observable activity",
    "id": "fermi-constraint",
    "epistemics":
    {"status": "accepted",
@@ -1937,7 +1937,7 @@
     "belief":
     {"value": "Strong constraint; no unique solution", "type": "qualitative"}},
    "body":
-   "We cannot confidently accept common life, common intelligence, long survival, feasible expansion, conspicuous engineering, and adequate searches while remaining unsurprised by an apparently unclaimed galaxy. This says little about creators outside our causal level."},
+   "We cannot confidently accept common life, common intelligence, long survival, feasible expansion, conspicuous engineering, and adequate searches while remaining unsurprised by an apparently unclaimed galaxy. An upstream origin model enters the comparison only if it predicts which sky inhabitants would observe."},
   {"type": "question",
    "title": "What does Bostrom's Simulation Argument establish?",
    "sources":
@@ -3456,6 +3456,10 @@
    "to": "evidence-ledger",
    "id": "checkpoint-savings-illustrate-evidence-ledger",
    "from": "checkpoint-savings"},
+  {"type": "explains",
+   "to": "evidence-ledger",
+   "id": "fermi-constraint-illustrates-evidence-ledger",
+   "from": "fermi-constraint"},
   {"type": "depends-on",
    "to": "artificial-minds",
    "id": "central-depends-artificial",

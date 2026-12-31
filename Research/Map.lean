@@ -547,44 +547,53 @@ private def fermi : List Node := [
     title := "Why has nobody made themselves obvious?",
     body := "The puzzle is not merely that we have failed to detect aliens, but that no extraterrestrial civilization has left an unmistakable signal, artifact, probe, or work of engineering.",
     epistemics := { status := .open, confidence := .medium } },
+
   { id := "technosignature-absence", type := .evidence,
     title := "No technosignature has been confirmed",
     body := "Every candidate extraterrestrial signal, artifact, probe, or large work of engineering remains unconfirmed or compatible with natural phenomena.",
     epistemics := { status := .accepted, confidence := .high } },
+
   { id := "limited-search", type := .objection,
     title := "Our searches cover little of the possibility space",
     body := "SETI has sampled a small fraction of relevant locations, frequencies, times, signal types, and possible technologies, making ordinary nondetection weak evidence of absence.",
     epistemics := { status := .accepted, confidence := .high } },
+
   { id := "expansion-feasible", type := .assumption,
     title := "Sustained interstellar expansion is feasible",
     body := "At least one technological lineage could eventually build settlements or self-replicating machines able to cross interstellar distances and continue the process.",
     epistemics := { status := .tentative, confidence := .low,
                     cruxes? := some ["Whether autonomous interstellar replication can remain viable over millions of years."] } },
+
   { id := "one-lineage", type := .claim,
     title := "Only one persistent expansionist lineage is needed",
     body := "Even if most civilizations remain home, collapse, or lose interest, one durable exception could eventually become difficult to miss.",
     epistemics := { status := .tentative, confidence := .medium } },
+
   { id := "rare-life", type := .hypothesis,
     title := "Life or technological intelligence is rare",
     body := "One or more transitions from suitable world to technological intelligence may be extraordinarily improbable.",
     epistemics := { status := .open, confidence := .low } },
+
   { id := "short-lived-civilizations", type := .hypothesis,
     title := "Technological civilizations rarely persist",
     body := "Civilizations may collapse, become extinct, or lose technological capacity before establishing a durable interstellar presence.",
     epistemics := { status := .open, confidence := .low } },
+
   { id := "inconspicuous-civilizations", type := .hypothesis,
     title := "Advanced civilizations remain inconspicuous",
     body := "Expansion may be infeasible or unattractive, while mature technology may become compact, efficient, and difficult to distinguish from nature.",
     epistemics := { status := .open, confidence := .low } },
+
   { id := "hidden-aliens", type := .hypothesis,
     title := "Alien evidence exists but we cannot recognize it",
     body := "Technology may be too distant, old, small, unfamiliar, or deliberately concealed for present searches to identify.",
     epistemics := { status := .open, confidence := .low } },
-  { id := "fermi-constraint",
-    type := .conclusion,
-    title := "The empty sky constrains combinations of same-level stories",
-    body := "We cannot confidently accept common life, common intelligence, long survival, feasible expansion, conspicuous engineering, and adequate searches while remaining unsurprised by an apparently unclaimed galaxy. This says little about creators outside our causal level.",
-    epistemics := { status := .accepted, belief? := some (.qualitative "Strong constraint; no unique solution"), confidence := .medium } }
+
+  { id := "fermi-constraint", type := .conclusion,
+    title := "The quiet sky constrains models of observable activity",
+    body := "We cannot confidently accept common life, common intelligence, long survival, feasible expansion, conspicuous engineering, and adequate searches while remaining unsurprised by an apparently unclaimed galaxy. An upstream origin model enters the comparison only if it predicts which sky inhabitants would observe.",
+    epistemics := { status := .accepted, confidence := .medium,
+                    belief? := some (.qualitative "Strong constraint; no unique solution") } }
 ]
 
 private def simulation : List Node := [
@@ -936,6 +945,8 @@ private def edges : List Edge := [
     «from» := "coherence-discriminates-snapshots", to := "evidence-ledger", type := .explains },
   { id := "checkpoint-savings-illustrate-evidence-ledger",
     «from» := "checkpoint-savings", to := "evidence-ledger", type := .explains },
+  { id := "fermi-constraint-illustrates-evidence-ledger",
+    «from» := "fermi-constraint", to := "evidence-ledger", type := .explains },
   { id := "central-depends-artificial",
     «from» := "nursery-question", to := "artificial-minds", type := .«depends-on» },
   { id := "central-depends-nursery",
@@ -1093,10 +1104,20 @@ private def views : List View := [
       "postselection-power",
       "history-search-complexity-limits",
       "formal-machinery-not-design-evidence"] },
-  { id := "where-is-everybody",
-    title := "Where Is Everybody?",
+  { id := "where-is-everybody", title := "Where Is Everybody?",
     description := "The observation, assumptions, objections, and broad hypotheses behind the absence of an obvious extraterrestrial civilization.",
-    nodes := ["fermi-question", "technosignature-absence", "limited-search", "expansion-feasible", "one-lineage", "rare-life", "short-lived-civilizations", "inconspicuous-civilizations", "hidden-aliens", "fermi-constraint", "baxter-planetarium"] },
+    nodes := [
+      "fermi-question",
+      "technosignature-absence",
+      "limited-search",
+      "expansion-feasible",
+      "one-lineage",
+      "rare-life",
+      "short-lived-civilizations",
+      "inconspicuous-civilizations",
+      "hidden-aliens",
+      "baxter-planetarium",
+      "fermi-constraint"] },
   { id := "simulation-argument", title := "Are You Living in a Computer Simulation?",
     description := "Bostrom's population argument, the assumptions that drive it, and why its disjunction is not proof of the Simulation Hypothesis.",
     nodes := [
