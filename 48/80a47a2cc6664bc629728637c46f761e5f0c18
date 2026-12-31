@@ -1,0 +1,32 @@
+Research/Cosmology.lean
+  h_b4e8fce3b624b4 1,99-120,122,125-137,217-218,265-279,351-353
+Research/EverettianSimulation.md
+  h_b4e8fce3b624b4 55,107
+Research/Identifiability.md
+  h_b4e8fce3b624b4 35,81
+Research/IndependentRecords.lean
+  h_b4e8fce3b624b4 1-70
+Research/README.md
+  h_b4e8fce3b624b4 67
+_data/library.json
+  h_b4e8fce3b624b4 57-67,337,2022-2111
+_posts/2026-12-23-can-observer-measure-survive-optimization.md
+  h_b4e8fce3b624b4 1-57
+_posts/2026-12-23-how-many-times-did-yesterday-happen.md
+  h_b4e8fce3b624b4 45
+_research/schwitzgebel-2013.md
+  h_b4e8fce3b624b4 14
+assets/argument-graphs/epistemic-map.json
+  h_b4e8fce3b624b4 388-404,2745-2785,2788-2800,2804-2823,4215-4218,4311-4340
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4880a47a2cc6664bc629728637c46f761e5f0c18",
+  "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
