@@ -4,6 +4,10 @@ Start with [Multiplicity](Multiplicity.lean), then [Simulation](Simulation.lean)
 
 The two questions start from different inputs. For construction, specify the resources and dynamics of the builder and the fidelity needed in the descendant world. For origins, specify the observations available to inhabitants, rival accounts that predict them, and any observer-selection rule. [Simulation Is a Relationship](../_posts/2026-08-19-simulation-is-a-relationship.md) gives the shared vocabulary.
 
+## Inference from inside a world
+
+[What can a civilization infer about the architecture of its own reality from inside it?](Identifiability.md) compares an isolated line with a relay, characterizes exact endpoint checkpoints, and distinguishes inference about effective dynamics from inference about upstream implementation. [Identifiability.lean](Identifiability.lean) reuses the existing locality and label-factorization results.
+
 ## Reading the mathematics
 
 `share part total` is rational division. Use positive totals and parts between zero and the total for population shares. For a probability interpretation, specify the sampled unit, reference class, selection weights and evidence. Running a computation twice, instantiating two conscious observers and doubling probability mass are three separate claims. The proofs establish none of those identifications.

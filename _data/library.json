@@ -1,5 +1,14 @@
 {
   "articles": {
+    "when-two-labs-compare-notes": [
+      "Research.jointRecordComparison",
+      "Research.bellRecordLaws",
+      "Research.phaseBlindParityError",
+      "Research.jointRecordMeeting",
+      "Research.independentRecordContrast",
+      "Research.recordErrorRange",
+      "Research.recordNoiseCanErase"
+    ],
     "the-island-universe": [
       "Research.islandFactorization",
       "Research.islandEvolution",
@@ -221,6 +230,7 @@
         "when-worlds-make-worlds",
         "differential-multiplicity",
         "simulation-argument",
+        "when-two-labs-compare-notes",
         "the-island-universe",
         "in-defense-of-simulating-with-quantum-mechanics",
         "interstellar-competition"
@@ -1114,6 +1124,7 @@
       ],
       "article_views": [
         "worlds-as-history-search",
+        "when-two-labs-compare-notes",
         "the-island-universe",
         "the-architecture-of-many-worlds",
         "in-defense-of-simulating-with-quantum-mechanics",
@@ -1199,6 +1210,7 @@
       "proofs": [],
       "article_views": [
         "worlds-as-history-search",
+        "when-two-labs-compare-notes",
         "the-island-universe",
         "the-architecture-of-many-worlds",
         "in-defense-of-simulating-with-quantum-mechanics",
@@ -1672,6 +1684,76 @@
         "garriga-vilenkin-2001",
         "schwitzgebel-2013"
       ]
+    },
+    "Research.jointRecordComparison": {
+      "code": "/-- Both models use one equally weighted binary seed. One copies the\nseed and one flips the second record. Every one-record score has the same\nexpected value, while equality of the two records distinguishes the laws. -/\ntheorem jointRecordComparison :\n    let aligned (seed : Bool) := (seed, seed)\n    let opposed (seed : Bool) := (seed, !seed)\n    (∀ score : Bool → Nat,\n      score (aligned false).1 + score (aligned true).1 =\n        score (opposed false).1 + score (opposed true).1) ∧\n    (∀ score : Bool → Nat,\n      score (aligned false).2 + score (aligned true).2 =\n        score (opposed false).2 + score (opposed true).2) ∧\n    (∀ seed, (aligned seed).1 = (aligned seed).2) ∧\n    (∀ seed, (opposed seed).1 ≠ (opposed seed).2) := by\n  dsimp\n  refine ⟨fun _ => rfl, fun _ => Nat.add_comm _ _, fun _ => rfl, ?_⟩\n  intro seed\n  cases seed <;> decide",
+      "file": "Research/Identifiability.lean",
+      "summary": "Give indistinguishable local records with perfectly distinguishable joint records",
+      "name": "Research.jointRecordComparison",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "joint-record-access",
+      "papers": []
+    },
+    "Research.bellRecordLaws": {
+      "code": "/-- For the joint-record-access node. Z records agree in law, and each\nX marginal is uniform. The joint X parity identifies the relative sign. -/\ntheorem bellRecordLaws :\n    (∀ l r : Bool, bellRecordProbability false false l r = bellRecordProbability true false l r) ∧\n    (∀ phase outcome : Bool,\n      bellRecordProbability phase true outcome false + bellRecordProbability phase true outcome true = 1/2 ∧\n      bellRecordProbability phase true false outcome + bellRecordProbability phase true true outcome = 1/2) ∧\n    (∀ phase : Bool, bellRecordProbability phase true false false +\n      bellRecordProbability phase true true true = if phase then 0 else 1) := by\n  decide +kernel",
+      "file": "Research/Architecture.lean",
+      "summary": "Check the joint Z law, local X laws and phase-sensitive X parity for two Bell states",
+      "name": "Research.bellRecordLaws",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "joint-record-access",
+      "papers": []
+    },
+    "Research.phaseBlindParityError": {
+      "code": "/-- For the joint-record-access node. If both phases share a checkpoint\nlabel, the decoder has one prediction for the equal-X-record event. The\nleast uniform error is 1/2, attained by giving that event probability 1/2. -/\ntheorem phaseBlindParityError (error : Rat) :\n    (∃ prediction : Rat, 0 ≤ prediction ∧ prediction ≤ 1 ∧\n      (∀ phase : Bool,\n        let target := bellRecordProbability phase true false false +\n          bellRecordProbability phase true true true\n        target - error ≤ prediction ∧ prediction ≤ target + error)) ↔ (1/2 : Rat) ≤ error := by\n  constructor\n  · rintro ⟨prediction, _, _, correct⟩\n    have pos := (correct false).1\n    have neg := (correct true).2\n    simp [bellRecordLaws.2.2] at pos neg\n    grind\n  · intro enough\n    refine ⟨1/2, by decide +kernel, by decide +kernel, fun phase => ?_⟩\n    cases phase <;> simp [bellRecordLaws.2.2] <;> grind",
+      "file": "Research/Architecture.lean",
+      "summary": "Find the best uniform parity error after merging the two phase labels",
+      "name": "Research.phaseBlindParityError",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "joint-record-access",
+      "papers": []
+    },
+    "Research.jointRecordMeeting": {
+      "code": "/-- Two records are made simultaneously at sites 0 and distance. With unit\npropagation speed on an integer line, some receiver between the sites can\ncollect both by horizon exactly when the two forward cones overlap. -/\ntheorem jointRecordMeeting (distance horizon : Nat) :\n    (∃ site : Nat, site ≤ distance ∧ site ≤ horizon ∧ distance - site ≤ horizon) ↔\n      distance ≤ 2 * horizon := by\n  constructor\n  · rintro ⟨site, between, left, right⟩\n    omega\n  · intro fits\n    exact ⟨distance - horizon, by omega, by omega, by omega⟩",
+      "file": "Research/Identifiability.lean",
+      "summary": "Characterize when a receiver can collect both records",
+      "name": "Research.jointRecordMeeting",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "joint-record-access",
+      "papers": []
+    },
+    "Research.independentRecordContrast": {
+      "code": "/-- Independently flipped readouts preserve the distinction between two\nopposite parity laws by the product of the instruments' signed biases.\nThe formulas compare the probability that the two recorded bits agree. -/\ntheorem independentRecordContrast (left right : Rat) :\n    ((1 - left) * (1 - right) + left * right) -\n        (left * (1 - right) + (1 - left) * right) =\n      (1 - 2 * left) * (1 - 2 * right) := by\n  grind",
+      "file": "Research/RecordNoise.lean",
+      "summary": "Compute contrast under independent readout errors",
+      "name": "Research.independentRecordContrast",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "joint-record-noise",
+      "papers": []
+    },
+    "Research.recordErrorRange": {
+      "code": "/-- Given marginal error rates, characterize exactly which probabilities\nof a single error are possible. The existential is the probability that\nboth instruments err. The four inequalities require nonnegative weights\nfor the four joint error outcomes, whose weights then sum to one. -/\ntheorem recordErrorRange (left right single : Rat) :\n    (∃ both : Rat, 0 ≤ both ∧ 0 ≤ left - both ∧ 0 ≤ right - both ∧\n      0 ≤ 1 - left - right + both ∧ single = left + right - 2 * both) ↔\n      left - right ≤ single ∧ right - left ≤ single ∧\n      single ≤ left + right ∧ single ≤ 2 - left - right := by\n  constructor\n  · rintro ⟨both, nonnegative, leftOnly, rightOnly, neither, parity⟩\n    grind\n  · rintro ⟨leftGap, rightGap, upper, complement⟩\n    let both := (left + right - single) / 2\n    have twice : 2 * both = left + right - single := by\n      unfold both\n      rw [Rat.mul_comm, Rat.div_mul_cancel (by decide)]\n    refine ⟨both, ?_, ?_, ?_, ?_, by grind⟩ <;>\n      rw [← Rat.not_lt, ← Rat.mul_lt_mul_left (by decide : (0 : Rat) < 2)] <;> grind",
+      "file": "Research/RecordNoise.lean",
+      "summary": "Translate the Fréchet bounds to exactly one error",
+      "name": "Research.recordErrorRange",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "joint-record-noise",
+      "papers": []
+    },
+    "Research.recordNoiseCanErase": {
+      "code": "/-- If neither instrument errs more than half the time, unknown\ndependence can erase the correlation contrast exactly when their\nerror rates add to at least one half. The error law is held fixed\nacross the two preparations and is independent of the true cards. -/\ntheorem recordNoiseCanErase (left right : Rat)\n    (leftHalf : left ≤ 1 / 2) (rightHalf : right ≤ 1 / 2) :\n    (∃ both : Rat, 0 ≤ both ∧ 0 ≤ left - both ∧ 0 ≤ right - both ∧\n      0 ≤ 1 - left - right + both ∧ 1 / 2 = left + right - 2 * both) ↔\n      1 / 2 ≤ left + right := by\n  rw [recordErrorRange]\n  have half : (1 : Rat) / 2 + 1 / 2 = 1 := by decide +kernel\n  grind",
+      "file": "Research/RecordNoise.lean",
+      "summary": "Find when uncalibrated dependence can erase the distinction",
+      "name": "Research.recordNoiseCanErase",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "joint-record-noise",
+      "papers": []
     },
     "Research.islandFactorization": {
       "code": "/-- Exact criterion for two separate update functions. Defaults witness\nnonempty state spaces. They do not constrain the actual initial state. -/\ntheorem islandFactorization {A B : Type} (a₀ : A) (b₀ : B) (step : A × B → A × B) :\n    isolated step ↔ ∃ f : A → A, ∃ g : B → B, ∀ a b, step (a,b) = (f a, g b) := by\n  constructor\n  · rintro ⟨localA, localB⟩\n    obtain ⟨f, hf⟩ := (labelFactorization Prod.fst (fun p => (step p).1) a₀).mp\n      (by\n        rintro ⟨a, b⟩ ⟨a', b'⟩ same\n        change a = a' at same\n        subst a'\n        exact localA a b b')\n    obtain ⟨g, hg⟩ := (labelFactorization Prod.snd (fun p => (step p).2) b₀).mp\n      (by\n        rintro ⟨a, b⟩ ⟨a', b'⟩ same\n        change b = b' at same\n        subst b'\n        exact localB b a a')\n    exact ⟨f, g, fun a b => Prod.ext (hf (a,b)).symm (hg (a,b)).symm⟩\n  · rintro ⟨f,g,h⟩\n    constructor <;> intros <;> simp only [h]",

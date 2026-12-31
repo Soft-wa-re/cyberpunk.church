@@ -1,9 +1,39 @@
 import Research.Model
 import Research.Identifiability
+import Research.RecordNoise
 
 namespace Research.Cosmology
 
 def nodes : List Node := [
+  { id := "joint-record-access", type := .conclusion, article? := some "when-two-labs-compare-notes",
+    title := "Identical local records can conceal different joint laws",
+    body := "Two labs can each see a fair bit while their joint X parity distinguishes two Bell phases. One prediction shared by both phases incurs at least one-half error on the parity event for one phase. On an integer line with simultaneous records and unit propagation speed, a collection point exists by time h exactly when the separation is at most 2h.",
+    epistemics := { status := .accepted, confidence := .high,
+                    premises? := some "The parity calculation assumes ideal preparations and identical measurement bases in each test. The collection deadline assumes propagation on an integer line.",
+                    empiricalSupport? := some "Bell experiments test stronger measurement-setting dependence; these proofs check the ideal record laws and a separate timing model." },
+    proofs? := some [
+      ⟨``Research.jointRecordComparison, .counterexample, "Give indistinguishable local records with perfectly distinguishable joint records"⟩,
+      ⟨``Research.bellRecordLaws, .synthesis, "Check the joint Z law, local X laws and phase-sensitive X parity for two Bell states"⟩,
+      ⟨``Research.phaseBlindParityError, .extension, "Find the best uniform parity error after merging the two phase labels"⟩,
+      ⟨``Research.jointRecordMeeting, .extension, "Characterize when a receiver can collect both records"⟩] },
+  { id := "bell-coordination", type := .conclusion,
+    title := "CHSH bounds the fraction of classical trials needing joint access",
+    body := "Local classical response tables can share instructions in advance. If each uses only its own setting, and settings are uniformly chosen independently of the instructions, they win at most three of four setting pairs on average. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4.",
+    epistemics := { status := .accepted, confidence := .high,
+                    premises? := some "Settings are independent of the shared classical state and of the mode. The bound is on the trial fraction within this architecture. A general resource bound would need a model of communication, time, or energy.",
+                    empiricalSupport? := some "Hensen et al. recorded 196 wins in 245 trials and reported p ≤ 0.039 for the local model. Shalm et al. obtained an adjusted p-value as low as 2.3 × 10⁻⁷ in a later Bell test using photons, accounting for measured predictability in the settings. These tests constrain local response models under the Bell assumptions." },
+    sources? := some [
+      { title := "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres",
+        url := "https://www.nature.com/articles/nature15759" },
+      { title := "Strong Loophole-Free Test of Local Realism", url := "https://arxiv.org/abs/1511.03189" }] },
+  { id := "joint-record-noise", type := .conclusion, article? := some "when-two-labs-compare-notes",
+    title := "Joint tests constrain the law only as far as the instruments are calibrated",
+    body := "With binary readout errors independent of the cards, the agreement contrast depends on the probability of exactly one error. Independent errors multiply their signed reliability factors. If each instrument errs at most half the time and the dependence is unknown, the contrast can vanish exactly when the two marginal error rates sum to at least one half.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.independentRecordContrast, .abstraction, "Compute contrast under independent readout errors"⟩,
+      ⟨``Research.recordErrorRange, .abstraction, "Translate the Fréchet bounds to exactly one error"⟩,
+      ⟨``Research.recordNoiseCanErase, .extension, "Find when uncalibrated dependence can erase the distinction"⟩] },
   { id := "matching-histories", type := .conclusion,
     title := "The match rate among producers matters",
     body := "Our finite model of the second patch counts histories containing the specified evidence, then people matching it. Faithful copies of matching observers give a lower bound under a specified counting rule. Additional evidence can reverse a majority when the two groups match it at different rates.",
@@ -50,6 +80,20 @@ def nodes : List Node := [
 ]
 
 def edges : List Edge := [
+  { id := "joint-record-noise-qualifies-joint-access",
+    «from» := "joint-record-noise", to := "joint-record-access", type := .explains,
+    note? := some "Arrival of both records is a geometric condition. Recovery of the law also depends on the error process." },
+  { id := "joint-records-explain-correlated-islands",
+    «from» := "joint-record-access", to := "correlated-islands", type := .explains },
+  { id := "joint-records-constrain-uneven-fidelity",
+    «from» := "joint-record-access", to := "uneven-quantum-fidelity", type := .explains,
+    note? := some "A model matching each local observation can fail a joint comparison once the records can meet." },
+  { id := "bell-coordination-informs-uneven-fidelity",
+    «from» := "bell-coordination", to := "uneven-quantum-fidelity", type := .explains,
+    note? := some "Saving local response tables and a shared classical seed cannot by itself reproduce the full CHSH law." },
+  { id := "joint-records-inform-checkpoint-sufficiency",
+    «from» := "joint-record-access", to := "checkpoint-sufficiency", type := .explains,
+    note? := some "A checkpoint sufficient for individual output laws may omit correlations needed by a joint readout." },
   { id := "matching-histories-depends-on-patched-fractions",
     «from» := "matching-histories", to := "patched-fractions", type := .«depends-on» },
   { id := "matching-histories-explains-reference-class",
@@ -88,6 +132,10 @@ def edges : List Edge := [
 ]
 
 def views : List View := [
+  { id := "when-two-labs-compare-notes", title := "When Two Labs Compare Notes",
+    description := "How paired records let a Bell test reject explanations based on advance local instructions.",
+    nodes := ["joint-record-access", "bell-coordination", "joint-record-noise", "correlated-islands", "uneven-quantum-fidelity",
+      "checkpoint-sufficiency", "record-cone"] },
   { id := "the-island-universe", title := "The Island Universe",
     description := "What a host prioritizing conscious lives must preserve across executed, generated and hybrid histories.",
     nodes := ["reachable-world-scenery", "intervention-memory", "baxter-planetarium", "uneven-quantum-fidelity", "island-factorization", "correlated-islands", "checkpoint-sufficiency", "description-execution-distinction", "self-simulation-prerequisites", "spatial-seed-limit", "repeating-pasts"] },
@@ -99,7 +147,7 @@ def views : List View := [
   { id := "in-defense-of-simulating-with-quantum-mechanics",
     title := "In Defense of Simulating with Quantum Mechanics",
     description := "When can locality, records, or limited entanglement let us omit detail while preserving the available experiments?",
-    nodes := ["intervention-memory", "reachable-world-scenery", "uneven-quantum-fidelity", "phase-memory", "fragment-records", "coefficient-sign", "record-cone", "emergent-branches", "checkpoint-sufficiency", "description-execution-distinction"] }
+    nodes := ["intervention-memory", "reachable-world-scenery", "uneven-quantum-fidelity", "phase-memory", "fragment-records", "coefficient-sign", "record-cone", "emergent-branches", "checkpoint-sufficiency", "description-execution-distinction", "joint-record-access", "bell-coordination"] }
 ]
 
 end Research.Cosmology

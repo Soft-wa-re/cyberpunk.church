@@ -309,6 +309,18 @@
    "id": "history-and-work",
    "description":
    "When do repeated histories save work, and what else would connect work to measure?"},
+  {"title": "When Two Labs Compare Notes",
+   "nodes":
+   ["joint-record-access",
+    "bell-coordination",
+    "joint-record-noise",
+    "correlated-islands",
+    "uneven-quantum-fidelity",
+    "checkpoint-sufficiency",
+    "record-cone"],
+   "id": "when-two-labs-compare-notes",
+   "description":
+   "How paired records let a Bell test reject explanations based on advance local instructions."},
   {"title": "The Island Universe",
    "nodes":
    ["reachable-world-scenery",
@@ -353,7 +365,9 @@
     "record-cone",
     "emergent-branches",
     "checkpoint-sufficiency",
-    "description-execution-distinction"],
+    "description-execution-distinction",
+    "joint-record-access",
+    "bell-coordination"],
    "id": "in-defense-of-simulating-with-quantum-mechanics",
    "description":
    "When can locality, records, or limited entanglement let us omit detail while preserving the available experiments?"},
@@ -2450,6 +2464,71 @@
    "body":
    "Wolpert studies self-simulation under explicit computability premises. A work estimate already assumes the history can be executed. Formalizing the encoding, evaluation and recursion assumptions remains open here."},
   {"type": "conclusion",
+   "title": "Identical local records can conceal different joint laws",
+   "proofs":
+   [{"summary":
+     "Give indistinguishable local records with perfectly distinguishable joint records",
+     "name": "Research.jointRecordComparison",
+     "kind": "counterexample"},
+    {"summary":
+     "Check the joint Z law, local X laws and phase-sensitive X parity for two Bell states",
+     "name": "Research.bellRecordLaws",
+     "kind": "synthesis"},
+    {"summary":
+     "Find the best uniform parity error after merging the two phase labels",
+     "name": "Research.phaseBlindParityError",
+     "kind": "extension"},
+    {"summary": "Characterize when a receiver can collect both records",
+     "name": "Research.jointRecordMeeting",
+     "kind": "extension"}],
+   "id": "joint-record-access",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "The parity calculation assumes ideal preparations and identical measurement bases in each test. The collection deadline assumes propagation on an integer line.",
+    "empiricalSupport":
+    "Bell experiments test stronger measurement-setting dependence; these proofs check the ideal record laws and a separate timing model.",
+    "confidence": "high"},
+   "body":
+   "Two labs can each see a fair bit while their joint X parity distinguishes two Bell phases. One prediction shared by both phases incurs at least one-half error on the parity event for one phase. On an integer line with simultaneous records and unit propagation speed, a collection point exists by time h exactly when the separation is at most 2h.",
+   "article": "when-two-labs-compare-notes"},
+  {"type": "conclusion",
+   "title": "CHSH bounds the fraction of classical trials needing joint access",
+   "sources":
+   [{"url": "https://www.nature.com/articles/nature15759",
+     "title":
+     "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres"},
+    {"url": "https://arxiv.org/abs/1511.03189",
+     "title": "Strong Loophole-Free Test of Local Realism"}],
+   "id": "bell-coordination",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "Settings are independent of the shared classical state and of the mode. The bound is on the trial fraction within this architecture. A general resource bound would need a model of communication, time, or energy.",
+    "empiricalSupport":
+    "Hensen et al. recorded 196 wins in 245 trials and reported p ≤ 0.039 for the local model. Shalm et al. obtained an adjusted p-value as low as 2.3 × 10⁻⁷ in a later Bell test using photons, accounting for measured predictability in the settings. These tests constrain local response models under the Bell assumptions.",
+    "confidence": "high"},
+   "body":
+   "Local classical response tables can share instructions in advance. If each uses only its own setting, and settings are uniformly chosen independently of the instructions, they win at most three of four setting pairs on average. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4."},
+  {"type": "conclusion",
+   "title":
+   "Joint tests constrain the law only as far as the instruments are calibrated",
+   "proofs":
+   [{"summary": "Compute contrast under independent readout errors",
+     "name": "Research.independentRecordContrast",
+     "kind": "abstraction"},
+    {"summary": "Translate the Fréchet bounds to exactly one error",
+     "name": "Research.recordErrorRange",
+     "kind": "abstraction"},
+    {"summary": "Find when uncalibrated dependence can erase the distinction",
+     "name": "Research.recordNoiseCanErase",
+     "kind": "extension"}],
+   "id": "joint-record-noise",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "With binary readout errors independent of the cards, the agreement contrast depends on the probability of exactly one error. Independent errors multiply their signed reliability factors. If each instrument errs at most half the time and the dependence is unknown, the contrast can vanish exactly when the two marginal error rates sum to at least one half.",
+   "article": "when-two-labs-compare-notes"},
+  {"type": "conclusion",
    "title": "The match rate among producers matters",
    "id": "matching-histories",
    "epistemics": {"status": "accepted", "confidence": "high"},
@@ -3754,6 +3833,34 @@
    "id":
    "self-simulation-prerequisites-explains-description-execution-distinction",
    "from": "self-simulation-prerequisites"},
+  {"type": "explains",
+   "to": "joint-record-access",
+   "note":
+   "Arrival of both records is a geometric condition. Recovery of the law also depends on the error process.",
+   "id": "joint-record-noise-qualifies-joint-access",
+   "from": "joint-record-noise"},
+  {"type": "explains",
+   "to": "correlated-islands",
+   "id": "joint-records-explain-correlated-islands",
+   "from": "joint-record-access"},
+  {"type": "explains",
+   "to": "uneven-quantum-fidelity",
+   "note":
+   "A model matching each local observation can fail a joint comparison once the records can meet.",
+   "id": "joint-records-constrain-uneven-fidelity",
+   "from": "joint-record-access"},
+  {"type": "explains",
+   "to": "uneven-quantum-fidelity",
+   "note":
+   "Saving local response tables and a shared classical seed cannot by itself reproduce the full CHSH law.",
+   "id": "bell-coordination-informs-uneven-fidelity",
+   "from": "bell-coordination"},
+  {"type": "explains",
+   "to": "checkpoint-sufficiency",
+   "note":
+   "A checkpoint sufficient for individual output laws may omit correlations needed by a joint readout.",
+   "id": "joint-records-inform-checkpoint-sufficiency",
+   "from": "joint-record-access"},
   {"type": "depends-on",
    "to": "patched-fractions",
    "id": "matching-histories-depends-on-patched-fractions",
