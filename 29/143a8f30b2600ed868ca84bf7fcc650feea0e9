@@ -1,0 +1,26 @@
+Research/Cosmology.lean
+  h_b4e8fce3b624b4 85-91,215-220,223-224,289-292,295-297
+_data/library.json
+  h_b4e8fce3b624b4 53-56,325,1980-1999
+_posts/2026-08-17-what-receives-measure.md
+  h_b4e8fce3b624b4 24
+_posts/2026-08-20-when-worlds-make-worlds.md
+  h_b4e8fce3b624b4 26
+_posts/2026-12-23-how-many-times-did-yesterday-happen.md
+  h_b4e8fce3b624b4 1-47
+_posts/2026-12-23-the-price-of-another-world.md
+  h_b4e8fce3b624b4 9
+assets/argument-graphs/epistemic-map.json
+  h_b4e8fce3b624b4 364-372,377,2703-2716,4193-4204,4209-4212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "29143a8f30b2600ed868ca84bf7fcc650feea0e9",
+  "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
