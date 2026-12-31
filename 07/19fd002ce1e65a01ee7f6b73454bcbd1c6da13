@@ -1,0 +1,36 @@
+Research/BranchingUniverse.lean
+  h_b4e8fce3b624b4 119-123,156-161
+Research/Cosmology.lean
+  h_b4e8fce3b624b4 2,15,18-36,65-76,83-85,93,102
+Research/Identifiability.lean
+  h_b4e8fce3b624b4 1-109
+Research/IslandUniverseOutline.md
+  h_b4e8fce3b624b4 1-9
+Research/Literature.lean
+  h_b4e8fce3b624b4 294
+_data/library.json
+  h_b4e8fce3b624b4 3-9,1676-1715,1849-1858
+_posts/2026-08-25-is-our-world-nursery-shaped.md
+  h_b4e8fce3b624b4 45
+_posts/2026-12-23-the-architecture-of-many-worlds.md
+  h_b4e8fce3b624b4 108
+_posts/2026-12-23-the-island-universe.md
+  h_b4e8fce3b624b4 1-79
+_research/baxter-2001.md
+  h_b4e8fce3b624b4 5
+assets/argument-graphs/epistemic-map.json
+  h_b4e8fce3b624b4 314-315,319-320,323,348,355,368,2466-2472,2476-2508,2657-2667,3640-3643,3781-3804,3817-3822,3857-3868
+index.html
+  h_b4e8fce3b624b4 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0719fd002ce1e65a01ee7f6b73454bcbd1c6da13",
+  "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
