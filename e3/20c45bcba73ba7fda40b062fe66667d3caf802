@@ -1,0 +1,31 @@
+Research/BranchingUniverse.lean
+  s_4c414fbab68540::t_777b7ede3c6597 124-128,165-170,175-176
+Research/Literature.lean
+  s_4c414fbab68540::t_fffffc392c4e3a 240
+_posts/2026-12-23-the-island-universe.md
+  s_4c414fbab68540::t_cae06442e14cb5 43
+_posts/2026-12-23-the-price-of-another-world.md
+  s_4c414fbab68540::t_66fbbf97f5204f 1-43
+_research/schwitzgebel-2013.md
+  s_4c414fbab68540::t_85e14fcc6e0f25 12
+how-would-we-keep-score.md
+  s_4c414fbab68540::t_c4a11a9f193932 43
+test/argument_graph_test.rb
+  s_4c414fbab68540::t_e8dae39c11e063 79-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e320c45bcba73ba7fda40b062fe66667d3caf802",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
