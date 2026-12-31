@@ -1,0 +1,27 @@
+Research/Cosmology.lean
+  s_4c414fbab68540::t_293496484419f0 63,66-74,180-181,186-187,246-250
+Research/README.md
+  s_4c414fbab68540::t_aba76ae02e1a45 68-71
+_data/library.json
+  s_4c414fbab68540::t_37361d825407d0 39-43,137-138,183-184,228-229,871,1297,1338,1881-1910
+_posts/2026-08-15-are-you-living-in-a-computer-simulation.md
+  s_4c414fbab68540::t_cb358e7c91e57d 36
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_a8d6f2700cfe66 338-349,2634-2643,2647-2654,4095-4098,4107-4110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "639d0e78b62ca85b5121982449c458bad20dcc73",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
