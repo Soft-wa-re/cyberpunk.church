@@ -1,0 +1,27 @@
+Research/Literature.lean
+  s_4c414fbab68540::t_d6f15e0f9b1596 158,166,174,180,191,197,208-209,217,226,235,243,251,261,269,276,285,293,301
+Research/README.md
+  s_4c414fbab68540::t_e3fe4c2f19b99d 66,73-74
+_posts/2026-08-15-are-you-living-in-a-computer-simulation.md
+  s_4c414fbab68540::t_b666b4fb9b9d14 36
+_posts/2026-12-23-when-evidence-beats-multiplicity.md
+  s_4c414fbab68540::t_85909e17c92de3 1-27
+_research/kipping-2020.md
+  s_4c414fbab68540::t_379461503ee5d6 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "08cd9224eb8e2beff20424fe84e5c877465cb409",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
