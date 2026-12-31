@@ -81,6 +81,12 @@ For a finite stationary reproduction matrix *K*, the full series *I + K + K² + 
 
 A machine can host one generation at a time using the same capacity, while each generation adds to the cumulative work. If the first generation spends ten work units and the next spends at most four fifths as much at each step, the total through any finite depth stays below fifty units. In the two-type model, strict slack in the cross-type budget lets us choose positive rational weights with a common contraction factor. A capacity weight becomes a work weight only after accounting for the duration and resource use of each generation.
 
+### Counting a repeating record
+
+The [unpublished recurrence draft](FiniteReversibleRecurrence.md) shows why a finite reversible world returns to its starting state. Suppose a census gives one ticket to each time step and a visible result matches our evidence on two steps of a five-step cycle. Counting 1,000 complete cycles gives 2,000 matches among 5,000 tickets. Only the last partial cycle can shift the fraction away from the cycle average.
+
+With report weights between zero and one and a period of *P* steps, the deviation from the cycle average after *T* steps is less than *P/T* for positive *T*. Full cycles contribute their exact average. The partial cycle has fewer than *P* steps and contributes at most one unit per step. This gives a stable frequency with equal step weights and a fixed matching rule. A census of distinct histories, unequal experienced durations, or clock-dependent eligibility needs a separate sampling rule. [PeriodicCensus.lean](PeriodicCensus.lean) · [Checked finite readout census](https://cyberpunk.church/where-does-erased-information-go/#Research.finiteReadoutCensus)
+
 ## Foundations and the branching result
 
 [What Receives Measure?](../_posts/2026-08-17-what-receives-measure.md) distinguishes census at a time, accumulated experience over an interval and temporally connected histories. Two different states need not be two histories. [Simulation Is a Relationship](../_posts/2026-08-19-simulation-is-a-relationship.md) makes implementation a relation, without an implied multiplier. In [Branching](Branching.lean), `sharingConflict` uses one natural-valued function of executions and delivered paths throughout. Its two equalities also conflict with strict copy sensitivity regardless of the scale used. They say nothing about whether a hardware merge preserves weighted histories. The graph's logical positions remain a hypothesis.

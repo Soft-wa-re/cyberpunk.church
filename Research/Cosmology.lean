@@ -1,10 +1,11 @@
-import Research.IndependentRecords
 import Research.Model
 import Research.AdaptiveCheckpoint
 import Research.Identifiability
 import Research.RecordNoise
 import Research.Endpoint
 import Research.EndpointSampling
+import Research.VisibleReset
+import Research.PeriodicCensus
 import Research.SolarCompute
 
 namespace Research.Cosmology
@@ -30,6 +31,30 @@ def nodes : List Node := [
     proofs? := some [
       ⟨``Research.checkpointAgainstNative, .extension, "Find the strict break-even condition against independent physical trials"⟩,
       ⟨``Research.nativeCheckpointExample, .extension, "Check the switch from native trials to a reusable virtual setup"⟩] },
+  { id := "periodic-observer-census", type := .conclusion, article? := some "where-does-erased-information-go",
+    title := "An equal-step census of a finite reversible world has a stable cycle average",
+    body := "A bounded state-based readout repeats after a period no longer than the finite complete state space. With one sampling ticket per step, the discrepancy between the accumulated matching weight and the cycle mean times the elapsed step count is at most the number of steps in the partial cycle. This regularizes a time census under the specified measure.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.finitePeriodicReadout, .extension, "Lift recurrence of a complete state to a periodic observation sequence"⟩,
+      ⟨``Research.periodicCensusBlocks, .abstraction, "Decompose the census into complete cycles and a partial cycle"⟩,
+      ⟨``Research.periodicCensusError, .extension, "Bound the discrepancy caused by stopping partway through a cycle"⟩,
+      ⟨``Research.finiteReadoutCensus, .synthesis, "Bound cutoff error for readouts of any finite reversible system"⟩] },
+  { id := "finite-recurrence-arrow", type := .conclusion, article? := some "where-does-erased-information-go",
+    title := "A finite reversible world cannot keep making one-way progress forever",
+    body := "For any injective update of a finite complete state space, the starting state returns within the number of available states. A score of the complete state that increases on the next step must later decrease before the first return. This bounds a closed discrete model and says nothing about recurrence times in continuous physical systems.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.finiteReversibleReturn, .abstraction, "Bound the first exact return in a finite reversible state space"⟩,
+      ⟨``Research.risingScoreMustFall, .extension, "Show that a score increase must be followed by a decrease"⟩] },
+  { id := "visible-reset-memory", type := .conclusion, article? := some "where-does-erased-information-go",
+    title := "An apparent reset in a reversible world needs a place for the old state",
+    body := "A surjective microscopic transition cannot induce a nonsurjective visible law valid on every microscopic state. A prepared blank register allows a restricted reset: swapping it with the visible word maps every input to the same visible output while storing the old input. If all n-bit inputs are allowed and the update can be undone, the entire hidden output must have at least n bits.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.projectedLawSurjective, .abstraction, "Preserve surjectivity under an exact projection"⟩,
+      ⟨``Research.reversibleResetMemory, .synthesis, "Charge a reversible visible reset for its hidden record"⟩,
+      ⟨``Research.swapResetAttains, .extension, "Attain the memory bound by swapping with a blank word"⟩] },
   { id := "endpoint-weights", type := .conclusion, article? := some "can-you-simulate-a-world-backward",
     title := "Reversing a history retains the need to weight its starting state",
     body := "In a deterministic reversible model, the reference weight of a complete endpoint comes from the prior and past-evidence likelihood of its inverse state, multiplied by the endpoint likelihood. A coarse endpoint label can determine each candidate's score exactly when candidates sharing it have equal weights. A reversible two-state example makes uniform endpoint selection disagree with the forward-conditioned ensemble.",
@@ -232,6 +257,22 @@ def edges : List Edge := [
     «from» := "solar-checkpoint-native-comparison", to := "checkpoint-savings", type := .explains },
   { id := "solar-checkpoint-constrained-by-capacity",
     «from» := "solar-checkpoint-native-comparison", to := "solar-simulation-capacity", type := .«depends-on» },
+  { id := "periodic-census-depends-on-finite-recurrence",
+    «from» := "periodic-observer-census", to := "finite-recurrence-arrow", type := .«depends-on» },
+  { id := "periodic-census-informs-observer-measure",
+    «from» := "periodic-observer-census", to := "observer-history-measure", type := .explains,
+    note? := some "Counting visits under an equal-step measure can produce a stable frequency. Counting each distinct observer history is a different convention." },
+  { id := "finite-recurrence-informs-visible-reset",
+    «from» := "finite-recurrence-arrow", to := "visible-reset-memory", type := .explains },
+  { id := "finite-recurrence-informs-repeating-pasts",
+    «from» := "finite-recurrence-arrow", to := "repeating-pasts", type := .explains,
+    note? := some "One closed trajectory returning to its initial state differs from recurrence across independent spatial regions." },
+  { id := "visible-reset-depends-on-record-capacity",
+    «from» := "visible-reset-memory", to := "independent-record-capacity", type := .«depends-on» },
+  { id := "visible-reset-qualifies-endpoint-weights",
+    «from» := "visible-reset-memory", to := "endpoint-weights", type := .explains },
+  { id := "visible-reset-informs-uneven-fidelity",
+    «from» := "visible-reset-memory", to := "uneven-quantum-fidelity", type := .explains },
   { id := "independent-records-explain-represented-positions",
     «from» := "independent-record-capacity", to := "represented-positions", type := .explains },
   { id := "independent-records-use-checkpoint-sufficiency",
@@ -353,6 +394,11 @@ def views : List View := [
     description := "How much work reaches one reader in a local circuit, compared with two ways to run a planet.",
     nodes := ["local-circuit-budget", "independent-record-capacity", "checkpoint-sufficiency", "reachable-world-scenery", "solar-simulation-capacity", "solar-checkpoint-native-comparison", "checkpoint-savings",
       "physical-reproduction-cost", "uneven-quantum-fidelity"] },
+  { id := "where-does-erased-information-go", title := "Where Does Erased Information Go?",
+    description := "Where reversible dynamics leave information that a visible reset appears to discard.",
+    nodes := ["visible-reset-memory", "finite-recurrence-arrow", "periodic-observer-census",
+      "observer-history-measure", "independent-record-capacity", "endpoint-weights",
+      "uneven-quantum-fidelity", "checkpoint-sufficiency"] },
   { id := "can-you-simulate-a-world-backward", title := "Can You Simulate a World Backward?",
     description := "Reversible trajectories, endpoint selection, and the weights needed to recover a reference ensemble.",
     nodes := ["endpoint-weights", "endpoint-sampling-cost", "checkpoint-sufficiency", "worlds-as-history-search",

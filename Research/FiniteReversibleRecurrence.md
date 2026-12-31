@@ -1,0 +1,11 @@
+# Can the records keep accumulating forever?
+
+Unpublished draft moved from [Where Does Erased Information Go?](../_posts/2026-12-23-where-does-erased-information-go.md).
+
+Close the system, including the registers that receive old values. Suppose it has exactly *N* possible complete states and a fixed injective update. In the first *N* + 1 snapshots some two states have to agree. Since the update is injective, undo the same number of steps from both snapshots. One reaches the start and the other reaches the same state later. The system returns to its starting state within *N* steps.
+
+Pick any score that depends on the complete state, such as the number of registers that contain a saved record according to a fixed rule. If the score rises on the first step, it must fall at some step before or on the return. The initial and final score are the same. A diary stored inside the system returns to its initial state too. An external clock or archive can track the cycles, but including it in the model changes the complete state space whose recurrence we need to analyze.
+
+This is a discrete version of the recurrence objection in statistical mechanics. The continuous Poincaré recurrence theorem has different hypotheses and usually concerns returns to neighborhoods. The finite proof supplies neither a timescale for our universe nor a reason to expect visible reversals in ordinary life. It rules out one stronger picture: a strictly accumulating internal record in a closed finite reversible world. A long-lived arrow still leaves a question about the initial state, which records are accessible, and how long the apparently one-way behavior lasts. [Frigg and Werndl on the recurrence objection](https://www.cambridge.org/core/elements/foundations-of-statistical-mechanics/6413B95F18EFDD5259DDAEB90E388031)
+
+[FiniteRecurrence.lean](FiniteRecurrence.lean) checks `finiteReversibleReturn` and `risingScoreMustFall`. The [public proof anchors for exact return](https://cyberpunk.church/where-does-erased-information-go/#Research.finiteReversibleReturn) and the [falling score](https://cyberpunk.church/where-does-erased-information-go/#Research.risingScoreMustFall) still reach their checked statements.
