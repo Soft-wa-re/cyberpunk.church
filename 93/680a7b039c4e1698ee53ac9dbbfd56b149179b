@@ -1,0 +1,30 @@
+Research/Cosmology.lean
+  h_b4e8fce3b624b4 5,10-29,73-76,148-157,203-205,226-229
+Research/EverettianSimulation.md
+  h_b4e8fce3b624b4 69
+Research/README.md
+  h_b4e8fce3b624b4 62-63
+Research/SolarCompute.lean
+  h_b4e8fce3b624b4 1-72
+Research/SolarSystemSimulationAppendix.md
+  h_b4e8fce3b624b4 1-107
+_data/library.json
+  h_b4e8fce3b624b4 17-24,260,1157,1244,1720-1779
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  h_b4e8fce3b624b4 93
+_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md
+  h_b4e8fce3b624b4 1-84
+assets/argument-graphs/epistemic-map.json
+  h_b4e8fce3b624b4 312-325,2501-2546,2637-2642,4018-4037,4128-4133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "93680a7b039c4e1698ee53ac9dbbfd56b149179b",
+  "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
