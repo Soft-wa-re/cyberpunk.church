@@ -82,6 +82,7 @@
    "nodes":
    ["differential-multiplicity",
     "neutral-multiplicity",
+    "two-class-replication",
     "reproduction-kernel",
     "physical-reproduction-cost",
     "recursive-observer-reproduction",
@@ -92,7 +93,7 @@
     "base-no-anthropic-privilege"],
    "id": "differential-multiplicity",
    "description":
-   "Why multiplicity is neutral only under independence, how host and child laws can differ, and how recursive construction can select laws in an observer-weighted genealogy."},
+   "When equal mean multipliers preserve a group’s share and what changes if parents can produce worlds with different laws."},
   {"title": "World Priors and Execution",
    "nodes":
    ["world-prior-question",
@@ -1128,24 +1129,21 @@
    "A recursively defined generator may have a short description while the physical execution of its descendant worlds consumes enormous resources. Algorithmic priors and reproduction rates therefore answer different questions."},
   {"type": "conclusion",
    "title":
-   "Multiplicity changes inference when it correlates with observer reproduction",
+   "Multiplicity changes inference by reweighting the relevant evidence-matched classes",
    "id": "differential-multiplicity",
    "epistemics":
    {"status": "accepted",
     "cruxes":
-    ["Which correlations survive after specifying the seed distribution, reproduction kernel, measure, and observer evidence."],
-    "confidence": "high",
-    "belief":
-    {"value": "Differential Multiplicity Principle", "type": "qualitative"}},
+    ["Which differences survive the choice of seed distribution, reproduction kernel, observer measure, and evidence."],
+    "confidence": "high"},
    "body":
-   "Multiplicity is anthropically neutral only when the mechanism producing worlds is conditionally independent of their capacity to generate the relevant observer measure under the specified model, evidence, and seed weighting over world types."},
-  {"type": "assumption",
-   "title":
-   "Neutral multiplicity requires independence from the inferred property",
+   "For direct reweighting, a class gains share when its mean multiplier exceeds that of its complement. To apply this to descendant observers, specify how host multiplicity and child production determine each class's mass."},
+  {"type": "conclusion",
+   "title": "Neutrality for a fixed class requires equal effective scaling",
    "id": "neutral-multiplicity",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "Replicating every relevant world type by the same measure factor leaves normalized anthropic odds unchanged. More generally, neutrality requires conditional independence under a specified seed distribution; an unqualified covariance expression has no defined weighting and zero covariance alone need not establish independence."},
+   "With positive initial class masses and positive final total, the share stays fixed exactly when the class and complement have the same mean multiplier. Uniform scaling and independence are sufficient examples."},
   {"type": "hypothesis",
    "title": "Physical laws can differ in simulation fertility",
    "id": "variable-law-fertility",
@@ -1163,10 +1161,15 @@
    "id": "observer-weighted-law-selection",
    "epistemics": {"status": "tentative", "confidence": "medium"},
    "body":
-   "If world types reproduce descendant observer measure at different rates, their laws or chosen child laws can become overrepresented down the constructed-world family tree without becoming more common among base universes."},
+   "If world types reproduce descendant observer measure at different rates, their laws or chosen child laws can gain share among descendants while the starting distribution stays fixed. Inference about observed laws also needs a census rule and evidence likelihoods."},
   {"type": "claim",
    "title":
    "Cosmological natural selection is an analogue, not the same mechanism",
+   "sources":
+   [{"url": "https://arxiv.org/abs/hep-th/0612185",
+     "title": "The Status of Cosmological Natural Selection",
+     "note":
+     "Smolin states the black-hole and parameter-inheritance assumptions and their proposed consequence in §2.2."}],
    "id": "smolin-reproduction-analogy",
    "epistemics":
    {"status": "accepted",
@@ -1175,7 +1178,7 @@
     {"value": "Useful comparison with a strict boundary",
      "type": "qualitative"}},
    "body":
-   "Smolin's proposal selects among physically reproduced universes through black holes. Constructed-world reproduction instead selects within an observer-weighted genealogy unless it also changes the population of base physical universes."},
+   "Smolin proposes that black holes produce daughter universes with slightly altered parameters. On his assumptions, almost no small changes to our low-energy parameters would increase average black-hole production. The constructed-world model concerns the observer measure that implementation adds to different descendant types. It does not yet give a prediction about our observed laws that would distinguish it from Smolin's proposal."},
   {"type": "question",
    "title": "What sets prior measure over complete worlds?",
    "id": "world-prior-question",
@@ -3062,6 +3065,10 @@
    "id": "differential-alternative-neutral",
    "from": "differential-multiplicity"},
   {"type": "explains",
+   "to": "differential-multiplicity",
+   "id": "fertility-illustrates-differential",
+   "from": "variable-law-fertility"},
+  {"type": "explains",
    "to": "variable-law-fertility",
    "id": "kernel-explains-fertility",
    "from": "reproduction-kernel"},
@@ -3553,14 +3560,6 @@
    "to": "bostrom-not-proof",
    "id": "reference-supports-not-proof",
    "from": "reference-class"},
-  {"type": "supports",
-   "to": "differential-multiplicity",
-   "id": "fertility-supports-differential",
-   "from": "variable-law-fertility"},
-  {"type": "supports",
-   "to": "observer-weighted-law-selection",
-   "id": "base-conclusion-supports-law-selection",
-   "from": "base-no-anthropic-privilege"},
   {"type": "alternative-to",
    "to": "alignment-hypothesis",
    "id": "history-search-alternative-alignment",

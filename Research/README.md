@@ -64,7 +64,11 @@ A machine can host one generation at a time using the same capacity, while each 
 
 [More Copies](../_posts/2026-08-16-more-copies-are-not-more-probability.md) weights a history by μ(H) times its evidence likelihood. `prefixRefinement` tests the unnormalized sum for every finite group and every old likelihood. Sufficiency distributes each prefix likelihood across its child weights. Necessity uses singleton groups with likelihood one. Rational arithmetic includes signed inputs algebraically. The measure interpretation requires nonnegative weights, likelihoods in [0,1] and disjoint exhaustive alternatives including termination where applicable. Labels, the partition and weights are supplied. No personal identity or existence of a probability measure on infinite paths is proved.
 
+`shareEquality` reuses `shareComparison` in both directions. With positive starting masses a,b and positive final total, a new pair x,y preserves the share iff xb = ay. `fixedReferenceRefinement` applies this with y = b. [Differential Multiplicity](../_posts/2026-08-21-the-differential-multiplicity-principle.md) concerns relative changes. Equal scaling can conceal absolute growth.
+
 For [continued coherence](../_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md), let `E<=t` stand for the observations through time `t`, and let `E(t+1)` be the next interval of orderly experience. Apply `evidenceDirection` to the current masses and the two conditional likelihoods of `E(t+1)` given `E<=t` under the same observation and selection protocol. Higher likelihood favors that model given a defined update. If both models assign positive likelihood to the full observed sequence, their successive conditional likelihood ratios multiply. Each update uses all evidence so far, so independence across days is unnecessary. In a census of false-history states and continuing lives, `mu(H)` is the assigned weight of history `H`. How that weight depends on duration, implementation, or causal continuity remains open.
+
+For a numerical quantity *F*, direct reweighting by a nonnegative multiplier *M* of positive mean under *q* preserves the mean of *F* exactly when `Cov_q(M, F) = 0`. It preserves the full distribution of *F* exactly when the conditional mean of *M* is the same at every supported value of *F*.
 
 ## Verification and maintenance
 
