@@ -1,0 +1,21 @@
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_9a44c0ccfb83b8 248-252,270,273,1701,1706,1710,1864,3359,3362,3365,3367-3368,3417
+index.html
+  s_4c414fbab68540::t_4e421adb68795a 63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "707bc2068359cb27b395550917ef69a6095fb11e",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
