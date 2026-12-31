@@ -91,6 +91,18 @@
       "Research.remotePulseComparison",
       "Research.spatialDiversityLimit"
     ],
+    "the-reproductive-advantage-of-physical-laws": [
+      "Research.selectionCriterion",
+      "Research.diagonalSelection",
+      "Research.equalFertilitySwitch",
+      "Research.crossoverThreshold",
+      "Research.threeGenerations",
+      "Research.generationBudget",
+      "Research.mutualReproductionBudget",
+      "Research.mutualGenerationBudget",
+      "Research.oneWayCriticalBudget",
+      "Research.oneWayCriticalGrowth"
+    ],
     "when-worlds-make-worlds": [
       "Research.cumulativeDemandBound",
       "Research.cumulativeReproductionBudget",
@@ -225,7 +237,8 @@
         "simulation-argument",
         "population-and-models",
         "which-observers-count",
-        "when-evidence-beats-multiplicity"
+        "when-evidence-beats-multiplicity",
+        "the-reproductive-advantage-of-physical-laws"
       ],
       "related": [
         "bostrom-2003",
@@ -314,6 +327,7 @@
         "where-does-erased-information-go",
         "when-two-labs-compare-notes",
         "the-island-universe",
+        "the-reproductive-advantage-of-physical-laws",
         "in-defense-of-simulating-with-quantum-mechanics",
         "interstellar-competition"
       ],
@@ -2410,6 +2424,56 @@
       "claim": "feedback-probe-budget",
       "papers": []
     },
+    "Research.selectionCriterion": {
+      "code": "/-- Exact share-growth criterion for the second type. The theorem only\nneeds positive totals. Interpret components as masses when nonnegative. -/\ntheorem selectionCriterion (a b aa ab ba bb : Rat)\n    (old : 0 < b+a) (new : 0 < (b*bb+a*ab)+(a*aa+b*ba)) :\n    let next := offspring aa ab ba bb (a,b)\n    share b (b+a) < share next.2 (next.2+next.1) ↔\n      a*a*ab + a*b*bb > b*b*ba + a*b*aa := by\n  simp only [offspring]\n  rw [shareComparison _ _ _ _ old (by grind)]\n  grind",
+      "file": "Research/Selection.lean",
+      "summary": "Derive the exact two-type growth criterion",
+      "name": "Research.selectionCriterion",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "type-selection",
+      "papers": []
+    },
+    "Research.diagonalSelection": {
+      "code": "/-- Without changes of type the older differential replication criterion\nis recovered, regardless of the initial ratio of positive masses. -/\ntheorem diagonalSelection (a b aa bb : Rat)\n    (ha : 0 < a) (hb : 0 < b) (hx : 0 < aa) (hy : 0 < bb) :\n    let next := offspring aa 0 0 bb (a,b)\n    share b (b+a) < share next.2 (next.2+next.1) ↔ aa < bb := by\n  simpa only [offspring, Rat.mul_zero, Rat.zero_add, Rat.add_zero] using\n    differentialReplication b a bb aa hb ha hy hx",
+      "file": "Research/Selection.lean",
+      "summary": "Recover replication without type changes",
+      "name": "Research.diagonalSelection",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "type-selection",
+      "papers": []
+    },
+    "Research.equalFertilitySwitch": {
+      "code": "/-- Both rows have the same total fertility. A change of type can still\nturn a one-percent minority into a majority in one generation. -/\ntheorem equalFertilitySwitch :\n    (1:Rat)/4 + 3/4 = 0+1 ∧\n    offspring (1/4) (3/4) 0 1 (99,1) = (99/4,301/4) := by decide +kernel",
+      "file": "Research/Selection.lean",
+      "summary": "Reverse a minority at equal total fertility",
+      "name": "Research.equalFertilitySwitch",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "type-selection",
+      "papers": []
+    },
+    "Research.crossoverThreshold": {
+      "code": "/-- In the worked kernel a minority can grow for several steps before\ntaking the lead. Cross multiplication avoids any floating point arithmetic. -/\ntheorem crossoverThreshold (a b : Rat) :\n    let next := offspring (8/10) (1/10) (2/10) 3 (a,b)\n    next.1 < next.2 ↔ a < 4*b := by\n  simp only [offspring]\n  have h (k x : Rat) : 10*(x*(k/10)) = x*k := by\n    rw [Rat.mul_comm, Rat.mul_assoc, Rat.div_mul_cancel (by decide)]\n  rw [← Rat.mul_lt_mul_left (by decide : (0:Rat) < 10), Rat.mul_add, Rat.mul_add,\n    h, h, h]\n  grind",
+      "file": "Research/Selection.lean",
+      "summary": "Solve the worked example’s majority threshold",
+      "name": "Research.crossoverThreshold",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "type-selection",
+      "papers": []
+    },
+    "Research.threeGenerations": {
+      "code": "/-- Finite worked example. No infinite-depth limit or prior over laws. -/\ntheorem threeGenerations :\n    let step := offspring (8/10) (1/10) (2/10) 3\n    let start : Rat × Rat := (100,1)\n    (evolve step start 2).2 < (evolve step start 2).1 ∧\n    (evolve step start 3).1 < (evolve step start 3).2 := by decide +kernel",
+      "file": "Research/Selection.lean",
+      "summary": "Check the switch between generations two and three",
+      "name": "Research.threeGenerations",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "type-selection",
+      "papers": []
+    },
     "Research.reversibleSplitter": {
       "code": "theorem reversibleSplitter (x y : Rat) :\n    splitter (splitter (x,y)) = (x,y) ∧\n    (splitter (x,y)).1 * (splitter (x,y)).1 +\n      (splitter (x,y)).2 * (splitter (x,y)).2 = x*x + y*y := by\n  simp only [splitter, Prod.mk.injEq]\n  grind",
       "file": "Research/Architecture.lean",
@@ -2563,6 +2627,16 @@
       "claim": "archive-budget",
       "papers": []
     },
+    "Research.generationBudget": {
+      "code": "/-- Two architectures with costs u,v per active unit and no external\nsubsidy. A per-parent budget test is necessary and sufficient for every\nnonnegative starting mixture to stay within its initial budget at all\nfinite generations. This bounds concurrent demand, not cumulative work. -/\ntheorem generationBudget (aa ab ba bb u v : Rat)\n    (haa : 0 ≤ aa) (hab : 0 ≤ ab) (hba : 0 ≤ ba) (hbb : 0 ≤ bb) :\n    (aa*u + ab*v ≤ u ∧ ba*u + bb*v ≤ v) ↔\n    ∀ a b : Rat, 0 ≤ a → 0 ≤ b → ∀ n : Nat,\n      let p := evolve (offspring aa ab ba bb) (a,b) n\n      p.1*u + p.2*v ≤ a*u + b*v := by\n  constructor\n  · rintro ⟨rowA,rowB⟩ a b ha hb n\n    have bound (n : Nat) :\n        let p := evolve (offspring aa ab ba bb) (a,b) n\n        0 ≤ p.1 ∧ 0 ≤ p.2 ∧ p.1*u + p.2*v ≤ a*u + b*v := by\n      induction n with\n      | zero => exact ⟨ha, hb, Rat.le_refl⟩\n      | succ n ih =>\n        obtain ⟨nonnegA, nonnegB, previous⟩ := ih\n        let p := evolve (offspring aa ab ba bb) (a,b) n\n        change 0 ≤ p.1 at nonnegA\n        change 0 ≤ p.2 at nonnegB\n        have ra := Rat.mul_le_mul_of_nonneg_left rowA nonnegA\n        have rb := Rat.mul_le_mul_of_nonneg_left rowB nonnegB\n        change 0 ≤ p.1*aa + p.2*ba ∧ 0 ≤ p.1*ab + p.2*bb ∧\n          (p.1*aa + p.2*ba)*u + (p.1*ab + p.2*bb)*v ≤ a*u + b*v\n        refine ⟨Rat.add_nonneg (Rat.mul_nonneg nonnegA haa) (Rat.mul_nonneg nonnegB hba),\n          Rat.add_nonneg (Rat.mul_nonneg nonnegA hab) (Rat.mul_nonneg nonnegB hbb), ?_⟩\n        change p.1*u + p.2*v ≤ a*u + b*v at previous\n        grind\n    exact (bound n).2.2\n  · intro all\n    constructor\n    · simpa [evolve, offspring, Rat.zero_mul, Rat.one_mul, Rat.add_zero] using all 1 0 (by decide) (by decide) 1\n    · simpa [evolve, offspring, Rat.zero_mul, Rat.one_mul, Rat.zero_add] using all 0 1 (by decide) (by decide) 1",
+      "file": "Research/Architecture.lean",
+      "summary": "Characterize bounded concurrent demand",
+      "name": "Research.generationBudget",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "architecture-budget",
+      "papers": []
+    },
     "Research.cumulativeDemandBound": {
       "code": "/-- A uniform contraction charges each generation's work to a loss of\nremaining capacity. The bound is independent of the chosen depth. -/\ntheorem cumulativeDemandBound (demand : Nat → Rat) (q : Rat) (strict : q < 1)\n    (nonnegative : ∀ n, 0 ≤ demand n)\n    (contracts : ∀ n, demand (n+1) ≤ q * demand n) (n : Nat) :\n    cumulativeDemand demand n ≤ demand 0 / (1-q) := by\n  have telescope (k : Nat) :\n      (1-q) * cumulativeDemand demand k + demand k ≤ demand 0 := by\n    induction k with\n    | zero => simpa only [cumulativeDemand, Rat.mul_zero, Rat.zero_add] using (Rat.le_refl : demand 0 ≤ demand 0)\n    | succ k ih =>\n      have next := contracts k\n      simp only [cumulativeDemand]\n      grind\n  rw [← Rat.not_lt, Rat.div_lt_iff (by grind : 0 < 1-q), Rat.mul_comm _ (1-q)]\n  have := telescope n\n  have := nonnegative n\n  grind",
       "file": "Research/CumulativeBudget.lean",
@@ -2601,6 +2675,46 @@
       "kind": "counterexample",
       "label": "Our counterexample",
       "claim": "cumulative-reproduction-work",
+      "papers": []
+    },
+    "Research.mutualReproductionBudget": {
+      "code": "/-- When each architecture can produce the other, positive capacity\nweights exist exactly when each direct reproduction coefficient is below\none and the round-trip reproduction product fits within the two slacks. -/\ntheorem mutualReproductionBudget (aa ab ba bb : Rat) (hab : 0 < ab) (hba : 0 < ba) :\n    (∃ u v : Rat, 0 < u ∧ 0 < v ∧ aa*u + ab*v ≤ u ∧ ba*u + bb*v ≤ v) ↔\n      aa < 1 ∧ bb < 1 ∧ ab*ba ≤ (1-aa)*(1-bb) := by\n  constructor\n  · rintro ⟨u,v,hu,hv,rowA,rowB⟩\n    have abv := Rat.mul_pos hab hv\n    have bau := Rat.mul_pos hba hu\n    have au : ab*v ≤ (1-aa)*u := by grind\n    have bv : ba*u ≤ (1-bb)*v := by grind\n    have aaSmall : aa < 1 := by\n      apply (Rat.mul_lt_mul_right hu).mp\n      grind\n    have bbSmall : bb < 1 := by\n      apply (Rat.mul_lt_mul_right hv).mp\n      grind\n    have cross := Rat.le_trans\n      (Rat.mul_le_mul_of_nonneg_right au (Rat.le_of_lt bau))\n      (Rat.mul_le_mul_of_nonneg_left bv (Rat.le_trans (Rat.le_of_lt abv) au))\n    refine ⟨aaSmall, bbSmall, ?_⟩\n    have scale := Rat.mul_pos hu hv\n    have rearranged : (ab*ba)*(u*v) ≤ ((1-aa)*(1-bb))*(u*v) := by grind\n    rw [← Rat.not_lt, ← Rat.mul_lt_mul_right scale, Rat.not_lt]\n    exact rearranged\n  · rintro ⟨aaSmall, bbSmall, cross⟩\n    exact ⟨ab, 1-aa, hab, by grind, by grind, by grind⟩",
+      "file": "Research/ReproductionBudget.lean",
+      "summary": "Characterize when both parent budgets admit positive weights",
+      "name": "Research.mutualReproductionBudget",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "mutual-reproduction-capacity",
+      "papers": []
+    },
+    "Research.mutualGenerationBudget": {
+      "code": "/-- Compose the positive-weight criterion with the verified recurrence.\nNonnegative entries keep every generation in the nonnegative cone. -/\ntheorem mutualGenerationBudget (aa ab ba bb : Rat)\n    (haa : 0 ≤ aa) (hab : 0 < ab) (hba : 0 < ba) (hbb : 0 ≤ bb) :\n    (∃ u v : Rat, 0 < u ∧ 0 < v ∧ ∀ a b : Rat, 0 ≤ a → 0 ≤ b → ∀ n : Nat,\n      let p := evolve (offspring aa ab ba bb) (a,b) n\n      p.1*u + p.2*v ≤ a*u + b*v) ↔\n      aa < 1 ∧ bb < 1 ∧ ab*ba ≤ (1-aa)*(1-bb) := by\n  rw [← mutualReproductionBudget aa ab ba bb hab hba]\n  simp only [generationBudget aa ab ba bb _ _ haa\n    (Rat.le_of_lt hab) (Rat.le_of_lt hba) hbb]",
+      "file": "Research/ReproductionBudget.lean",
+      "summary": "Compose the weight criterion with the finite generation bound",
+      "name": "Research.mutualGenerationBudget",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "mutual-reproduction-capacity",
+      "papers": []
+    },
+    "Research.oneWayCriticalBudget": {
+      "code": "/-- At unit direct reproduction in both types, even one positive\none-way flow creates demand that no positive weights absorb. -/\ntheorem oneWayCriticalBudget (ab : Rat) (hab : 0 < ab) :\n    ¬ ∃ u v : Rat, 0 < u ∧ 0 < v ∧ 1*u + ab*v ≤ u ∧ 0*u + 1*v ≤ v := by\n  rintro ⟨u,v,_,hv,rowA,_⟩\n  have extra := Rat.mul_pos hab hv\n  grind",
+      "file": "Research/ReproductionBudget.lean",
+      "summary": "Show a critical one-way flow defeats positive capacity weights",
+      "name": "Research.oneWayCriticalBudget",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "mutual-reproduction-capacity",
+      "papers": []
+    },
+    "Research.oneWayCriticalGrowth": {
+      "code": "/-- Starting with one A unit, persistent one-way flow adds the same mass\nof B at every generation. This exhibits growth at unit diagonal entries. -/\ntheorem oneWayCriticalGrowth (ab : Rat) (n : Nat) :\n    evolve (offspring 1 ab 0 1) (1,0) n = (1, (n : Rat)*ab) := by\n  induction n with\n  | zero => simp [evolve]\n  | succ n ih =>\n    simp only [evolve, ih, offspring, Rat.natCast_add]\n    congr 1 <;> grind",
+      "file": "Research/ReproductionBudget.lean",
+      "summary": "Compute the resulting linear growth at every finite generation",
+      "name": "Research.oneWayCriticalGrowth",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "mutual-reproduction-capacity",
       "papers": []
     },
     "Research.binaryRefinementGain_eq": {

@@ -66,6 +66,7 @@ The [book outline](../outline.md) gives the chapter sequence. Several chapters s
 - **Who Counts as a Witness?** and **When Evidence Beats Multiplicity** use [Evidence](Evidence.lean). For Bostrom and Kulczycki’s second patch, `matchingHistoryBound` reuses `patchLowerBound` on matching subpopulations. Interpret f as an occurrence fraction and assume faithful replay of the chosen evidence. `matchingMajority` gives a sufficient threshold. `finerEvidenceWitness` changes 2/3 to 1/6 when finer matches vary. `conditionalShare` rejects impossible observations. `replicationAfterEvidence` reuses differential replication. `posteriorCeiling` applies the averaging bound after updating model weights, with supplied likelihoods. The witness changes 3/8 to 3/5. No likelihood is inferred from headcounts alone.
 - **How Many Times Did Yesterday Happen?**, **The Price of Another World** and **Can Observer Measure Survive Optimization?** use [Branching](Branching.lean). `cheaperButDisputed` uses the checkpoint cost model and budget separation from Histories. `sharingConflict` equates any positive number of independent pasts with one under sharing and future independence. `pathCharacterization` forces path mass given sharing and normalized copies. `mergeOrDuplicate` assumes disjoint represented positions. `positionAmbiguity` explains why executions and paths cannot identify them.
 - **The Island Universe** and **The Price of Another World** use [Islands](Islands.lean). `islandFactorization` tests local dependence on a full product, `islandEvolution` iterates it, and `diagonalBlindSpot` shows why correlated observations are insufficient. `islandFactorization` and `insufficientCheckpoint` both use `labelFactorization`. The latter obtains conflicting outputs from `divergentContinuations`. These are deterministic finite-time statements without a physical isolation or cosmological recurrence claim.
+- **The Reproductive Advantage of Physical Laws** uses [Selection](Selection.lean). `selectionCriterion` compares two types under a fixed offspring matrix. `diagonalSelection` reduces to differential replication. `equalFertilitySwitch` isolates conversion, and `threeGenerations` and `crossoverThreshold` check one example. The matrix is hypothetical.
 
 ### Matching histories and finer evidence
 
@@ -80,6 +81,49 @@ For one kind of world, write `R_sim` for the direct descendant observer weight d
 For a finite stationary reproduction matrix *K*, the full series *I + K + K² + …* converges when the spectral radius is below one, and diverges at or above one. For a particular starting population, restrict the nonnegative matrix to the world types reachable from that population. An accessible reproductive mode at or above one prevents the undiscounted descendant mass from converging. A cutoff or a different weighting rule changes that census. The book's Lean proofs cover finite generations and finite-depth bounds.
 
 A machine can host one generation at a time using the same capacity, while each generation adds to the cumulative work. If the first generation spends ten work units and the next spends at most four fifths as much at each step, the total through any finite depth stays below fifty units. In the two-type model, strict slack in the cross-type budget lets us choose positive rational weights with a common contraction factor. A capacity weight becomes a work weight only after accounting for the duration and resource use of each generation.
+
+### Two world types and capacity
+
+[The Reproductive Advantage of Physical Laws](../_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md) starts with an example at equal fertility. This example uses [Selection](Selection.lean) for the crossover and [ReproductionBudget](ReproductionBudget.lean) for capacity accounting.
+
+Each row gives expected descendant mass per unit of parent mass.
+
+| Parent | A children | B children |
+|---|---:|---:|
+| A | 0.8 | 0.1 |
+| B | 0.2 | 3.0 |
+
+With current masses *a* and *b*, the next masses are
+
+    A′ = 0.8a + 0.2b
+    B′ = 0.1a + 3.0b
+
+B leads in the next generation exactly when **a < 4b**. Starting from 100 units of A and one of B, we can watch the crossing.
+
+| Generation | A | B |
+|---|---:|---:|
+| 0 | 100 | 1 |
+| 1 | 80.2 | 13 |
+| 2 | 66.76 | 47.02 |
+| 3 | 62.812 | 147.736 |
+
+B gains share well before it takes the lead. The general share criterion compares B’s next share with its current share. The threshold above compares B’s next mass with A’s next mass.
+
+#### Can the children fit?
+
+For a capacity calculation, take the same coefficients as a separate example mapping active units to active units. Price one active A unit at four and one B unit at one. A parent of type B would need 0.2 × 4 + 3 = 3.8 units for output where it had one before. Its row fails the per-parent budget test.
+
+For a fixed nonnegative matrix, checking both pure parent types is necessary and sufficient to bound every generation by its starting capacity for every mixture. This assumes parents release their capacity. With expected active counts the bound is on expected demand. Applying it to observer-history weights requires a justified cost per unit of that measure. [Architecture.lean](Architecture.lean) · [Proof of the finite generation bound](https://cyberpunk.church/the-reproductive-advantage-of-physical-laws/#Research.generationBudget)
+
+#### Can any capacity weights work?
+
+Give each type 0.8 same-type children per parent. Let A produce 0.1 B children and B produce 0.5 A children. Each type replaces less than one unit of itself. Could a suitable choice of costs keep the combined process within a fixed budget?
+
+Write *u* for the cost of an active A unit and *v* for the cost of an active B unit. An A parent reserves 0.8 × *u* for its own type, so 0.1 × *v* must fit in the remaining 0.2 × *u*. This requires *v* to cost at most twice *u*. A B parent has 0.2 × *v* left to pay for 0.5 × *u*, so *v* must cost at least two and a half times *u*. No positive costs satisfy both demands. Reduce the B-to-A coefficient to 0.4 and the two bounds meet at *v* = 2 × *u*.
+
+For two types that each produce the other, both direct coefficients must be below one, and the product of the two cross-type coefficients must fit within the product of the two remaining fractions. This tests whether **any** positive linear capacity accounting can work. If a weighting exists, a physical application still needs the actual costs to satisfy the test. If none exists, changing the relative price of the two types cannot make the assumed reproduction schedule feasible for every starting mixture. [Existence of positive weights](https://cyberpunk.church/the-reproductive-advantage-of-physical-laws/#Research.mutualReproductionBudget) · [Composition with the generation bound](https://cyberpunk.church/the-reproductive-advantage-of-physical-laws/#Research.mutualGenerationBudget)
+
+At the boundary, even a one-way flow can matter. If both types exactly replace themselves and A also produces any B, the A budget already goes entirely to A replacement. Each generation creates an additional B burden. The matrix is triangular with unit diagonal, so its spectral radius is one, yet its powers grow in the off-diagonal entry. A spectral radius of one can also describe a process with constant capacity, such as exact replacement with no cross-type flow. The difference is whether one persistent type keeps feeding another. [One-way budget counterexample](https://cyberpunk.church/the-reproductive-advantage-of-physical-laws/#Research.oneWayCriticalBudget) · [Exact finite growth](https://cyberpunk.church/the-reproductive-advantage-of-physical-laws/#Research.oneWayCriticalGrowth)
 
 ### Counting a repeating record
 

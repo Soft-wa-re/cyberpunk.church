@@ -126,6 +126,11 @@ def nodes : List Node := [
     body := "To distinguish n outcomes and pay for k extra jobs from savings, the archive needs at least n symbols and avoided work must cover overhead plus those jobs.",
     epistemics := { status := .accepted, confidence := .high },
     proofs? := some [⟨``Research.archivedExpansion, .synthesis, "Test archive capacity and extra work together"⟩] },
+  { id := "architecture-budget", type := .conclusion, article? := some "the-reproductive-advantage-of-physical-laws",
+    title := "Two parent budgets control all generations",
+    body := "For a fixed nonnegative matrix on active units, the two pure-parent tests characterize preservation of starting capacity in every mixture and finite generation. Expected counts bound expected demand. Observer measure needs a separate cost conversion.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [⟨``Research.generationBudget, .extension, "Characterize bounded concurrent demand"⟩] },
   { id := "cumulative-reproduction-work", type := .conclusion, article? := some "when-worlds-make-worlds",
     title := "A concurrent capacity bound can coexist with unbounded total work",
     body := "If each generation consumes a fresh work budget and demand contracts by at least a fixed factor q below one, total work through any finite depth is at most initial demand divided by one minus q. For two types with mutual reproduction, strict slack gives rational capacity weights and a common contraction factor. Constant per-generation work fits a concurrent cap and still adds up without bound.",
@@ -135,6 +140,15 @@ def nodes : List Node := [
       ⟨``Research.cumulativeReproductionBudget, .extension, "Apply the bound using the two parent budgets"⟩,
       ⟨``Research.mutualReproductionContraction, .extension, "Construct rational contraction weights under strict cross-type slack"⟩,
       ⟨``Research.constantDemandAccumulation, .counterexample, "Exhibit unbounded cumulative demand under a constant concurrent cap"⟩] },
+  { id := "mutual-reproduction-capacity", type := .conclusion, article? := some "the-reproductive-advantage-of-physical-laws",
+    title := "Cross-type reproduction can exhaust every positive capacity weighting",
+    body := "When each type produces the other and the reproduction matrix is nonnegative, some positive capacity weighting bounds every generation exactly when direct reproduction is below replacement in both types and the product of the cross-type coefficients is at most the product of the two direct-reproduction slacks. A one-way flow between types that both replace themselves already defeats such a bound.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.mutualReproductionBudget, .abstraction, "Characterize when both parent budgets admit positive weights"⟩,
+      ⟨``Research.mutualGenerationBudget, .extension, "Compose the weight criterion with the finite generation bound"⟩,
+      ⟨``Research.oneWayCriticalBudget, .counterexample, "Show a critical one-way flow defeats positive capacity weights"⟩,
+      ⟨``Research.oneWayCriticalGrowth, .extension, "Compute the resulting linear growth at every finite generation"⟩] },
   { id := "historical-substitution", type := .hypothesis,
     title := "Could alternative histories substitute for other sites?",
     body := "Historical exploration can substitute for settlement if it serves the same objective and reduces the incentive to expand. Learning from alternative histories requires access to their outcomes. Explaining the quiet sky further requires that the tradeoff suppress detectable activity in the region we observe. Partial settlement offers a separate explanation.",
@@ -143,9 +157,15 @@ def nodes : List Node := [
 ]
 
 def edges : List Edge := [
+  { id := "cumulative-work-uses-generation-budget",
+    «from» := "cumulative-reproduction-work", to := "architecture-budget", type := .explains },
   { id := "cumulative-work-informs-reproduction-convergence",
     «from» := "cumulative-reproduction-work", to := "reproduction-convergence", type := .explains,
     note? := some "Finite partial sums of work are uniformly bounded under strict contraction. This is separate from a census of observer histories." },
+  { id := "cumulative-work-uses-mutual-capacity",
+    «from» := "cumulative-reproduction-work", to := "mutual-reproduction-capacity", type := .explains },
+  { id := "mutual-budget-depends-on-generation-budget",
+    «from» := "mutual-reproduction-capacity", to := "architecture-budget", type := .«depends-on» },
   { id := "redundancy-front-depends-on-record-cone",
     «from» := "redundancy-front", to := "record-cone", type := .«depends-on» },
   { id := "redundancy-front-explains-fragment-records",
@@ -166,6 +186,8 @@ def edges : List Edge := [
     «from» := "archive-budget", to := "checkpoint-savings", type := .«depends-on» },
   { id := "archive-budget-depends-on-fragment-records",
     «from» := "archive-budget", to := "fragment-records", type := .«depends-on» },
+  { id := "architecture-budget-explains-type-selection",
+    «from» := "architecture-budget", to := "type-selection", type := .explains },
   { id := "archive-budget-explains-work-without-measure",
     «from» := "archive-budget", to := "work-without-measure", type := .explains },
   { id := "spatial-seed-limit-explains-historical-substitution",
@@ -175,12 +197,15 @@ def edges : List Edge := [
   { id := "archive-budget-explains-historical-substitution",
     «from» := "archive-budget", to := "historical-substitution", type := .explains },
   { id := "historical-substitution-explains-fermi-question",
-    «from» := "historical-substitution", to := "fermi-question", type := .explains }
+    «from» := "historical-substitution", to := "fermi-question", type := .explains },
+  { id := "architecture-budget-explains-historical-substitution",
+    «from» := "architecture-budget", to := "historical-substitution", type := .explains }
 ]
 
 def view : View :=
   { id := "branching-universe", title := "The Branching Universe",
     description := "Compare independent runs, shared checkpoints, local networks and coherent evolution.",
-    nodes := nodes.map (·.id) ++ ["checkpoint-savings", "repeating-pasts", "island-factorization", "work-without-measure", "fermi-question"] }
+    nodes := nodes.map (·.id) ++ ["checkpoint-savings", "repeating-pasts", "island-factorization",
+      "type-selection", "work-without-measure", "fermi-question"] }
 
 end Research.BranchingUniverse

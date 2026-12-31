@@ -245,7 +245,17 @@ def nodes : List Node := [
       { title := "Theory of Trotter Error with Commutator Scaling", url := "https://arxiv.org/abs/1912.08854",
         note? := some "Established local-observable simulation results under model assumptions. Extending the idea to an inhabited world is our proposal." },
       { title := "Operational Markov condition for quantum processes", url := "https://arxiv.org/abs/1801.09811",
-        note? := some "Detectable memory depends on the interventions available." }] }
+        note? := some "Detectable memory depends on the interventions available." }] },
+  { id := "type-selection", type := .conclusion, article? := some "the-reproductive-advantage-of-physical-laws",
+    title := "Off-diagonal reproduction can shift shares at equal fertility",
+    body := "For two types, offspring mass depends on the type of each child as well as total output. When type is preserved the earlier differential replication rule returns. Inferring a distribution of observed laws requires a seed distribution, a sampling rule across generations, and evidence likelihoods.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.selectionCriterion, .extension, "Derive the exact two-type growth criterion"⟩,
+      ⟨``Research.diagonalSelection, .extension, "Recover replication without type changes"⟩,
+      ⟨``Research.equalFertilitySwitch, .counterexample, "Reverse a minority at equal total fertility"⟩,
+      ⟨``Research.crossoverThreshold, .abstraction, "Solve the worked example’s majority threshold"⟩,
+      ⟨``Research.threeGenerations, .abstraction, "Check the switch between generations two and three"⟩] }
 ]
 
 def edges : List Edge := [
@@ -386,7 +396,15 @@ def edges : List Edge := [
     «from» := "feedback-probe-budget", to := "uneven-quantum-fidelity", type := .explains,
     note? := some "A policy can target the next probe using a record, so the simulator's workload depends on the intervention schedule." },
   { id := "uneven-quantum-fidelity-explains-description-execution-distinction",
-    «from» := "uneven-quantum-fidelity", to := "description-execution-distinction", type := .explains }
+    «from» := "uneven-quantum-fidelity", to := "description-execution-distinction", type := .explains },
+  { id := "type-selection-depends-on-reproduction-kernel",
+    «from» := "type-selection", to := "reproduction-kernel", type := .«depends-on» },
+  { id := "type-selection-depends-on-two-class-replication",
+    «from» := "type-selection", to := "two-class-replication", type := .«depends-on» },
+  { id := "type-selection-supports-observer-weighted-law-selection",
+    «from» := "type-selection", to := "observer-weighted-law-selection", type := .supports },
+  { id := "type-selection-explains-variable-law-fertility",
+    «from» := "type-selection", to := "variable-law-fertility", type := .explains }
 ]
 
 def views : List View := [
@@ -438,6 +456,11 @@ def views : List View := [
     nodes := ["quantum-architecture-conjecture", "quantum-reconstruction", "layers-of-possibility", "quantum-history-space", "path-integral-history-weighting",
       "phase-memory", "emergent-branches", "fragment-records", "formal-machinery-not-design-evidence",
       "worlds-as-history-search", "simulation-relational", "host-child-laws"] },
+  { id := "the-reproductive-advantage-of-physical-laws", title := "The Reproductive Advantage of Physical Laws",
+    description := "Which laws spread through fertility, and which become common because parents produce children unlike themselves?",
+    nodes := ["type-selection", "architecture-budget", "mutual-reproduction-capacity", "reproduction-kernel", "two-class-replication",
+      "observer-weighted-law-selection", "smolin-reproduction-analogy", "variable-law-fertility", "differential-multiplicity",
+      "recursive-observer-reproduction"] },
   { id := "in-defense-of-simulating-with-quantum-mechanics",
     title := "In Defense of Simulating with Quantum Mechanics",
     description := "When can locality, records, or limited entanglement let us omit detail while preserving the available experiments?",
