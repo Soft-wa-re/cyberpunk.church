@@ -198,6 +198,19 @@
    "id": "why-here-why-now",
    "description":
    "What the transition to building agents can teach us about development and evaluation, and what could distinguish a Nursery milestone."},
+  {"title": "Why Wouldn't They Tell Us?",
+   "nodes":
+   ["hidden-purpose",
+    "hiddenness-self-sealing",
+    "alignment-hypothesis",
+    "evaluation-awareness",
+    "alignment-faking-observed",
+    "evaluation-realism-pressure",
+    "report-selection-overlap",
+    "natural-development"],
+   "id": "why-wouldnt-they-tell-us",
+   "description":
+   "What each form of concealment would need to achieve and what evidence could count against it."},
   {"title": "Are We Building AI Nurseries?",
    "nodes":
    ["alignment-question",

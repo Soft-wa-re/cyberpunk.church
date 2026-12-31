@@ -36,7 +36,7 @@ An Alignment Nursery should contain opportunities for cooperation, deception, de
 
 Organisms competing for resources while depending on one another also face these situations. [Social and moral difficulty favors the Nursery only if the observed pattern is more likely under that hypothesis than under natural development.](#argument-map?node=compatibility-not-evidence){:.mapped-claim}
 
-See [Why Here? Why Now?]({{ '/why-here-why-now/' | relative_url }}) for timing and Why Wouldn’t They Tell Us? for hiddenness.
+See [Why Here? Why Now?]({{ '/why-here-why-now/' | relative_url }}) for timing and [Why Wouldn’t They Tell Us?]({{ '/why-wouldnt-they-tell-us/' | relative_url }}) for hiddenness.
 
 ## The scale a Nursery has to explain
 

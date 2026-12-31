@@ -36,7 +36,7 @@ There is a more radical motive. If I want to know what somebody I care about wou
 
 ## The strict Alignment Nursery
 
-[An Alignment Nursery also uses development to establish whether its inhabitants are safe enough for greater freedom, capability, or access](#argument-map?node=alignment-hypothesis){:.mapped-claim}. It has a gate. What an inhabitant is allowed to do next depends on the safety evidence. Whether the test needs to be kept hidden is a separate question.
+[An Alignment Nursery also uses development to establish whether its inhabitants are safe enough for greater freedom, capability, or access](#argument-map?node=alignment-hypothesis){:.mapped-claim}. It has a gate. What an inhabitant is allowed to do next depends on the safety evidence. Whether the test needs to be [kept hidden]({{ '/why-wouldnt-they-tell-us/' | relative_url }}) is a separate question.
 
 [The more a builder could lose by deploying an unsafe mind, the more it may be willing to spend to find out how that mind behaves](#argument-map?node=safety-investment-pressure){:.mapped-claim}. [Are We Building AI Nurseries?]({{ '/are-we-building-ai-nurseries/' | relative_url }}) examines what our own training worlds and evaluations can show.
 

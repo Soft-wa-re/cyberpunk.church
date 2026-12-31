@@ -1230,6 +1230,17 @@ private def views : List View := [
       "deployment-gating",
       "evaluation-realism-pressure",
       "current-verdict"] },
+  { id := "why-wouldnt-they-tell-us", title := "Why Wouldn't They Tell Us?",
+    description := "What each form of concealment would need to achieve and what evidence could count against it.",
+    nodes := [
+      "hidden-purpose",
+      "hiddenness-self-sealing",
+      "alignment-hypothesis",
+      "evaluation-awareness",
+      "alignment-faking-observed",
+      "evaluation-realism-pressure",
+      "report-selection-overlap",
+      "natural-development"] },
   { id := "are-we-building-ai-nurseries", title := "Are We Building AI Nurseries?",
     description := "Evidence from training in varied worlds and from realistic evaluations of present-day AI agents.",
     nodes := [
