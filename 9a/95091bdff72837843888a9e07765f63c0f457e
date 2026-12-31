@@ -1,0 +1,31 @@
+Research/ChoosingQuantumHistories.md
+  s_4c414fbab68540::t_aa6ac8833baf10 3
+Research/Cosmology.lean
+  s_4c414fbab68540::t_022332813488ea 2,21,30-33,69-86,91-97,148-157,170-172,184-185,194-196
+Research/EverettianSimulation.md
+  s_4c414fbab68540::t_48bb27e72fd114 1-115
+Research/README.md
+  s_4c414fbab68540::t_88fa0722b7ebf6 11-16
+_data/library.json
+  s_4c414fbab68540::t_5613e9512f81e0 12-16,1733-1752,1823-1832
+_posts/2026-12-23-the-island-universe.md
+  s_4c414fbab68540::t_de5da65055e6c6 79
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_6e693aa389491a 328-329,361-362,364,374-375,2508-2514,2524-2525,2595-2628,2635-2645,3964-3983,4008-4013
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9a95091bdff72837843888a9e07765f63c0f457e",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
