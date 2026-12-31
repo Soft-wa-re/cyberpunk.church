@@ -32,7 +32,7 @@ Allow two initial preparations. All sites can be zero, or a single pulse can be 
 
 ### When more islands repeat a history
 
-[Garriga and Vilenkin](../_research/garriga-vilenkin-2001.md) consider recurrence in spatially separated regions. In the finite model, give each island the same deterministic rule and a complete local starting state. Assume their updates are independent. If there are more islands than possible seeds, at least two have identical trajectories at every finite time. Equal coarse records alone do not give this result. An incoming signal can separate the trajectories of two initially identical islands when independence fails. Repetition does not by itself settle [checkpoint sufficiency](../_posts/2026-12-23-the-price-of-another-world.md) or observer measure. [Checked finite diversity bound](https://cyberpunk.church/the-island-universe/#Research.spatialDiversityLimit)
+[Garriga and Vilenkin](../_research/garriga-vilenkin-2001.md) consider recurrence in spatially separated regions. In the finite model, give each island the same deterministic rule and a complete local starting state. Assume their updates are independent. If there are more islands than possible seeds, at least two have identical trajectories at every finite time. Equal coarse records alone do not give this result. An incoming signal can separate the trajectories of two initially identical islands when independence fails. Repetition does not by itself settle [checkpoint sufficiency](../_posts/2026-12-23-the-price-of-another-world.md) or [observer measure](../_posts/2026-12-23-can-observer-measure-survive-optimization.md). [Checked finite diversity bound](https://cyberpunk.church/the-island-universe/#Research.spatialDiversityLimit)
 
 ## The same experiment prices exact replay
 
@@ -78,7 +78,7 @@ If every laboratory always reports the same shared bit, the eight addresses can 
 
 This gives a conditional route from an observer census to a resource constraint. If each counted history needs one additional, independently variable record and all those records must remain available at once, a fixed memory budget limits how many such histories the archive can support. We would still need to show that the records are required for those histories, and price their duration or the work of producing them before applying a lifetime yield ceiling.
 
-IndependentRecords.lean checks the exact and probabilistic storage bounds. [Existing archive proof anchors](https://cyberpunk.church/can-observer-measure-survive-optimization/#Research.independentRecordBits)
+[IndependentRecords.lean](IndependentRecords.lean) checks the exact and probabilistic storage bounds. [Existing archive proof anchors](https://cyberpunk.church/can-observer-measure-survive-optimization/#Research.independentRecordBits)
 
 ### Adaptive access
 

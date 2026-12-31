@@ -42,6 +42,6 @@ Suppose I insist on three things. Combining two identical executions that serve 
 
 Follow the first two instructions. Two executions serving two futures count as much as one execution serving two futures. That counts as much as one execution serving one future. We have contradicted the third instruction.
 
-The conflict is exact for a rule that knows only how many executions and paths there are. Something has to give. Perhaps shared execution really does eliminate a person. Perhaps our unit is a complete life and a later fork really does change the census. Perhaps two people can occupy different positions in a calculation even when the machine performs only one update. Then we owe an account of what distinguishes those positions.
+[The conflict is exact for a rule that knows only how many executions and paths there are.]({{ '/can-observer-measure-survive-optimization/' | relative_url }}) Something has to give. Perhaps shared execution really does eliminate a person. Perhaps our unit is a complete life and a later fork really does change the census. Perhaps two people can occupy different positions in a calculation even when the machine performs only one update. Then we owe an account of what distinguishes those positions.
 
 It is tempting to use the economy of a shared past to argue that people like us should be very common. The part that made the economy possible was the decision to run yesterday only once. How many of **us** did that save?

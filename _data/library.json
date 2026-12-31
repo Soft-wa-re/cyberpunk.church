@@ -54,6 +54,17 @@
       "Research.competingMeasures",
       "Research.branchingAfterEvidence"
     ],
+    "can-observer-measure-survive-optimization": [
+      "Research.sharingConflict",
+      "Research.pathCharacterization",
+      "Research.prefixRefinement",
+      "Research.fixedReferenceRefinement",
+      "Research.independentRecordBits",
+      "Research.probabilisticRecordBits",
+      "Research.sharedRecordBit",
+      "Research.mergeOrDuplicate",
+      "Research.positionAmbiguity"
+    ],
     "the-island-universe": [
       "Research.islandFactorization",
       "Research.islandEvolution",
@@ -323,6 +334,7 @@
         "simulation-is-relational",
         "when-worlds-make-worlds",
         "how-many-times-did-yesterday-happen",
+        "can-observer-measure-survive-optimization",
         "the-architecture-of-many-worlds"
       ],
       "related": [
@@ -2005,6 +2017,96 @@
       "kind": "synthesis",
       "label": "Our synthesis",
       "claim": "work-without-measure",
+      "papers": []
+    },
+    "Research.sharingConflict": {
+      "code": "/-- Sharing and future independence make any positive number of independent\ncopies carry the same past mass as one, even without unit normalization. -/\ntheorem sharingConflict (m : PastMeasure) (shared : sharingInvariant m)\n    (localPast : futureIndependent m) (n : Nat) (positive : 0 < n) :\n    m n n = m 1 1 := by\n  rw [shared n n positive (Nat.le_refl _), localPast n positive]",
+      "file": "Research/Branching.lean",
+      "summary": "Rule out copy sensitivity at every positive copy count",
+      "name": "Research.sharingConflict",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "branching-conflict",
+      "papers": []
+    },
+    "Research.pathCharacterization": {
+      "code": "/-- Fixing the delivered paths makes path counting the unique invariant\nrule on this two-count domain when independent copies each count once. -/\ntheorem pathCharacterization (m : PastMeasure) (shared : sharingInvariant m)\n    (copies : countsCopies m) (e n : Nat) (he : 0 < e) (en : e ≤ n) :\n    m e n = n := by\n  have hn := Nat.lt_of_lt_of_le he en\n  rw [shared e n he en, ← shared n n hn (Nat.le_refl _), copies n hn]",
+      "file": "Research/Branching.lean",
+      "summary": "Characterize invariant measures with unit copy counts",
+      "name": "Research.pathCharacterization",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "branching-conflict",
+      "papers": []
+    },
+    "Research.prefixRefinement": {
+      "code": "/-- A finite partition of each prefix into disjoint, exhaustive continuations.\nThe list contains their weights. Old evidence has one likelihood per prefix.\nTesting all groups includes singletons. For a measure use nonnegative weights\nand likelihoods in [0,1]. The algebra also holds for signed rational inputs. -/\ntheorem prefixRefinement {H : Type} (mass : H → Rat) (children : H → List Rat) :\n    (∀ h, (children h).sum = mass h) ↔\n    (∀ (group : List H) (likelihood : H → Rat),\n      (group.map fun h => ((children h).map fun w => w * likelihood h).sum).sum =\n      (group.map fun h => mass h * likelihood h).sum) := by\n  have distribute (ws : List Rat) (r : Rat) :\n      (ws.map fun w => w*r).sum = ws.sum*r := by\n    induction ws with\n    | nil => simp\n    | cons w rest ih => simp only [List.map_cons, List.sum_cons, ih, Rat.add_mul]\n  constructor\n  · intro balanced group likelihood\n    apply congrArg List.sum\n    apply List.map_congr_left\n    intro h _\n    exact (distribute _ _).trans (congrArg (· * likelihood h) (balanced h))\n  · intro preserve h\n    simpa [distribute, Rat.add_zero] using preserve [h] (fun _ => 1)",
+      "file": "Research/Branching.lean",
+      "summary": "Preserve every earlier evidence weight under finite refinement",
+      "name": "Research.prefixRefinement",
+      "kind": "restricted",
+      "label": "Restricted model",
+      "claim": "prefix-refinement",
+      "papers": []
+    },
+    "Research.fixedReferenceRefinement": {
+      "code": "/-- A fixed positive comparison class makes local conservation necessary\nas well as sufficient. A common rescaling is no longer available. -/\ntheorem fixedReferenceRefinement (a b : Rat) (xs : List Rat)\n    (ha : 0 < a) (hb : 0 < b) (hx : 0 ≤ xs.sum) :\n    share xs.sum (xs.sum + b) = share a (a+b) ↔ xs.sum = a := by\n  rw [shareEquality _ _ _ _ (by grind) (by grind)]\n  have cancel := Rat.mul_lt_mul_right (a := xs.sum) (b := a) hb\n  have reverse := Rat.mul_lt_mul_right (a := a) (b := xs.sum) hb\n  grind",
+      "file": "Research/Branching.lean",
+      "summary": "Hold the comparison weight fixed",
+      "name": "Research.fixedReferenceRefinement",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "prefix-refinement",
+      "papers": []
+    },
+    "Research.independentRecordBits": {
+      "code": "/-- Exact readback of any independently set bit from a single saved\nlabel requires at least as many storage bits as independently set bits.\nEvery joint bit pattern is allowed, with no additional decoder input. -/\ntheorem independentRecordBits (records storage : Nat) :\n    (∃ save : BitVec records → BitVec storage, ∃ read : BitVec storage → Nat → Bool,\n      ∀ word i, i < records → read (save word) i = word.getLsbD i) ↔ records ≤ storage := by\n  constructor\n  · rintro ⟨save, read, correct⟩\n    have injective : Function.Injective save := by\n      intro a b same\n      apply BitVec.eq_of_getLsbD_eq\n      intro i valid\n      rw [← correct a i valid, ← correct b i valid, same]\n    have writer : Function.Injective (fun t : Fin (2^records) => (save (BitVec.ofFin t)).toFin) := by\n      intro a b same\n      exact congrArg BitVec.toFin (injective (BitVec.eq_of_toFin_eq same))\n    apply Nat.le_of_not_lt\n    intro greater\n    obtain ⟨a,b,different,same⟩ := repeatedPast\n      (Nat.pow_lt_pow_right (by decide : 1 < 2) greater)\n      (fun t : Fin (2^records) => (save (BitVec.ofFin t)).toFin)\n    exact different (writer same)\n  · intro room\n    have slots : 2^records ≤ 2^storage := Nat.pow_le_pow_right (by decide) room\n    refine ⟨fun word => BitVec.ofFin (word.toFin.castLE slots),\n      fun saved i => (BitVec.ofNat records saved.toNat).getLsbD i, ?_⟩\n    intro word i _\n    have same : BitVec.ofNat records word.toNat = word := by simp\n    change (BitVec.ofNat records word.toNat).getLsbD i = word.getLsbD i\n    rw [same]",
+      "file": "Research/IndependentRecords.lean",
+      "summary": "Find the exact storage required for independently variable bit records",
+      "name": "Research.independentRecordBits",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "independent-record-capacity",
+      "papers": []
+    },
+    "Research.probabilisticRecordBits": {
+      "code": "/-- For the independent-record-capacity node. A decoder predicts the\nprobability of a true record. If each query succeeds more often than\nnot for every admissible word, thresholding gives exact readback. The\nprobability law has access only to the saved label and query address. -/\ntheorem probabilisticRecordBits (records storage : Nat)\n    (save : BitVec records → BitVec storage)\n    (probTrue : BitVec storage → Nat → Rat)\n    (accurate : ∀ word i, i < records →\n      if word.getLsbD i then (1/2 : Rat) < probTrue (save word) i\n      else probTrue (save word) i < 1/2) :\n    records ≤ storage := by\n  apply (independentRecordBits records storage).1\n  refine ⟨save, fun label i => decide ((1/2 : Rat) < probTrue label i), ?_⟩\n  intro word i valid\n  have accuracy := accurate word i valid\n  cases value : word.getLsbD i with\n  | false =>\n    simp only [value, Bool.false_eq_true, ↓reduceIte] at accuracy\n    apply decide_eq_false\n    grind\n  | true =>\n    simp only [value, ↓reduceIte] at accuracy\n    exact decide_eq_true accuracy",
+      "file": "Research/IndependentRecords.lean",
+      "summary": "Preserve the storage bound when every query may err with probability below one half",
+      "name": "Research.probabilisticRecordBits",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "independent-record-capacity",
+      "papers": []
+    },
+    "Research.sharedRecordBit": {
+      "code": "/-- If the only admissible pattern copies one shared bit to all records,\na single bit suffices for any number of readout addresses. -/\ntheorem sharedRecordBit (records : Nat) :\n    ∃ save : Bool → BitVec 1, ∃ read : BitVec 1 → Nat → Bool,\n      ∀ bit i, i < records → read (save bit) i = bit := by\n  refine ⟨fun b => if b then 1 else 0, fun saved _ => saved.getLsbD 0, ?_⟩\n  intro b i _\n  cases b <;> rfl",
+      "file": "Research/IndependentRecords.lean",
+      "summary": "Use one bit to support arbitrarily many correlated readout addresses",
+      "name": "Research.sharedRecordBit",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "independent-record-capacity",
+      "papers": []
+    },
+    "Research.mergeOrDuplicate": {
+      "code": "/-- Each list entry counts disjoint positions carried by an execution.\nMerging two groups preserves their sum. Duplicating with fresh positions doubles it. -/\ntheorem mergeOrDuplicate (left right : List Nat) (a b : Nat) :\n    (left ++ a :: b :: right).sum = (left ++ (a+b) :: right).sum ∧\n    (left ++ left).sum = 2 * left.sum := by\n  simp [Nat.add_assoc, Nat.two_mul]",
+      "file": "Research/Branching.lean",
+      "summary": "Check the bookkeeping for merges and duplication",
+      "name": "Research.mergeOrDuplicate",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "represented-positions",
+      "papers": []
+    },
+    "Research.positionAmbiguity": {
+      "code": "/-- An execution with two positions and one with a single position copied\nlater have the same execution and path counts. -/\ntheorem positionAmbiguity (m : PastMeasure) :\n    ¬ (m 1 2 = [2].sum ∧ m 1 2 = [1].sum) := by\n  simp\n  omega",
+      "file": "Research/Branching.lean",
+      "summary": "Show why two counts cannot recover position labels",
+      "name": "Research.positionAmbiguity",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "represented-positions",
       "papers": []
     },
     "Research.islandFactorization": {
