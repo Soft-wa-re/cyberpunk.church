@@ -1680,7 +1680,7 @@
    "body":
    "Evolution, scarcity, cooperation, competition, and observer selection explain developmental minds without a constructed purpose."},
   {"type": "hypothesis",
-   "title": "The inhabitants are simulated ancestors",
+   "title": "Our observed history could be an ancestor replay",
    "id": "ancestor-simulation",
    "epistemics": {"status": "open", "confidence": "low"},
    "body":
@@ -1930,11 +1930,14 @@
    "title": "What does Bostrom's Simulation Argument establish?",
    "sources":
    [{"url": "https://simulation-argument.com/simulation/",
-     "title": "Are You Living in a Computer Simulation?"}],
+     "title": "Nick Bostrom (2003), Are You Living in a Computer Simulation?",
+     "paper": "bostrom-2003",
+     "note":
+     "§IV, observer fractions. §V discusses the separate sampling premise."}],
    "id": "simulation-argument",
    "epistemics": {"status": "open", "confidence": "medium"},
    "body":
-   "If advanced civilizations can create vast numbers of conscious ancestor simulations, population reasoning pressures the belief that we are among the rare original observers."},
+   "Actual production of qualifying conscious ancestor histories can shift their modeled share. Inferring our self-location additionally requires comparing witnesses with our evidence under a specified sampling rule."},
   {"type": "hypothesis",
    "title": "Almost no civilization reaches technological maturity",
    "id": "posthuman-failure",
@@ -1960,11 +1963,11 @@
    "body":
    "Available computation must exceed the cost of simulating conscious ancestors and coherent environments by enough orders of magnitude for the population ratio to dominate."},
   {"type": "conclusion",
-   "title": "At least one branch of the trilemma must carry substantial weight",
+   "title": "The population assumptions give Bostrom’s trilemma",
    "id": "bostrom-disjunction",
    "epistemics": {"status": "tentative", "confidence": "medium"},
    "body":
-   "Given conscious emulation, abundant computation, some willing simulators, and the observer-sampling step, we cannot confidently deny posthuman failure, posthuman abstention, and simulated-observer dominance at the same time."},
+   "Under the population assumptions, if enough civilizations mature and enough mature civilizations produce enough conscious ancestor replays, simulated observers dominate the relevant population. Moving from that population share to personal odds requires the observer-sampling premise."},
   {"type": "conclusion",
    "title": "The Simulation Argument does not prove we are simulated",
    "id": "bostrom-not-proof",
@@ -3486,8 +3489,10 @@
    "to": "reference-class",
    "id": "simulation-assumes-reference",
    "from": "mostly-simulated"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "mostly-simulated",
+   "note":
+   "Ancestor replay illustrates a mechanism. Population dominance requires enough consciously instantiated matches under the same measure.",
    "id": "ancestor-supports-simulation",
    "from": "ancestor-simulation"},
   {"type": "entails",
