@@ -1,0 +1,19 @@
+_posts/2026-08-22-what-is-an-ai-nursery.md
+  s_4c414fbab68540::t_03e88cf3193837 13,15,19,21,28,31,33,35,39,41,47,49,51,53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "575f9d875493259460d621d4c8eafe6c7e901eaf",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
