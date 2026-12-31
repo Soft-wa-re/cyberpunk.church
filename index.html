@@ -3,65 +3,48 @@ layout: default
 ---
 
 <div class="home">
-  {% if site.posts.size > 0 %}
-    {% assign dilemma_posts = site.posts | where: "section", "Dilemmas" | sort: "order" %}
-    <section class="home__section">
-      <h2>Dilemmas</h2>
-      <ol class="post-list">
-        {% for post in dilemma_posts %}
-          <li>
-            <h3>
-              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            </h3>
-          </li>
-        {% endfor %}
-      </ol>
-    </section>
-
-    {% assign foundation_posts = site.posts | where: "section", "Foundations" | sort: "order" %}
-    <section class="home__section">
-      <h2>Foundations</h2>
-      <ol class="post-list">
-        {% for post in foundation_posts %}
-          <li>
-            <h3>
-              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            </h3>
-          </li>
-        {% endfor %}
-      </ol>
-    </section>
-
-    {% assign reproduction_posts = site.posts | where: "section", "Reproductive Reality" | sort: "order" %}
-    <section class="home__section">
-      <h2>Reproductive Reality</h2>
-      <ol class="post-list">
-        {% for post in reproduction_posts %}
-          <li>
-            <h3>
-              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            </h3>
-          </li>
-        {% endfor %}
-      </ol>
-    </section>
-
-    {% assign purpose_posts = site.posts | where: "section", "World Purposes" | sort: "order" %}
-    <section class="home__section">
-      <h2>World Purposes</h2>
-      <ol class="post-list">
-        {% for post in purpose_posts %}
-          <li>
-            <h3>
-              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            </h3>
-          </li>
-        {% endfor %}
-      </ol>
-    </section>
-
-    <p class="home__map-link"><a href="{{ site.argument_map.url | relative_url }}">Argument map</a> · <a href="{{ '/research/' | relative_url }}">Existing Research</a> · <a href="{{ '/how-would-we-keep-score/' | relative_url }}">How Would We Keep Score?</a></p>
-  {% else %}
-    <p>No posts yet.</p>
-  {% endif %}
+  {% assign book = site.posts | where_exp: "post", "post.order" | sort: "order" %}
+  {% assign studies = site.posts | where_exp: "post", "post.order == nil" | sort: "title" %}
+  {% assign chapters = book | group_by: "section" %}
+  {% assign first = book | first %}
+  <section class="home__section">
+    <h2>How much of a universe does it take to make a person?</h2>
+    <p>It took this universe billions of years to produce a civilization that could ask the question. If we ever learn how to make an artificial conscious mind, how long will it take us to make the next one?</p>
+    <p>Suppose the minds we make can make minds of their own. Given enough time, where in that family of realities should we expect to find ourselves?</p>
+    <p>Start with <a href="{{ first.url | relative_url }}">{{ first.title | escape }}</a> or <a href="#contents">browse the book</a>.</p>
+  </section>
+  <section class="home__section" aria-labelledby="what-ifs">
+    <h2 id="what-ifs">What if?</h2>
+    <p>What if <a href="{{ '/simulation-is-a-relationship/' | relative_url }}">mathematical existence is enough</a> for someone to feel the pull of a swing? What would running the equations on a computer add?</p>
+    <p>What if quantum mechanics gives us a catalogue of possible histories? How many would ever have to be calculated? If someone runs our world, could what enters our experience decide which calculations come due?</p>
+    <p>What if nobody is trying to recreate their ancestors? What if <a href="{{ '/what-is-an-ai-nursery/' | relative_url }}">our minds are the product</a>?</p>
+    <p>Could intelligence eventually <a href="{{ '/when-worlds-make-worlds/' | relative_url }}">bring more conscious experience into existence</a> than the natural processes that gave rise to intelligence? If so, why do we find ourselves <a href="{{ '/why-here-why-now/' | relative_url }}">just as we’re beginning to try</a>?</p>
+    <p><a href="{{ '/research/' | relative_url }}">Research library</a> · <a href="{{ site.argument_map.url | relative_url }}">Argument map</a> · <a href="{{ '/how-would-we-keep-score/' | relative_url }}">How Would We Keep Score?</a></p>
+  </section>
+  <nav aria-labelledby="contents">
+    <h2 id="contents">Book contents</h2>
+    {% for chapter in chapters %}
+      <section class="home__section" id="{{ chapter.name | slugify }}">
+        <h3>{{ chapter.name | escape }}</h3>
+        <ol class="post-list">
+          {% for post in chapter.items %}
+            <li>
+              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+            </li>
+          {% endfor %}
+        </ol>
+        {% assign related = studies | where: "section", chapter.name %}
+        {% if related.size > 0 %}
+          <details>
+            <summary>Supporting studies ({{ related.size }})</summary>
+            <ul>
+              {% for post in related %}
+                <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+              {% endfor %}
+            </ul>
+          </details>
+        {% endif %}
+      </section>
+    {% endfor %}
+  </nav>
 </div>

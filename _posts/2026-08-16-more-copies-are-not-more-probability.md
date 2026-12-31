@@ -2,8 +2,7 @@
 layout: post
 title: "More Copies Are Not More Probability"
 date: "2026-08-16"
-section: "Foundations"
-order: 1
+section: "When Realities Reproduce"
 argument_graph: epistemic-map
 argument_graph_view: more-copies-are-not-more-probability
 tags:

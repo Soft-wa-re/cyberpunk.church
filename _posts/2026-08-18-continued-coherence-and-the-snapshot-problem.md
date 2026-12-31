@@ -2,8 +2,8 @@
 layout: post
 title: "Continued Coherence and the Snapshot Problem"
 date: "2026-08-18"
-section: "Foundations"
-order: 3
+section: "Whose History?"
+order: 7
 argument_graph: epistemic-map
 argument_graph_view: continued-coherence
 tags:

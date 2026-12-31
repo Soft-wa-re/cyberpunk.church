@@ -2,8 +2,8 @@
 layout: post
 title: "Why Here? Why Now?"
 date: "2026-08-23"
-section: "World Purposes"
-order: 2
+section: "The Purpose of Worlds"
+order: 17
 argument_graph: epistemic-map
 argument_graph_view: why-here-why-now
 tags:
