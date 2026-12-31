@@ -1,0 +1,36 @@
+Research/Cosmology.lean
+  h_b4e8fce3b624b4 290-292,452-454
+Research/Earliness.lean
+  h_b4e8fce3b624b4 1-46
+Research/EverettianSimulation.md
+  h_b4e8fce3b624b4 95
+Research/GrowingCensus.lean
+  h_b4e8fce3b624b4 1-48
+Research/GrowingPopulationsAndReportingDelays.md
+  h_b4e8fce3b624b4 1-9
+Research/Identifiability.md
+  h_b4e8fce3b624b4 79
+Research/InterstellarCompetition.lean
+  h_b4e8fce3b624b4 3,5,222-247,336-348,378-385
+Research/Map.lean
+  h_b4e8fce3b624b4 721,1112-1126,1308-1310
+Research/ReplayYield.lean
+  h_b4e8fce3b624b4 1-71
+_data/library.json
+  h_b4e8fce3b624b4 124-134,965-966,1408-1409,1453-1454,2871-2960
+_posts/2026-12-23-why-arent-we-in-the-populated-era.md
+  h_b4e8fce3b624b4 1-38
+assets/argument-graphs/epistemic-map.json
+  h_b4e8fce3b624b4 66,421,544-546,584-599,3631-3691,3780-3783,4641-4646,5107-5132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "469a6b60d6b3c0c88419d698c936a71fc14542d9",
+  "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
