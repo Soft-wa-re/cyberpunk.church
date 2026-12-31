@@ -1,0 +1,21 @@
+_posts/2026-08-19-simulation-is-a-relationship.md
+  s_8c6eee44836236::t_118c8d98e1bf89 14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52-64,66-72,74,76,78-84,86,88
+argument-map.md
+  s_8c6eee44836236::t_f96842cdd1820b 8,10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ca8e93832130339c2bb5344287a978f4e45c2983",
+  "prompts": {},
+  "sessions": {
+    "s_8c6eee44836236": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cbda-1699-73c0-ac64-02b2aa1216a6",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
