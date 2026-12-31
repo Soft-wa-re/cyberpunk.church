@@ -522,7 +522,9 @@
    "Compare independent runs, shared checkpoints, local networks and coherent evolution."},
   {"title": "Interstellar Competition and Simulation",
    "nodes":
-   ["grabby-origin-deadline",
+   ["two-front-computation-window",
+    "front-warning-window",
+    "grabby-origin-deadline",
     "cosmic-expansion-fronts",
     "autonomous-expansion",
     "frontier-selection",
@@ -544,7 +546,19 @@
     "checkpoint-savings"],
    "id": "interstellar-competition",
    "description":
-   "Expansion fronts, stale observations and the conditions under which modeling a potential rival could change a decision."}],
+   "Expansion fronts, stale observations and the conditions under which modeling a potential rival could change a decision."},
+  {"title": "What Would a Fast Frontier Look Like?",
+   "nodes":
+   ["fermi-question",
+    "front-warning-window",
+    "two-front-computation-window",
+    "grabby-origin-deadline",
+    "cosmic-expansion-fronts",
+    "stale-contact-evidence",
+    "competitive-forecasting"],
+   "id": "what-would-a-fast-frontier-look-like",
+   "description":
+   "Visibility, arrival and the window for a conversation before a front reaches us."}],
  "version": 1,
  "title": "Cyberpunk Church Epistemic Map",
  "papers":
@@ -3337,6 +3351,41 @@
    "epistemics": {"status": "open", "confidence": "low"},
    "body":
    "Historical exploration can substitute for settlement if it serves the same objective and reduces the incentive to expand. Learning from alternative histories requires access to their outcomes. Explaining the quiet sky further requires that the tradeoff suppress detectable activity in the region we observe. Partial settlement offers a separate explanation."},
+  {"type": "conclusion",
+   "title":
+   "A frontier can receive news in time when its origin cannot act in time",
+   "proofs":
+   [{"summary":
+     "Find when launch signals reach the origins before the fronts meet",
+     "name": "Research.launchSeenBeforeMeeting",
+     "kind": "abstraction"},
+    {"summary": "Find when the moving frontier receives warning",
+     "name": "Research.frontierLaunchWarning",
+     "kind": "extension"},
+    {"summary":
+     "Test whether an origin can send a fresh plan to the meeting point",
+     "name": "Research.homePlanBeforeMeeting",
+     "kind": "extension"}],
+   "id": "two-front-computation-window",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "Consider two simultaneous, straight, constant-speed fronts from stationary origins in flat space. Either origin sees the other launch before the meeting only if the speeds sum to less than light speed. Each front receives warning before meeting whenever the other is subluminal. To send fresh instructions from its origin to the meeting point in time, the left front needs twice its own speed plus the right front's speed to be below light speed, even with zero processing delay.",
+   "article": "what-would-a-fast-frontier-look-like"},
+  {"type": "conclusion",
+   "title":
+   "A light signal can outrun a front without leaving time for a reply",
+   "proofs":
+   [{"summary": "Compare an elapsed delay with the front's arrival time",
+     "name": "Research.frontDeadline",
+     "kind": "abstraction"},
+    {"summary": "Characterize when a full exchange fits before arrival",
+     "name": "Research.replyBeforeFront",
+     "kind": "extension"}],
+   "id": "front-warning-window",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "For stationary endpoints in flat space, a signal and a constant-speed front leave together. A reply sent immediately in response to the receiver's first query arrives strictly before the front exactly when the front travels below one third of light speed. A delay or an earlier decision deadline can shorten the usable window.",
+   "article": "what-would-a-fast-frontier-look-like"},
   {"type": "claim",
    "title": "Loud expansion can set a deadline for independent origins",
    "sources":
@@ -4768,6 +4817,26 @@
    "to": "historical-substitution",
    "id": "architecture-budget-explains-historical-substitution",
    "from": "architecture-budget"},
+  {"type": "explains",
+   "to": "front-warning-window",
+   "id": "two-front-window-refines-front-warning",
+   "from": "two-front-computation-window"},
+  {"type": "explains",
+   "to": "competitive-forecasting",
+   "note":
+   "Planners at the origin and on the frontier face different information and computation deadlines.",
+   "id": "two-front-window-informs-competitive-forecasting",
+   "from": "two-front-computation-window"},
+  {"type": "explains",
+   "to": "grabby-origin-deadline",
+   "id": "front-warning-illustrates-grabby-deadline",
+   "from": "front-warning-window"},
+  {"type": "explains",
+   "to": "competitive-forecasting",
+   "note":
+   "A short warning window can rule out waiting for a reply. Forecasting still needs usable inputs and a decision it can improve.",
+   "id": "front-warning-constrains-competitive-forecasting",
+   "from": "front-warning-window"},
   {"type": "explains",
    "to": "fermi-question",
    "id": "grabby-deadline-explains-quiet-sky",

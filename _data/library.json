@@ -108,6 +108,13 @@
       "Research.cumulativeReproductionBudget",
       "Research.mutualReproductionContraction",
       "Research.constantDemandAccumulation"
+    ],
+    "what-would-a-fast-frontier-look-like": [
+      "Research.launchSeenBeforeMeeting",
+      "Research.frontierLaunchWarning",
+      "Research.homePlanBeforeMeeting",
+      "Research.frontDeadline",
+      "Research.replyBeforeFront"
     ]
   },
   "topics": {
@@ -854,7 +861,8 @@
       "article_views": [
         "where-is-everybody",
         "branching-universe",
-        "interstellar-competition"
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
       ],
       "related": [
         "wallace-2012",
@@ -888,7 +896,8 @@
       "article_views": [
         "where-is-everybody",
         "branching-universe",
-        "interstellar-competition"
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
       ],
       "related": [
         "hanson-et-al-2021",
@@ -935,7 +944,8 @@
         "which-observers-count",
         "when-evidence-beats-multiplicity",
         "branching-universe",
-        "interstellar-competition"
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
       ],
       "related": [
         "hanson-1998",
@@ -975,7 +985,8 @@
       "article_views": [
         "where-is-everybody",
         "branching-universe",
-        "interstellar-competition"
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
       ],
       "related": [
         "hanson-1998",
@@ -1016,7 +1027,8 @@
       "article_views": [
         "where-is-everybody",
         "branching-universe",
-        "interstellar-competition"
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
       ],
       "related": [
         "hanson-1998",
@@ -1056,7 +1068,8 @@
       "article_views": [
         "where-is-everybody",
         "branching-universe",
-        "interstellar-competition"
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
       ],
       "related": [
         "hanson-1998",
@@ -1100,7 +1113,8 @@
         "can-you-simulate-a-world-backward",
         "the-architecture-of-many-worlds",
         "branching-universe",
-        "interstellar-competition"
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
       ],
       "related": [
         "hanson-1998",
@@ -1143,7 +1157,8 @@
         "can-you-simulate-a-world-backward",
         "the-architecture-of-many-worlds",
         "branching-universe",
-        "interstellar-competition"
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
       ],
       "related": [
         "hanson-1998",
@@ -1188,7 +1203,8 @@
         "is-our-world-nursery-shaped",
         "how-would-we-keep-score",
         "branching-universe",
-        "interstellar-competition"
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
       ],
       "related": [
         "hanson-1998",
@@ -1370,7 +1386,8 @@
         "which-observers-count",
         "when-evidence-beats-multiplicity",
         "branching-universe",
-        "interstellar-competition"
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
       ],
       "related": [
         "hanson-1998",
@@ -1413,7 +1430,8 @@
         "which-observers-count",
         "when-evidence-beats-multiplicity",
         "branching-universe",
-        "interstellar-competition"
+        "interstellar-competition",
+        "what-would-a-fast-frontier-look-like"
       ],
       "related": [
         "hanson-1998",
@@ -2715,6 +2733,56 @@
       "kind": "extension",
       "label": "Our extension",
       "claim": "mutual-reproduction-capacity",
+      "papers": []
+    },
+    "Research.launchSeenBeforeMeeting": {
+      "code": "/-- A simultaneous head-on launch yields a meeting at D/(a+b).\nBoth origins learn of the other launch at D. -/\ntheorem launchSeenBeforeMeeting (distance a b : Rat) (far : 0 < distance)\n    (closing : 0 < a+b) :\n    distance < distance / (a+b) ↔ a+b < 1 := by\n  rw [Rat.lt_div_iff closing, ← Rat.mul_one (a := distance)]\n  simpa only [Rat.mul_one] using\n    (Rat.mul_lt_mul_left far (a := a+b) (b := 1))",
+      "file": "Research/Expansion.lean",
+      "summary": "Find when launch signals reach the origins before the fronts meet",
+      "name": "Research.launchSeenBeforeMeeting",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "two-front-computation-window",
+      "papers": []
+    },
+    "Research.frontierLaunchWarning": {
+      "code": "/-- The left front first sees the right launch when its own travel and\nthe light ray's travel cover the separation. Its warning arrives before\nthe meeting exactly when the right front is slower than light. -/\ntheorem frontierLaunchWarning (distance a b : Rat) (far : 0 < distance)\n    (closing : 0 < a+b) (lightClosing : 0 < 1+a) :\n    distance / (1+a) < distance / (a+b) ↔ b < 1 := by\n  rw [Rat.lt_div_iff closing, Rat.div_def, Rat.mul_assoc,\n    Rat.mul_comm (1+a)⁻¹, ← Rat.mul_assoc, ← Rat.div_def, Rat.div_lt_iff lightClosing]\n  have cancel := Rat.mul_lt_mul_left far (a := a+b) (b := 1+a)\n  grind",
+      "file": "Research/Expansion.lean",
+      "summary": "Find when the moving frontier receives warning",
+      "name": "Research.frontierLaunchWarning",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "two-front-computation-window",
+      "papers": []
+    },
+    "Research.homePlanBeforeMeeting": {
+      "code": "/-- The left origin sees the right launch at D. A message it then sends\ntoward the meeting point must still travel the distance a * D/(a+b).\nThe inequality compares arrival to the meeting time, with zero local\nprocessing delay. -/\ntheorem homePlanBeforeMeeting (distance a b : Rat) (far : 0 < distance)\n    (closing : 0 < a+b) :\n    distance + a * (distance/(a+b)) < distance/(a+b) ↔ 2*a+b < 1 := by\n  have meeting : (distance/(a+b))*(a+b) = distance :=\n    Rat.div_mul_cancel (Rat.ne_of_gt closing)\n  rw [Rat.lt_div_iff closing, Rat.add_mul, Rat.mul_assoc, meeting]\n  have cancel := Rat.mul_lt_mul_left far (a := 2*a+b) (b := 1)\n  grind",
+      "file": "Research/Expansion.lean",
+      "summary": "Test whether an origin can send a fresh plan to the meeting point",
+      "name": "Research.homePlanBeforeMeeting",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "two-front-computation-window",
+      "papers": []
+    },
+    "Research.frontDeadline": {
+      "code": "/-- A signal and a constant-speed front leave together in flat, static\nspace. Distance is measured in light travel time and speed in units of c.\nThe receiver needs a strictly positive margin before the front arrives. -/\ntheorem frontDeadline (distance speed delay : Rat) (positive : 0 < speed) :\n    distance + delay < distance / speed ↔ speed * (distance + delay) < distance := by\n  rw [Rat.lt_div_iff positive, Rat.mul_comm (distance + delay) speed]",
+      "file": "Research/Expansion.lean",
+      "summary": "Compare an elapsed delay with the front's arrival time",
+      "name": "Research.frontDeadline",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "front-warning-window",
+      "papers": []
+    },
+    "Research.replyBeforeFront": {
+      "code": "/-- An immediate query and reply between stationary sites require two\nmore light crossings. The warning signal itself takes the first. -/\ntheorem replyBeforeFront (distance speed : Rat) (far : 0 < distance)\n    (positive : 0 < speed) :\n    3 * distance < distance / speed ↔ speed < 1 / 3 := by\n  have elapsed : 3 * distance = distance + 2 * distance := by grind\n  rw [elapsed, frontDeadline _ _ _ positive, ← elapsed]\n  rw [← Rat.mul_assoc]\n  calc\n    (speed * 3) * distance < distance ↔ speed * 3 < 1 := by\n      simpa only [Rat.one_mul] using\n        (Rat.mul_lt_mul_right far (a := speed * 3) (b := 1))\n    _ ↔ speed < 1 / 3 := (Rat.lt_div_iff (by decide : (0 : Rat) < 3)).symm",
+      "file": "Research/Expansion.lean",
+      "summary": "Characterize when a full exchange fits before arrival",
+      "name": "Research.replyBeforeFront",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "front-warning-window",
       "papers": []
     },
     "Research.binaryRefinementGain_eq": {

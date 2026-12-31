@@ -1290,6 +1290,6 @@ def graph : Graph where
   papers := Literature.papers ++ BranchingUniverse.papers ++ InterstellarCompetition.papers
   nodes := measure ++ reproduction ++ worlds ++ nurseries ++ evaluation ++ fermi ++ simulation ++ Literature.nodes ++ Cosmology.nodes ++ BranchingUniverse.nodes ++ InterstellarCompetition.nodes
   edges := edges ++ Literature.edges ++ Cosmology.edges ++ BranchingUniverse.edges ++ InterstellarCompetition.edges
-  views := views ++ Literature.views ++ Cosmology.views ++ [BranchingUniverse.view, InterstellarCompetition.view]
+  views := views ++ Literature.views ++ Cosmology.views ++ [BranchingUniverse.view, InterstellarCompetition.view, InterstellarCompetition.frontierView]
 
 end Research

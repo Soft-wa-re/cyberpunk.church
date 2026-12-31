@@ -39,7 +39,7 @@ The Drake equation[^drake-equation] organizes a chain like this one. Each step i
 
 Several bottlenecks can matter at once. Life could be uncommon, technological intelligence rarer, and long-lived expansion rarer still. A quiet sky lowers confidence in the combinations that made a recognizable signal, visit, or remnant likely. One successful lineage matters only if its traces could reach us and we could identify them.
 
-The fast-frontier calculation separates the time at which observers could recognize expansion from the time at which it could reach them.
+The [fast-frontier calculation]({{ '/what-would-a-fast-frontier-look-like/' | relative_url }}) separates the time at which observers could recognize expansion from the time at which it could reach them.
 
 [Stephen Baxter’s planetarium hypothesis]({{ '/research/baxter-2001/' | relative_url }}) proposes that our sky looks empty because we live in an artificial universe designed to give us that impression. A quiet sky can count as evidence about our makers only if an account of our origin tells us what sky we would expect to see. An account that says our makers keep other civilizations out of view would have to explain why they would do that. It would also have to compete with ordinary settlement histories in which we see no neighbors anyway. If both accounts expect the same quiet sky, seeing it gives us no reason to choose between them.
 

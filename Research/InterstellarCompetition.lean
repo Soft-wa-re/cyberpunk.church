@@ -1,5 +1,6 @@
 import Research.Forecasting
 import Research.Literature
+import Research.Expansion
 
 namespace Research.InterstellarCompetition
 
@@ -116,6 +117,22 @@ def papers : List Paper :=
    information, robust, fidelity, paradox, earliness]
 
 def nodes : List Node := [
+  { id := "two-front-computation-window", type := .conclusion,
+    article? := some "what-would-a-fast-frontier-look-like",
+    title := "A frontier can receive news in time when its origin cannot act in time",
+    body := "Consider two simultaneous, straight, constant-speed fronts from stationary origins in flat space. Either origin sees the other launch before the meeting only if the speeds sum to less than light speed. Each front receives warning before meeting whenever the other is subluminal. To send fresh instructions from its origin to the meeting point in time, the left front needs twice its own speed plus the right front's speed to be below light speed, even with zero processing delay.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.launchSeenBeforeMeeting, .abstraction, "Find when launch signals reach the origins before the fronts meet"⟩,
+      ⟨``Research.frontierLaunchWarning, .extension, "Find when the moving frontier receives warning"⟩,
+      ⟨``Research.homePlanBeforeMeeting, .extension, "Test whether an origin can send a fresh plan to the meeting point"⟩] },
+  { id := "front-warning-window", type := .conclusion, article? := some "what-would-a-fast-frontier-look-like",
+    title := "A light signal can outrun a front without leaving time for a reply",
+    body := "For stationary endpoints in flat space, a signal and a constant-speed front leave together. A reply sent immediately in response to the receiver's first query arrives strictly before the front exactly when the front travels below one third of light speed. A delay or an earlier decision deadline can shorten the usable window.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.frontDeadline, .abstraction, "Compare an elapsed delay with the front's arrival time"⟩,
+      ⟨``Research.replyBeforeFront, .extension, "Characterize when a full exchange fits before arrival"⟩] },
   { id := "grabby-origin-deadline", type := .claim,
     title := "Loud expansion can set a deadline for independent origins",
     body := "In Hanson and colleagues' model, rapid expansion into visibly changed domains suppresses new independent origins there. Conditioning on an independent origin outside those domains connects apparent earliness and a quiet sky under the model assumptions.",
@@ -198,6 +215,16 @@ def nodes : List Node := [
 ]
 
 def edges : List Edge := [
+  { id := "two-front-window-refines-front-warning",
+    «from» := "two-front-computation-window", to := "front-warning-window", type := .explains },
+  { id := "two-front-window-informs-competitive-forecasting",
+    «from» := "two-front-computation-window", to := "competitive-forecasting", type := .explains,
+    note? := some "Planners at the origin and on the frontier face different information and computation deadlines." },
+  { id := "front-warning-illustrates-grabby-deadline",
+    «from» := "front-warning-window", to := "grabby-origin-deadline", type := .explains },
+  { id := "front-warning-constrains-competitive-forecasting",
+    «from» := "front-warning-window", to := "competitive-forecasting", type := .explains,
+    note? := some "A short warning window can rule out waiting for a reply. Forecasting still needs usable inputs and a decision it can improve." },
   { id := "grabby-deadline-explains-quiet-sky",
     «from» := "grabby-origin-deadline", to := "fermi-question", type := .explains },
   { id := "cosmic-fronts-inform-grabby-deadline",
@@ -255,5 +282,11 @@ def view : View :=
     nodes := nodes.map (·.id) ++
       ["fermi-question", "worlds-as-history-search", "historical-substitution",
        "uneven-quantum-fidelity", "matching-histories", "checkpoint-savings"] }
+
+def frontierView : View :=
+  { id := "what-would-a-fast-frontier-look-like", title := "What Would a Fast Frontier Look Like?",
+    description := "Visibility, arrival and the window for a conversation before a front reaches us.",
+    nodes := ["fermi-question", "front-warning-window", "two-front-computation-window", "grabby-origin-deadline",
+      "cosmic-expansion-fronts", "stale-contact-evidence", "competitive-forecasting"] }
 
 end Research.InterstellarCompetition
