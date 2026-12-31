@@ -237,9 +237,9 @@
     "hidden-purpose",
     "hiddenness-self-sealing",
     "excess-world",
+    "host-child-laws",
     "compatibility-not-evidence",
-    "current-verdict",
-    "host-child-laws"],
+    "current-verdict"],
    "id": "is-our-world-nursery-shaped",
    "description":
    "A comparison of the strict Alignment Nursery's safety mechanism with natural development, other simulations, and observations that could raise or lower it."},
@@ -1819,16 +1819,16 @@
    "body":
    "Population reasoning changes our self-locating belief only after specifying which biological, artificial, or otherwise different observers could be considered relevant alternatives to us."},
   {"type": "objection",
-   "title": "The universe appears vastly larger than a nursery requires",
+   "title": "The scale we observe appears larger than a Nursery requires",
    "id": "excess-world",
    "epistemics":
    {"status": "open",
     "cruxes":
-    ["Whether the environment is simulated selectively, physically constructed, or requires its apparent history to generate the intended development."],
+    ["What generates the scale inhabitants would observe, and how does that process use the originating world's resources?"],
     "confidence": "medium",
     "belief": {"value": "Substantial objection", "type": "qualitative"}},
    "body":
-   "Billions of galaxies, long lifeless eras, inaccessible detail, mass extinction, and immense suffering look costly or unnecessary for developing minds on one planet."},
+   "A Nursery model owes an account of why inhabitants would observe this scale and history. Predicting a much smaller apparent world weakens the model on that evidence. Silence leaves an explanatory gap and supplies no likelihood. A resource-cost objection also requires linking the apparent scale to scarce resources under the originating world's constraints."},
   {"type": "conclusion",
    "title": "Compatibility is not evidence",
    "id": "compatibility-not-evidence",
@@ -3395,10 +3395,10 @@
    "to": "joint-development-evaluation",
    "id": "specification-attacks-joint",
    "from": "direct-specification"},
-  {"type": "attacks",
+  {"type": "explains",
    "to": "excess-world",
    "note":
-   "Combining development and evaluation improves the economics but does not explain every apparent cosmic cost.",
+   "Reusing a needed environment can explain part of a design choice. The expected observations and their cost upstream still need separate arguments.",
    "id": "joint-attacks-excess",
    "from": "joint-development-evaluation"},
   {"type": "explains",
