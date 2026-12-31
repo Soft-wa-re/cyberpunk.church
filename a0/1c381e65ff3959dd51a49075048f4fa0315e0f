@@ -1,0 +1,25 @@
+Research/InterstellarCompetition.lean
+  s_4c414fbab68540::t_f78121196af3c7 3,120-135,218-227,286-291
+Research/Map.lean
+  s_4c414fbab68540::t_102f13a72fb935 1293
+_data/library.json
+  s_4c414fbab68540::t_96c69b843155b2 111-117,864-865,899-900,947-948,988-989,1030-1031,1071-1072,1116-1117,1160-1161,1206-1207,1389-1390,1433-1434,2738-2787
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_79b7c3e8d2b232 525-527,549-561,3354-3388,4820-4839
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a01c381e65ff3959dd51a49075048f4fa0315e0f",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
