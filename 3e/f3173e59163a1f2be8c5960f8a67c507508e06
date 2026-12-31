@@ -1,0 +1,49 @@
+README.md
+  s_4c414fbab68540::t_9ec14a97442f97 67-68
+Research/README.md
+  s_4c414fbab68540::t_d0023aa6cc7354 52-53
+_layouts/post.html
+  s_4c414fbab68540::t_7000b93b1089ba 5,10-28
+_posts/2026-08-14-where-is-everybody.md
+  s_4c414fbab68540::t_25fb12e0613d5a 5-6
+_posts/2026-08-15-are-you-living-in-a-computer-simulation.md
+  s_4c414fbab68540::t_ef736996422d34 5-6
+_posts/2026-08-16-more-copies-are-not-more-probability.md
+  s_4c414fbab68540::t_640fb994716998 5
+_posts/2026-08-17-what-receives-measure.md
+  s_4c414fbab68540::t_4233c3a2a77352 5-6
+_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md
+  s_4c414fbab68540::t_9de9709dd118ae 5-6
+_posts/2026-08-19-simulation-is-a-relationship.md
+  s_4c414fbab68540::t_c37a30f2fb3335 5-6
+_posts/2026-08-20-when-worlds-make-worlds.md
+  s_4c414fbab68540::t_99fc38f6241ffb 5-6
+_posts/2026-08-21-the-differential-multiplicity-principle.md
+  s_4c414fbab68540::t_8e043e26bd9662 5
+_posts/2026-08-22-what-is-an-ai-nursery.md
+  s_4c414fbab68540::t_4051b1208ad509 5-6
+_posts/2026-08-23-why-here-why-now.md
+  s_4c414fbab68540::t_74f8f900330c01 5-6
+_posts/2026-08-24-are-we-building-ai-nurseries.md
+  s_4c414fbab68540::t_e35941eda88918 5-6
+_posts/2026-08-25-is-our-world-nursery-shaped.md
+  s_4c414fbab68540::t_35a72a2cb8dd1f 5-6
+index.html
+  s_4c414fbab68540::t_23ab6d7cc1912b 6-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3ef3173e59163a1f2be8c5960f8a67c507508e06",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
