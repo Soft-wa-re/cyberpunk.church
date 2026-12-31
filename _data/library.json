@@ -9,6 +9,11 @@
       "Research.recordErrorRange",
       "Research.recordNoiseCanErase"
     ],
+    "in-defense-of-simulating-with-quantum-mechanics": [
+      "Research.chshLocalBound",
+      "Research.chshCoordinationBound",
+      "Research.adaptiveSelectedBit"
+    ],
     "the-island-universe": [
       "Research.islandFactorization",
       "Research.islandEvolution",
@@ -1725,6 +1730,26 @@
       "claim": "joint-record-access",
       "papers": []
     },
+    "Research.chshLocalBound": {
+      "code": "/-- For the bell-coordination node. A fixed shared seed gives separate\nbinary response tables. At least one of the four CHSH inputs must fail. -/\ntheorem chshLocalBound (a0 a1 b0 b1 : Bool) :\n    [a0 == b0, a0 == b1, a1 == b0, a1 != b1].count true ≤ 3 := by\n  cases a0 <;> cases a1 <;> cases b0 <;> cases b1 <;> decide",
+      "file": "Research/Architecture.lean",
+      "summary": "Check the deterministic CHSH truth-table bound",
+      "name": "Research.chshLocalBound",
+      "kind": "restricted",
+      "label": "Restricted model",
+      "claim": "bell-coordination",
+      "papers": []
+    },
+    "Research.chshCoordinationBound": {
+      "code": "/-- For the bell-coordination node. If the host selects a joint-access\nmode independently of the settings, its trial fraction must cover the\ngap above a local 3/4 win rate, even granting perfect joint play. -/\ntheorem chshCoordinationBound (jointFraction localRate jointRate : Rat)\n    (nonnegative : 0 ≤ jointFraction) (atMostOne : jointFraction ≤ 1)\n    (localCap : localRate ≤ 3/4) (jointCap : jointRate ≤ 1) :\n    4 * ((1 - jointFraction) * localRate + jointFraction * jointRate) - 3 ≤ jointFraction := by\n  have hLocal := Rat.mul_le_mul_of_nonneg_left localCap\n    (show 0 ≤ 1 - jointFraction by grind)\n  have hJoint := Rat.mul_le_mul_of_nonneg_left jointCap nonnegative\n  have upper := Rat.le_trans (Rat.add_le_add_right.mpr hLocal) (Rat.add_le_add_left.mpr hJoint)\n  have scaled := Rat.mul_le_mul_of_nonneg_left upper (by decide +kernel : (0 : Rat) ≤ 4)\n  have ceiling : 4 * ((1 - jointFraction) * (3/4) + jointFraction * 1) = 3 + jointFraction := by\n    have quarter : (4 : Rat) * (3/4) = 3 := by decide +kernel\n    grind\n  rw [ceiling] at scaled\n  grind",
+      "file": "Research/Architecture.lean",
+      "summary": "Convert an excess CHSH score into a joint-access fraction",
+      "name": "Research.chshCoordinationBound",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "bell-coordination",
+      "papers": []
+    },
     "Research.independentRecordContrast": {
       "code": "/-- Independently flipped readouts preserve the distinction between two\nopposite parity laws by the product of the instruments' signed biases.\nThe formulas compare the probability that the two recorded bits agree. -/\ntheorem independentRecordContrast (left right : Rat) :\n    ((1 - left) * (1 - right) + left * right) -\n        (left * (1 - right) + (1 - left) * right) =\n      (1 - 2 * left) * (1 - 2 * right) := by\n  grind",
       "file": "Research/RecordNoise.lean",
@@ -1793,6 +1818,16 @@
       "kind": "synthesis",
       "label": "Our synthesis",
       "claim": "correlated-islands",
+      "papers": []
+    },
+    "Research.adaptiveSelectedBit": {
+      "code": "/-- For the feedback-probe-budget node. Read only individual input bits.\nThe first input selects which of the other two is wanted. Two adaptive\nprobes suffice, but no decoder with at most two fixed probes can be exact. -/\ntheorem adaptiveSelectedBit :\n    (∃ policy : ProbePolicy (Fin 3) Bool 2,\n      ∀ bits, ((policy.transcript (fun state i => (state, state i)) bits).getLastD false) =\n        selectedBit bits) ∧\n    (∀ reads : List (Fin 3), reads.length ≤ 2 →\n      ¬ ∃ decode : List Bool → Bool, ∀ bits, decode (reads.map bits) = selectedBit bits) := by\n  constructor\n  · exact ⟨readSelectedBit, fun _ => rfl⟩\n  · intro reads short\n    rintro ⟨decode, correct⟩\n    obtain ⟨bit, missing⟩ := missingBit reads short\n    -- For either missing data bit, set the selector to choose that bit.\n    -- For a missing selector, set the two data bits to different values.\n    let baseline (i : Fin 3) : Bool := selectorWitness bit i\n    let flipped (i : Fin 3) : Bool := if i = bit then !baseline i else baseline i\n    have same : reads.map baseline = reads.map flipped := by\n      apply List.map_congr_left\n      intro i present\n      have different : i ≠ bit := fun eq => missing (eq ▸ present)\n      simp [flipped, different]\n    have changes : ∀ bit : Fin 3,\n        selectedBit (selectorWitness bit) ≠\n        selectedBit (fun i => if i = bit then !selectorWitness bit i\n          else selectorWitness bit i) := by decide\n    exact changes bit ((correct baseline).symm.trans ((congrArg decode same).trans (correct flipped)))",
+      "file": "Research/AdaptiveCheckpoint.lean",
+      "summary": "Separate adaptive and fixed probe budgets on a selector task",
+      "name": "Research.adaptiveSelectedBit",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "feedback-probe-budget",
       "papers": []
     },
     "Research.reversibleSplitter": {

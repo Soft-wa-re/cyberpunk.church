@@ -1,4 +1,5 @@
 import Research.Model
+import Research.AdaptiveCheckpoint
 import Research.Identifiability
 import Research.RecordNoise
 
@@ -17,6 +18,7 @@ def nodes : List Node := [
       ⟨``Research.phaseBlindParityError, .extension, "Find the best uniform parity error after merging the two phase labels"⟩,
       ⟨``Research.jointRecordMeeting, .extension, "Characterize when a receiver can collect both records"⟩] },
   { id := "bell-coordination", type := .conclusion,
+    article? := some "in-defense-of-simulating-with-quantum-mechanics",
     title := "CHSH bounds the fraction of classical trials needing joint access",
     body := "Local classical response tables can share instructions in advance. If each uses only its own setting, and settings are uniformly chosen independently of the instructions, they win at most three of four setting pairs on average. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4.",
     epistemics := { status := .accepted, confidence := .high,
@@ -25,7 +27,10 @@ def nodes : List Node := [
     sources? := some [
       { title := "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres",
         url := "https://www.nature.com/articles/nature15759" },
-      { title := "Strong Loophole-Free Test of Local Realism", url := "https://arxiv.org/abs/1511.03189" }] },
+      { title := "Strong Loophole-Free Test of Local Realism", url := "https://arxiv.org/abs/1511.03189" }],
+    proofs? := some [
+      ⟨``Research.chshLocalBound, .restricted, "Check the deterministic CHSH truth-table bound"⟩,
+      ⟨``Research.chshCoordinationBound, .synthesis, "Convert an excess CHSH score into a joint-access fraction"⟩] },
   { id := "joint-record-noise", type := .conclusion, article? := some "when-two-labs-compare-notes",
     title := "Joint tests constrain the law only as far as the instruments are calibrated",
     body := "With binary readout errors independent of the cards, the agreement contrast depends on the probability of exactly one error. Independent errors multiply their signed reliability factors. If each instrument errs at most half the time and the dependence is unknown, the contrast can vanish exactly when the two marginal error rates sum to at least one half.",
@@ -61,10 +66,35 @@ def nodes : List Node := [
     body := "An attended world could give priority to sustaining conscious points of view. The host must account for both chosen inquiries and events that reach inhabitants unbidden. An exact implementation must preserve the relevant physical behavior, joint records and consequences of later interventions, whether it evolves an earlier state, generates a consistent present or combines the two. The scheduling proposal leaves the measurement laws alone.",
     epistemics := { status := .open, confidence := .low,
                     cruxes? := some ["Can a host sustain the process that gives rise to a life, including the cost of preparing its initial state and carrying forward everything that can affect later decisions?"] } },
+  { id := "third-reading", type := .conclusion,
+    title := "A third reading can bring every switch into the calculation",
+    body := "In the ideal three-qubit GHZ example, any two recorded outputs are uniform together. The parity of all three equals the parity of the phase switches. Sampling a pair needs no switch lookups. Completing it exactly for every setting needs every switch if access is by individual classical reads alone.",
+    epistemics := { status := .accepted, confidence := .high,
+                    premises? := some "Fixed measurement basis, arbitrary settings, no cached parity or other information about them. This counts lookups for the specified records, not total simulation work." },
+    sources? := some [
+      { title := "Monz et al., 14-qubit entanglement: creation and coherence", url := "https://arxiv.org/pdf/1009.6126#page=2",
+        note? := some "Experimental use of parity to probe coherence. The switches and the access calculation are our example." }] },
+  { id := "local-circuit-budget", type := .conclusion,
+    title := "A finite region can reproduce an exact local experiment",
+    body := "In a d-dimensional nearest-neighbor circuit starting from independent zeros, a box of side b + 2D suffices for all local interactions in a central block of side b through D layers. One slot per site per layer suffices. With r layers remaining after a gate, only gates touching the output cube of side b + 2r need be included. Summing those volumes gives a smaller reservation for the same experiment. Neither schedule gives a minimum cost or a price for a human life.",
+    epistemics := { status := .accepted, confidence := .high,
+                    premises? := some "At most one gate per site per layer. All preparation and control obey the same locality rule. The numerical comparison checks work and live qubits only." },
+    sources? := some [
+      { title := "Evenbly and Vidal, Algorithms for entanglement renormalization", url := "https://arxiv.org/pdf/0707.1454#page=9",
+        note? := some "Exact cancellation outside a past causal cone in a particular network. The grid budget is our illustration." },
+      { title := "Ciccarello et al., Quantum collision models", url := "https://arxiv.org/pdf/2106.11974#page=25",
+        note? := some "A separate model where independent incoming systems interact once and can be traced out." }] },
   { id := "checkpoint-sufficiency", type := .conclusion,
     title := "Repeated labels may be insufficient to resume a world",
     body := "A deterministic replay from labels exists exactly when equal labels have equal required outputs. For adaptive probes this means preserving the joint transcript of each allowed policy. A two-bit toy world shows how a checkpoint can fail once a policy can probe a hidden bit. Conversely, when every allowed action respects a projection, an observer with only projected readouts sees the same responses for the full and projected dynamics.",
     epistemics := { status := .accepted, confidence := .high } },
+  { id := "feedback-probe-budget", type := .conclusion,
+    article? := some "in-defense-of-simulating-with-quantum-mechanics",
+    title := "Feedback can reduce the number of probes a task needs",
+    body := "In a three-bit task, the first bit selects which other bit to return. Two individual reads suffice when the second depends on the first. Every fixed list of at most two reads leaves two inputs with the same readouts and different answers. This prices probes in a deterministic access model.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.adaptiveSelectedBit, .synthesis, "Separate adaptive and fixed probe budgets on a selector task"⟩] },
   { id := "uneven-quantum-fidelity", type := .hypothesis,
     title := "A quantum simulator could vary fidelity across regions",
     body := "A regional approximation would be adequate if it preserved the responses that inhabitants can access through the stated horizon and accuracy. Enlarging the detailed region may require earlier records and correlations. The cost depends on the host and workload.",
@@ -115,6 +145,16 @@ def edges : List Edge := [
   { id := "island-factorization-depends-on-checkpoint-sufficiency",
     «from» := "island-factorization", to := "checkpoint-sufficiency", type := .«depends-on»,
     note? := some "Each local output factors through that island's input by the shared label criterion." },
+  { id := "joint-access-explains-third-reading",
+    «from» := "joint-record-access", to := "third-reading", type := .explains },
+  { id := "third-reading-explains-deferred-work",
+    «from» := "third-reading", to := "reachable-world-scenery", type := .explains,
+    note? := some "An exact saving for a restricted set of readings can disappear when an alarm uses the joint result." },
+  { id := "cone-explains-local-circuit-budget",
+    «from» := "record-cone", to := "local-circuit-budget", type := .explains,
+    note? := some "The checked deterministic example illustrates locality. The quantum circuit calculation is separate." },
+  { id := "local-circuit-budget-explains-deferred-work",
+    «from» := "local-circuit-budget", to := "reachable-world-scenery", type := .explains },
   { id := "checkpoint-sufficiency-explains-reachable-world-scenery",
     «from» := "checkpoint-sufficiency", to := "reachable-world-scenery", type := .explains,
     note? := some "The deterministic checkpoint example illustrates a constraint on deferred computation. A new observation can require information an earlier description omitted." },
@@ -127,6 +167,9 @@ def edges : List Edge := [
   { id := "checkpoint-sufficiency-explains-uneven-quantum-fidelity",
     «from» := "checkpoint-sufficiency", to := "uneven-quantum-fidelity", type := .explains,
     note? := some "A coarse description must retain what the specified later observations need." },
+  { id := "feedback-probes-inform-uneven-fidelity",
+    «from» := "feedback-probe-budget", to := "uneven-quantum-fidelity", type := .explains,
+    note? := some "A policy can target the next probe using a record, so the simulator's workload depends on the intervention schedule." },
   { id := "uneven-quantum-fidelity-explains-description-execution-distinction",
     «from» := "uneven-quantum-fidelity", to := "description-execution-distinction", type := .explains }
 ]
@@ -138,7 +181,8 @@ def views : List View := [
       "checkpoint-sufficiency", "record-cone"] },
   { id := "the-island-universe", title := "The Island Universe",
     description := "What a host prioritizing conscious lives must preserve across executed, generated and hybrid histories.",
-    nodes := ["reachable-world-scenery", "intervention-memory", "baxter-planetarium", "uneven-quantum-fidelity", "island-factorization", "correlated-islands", "checkpoint-sufficiency", "description-execution-distinction", "self-simulation-prerequisites", "spatial-seed-limit", "repeating-pasts"] },
+    nodes := ["reachable-world-scenery", "intervention-memory", "third-reading", "local-circuit-budget", "baxter-planetarium", "uneven-quantum-fidelity", "island-factorization", "correlated-islands", "checkpoint-sufficiency", "description-execution-distinction",
+      "self-simulation-prerequisites", "spatial-seed-limit", "repeating-pasts"] },
   { id := "the-architecture-of-many-worlds", title := "The Architecture of Many Worlds",
     description := "Which quantum principles could survive a change of dynamics, and when selection would affect the records we see.",
     nodes := ["quantum-architecture-conjecture", "quantum-reconstruction", "layers-of-possibility", "quantum-history-space", "path-integral-history-weighting",
@@ -147,7 +191,9 @@ def views : List View := [
   { id := "in-defense-of-simulating-with-quantum-mechanics",
     title := "In Defense of Simulating with Quantum Mechanics",
     description := "When can locality, records, or limited entanglement let us omit detail while preserving the available experiments?",
-    nodes := ["intervention-memory", "reachable-world-scenery", "uneven-quantum-fidelity", "phase-memory", "fragment-records", "coefficient-sign", "record-cone", "emergent-branches", "checkpoint-sufficiency", "description-execution-distinction", "joint-record-access", "bell-coordination"] }
+    nodes := ["third-reading", "intervention-memory", "reachable-world-scenery", "local-circuit-budget", "uneven-quantum-fidelity", "phase-memory", "fragment-records", "coefficient-sign",
+      "record-cone", "emergent-branches", "checkpoint-sufficiency", "description-execution-distinction",
+      "joint-record-access", "bell-coordination", "feedback-probe-budget"] }
 ]
 
 end Research.Cosmology

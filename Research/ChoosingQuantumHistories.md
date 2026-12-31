@@ -1,6 +1,6 @@
 # Choosing which quantum histories to follow
 
-Unpublished draft for [The Architecture of Many Worlds](../_posts/2026-12-23-the-architecture-of-many-worlds.md). The material below comes from In Defense of Simulating with Quantum Mechanics and Can You Simulate a World Backward?.
+Unpublished draft for [The Architecture of Many Worlds](../_posts/2026-12-23-the-architecture-of-many-worlds.md). The material below comes from [In Defense of Simulating with Quantum Mechanics](../_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md) and Can You Simulate a World Backward?.
 
 An operator studying one island's industrial transition could run forward from many starting points or propose full states that match a desired endpoint. Unitary evolution can be reversed from a full state. A description of the transition leaves many such states possible. Finding and checking good proposals is part of the cost of working backward. [Léonard on endpoint-conditioned histories](https://arxiv.org/abs/1308.0215)
 

@@ -76,4 +76,4 @@ Stephen Baxter’s [planetarium hypothesis](#argument-map?node=baxter-planetariu
 
 We can also extend our reach without leaving home. A physicist connects a wire to an alarm. Her phone never rings.
 
-How much of the world did she just put to work while she slept?
+[How much of the world did she just put to work while she slept?]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#the-third-reading)
