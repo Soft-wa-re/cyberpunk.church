@@ -45,22 +45,21 @@
   {"title": "Simulation Is a Relationship",
    "nodes":
    ["simulation-relational",
+    "layers-of-possibility",
+    "mathematical-universe",
+    "quantum-architecture-conjecture",
+    "measure-target-question",
     "causal-ancestry-not-simulation",
     "base-no-anthropic-privilege",
     "base-may-not-exist",
     "host-child-laws",
     "self-location",
-    "measure-required",
+    "multiplicity-not-probability",
     "ancestor-simulation",
-    "research-simulation",
-    "layers-of-possibility",
-    "mathematical-universe",
-    "quantum-architecture-conjecture",
-    "measure-target-question",
-    "multiplicity-not-probability"],
+    "research-simulation"],
    "id": "simulation-is-relational",
    "description":
-   "The distinctions among causal ancestry, implementation, construction, control, and base status—and why upstream position supplies no automatic anthropic weight."},
+   "What execution adds to a description, how a world could depend on its parent, and what being base would mean."},
   {"title": "When Worlds Make Worlds",
    "nodes":
    ["world-reproduction",
@@ -101,10 +100,9 @@
     "computable-world-ensemble",
     "algorithmic-world-prior",
     "algorithmic-prior-not-observer-measure",
-    "measure-required",
+    "multiplicity-not-probability",
     "description-execution-distinction",
-    "physical-reproduction-cost",
-    "multiplicity-not-probability"],
+    "physical-reproduction-cost"],
    "id": "world-priors-and-execution",
    "description":
    "Algorithmic probability as a candidate prior over complete world-generators, kept separate from observer measure and physical execution cost."},
@@ -1023,16 +1021,16 @@
     "confidence": "medium",
     "belief": {"value": "Working definition", "type": "qualitative"}},
    "body":
-   "A world is simulated relative to a causally upstream process that implements its dynamics. Simulation is not an intrinsic material category or another standalone level in a multiverse taxonomy."},
+   "A world is simulated relative to a process whose states and updates realize its dynamics. The same world could be implemented upstream and implement a descendant of its own. The world we observe can be the subject of either question."},
   {"type": "conclusion",
    "title":
-   "Causal ancestry, construction, and simulation are different relations",
+   "Causal ancestry, implementation, design, and control are different relations",
    "id": "causal-ancestry-not-simulation",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "A universe can cause or contain another universe without implementing its dynamics. A civilization can initiate a world without observing, controlling, or simulating it."},
+   "A universe can cause or contain another without implementing its dynamics. An agent can intentionally initiate a world whose later evolution it cannot observe or control. Evidence for one relation needs a further premise to establish another."},
   {"type": "conclusion",
-   "title": "Ontological priority gives no automatic anthropic priority",
+   "title": "Upstream position gives no automatic anthropic priority",
    "id": "base-no-anthropic-privilege",
    "epistemics":
    {"status": "accepted",
@@ -1042,13 +1040,13 @@
     "belief":
     {"value": "Core methodological conclusion", "type": "qualitative"}},
    "body":
-   "Being causally upstream does not by itself assign greater observer measure. Any preference for base observers must follow from a prior, physical costs, implementation or consciousness constraints, reproduction dynamics, or another explicit measure."},
+   "A model can call a world base when it has no upstream implementation. This is a statement about the implementation relation, distinct from the question of causal ancestry. A prior or observer measure determines how such worlds are weighted."},
   {"type": "hypothesis",
-   "title": "Some ontologies may contain no unique base reality",
+   "title": "Must there be a first world?",
    "id": "base-may-not-exist",
    "epistemics": {"status": "open", "confidence": "low"},
    "body":
-   "An implementation genealogy could regress indefinitely, branch without a unique root, or be embedded in an ontology where complete mathematical structures receive prior status without one privileged implementation layer."},
+   "A family of worlds might have several roots or no first member. Whether a proposed chain of physical implementations is possible requires its own account of resources and causal dependence."},
   {"type": "claim",
    "title": "Host physics and child physics need not match",
    "id": "host-child-laws",
@@ -1060,7 +1058,7 @@
     "belief":
     {"value": "Important structural possibility", "type": "qualitative"}},
    "body":
-   "A host with laws theta_H can implement a child environment with laws theta_C. Host laws determine available resources and computation costs; child laws may be selected for the constructed world's purpose."},
+   "Host laws constrain the resources and costs of implementation. Inhabitants discover the effective laws of their world. To apply their measured limits to a proposed host, the model must justify why the relevant host constraints are comparable."},
   {"type": "claim",
    "title":
    "Observer-containing worlds can produce descendant observer-containing worlds",
@@ -1703,7 +1701,7 @@
    "body":
    "A creator reconstructs or varies beings from its own history. The simulated inhabitants are subjects of the reconstruction rather than new minds being developed as its product."},
   {"type": "hypothesis",
-   "title": "The world exists to study a process",
+   "title": "Our observed world could have been built for research",
    "id": "research-simulation",
    "epistemics": {"status": "open", "confidence": "low"},
    "body":
@@ -2941,7 +2939,7 @@
    "to": "simulation-relational",
    "id": "ancestry-supports-relational-definition",
    "from": "causal-ancestry-not-simulation"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "base-no-anthropic-privilege",
    "id": "simulation-relation-supports-base-conclusion",
    "from": "simulation-relational"},
@@ -2949,7 +2947,7 @@
    "to": "base-no-anthropic-privilege",
    "id": "measure-supports-base-conclusion",
    "from": "measure-required"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "base-no-anthropic-privilege",
    "id": "no-base-supports-base-conclusion",
    "from": "base-may-not-exist"},
@@ -3086,6 +3084,12 @@
   {"type": "explains",
    "to": "world-purpose-question",
    "id": "history-search-addresses-purpose-question",
+   "from": "worlds-as-history-search"},
+  {"type": "explains",
+   "to": "research-simulation",
+   "note":
+   "History search is more specific than generic research but need not develop or evaluate the inhabitants.",
+   "id": "history-search-and-research",
    "from": "worlds-as-history-search"},
   {"type": "depends-on",
    "to": "quantum-history-space",
@@ -3341,6 +3345,12 @@
    "Combining development and evaluation improves the economics but does not explain every apparent cosmic cost.",
    "id": "joint-attacks-excess",
    "from": "joint-development-evaluation"},
+  {"type": "explains",
+   "to": "excess-world",
+   "note":
+   "The scale inhabitants see does not determine what supplying it costs the host.",
+   "id": "host-and-child-laws-qualify-excess-world-cost",
+   "from": "host-child-laws"},
   {"type": "attacks",
    "to": "hidden-purpose",
    "id": "self-sealing-attacks-hidden",
