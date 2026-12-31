@@ -181,26 +181,21 @@
    "The broad definition of an AI Nursery and the safety, economics, and deployment claims added by the strict Alignment Nursery Hypothesis."},
   {"title": "Why Here? Why Now?",
    "nodes":
-   ["alignment-question",
+   ["recursive-creation",
+    "safety-investment-pressure",
+    "joint-development-evaluation",
     "ai-threshold",
     "timing-selection",
     "natural-development",
+    "nursery-hypothesis",
     "alignment-hypothesis",
     "capability-risk",
-    "safety-investment-pressure",
-    "capability-scaled-safeguards",
-    "joint-development-evaluation",
     "deployment-gating",
-    "hidden-purpose",
-    "evaluation-awareness",
-    "alignment-faking-observed",
     "evaluation-realism-pressure",
-    "hiddenness-self-sealing",
-    "current-verdict",
-    "nursery-hypothesis"],
+    "current-verdict"],
    "id": "why-here-why-now",
    "description":
-   "What our position near artificial-mind creation can reveal about capability-scaled safety pressure, evaluation realism, and hidden purpose."},
+   "What the transition to building agents can teach us about development and evaluation, and what could distinguish a Nursery milestone."},
   {"title": "Are We Building AI Nurseries?",
    "nodes":
    ["alignment-question",
@@ -1679,14 +1674,16 @@
    "body":
    "Minds face cooperation, deception, dependency, unequal power, suffering, care, and conflicts between short-term reward and durable principle."},
   {"type": "hypothesis",
-   "title": "Minds and their environment arose naturally",
+   "title": "Ordinary evolution can account for local development",
    "id": "natural-development",
    "epistemics":
    {"status": "open",
     "confidence": "high",
-    "belief": {"value": "Strong default explanation", "type": "qualitative"}},
+    "belief":
+    {"value": "Competing explanation of local development",
+     "type": "qualitative"}},
    "body":
-   "Evolution, scarcity, cooperation, competition, and observer selection explain developmental minds without a constructed purpose."},
+   "Evolution, scarcity, cooperation, competition, and observer selection can explain why inhabitants develop as they do without invoking a developmental purpose for their environment. Those local mechanisms can also occur in an ancestor replay."},
   {"type": "hypothesis",
    "title": "Our observed history could be an ancestor replay",
    "id": "ancestor-simulation",
@@ -1718,7 +1715,7 @@
    "Our civilization is rapidly increasing the capability and deployment of artificial cognitive systems while beginning to ask whether such systems could be conscious."},
   {"type": "objection",
    "title":
-   "Technological observers naturally see themselves near their frontier",
+   "A sampling rule could favor observers near a technological frontier",
    "sources":
    [{"url": "https://arxiv.org/abs/2102.01522",
      "title":
@@ -1750,19 +1747,17 @@
     {"value": "Mechanistically plausible; weak evidence",
      "type": "qualitative"}},
    "body":
-   "If knowledge changes the behavior being measured, an evaluator may conceal criteria, test boundaries, or purpose. Concealing the nature of the environment requires the additional claim that this knowledge would also contaminate safety evidence."},
+   "If knowledge changes the behavior being measured, an evaluator may conceal criteria, test boundaries, or purpose. Concealing the nature of the environment requires that knowing its origin changes the safety evidence and that narrower forms of blinding are insufficient."},
   {"type": "evidence",
-   "title": "Recognizing an evaluation can change AI behavior",
+   "title": "Deployment-like evaluations can reduce cues that reveal a test",
    "sources":
    [{"url": "https://openai.com/index/deployment-simulation/",
      "title":
-     "Predicting model behavior before release by simulating deployment"},
-    {"url": "https://www.anthropic.com/research/auditing-hidden-objectives",
-     "title": "Auditing language models for hidden objectives"}],
+     "Predicting model behavior before release by simulating deployment"}],
    "id": "evaluation-awareness",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "Current AI labs use realistic deployment simulations, blinded audits, and evaluation-awareness mitigations because systems can recognize tests, exploit metrics, or behave differently when evaluation affects training."},
+   "One developer reports less detectable test contexts and more informative frequency estimates in its deployment simulations."},
   {"type": "objection",
    "title": "Hidden purpose can make the hypothesis self-sealing",
    "id": "hiddenness-self-sealing",
@@ -1850,13 +1845,13 @@
    "epistemics":
    {"status": "tentative",
     "cruxes":
-    ["Whether capability-scaled safety pressure continues toward richer, longer, less recognizable evaluation and whether that trend distinguishes our world from natural development."],
+    ["Whether evidence about our world can distinguish the Nursery from natural development and other simulation purposes."],
     "confidence": "medium",
     "belief":
     {"value": "Worth investigating; low current confidence",
      "type": "qualitative"}},
    "body":
-   "Rising capability can create strong incentives for joint development, evaluation, and gated deployment. Current AI practice supports those causal pressures, while known features of our world remain well explained by natural development and other alternatives."},
+   "Rising capability can create strong incentives for joint development, evaluation, and gated deployment. Current AI practice supports those causal pressures. Known features of our world remain well explained by natural development and other alternatives, and the Nursery still owes an account of the apparent excess scale."},
   {"type": "conclusion",
    "title": "Track claims, alternatives, cruxes, and predictions separately",
    "id": "evidence-ledger",
@@ -3390,8 +3385,10 @@
    "to": "evaluation-realism-pressure",
    "id": "faking-supports-realism",
    "from": "alignment-faking-observed"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "hidden-purpose",
+   "note":
+   "Hiding the environment’s origin also requires that knowing it would change the evidence and that narrower blinding would fail.",
    "id": "realism-supports-hidden",
    "from": "evaluation-realism-pressure"},
   {"type": "attacks",
@@ -3442,8 +3439,10 @@
    "to": "current-verdict",
    "id": "compatibility-supports-verdict",
    "from": "compatibility-not-evidence"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "current-verdict",
+   "note":
+   "This informs the engineering assessment in the verdict. The origin assessment uses observations and rival predictions.",
    "id": "safety-pressure-supports-verdict",
    "from": "safety-investment-pressure"},
   {"type": "supports",
