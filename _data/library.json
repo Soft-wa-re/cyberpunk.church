@@ -1,5 +1,12 @@
 {
-  "articles": {},
+  "articles": {
+    "when-worlds-make-worlds": [
+      "Research.cumulativeDemandBound",
+      "Research.cumulativeReproductionBudget",
+      "Research.mutualReproductionContraction",
+      "Research.constantDemandAccumulation"
+    ]
+  },
   "topics": {
     "Simulation and observer selection": [
       "bostrom-2003",
@@ -1791,6 +1798,46 @@
         "arrighi-dowek-2011",
         "blume-kohout-zurek-2006"
       ]
+    },
+    "Research.cumulativeDemandBound": {
+      "code": "/-- A uniform contraction charges each generation's work to a loss of\nremaining capacity. The bound is independent of the chosen depth. -/\ntheorem cumulativeDemandBound (demand : Nat → Rat) (q : Rat) (strict : q < 1)\n    (nonnegative : ∀ n, 0 ≤ demand n)\n    (contracts : ∀ n, demand (n+1) ≤ q * demand n) (n : Nat) :\n    cumulativeDemand demand n ≤ demand 0 / (1-q) := by\n  have telescope (k : Nat) :\n      (1-q) * cumulativeDemand demand k + demand k ≤ demand 0 := by\n    induction k with\n    | zero => simpa only [cumulativeDemand, Rat.mul_zero, Rat.zero_add] using (Rat.le_refl : demand 0 ≤ demand 0)\n    | succ k ih =>\n      have next := contracts k\n      simp only [cumulativeDemand]\n      grind\n  rw [← Rat.not_lt, Rat.div_lt_iff (by grind : 0 < 1-q), Rat.mul_comm _ (1-q)]\n  have := telescope n\n  have := nonnegative n\n  grind",
+      "file": "Research/CumulativeBudget.lean",
+      "summary": "Bound all finite cumulative costs by telescoping the decrease in demand",
+      "name": "Research.cumulativeDemandBound",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "cumulative-reproduction-work",
+      "papers": []
+    },
+    "Research.cumulativeReproductionBudget": {
+      "code": "/-- Two pure-parent contraction tests suffice for a uniform cumulative\nbound over all finite depths and all nonnegative starting mixtures. -/\ntheorem cumulativeReproductionBudget (aa ab ba bb u v q a b : Rat)\n    (haa : 0 ≤ aa) (hab : 0 ≤ ab) (hba : 0 ≤ ba) (hbb : 0 ≤ bb)\n    (hu : 0 ≤ u) (hv : 0 ≤ v) (ha : 0 ≤ a) (hb : 0 ≤ b) (strict : q < 1)\n    (rowA : aa*u + ab*v ≤ q*u) (rowB : ba*u + bb*v ≤ q*v) (n : Nat) :\n    let demand (k : Nat) :=\n      let p := evolve (offspring aa ab ba bb) (a,b) k\n      p.1*u + p.2*v\n    cumulativeDemand demand n ≤ (a*u + b*v)/(1-q) := by\n  let p (k : Nat) := evolve (offspring aa ab ba bb) (a,b) k\n  have nonnegative (k : Nat) : 0 ≤ (p k).1 ∧ 0 ≤ (p k).2 := by\n    induction k with\n    | zero => exact ⟨ha, hb⟩\n    | succ k ih =>\n      change 0 ≤ (p k).1*aa + (p k).2*ba ∧ 0 ≤ (p k).1*ab + (p k).2*bb\n      exact ⟨Rat.add_nonneg (Rat.mul_nonneg ih.1 haa) (Rat.mul_nonneg ih.2 hba),\n        Rat.add_nonneg (Rat.mul_nonneg ih.1 hab) (Rat.mul_nonneg ih.2 hbb)⟩\n  let demand (k : Nat) := (p k).1*u + (p k).2*v\n  apply cumulativeDemandBound demand q strict _ _ n\n  · intro k\n    exact Rat.add_nonneg (Rat.mul_nonneg (nonnegative k).1 hu)\n      (Rat.mul_nonneg (nonnegative k).2 hv)\n  · intro k\n    have first := Rat.mul_le_mul_of_nonneg_left rowA (nonnegative k).1\n    have second := Rat.mul_le_mul_of_nonneg_left rowB (nonnegative k).2\n    change ((p k).1*aa + (p k).2*ba)*u + ((p k).1*ab + (p k).2*bb)*v ≤\n      q * ((p k).1*u + (p k).2*v)\n    grind",
+      "file": "Research/CumulativeBudget.lean",
+      "summary": "Apply the bound using the two parent budgets",
+      "name": "Research.cumulativeReproductionBudget",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "cumulative-reproduction-work",
+      "papers": []
+    },
+    "Research.mutualReproductionContraction": {
+      "code": "/-- Strict slack in both directions admits a positive capacity weighting\nand a common contraction factor. The weights can be chosen rationally\neven when the maximum eigenvalue is irrational. -/\ntheorem mutualReproductionContraction (aa ab ba bb : Rat)\n    (hab : 0 < ab) (hba : 0 < ba) (aaSmall : aa < 1) (bbSmall : bb < 1)\n    (strict : ab*ba < (1-aa)*(1-bb)) :\n    ∃ u v q : Rat, 0 < u ∧ 0 < v ∧ q < 1 ∧\n      aa*u + ab*v ≤ q*u ∧ ba*u + bb*v ≤ q*v := by\n  let u := 2 * ab * (1-bb)\n  let v := (1-aa)*(1-bb) + ab*ba\n  have aSlack : 0 < 1-aa := by grind\n  have bSlack : 0 < 1-bb := by grind\n  have hu : 0 < u := Rat.mul_pos (Rat.mul_pos (by decide) hab) bSlack\n  have hv : 0 < v := by\n    have := Rat.mul_pos aSlack bSlack\n    have := Rat.mul_pos hab hba\n    unfold v\n    grind\n  have fromA := Rat.mul_lt_mul_of_pos_left strict hab\n  have fromB := Rat.mul_lt_mul_of_pos_right strict bSlack\n  have rowA : aa*u + ab*v < u := by unfold u v; grind\n  have rowB : ba*u + bb*v < v := by unfold u v; grind\n  let rateA := (aa*u + ab*v)/u\n  let rateB := (ba*u + bb*v)/v\n  have belowA : rateA < 1 := by\n    unfold rateA\n    rwa [Rat.div_lt_iff hu, Rat.one_mul]\n  have belowB : rateB < 1 := by\n    unfold rateB\n    rwa [Rat.div_lt_iff hv, Rat.one_mul]\n  let q := if rateA ≤ rateB then rateB else rateA\n  have bounds : rateA ≤ q ∧ rateB ≤ q ∧ q < 1 := by\n    unfold q\n    split <;> grind\n  have scaledA := Rat.mul_le_mul_of_nonneg_right bounds.1 (Rat.le_of_lt hu)\n  have scaledB := Rat.mul_le_mul_of_nonneg_right bounds.2.1 (Rat.le_of_lt hv)\n  unfold rateA at scaledA\n  unfold rateB at scaledB\n  rw [Rat.div_mul_cancel (Rat.ne_of_gt hu)] at scaledA\n  rw [Rat.div_mul_cancel (Rat.ne_of_gt hv)] at scaledB\n  exact ⟨u, v, q, hu, hv, bounds.2.2, scaledA, scaledB⟩",
+      "file": "Research/CumulativeBudget.lean",
+      "summary": "Construct rational contraction weights under strict cross-type slack",
+      "name": "Research.mutualReproductionContraction",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "cumulative-reproduction-work",
+      "papers": []
+    },
+    "Research.constantDemandAccumulation": {
+      "code": "/-- One active unit can be maintained at every generation and still\ncost a fresh unit of work at every step. -/\ntheorem constantDemandAccumulation (n : Nat) : cumulativeDemand (fun _ => 1) n = (n : Rat) := by\n  induction n with\n  | zero => rfl\n  | succ n ih => simp only [cumulativeDemand, ih, Rat.natCast_add]; rfl",
+      "file": "Research/CumulativeBudget.lean",
+      "summary": "Exhibit unbounded cumulative demand under a constant concurrent cap",
+      "name": "Research.constantDemandAccumulation",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "cumulative-reproduction-work",
+      "papers": []
     },
     "Research.binaryRefinementGain_eq": {
       "code": "/-- Refinement has value precisely through action disagreement. Under\n    disagreement its value is the smaller weighted loss of committing early. -/\ntheorem binaryRefinementGain_eq (first second : Int) :\n    binaryRefinementGain first second =\n      min (max 0 first + max 0 second) (max 0 (-first) + max 0 (-second)) := by\n  unfold binaryRefinementGain\n  omega",

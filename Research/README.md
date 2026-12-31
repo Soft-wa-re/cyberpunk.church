@@ -50,6 +50,14 @@ Searched the public web and GitHub-indexed results by author, title, simulation 
 ## Proofs across the book
 
 
+### Reproductive depth and work
+
+For one kind of world, write `R_sim` for the direct descendant observer weight divided by the parent observer weight, with positive parent weight. Use the same rule for counting lives at both levels. For several types, `K_ij` is the expected weight of direct descendants of type `j` per unit of parent weight of type `i`. With a fixed linear reproduction rule and a row vector `m_n` of weights in generation `n`, the next vector is `m_(n+1) = m_n K`. These weights track observers rather than runs, running instances, or operations. [When Worlds Make Worlds](../_posts/2026-08-20-when-worlds-make-worlds.md)
+
+For a finite stationary reproduction matrix *K*, the full series *I + K + K² + …* converges when the spectral radius is below one, and diverges at or above one. For a particular starting population, restrict the nonnegative matrix to the world types reachable from that population. An accessible reproductive mode at or above one prevents the undiscounted descendant mass from converging. A cutoff or a different weighting rule changes that census. The book's Lean proofs cover finite generations and finite-depth bounds.
+
+A machine can host one generation at a time using the same capacity, while each generation adds to the cumulative work. If the first generation spends ten work units and the next spends at most four fifths as much at each step, the total through any finite depth stays below fifty units. In the two-type model, strict slack in the cross-type budget lets us choose positive rational weights with a common contraction factor. A capacity weight becomes a work weight only after accounting for the duration and resource use of each generation.
+
 ## Foundations and the branching result
 
 [What Receives Measure?](../_posts/2026-08-17-what-receives-measure.md) distinguishes census at a time, accumulated experience over an interval and temporally connected histories. Two different states need not be two histories. [Simulation Is a Relationship](../_posts/2026-08-19-simulation-is-a-relationship.md) makes implementation a relation, without an implied multiplier. In [Branching](Branching.lean), `sharingConflict` uses one natural-valued function of executions and delivered paths throughout. Its two equalities also conflict with strict copy sensitivity regardless of the scale used. They say nothing about whether a hardware merge preserves weighted histories. The graph's logical positions remain a hypothesis.

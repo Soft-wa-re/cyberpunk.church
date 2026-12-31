@@ -1,5 +1,5 @@
-import Research.Architecture
 import Research.Model
+import Research.CumulativeBudget
 
 namespace Research.BranchingUniverse
 
@@ -116,6 +116,15 @@ def nodes : List Node := [
     epistemics := { status := .accepted, confidence := .high },
     sources? := some [arrighi.cite, darwin.cite],
     proofs? := some [⟨``Research.redundancyFront, .synthesis, "Combine a local cone with a count of distinct record locations"⟩] },
+  { id := "cumulative-reproduction-work", type := .conclusion, article? := some "when-worlds-make-worlds",
+    title := "A concurrent capacity bound can coexist with unbounded total work",
+    body := "If each generation consumes a fresh work budget and demand contracts by at least a fixed factor q below one, total work through any finite depth is at most initial demand divided by one minus q. For two types with mutual reproduction, strict slack gives rational capacity weights and a common contraction factor. Constant per-generation work fits a concurrent cap and still adds up without bound.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.cumulativeDemandBound, .abstraction, "Bound all finite cumulative costs by telescoping the decrease in demand"⟩,
+      ⟨``Research.cumulativeReproductionBudget, .extension, "Apply the bound using the two parent budgets"⟩,
+      ⟨``Research.mutualReproductionContraction, .extension, "Construct rational contraction weights under strict cross-type slack"⟩,
+      ⟨``Research.constantDemandAccumulation, .counterexample, "Exhibit unbounded cumulative demand under a constant concurrent cap"⟩] },
   { id := "historical-substitution", type := .hypothesis,
     title := "Could alternative histories substitute for other sites?",
     body := "Historical exploration can substitute for settlement if it serves the same objective and reduces the incentive to expand. Learning from alternative histories requires access to their outcomes. Explaining the quiet sky further requires that the tradeoff suppress detectable activity in the region we observe. Partial settlement offers a separate explanation.",
@@ -124,6 +133,9 @@ def nodes : List Node := [
 ]
 
 def edges : List Edge := [
+  { id := "cumulative-work-informs-reproduction-convergence",
+    «from» := "cumulative-reproduction-work", to := "reproduction-convergence", type := .explains,
+    note? := some "Finite partial sums of work are uniformly bounded under strict contraction. This is separate from a census of observer histories." },
   { id := "redundancy-front-depends-on-record-cone",
     «from» := "redundancy-front", to := "record-cone", type := .«depends-on» },
   { id := "redundancy-front-explains-fragment-records",
