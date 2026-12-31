@@ -1,0 +1,23 @@
+Research/Map.lean
+  s_4c414fbab68540::t_ddb0530dc0ebd1 20,22-24,569,571,600,602,606,632,646,650-651,687,969-980,984,1005
+Research/README.md
+  s_4c414fbab68540::t_5a792a0f3091d1 50-56
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_855e5d89432cdf 15,877-878,880,1956,2871,2873,2881,2935,2961,2968,2970-2971,3039
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4b954afc2e8d1ff1c5c4ffa54da87adc22723c1e",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
