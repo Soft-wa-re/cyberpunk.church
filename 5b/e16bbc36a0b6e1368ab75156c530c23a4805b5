@@ -1,0 +1,21 @@
+Research/README.md
+  s_4c414fbab68540::t_b193750efee67b 67-68,71-72
+_posts/2026-08-21-the-differential-multiplicity-principle.md
+  s_4c414fbab68540::t_2d3f272543c2df 15,17,19,21,23,25,27,29,31,33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5be16bbc36a0b6e1368ab75156c530c23a4805b5",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
