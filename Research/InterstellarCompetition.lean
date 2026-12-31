@@ -1,6 +1,6 @@
-import Research.Forecasting
 import Research.Literature
 import Research.Expansion
+import Research.FrontierForecast
 
 namespace Research.InterstellarCompetition
 
@@ -186,6 +186,22 @@ def nodes : List Node := [
     body := "Lempert, Popper and Bankes compare alternative policies over many plausible scenarios and look for conditions under which each policy fails. The approach can guide decisions when probability estimates are disputed.",
     epistemics := { status := .accepted, confidence := .high },
     sources? := some [robust.cite] },
+  { id := "frontier-forecast-budget", type := .conclusion,
+    article? := some "how-much-of-a-civilization-must-we-simulate",
+    title := "A frontier forecast needs both time to finish and a decision it can improve",
+    body := "For simultaneous head-on fronts, onboard work must fit strictly within the local warning window at the assumed throughput. In the two-output model, the forecast must also resolve opposite preferred actions, with each weighted loss from early commitment exceeding the payoff cost. Fast observation alone establishes neither condition.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.frontierWarningDuration, .extension, "Compute the time between local warning and front contact"⟩,
+      ⟨``Research.frontierForecastWorthwhile, .synthesis, "Combine the frontier deadline with the two-output forecast value test"⟩] },
+  { id := "decision-sufficient-forecast", type := .conclusion,
+    article? := some "how-much-of-a-civilization-must-we-simulate",
+    title := "A forecast can merge outcomes that favor the same action",
+    body := "In a fixed two-action decision model, splitting a coarse cell helps exactly when some finer outputs favor switching and others favor staying. The gross benefit is the smaller total probability-weighted loss from committing to either action throughout that cell. The model takes the forecast's outputs and probabilities as inputs.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.cellRefinementGain_eq, .extension, "Compute the value of splitting a coarse outcome"⟩,
+      ⟨``Research.cellRefinementPositive, .extension, "Characterize when the split has positive decision value"⟩] },
   { id := "forecast-fidelity", type := .claim,
     title := "Coarse models can cover most scenarios before refinement",
     body := "Multifidelity methods use inexpensive models when they adequately approximate a quantity of interest, with higher fidelity where it improves the result. For a civilizational forecast, that quantity could be the time to autonomous off-world industry. Whether a surrogate is reliable for that purpose is open.",
@@ -196,6 +212,11 @@ def nodes : List Node := [
     body := "Barta's objection to grabby aliens depends on who populates the expanded domains and how observers are sampled. Likewise, forecasting runs would affect an evidence-conditioned census only to the extent that they execute qualifying observer histories. Many continuations of one computed past require separate accounting of the past and the continuations.",
     epistemics := { status := .accepted, confidence := .high },
     sources? := some [paradox.cite] },
+  { id := "forecast-decision-proximity", type := .hypothesis,
+    title := "Inhabitants of a forecast might cluster near a decision it serves",
+    body := "A forecaster might concentrate detailed runs around events that bear on a particular decision. This could concentrate matching observers there if the runs contain conscious minds and the sampling rule gives those periods extra weight. Ordinary history can also put observers near important decisions of their own. No difference in expected timing has been established.",
+    epistemics := { status := .open, confidence := .low,
+                    cruxes? := some ["Which periods would someone outside the world run in detail, and how often would observers like us see those periods under ordinary development?"] } },
   { id := "earliness-and-replay", type := .hypothesis,
     title := "An expansionist civilization could replay its pre-expansion era",
     body := "Saad considers an early grabby civilization that replays parts of its ancestry. Such replays could help explain why simulated inhabitants see cosmic earliness and no grabby phase. Using this as an origin explanation requires an allocation policy that runs the replays, conscious observers whose evidence matches ours, and a census comparing them with competing sources of the same evidence.",
@@ -246,10 +267,25 @@ def edges : List Edge := [
     «from» := "extraterrestrial-ai-stakes", to := "competitive-forecasting", type := .supports },
   { id := "competitive-forecasting-depends-on-decision-value",
     «from» := "competitive-forecasting", to := "forecast-decision-value", type := .«depends-on» },
+  { id := "forecast-decision-proximity-needs-observers",
+    «from» := "forecast-decision-proximity", to := "competition-observer-gap", type := .«depends-on» },
+  { id := "competitive-forecasting-motivates-decision-proximity",
+    «from» := "competitive-forecasting", to := "forecast-decision-proximity", type := .explains,
+    note? := some "A consequential choice gives a reason to spend compute on particular periods only if resolving those periods improves the choice." },
   { id := "contact-games-inform-forecast-fidelity",
     «from» := "contact-game-models", to := "forecast-fidelity", type := .supports },
   { id := "robust-policies-inform-forecast-fidelity",
     «from» := "robust-policy-comparisons", to := "forecast-fidelity", type := .supports },
+  { id := "frontier-forecast-uses-two-front-deadline",
+    «from» := "frontier-forecast-budget", to := "two-front-computation-window", type := .«depends-on» },
+  { id := "frontier-forecast-uses-decision-value",
+    «from» := "frontier-forecast-budget", to := "forecast-decision-value", type := .«depends-on» },
+  { id := "frontier-forecast-informs-competition",
+    «from» := "frontier-forecast-budget", to := "competitive-forecasting", type := .explains },
+  { id := "sufficient-forecast-instantiates-decision-value",
+    «from» := "decision-sufficient-forecast", to := "forecast-decision-value", type := .explains },
+  { id := "sufficient-forecast-constrains-model-fidelity",
+    «from» := "decision-sufficient-forecast", to := "forecast-fidelity", type := .explains },
   { id := "forecast-fidelity-constrains-competitive-forecasting",
     «from» := "forecast-fidelity", to := "competitive-forecasting", type := .explains,
     note? := some "Surrogates can make large ensembles cheap and reduce the incentive to model detailed histories." },
@@ -288,5 +324,14 @@ def frontierView : View :=
     description := "Visibility, arrival and the window for a conversation before a front reaches us.",
     nodes := ["fermi-question", "front-warning-window", "two-front-computation-window", "grabby-origin-deadline",
       "cosmic-expansion-fronts", "stale-contact-evidence", "competitive-forecasting"] }
+
+def forecastView : View :=
+  { id := "how-much-of-a-civilization-must-we-simulate",
+    title := "How Much of a Rival Must We Simulate?",
+    description := "What makes a forecast worth refining, and whether we could recognize a world run for that purpose.",
+    nodes := ["front-warning-window", "two-front-computation-window", "frontier-forecast-budget",
+      "competitive-forecasting", "forecast-decision-value",
+      "decision-sufficient-forecast", "forecast-fidelity", "robust-policy-comparisons",
+      "competition-observer-gap", "forecast-decision-proximity"] }
 
 end Research.InterstellarCompetition

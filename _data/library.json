@@ -115,6 +115,12 @@
       "Research.homePlanBeforeMeeting",
       "Research.frontDeadline",
       "Research.replyBeforeFront"
+    ],
+    "how-much-of-a-civilization-must-we-simulate": [
+      "Research.frontierWarningDuration",
+      "Research.frontierForecastWorthwhile",
+      "Research.cellRefinementGain_eq",
+      "Research.cellRefinementPositive"
     ]
   },
   "topics": {
@@ -2808,6 +2814,46 @@
       "papers": [
         "howard-1966"
       ]
+    },
+    "Research.frontierWarningDuration": {
+      "code": "/-- In the stationary origins' frame, subtract the time at which the\nleft front receives the right launch signal from the fronts' meeting time. -/\ntheorem frontierWarningDuration (distance a b : Rat)\n    (closing : 0 < a+b) (lightClosing : 0 < 1+a) :\n    distance/(a+b) - distance/(1+a) =\n      distance*(1-b)/((a+b)*(1+a)) := by\n  have combined := Rat.mul_pos closing lightClosing\n  have first : distance / (a+b) * (a+b) = distance :=\n    Rat.div_mul_cancel (Rat.ne_of_gt closing)\n  have second : distance / (1+a) * (1+a) = distance :=\n    Rat.div_mul_cancel (Rat.ne_of_gt lightClosing)\n  have common : (distance/(a+b) - distance/(1+a)) * ((a+b)*(1+a)) =\n      distance*(1-b) := by\n    have distributes : (distance/(a+b) - distance/(1+a)) * ((a+b)*(1+a)) =\n        (distance/(a+b)) * ((a+b)*(1+a)) - (distance/(1+a)) * ((a+b)*(1+a)) := by grind\n    rw [distributes, ← Rat.mul_assoc, first, Rat.mul_comm (a+b) (1+a),\n      ← Rat.mul_assoc, second]\n    grind\n  calc\n    distance/(a+b) - distance/(1+a) =\n        ((distance/(a+b) - distance/(1+a)) * ((a+b)*(1+a))) / ((a+b)*(1+a)) :=\n      (Rat.mul_div_cancel (Rat.ne_of_gt combined)).symm\n    _ = distance*(1-b)/((a+b)*(1+a)) := by rw [common]",
+      "file": "Research/FrontierForecast.lean",
+      "summary": "Compute the time between local warning and front contact",
+      "name": "Research.frontierWarningDuration",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "frontier-forecast-budget",
+      "papers": []
+    },
+    "Research.frontierForecastWorthwhile": {
+      "code": "/-- The onboard work must finish strictly before the front meets its\nneighbor, and the gain from resolving two forecast outputs must exceed\nthe payoff cost. Rate is work per unit of coordinate time. -/\ntheorem frontierForecastWorthwhile (distance a b rate work : Rat) (first second cost : Int)\n    (closing : 0 < a+b) (lightClosing : 0 < 1+a) (ratePositive : 0 < rate)\n    (nonnegativeCost : 0 ≤ cost) :\n    (distance/(1+a) + work/rate < distance/(a+b) ∧\n      cost < binaryRefinementGain first second) ↔\n    (work < rate * (distance*(1-b)/((a+b)*(1+a))) ∧\n      ((cost < first ∧ cost < -second) ∨ (cost < second ∧ cost < -first))) := by\n  have timing : distance/(1+a) + work/rate < distance/(a+b) ↔\n      work < rate * (distance*(1-b)/((a+b)*(1+a))) := by\n    rw [← frontierWarningDuration distance a b closing lightClosing, Rat.mul_comm rate,\n      ← Rat.div_lt_iff ratePositive]\n    grind\n  have economic :\n      cost < binaryRefinementGain first second ↔\n        (cost < first ∧ cost < -second) ∨ (cost < second ∧ cost < -first) := by\n    rw [binaryRefinementGain_eq]\n    omega\n  rw [timing, economic]",
+      "file": "Research/FrontierForecast.lean",
+      "summary": "Combine the frontier deadline with the two-output forecast value test",
+      "name": "Research.frontierForecastWorthwhile",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "frontier-forecast-budget",
+      "papers": []
+    },
+    "Research.cellRefinementGain_eq": {
+      "code": "/-- The gain from splitting a coarse cell is the smaller total loss from\nbeing forced to take one action throughout that cell. -/\ntheorem cellRefinementGain_eq (gains : List Int) :\n    cellRefinementGain gains =\n      min (gains.map (max 0)).sum (gains.map (fun g => max 0 (-g))).sum := by\n  have sides (gs : List Int) :\n      gs.sum = (gs.map (max 0)).sum - (gs.map (fun g => max 0 (-g))).sum := by\n    induction gs with\n    | nil => decide\n    | cons g gs ih =>\n      simp only [List.map_cons, List.sum_cons]\n      omega\n  unfold cellRefinementGain\n  rw [sides gains]\n  omega",
+      "file": "Research/Forecasting.lean",
+      "summary": "Compute the value of splitting a coarse outcome",
+      "name": "Research.cellRefinementGain_eq",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "decision-sufficient-forecast",
+      "papers": []
+    },
+    "Research.cellRefinementPositive": {
+      "code": "/-- Strict benefit from refinement requires opposite preferred actions\nwithin the same coarse cell. Ties do not generate a benefit. -/\ntheorem cellRefinementPositive (gains : List Int) :\n    0 < cellRefinementGain gains ↔\n      (∃ g ∈ gains, 0 < g) ∧ (∃ g ∈ gains, g < 0) := by\n  rw [cellRefinementGain_eq]\n  have positiveMin (a b : Int) : 0 < min a b ↔ 0 < a ∧ 0 < b := by omega\n  rw [positiveMin, positiveTotal_iff]\n  rw [show (gains.map (fun g => max 0 (-g))).sum =\n      ((gains.map (fun g : Int => -g)).map (max 0)).sum by simp [List.map_map, Function.comp_def]]\n  rw [positiveTotal_iff]\n  simp only [List.mem_map]\n  constructor\n  · rintro ⟨positive, _, ⟨g, member, rfl⟩, negative⟩\n    exact ⟨positive, g, member, by omega⟩\n  · rintro ⟨positive, g, member, negative⟩\n    exact ⟨positive, -g, ⟨g, member, rfl⟩, by omega⟩",
+      "file": "Research/Forecasting.lean",
+      "summary": "Characterize when the split has positive decision value",
+      "name": "Research.cellRefinementPositive",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "decision-sufficient-forecast",
+      "papers": []
     }
   }
 }
