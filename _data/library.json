@@ -14,6 +14,14 @@
       "Research.laterProbeBreaksCheckpoint",
       "Research.archivedExpansion"
     ],
+    "can-a-solar-system-simulate-a-planet": [
+      "Research.simultaneousWorldsExact",
+      "Research.sharedEnvironmentCapacity",
+      "Research.solarDecadeProjection",
+      "Research.solarWorkloadExamples",
+      "Research.checkpointAgainstNative",
+      "Research.nativeCheckpointExample"
+    ],
     "when-two-labs-compare-notes": [
       "Research.jointRecordComparison",
       "Research.bellRecordLaws",
@@ -249,6 +257,7 @@
         "when-worlds-make-worlds",
         "differential-multiplicity",
         "simulation-argument",
+        "can-a-solar-system-simulate-a-planet",
         "when-two-labs-compare-notes",
         "the-island-universe",
         "in-defense-of-simulating-with-quantum-mechanics",
@@ -1145,6 +1154,7 @@
       ],
       "article_views": [
         "worlds-as-history-search",
+        "can-a-solar-system-simulate-a-planet",
         "when-two-labs-compare-notes",
         "the-island-universe",
         "the-architecture-of-many-worlds",
@@ -1231,6 +1241,7 @@
       "proofs": [],
       "article_views": [
         "worlds-as-history-search",
+        "can-a-solar-system-simulate-a-planet",
         "when-two-labs-compare-notes",
         "the-island-universe",
         "the-architecture-of-many-worlds",
@@ -1705,6 +1716,66 @@
         "garriga-vilenkin-2001",
         "schwitzgebel-2013"
       ]
+    },
+    "Research.simultaneousWorldsExact": {
+      "code": "theorem simultaneousWorldsExact (rate storage worldRate worldStorage worlds : Nat)\n    (ratePositive : 0 < worldRate) (storagePositive : 0 < worldStorage) :\n    worlds ≤ simultaneousWorlds rate storage worldRate worldStorage ↔\n      worlds * worldRate ≤ rate ∧ worlds * worldStorage ≤ storage := by\n  rw [simultaneousWorlds, Nat.le_min, Nat.le_div_iff_mul_le ratePositive,\n    Nat.le_div_iff_mul_le storagePositive]",
+      "file": "Research/SolarCompute.lean",
+      "summary": "Combine live-state and throughput limits for identical workloads",
+      "name": "Research.simultaneousWorldsExact",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "solar-simulation-capacity",
+      "papers": []
+    },
+    "Research.sharedEnvironmentCapacity": {
+      "code": "/-- For the solar-simulation-capacity node. Reserve a shared environment's\nrate and storage before sizing the population of equal per-resident\nworkloads. A shared workload can exceed capacity even at population zero. -/\ntheorem sharedEnvironmentCapacity (rate storage sharedRate sharedStorage\n    residentRate residentStorage residents : Nat)\n    (ratePositive : 0 < residentRate) (storagePositive : 0 < residentStorage) :\n    (sharedRate + residents * residentRate ≤ rate ∧\n      sharedStorage + residents * residentStorage ≤ storage) ↔\n    (sharedRate ≤ rate ∧ sharedStorage ≤ storage ∧\n      residents ≤ simultaneousWorlds (rate - sharedRate) (storage - sharedStorage)\n        residentRate residentStorage) := by\n  rw [simultaneousWorldsExact _ _ _ _ _ ratePositive storagePositive]\n  omega",
+      "file": "Research/SolarCompute.lean",
+      "summary": "Reserve a shared environment's capacity before sizing the resident population",
+      "name": "Research.sharedEnvironmentCapacity",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "solar-simulation-capacity",
+      "papers": []
+    },
+    "Research.solarDecadeProjection": {
+      "code": "/-- The rounded, hypothetical sunlight scenario is power-limited even\nwith one useful-workload doubling per decade over a thousand years. -/\ntheorem solarDecadeProjection :\n    solarUsefulRate (10^18) 100 (38*10^25) (10^18) = 38*10^43 := by\n  decide +kernel",
+      "file": "Research/SolarCompute.lean",
+      "summary": "Check the power-limited millennium projection",
+      "name": "Research.solarDecadeProjection",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "solar-simulation-capacity",
+      "papers": []
+    },
+    "Research.solarWorkloadExamples": {
+      "code": "/-- Two explicitly priced workloads under separate state budgets. The\nfirst is an illustrative coarse classical world. The second is a direct\nquantum discretization with separately specified logical gate and qubit\nrequirements. These are scenario arithmetic, not physical lower bounds. -/\ntheorem solarWorkloadExamples :\n    simultaneousWorlds (38*10^43) (10^30) (10^30) (10^27) = 1000 ∧\n    simultaneousWorlds (38*10^43) (10^45) (10^67) (10^52) = 0 ∧\n    simultaneousWorlds (57*10^52) (18*10^47) (10^67) (10^52) = 0 := by\n  decide +kernel",
+      "file": "Research/SolarCompute.lean",
+      "summary": "Evaluate the separately priced classical and quantum scenarios",
+      "name": "Research.solarWorkloadExamples",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "solar-simulation-capacity",
+      "papers": []
+    },
+    "Research.checkpointAgainstNative": {
+      "code": "/-- Compare one reusable virtual prefix with independent physical trials.\nThe native work per trial must cover the virtual continuation before the\ndifference can pay for the shared prefix and checkpoint overhead. Both\nstrategies are assumed to supply the same specified experiment. -/\ntheorem checkpointAgainstNative (runs past overhead virtualTail nativeTrial : Nat)\n    (tailFits : virtualTail ≤ nativeTrial) :\n    past + overhead + runs * virtualTail < runs * nativeTrial ↔\n      past + overhead < runs * (nativeTrial - virtualTail) := by\n  rw [Nat.mul_sub_left_distrib]\n  have fits := Nat.mul_le_mul_left runs tailFits\n  omega",
+      "file": "Research/SolarCompute.lean",
+      "summary": "Find the strict break-even condition against independent physical trials",
+      "name": "Research.checkpointAgainstNative",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "solar-checkpoint-native-comparison",
+      "papers": []
+    },
+    "Research.nativeCheckpointExample": {
+      "code": "/-- In the priced example, four independent trials are cheaper on\nnative hardware, while five pay for the reusable virtual setup. -/\ntheorem nativeCheckpointExample :\n    4 * 100 < 200 + 50 + 4 * 40 ∧ 200 + 50 + 5 * 40 < 5 * 100 := by\n  decide +kernel",
+      "file": "Research/SolarCompute.lean",
+      "summary": "Check the switch from native trials to a reusable virtual setup",
+      "name": "Research.nativeCheckpointExample",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "solar-checkpoint-native-comparison",
+      "papers": []
     },
     "Research.jointRecordComparison": {
       "code": "/-- Both models use one equally weighted binary seed. One copies the\nseed and one flips the second record. Every one-record score has the same\nexpected value, while equality of the two records distinguishes the laws. -/\ntheorem jointRecordComparison :\n    let aligned (seed : Bool) := (seed, seed)\n    let opposed (seed : Bool) := (seed, !seed)\n    (∀ score : Bool → Nat,\n      score (aligned false).1 + score (aligned true).1 =\n        score (opposed false).1 + score (opposed true).1) ∧\n    (∀ score : Bool → Nat,\n      score (aligned false).2 + score (aligned true).2 =\n        score (opposed false).2 + score (opposed true).2) ∧\n    (∀ seed, (aligned seed).1 = (aligned seed).2) ∧\n    (∀ seed, (opposed seed).1 ≠ (opposed seed).2) := by\n  dsimp\n  refine ⟨fun _ => rfl, fun _ => Nat.add_comm _ _, fun _ => rfl, ?_⟩\n  intro seed\n  cases seed <;> decide",

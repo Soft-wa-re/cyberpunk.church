@@ -90,7 +90,7 @@ Send the second laboratory to another star. For fifty years a result recorded fi
 
 A civilization expands its reach in another way every time it builds an instrument that can decide for itself what to examine next. There can be far more active inquiries than conscious investigators. In a computation that follows actual causes, several inquiries can share earlier work. What matters is the union of the histories they call on, including the cost of keeping correlations available.
 
-Back on the island, the first date might prompt a second assay. [What the experimenters can do next](https://arxiv.org/abs/1801.09811) decides which correlations the calculation must preserve. [Varying the accuracy from place to place](#argument-map?node=uneven-quantum-fidelity){:.mapped-claim} is a separate proposal. The Solar System calculation compares two ways of doing an exact calculation for a region of a model world.
+Back on the island, the first date might prompt a second assay. [What the experimenters can do next](https://arxiv.org/abs/1801.09811) decides which correlations the calculation must preserve. [Varying the accuracy from place to place](#argument-map?node=uneven-quantum-fidelity){:.mapped-claim} is a separate proposal. The [Solar System calculation]({{ '/can-a-solar-system-simulate-a-planet/' | relative_url }}#ten-milliseconds) compares two ways of doing an exact calculation for a region of a model world.
 
 If our world works this way, we can bring a great deal of its past into the calculation by deciding to compare two samples. How much of a planet’s history did we just ask for when we brought home a rock?
 

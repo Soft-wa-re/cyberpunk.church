@@ -59,6 +59,8 @@ Searched the public web and GitHub-indexed results by author, title, simulation 
 
 ## Proofs across the book
 
+[Can a Solar System Simulate a Planet?](../_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md) uses [SolarCompute](SolarCompute.lean) to compare a capped millennium projection, classical and quantum state budgets, and checkpointing against independent physical trials. The workload and efficiency figures are scenario inputs.
+
 The [book outline](../outline.md) gives the chapter sequence. Several chapters share results from the views in [Cosmology](Cosmology.lean). Read the graph for attribution and the declarations for exact hypotheses.
 
 - **The Island Universe** and **The Price of Another World** use [Islands](Islands.lean). `islandFactorization` tests local dependence on a full product, `islandEvolution` iterates it, and `diagonalBlindSpot` shows why correlated observations are insufficient. `islandFactorization` and `insufficientCheckpoint` both use `labelFactorization`. The latter obtains conflicting outputs from `divergentContinuations`. These are deterministic finite-time statements without a physical isolation or cosmological recurrence claim.

@@ -309,6 +309,20 @@
    "id": "history-and-work",
    "description":
    "When do repeated histories save work, and what else would connect work to measure?"},
+  {"title": "Can a Solar System Simulate a Planet?",
+   "nodes":
+   ["local-circuit-budget",
+    "independent-record-capacity",
+    "checkpoint-sufficiency",
+    "reachable-world-scenery",
+    "solar-simulation-capacity",
+    "solar-checkpoint-native-comparison",
+    "checkpoint-savings",
+    "physical-reproduction-cost",
+    "uneven-quantum-fidelity"],
+   "id": "can-a-solar-system-simulate-a-planet",
+   "description":
+   "How much work reaches one reader in a local circuit, compared with two ways to run a planet."},
   {"title": "When Two Labs Compare Notes",
    "nodes":
    ["joint-record-access",
@@ -2485,6 +2499,52 @@
    "body":
    "Wolpert studies self-simulation under explicit computability premises. A work estimate already assumes the history can be executed. Formalizing the encoding, evaluation and recursion assumptions remains open here."},
   {"type": "conclusion",
+   "title":
+   "Planet capacity depends on the workload and the resource that runs out first",
+   "proofs":
+   [{"summary":
+     "Combine live-state and throughput limits for identical workloads",
+     "name": "Research.simultaneousWorldsExact",
+     "kind": "abstraction"},
+    {"summary":
+     "Reserve a shared environment's capacity before sizing the resident population",
+     "name": "Research.sharedEnvironmentCapacity",
+     "kind": "extension"},
+    {"summary": "Check the power-limited millennium projection",
+     "name": "Research.solarDecadeProjection",
+     "kind": "extension"},
+    {"summary":
+     "Evaluate the separately priced classical and quantum scenarios",
+     "name": "Research.solarWorkloadExamples",
+     "kind": "synthesis"}],
+   "id": "solar-simulation-capacity",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "Useful operation costs, live-state demands, and device densities are scenario inputs. Sustaining the mass-conversion rate also requires heat rejection at the assumed power.",
+    "empiricalSupport":
+    "Measured solar luminosity and hardware benchmarks anchor parts of the scenario. No planet simulation at either specified workload has been demonstrated.",
+    "confidence": "high"},
+   "body":
+   "A conditional thousand-year growth projection is capped by useful work per joule and available power. With separately specified live-state budgets the worked coarse model fits, while the worked direct quantum discretization exceeds both budgets. The checked arithmetic takes workload sizes, efficiency and accessible hardware as premises for builders operating under the assumed physics. Transferring those bounds to our origins requires a comparable host and a justified target workload. The article separately estimates ideal heat rejection and compares the assumed energy costs with the Landauer limit for irreversible erasure.",
+   "article": "can-a-solar-system-simulate-a-planet"},
+  {"type": "conclusion",
+   "title": "Reusable checkpoints can pay for a costly simulated setup",
+   "proofs":
+   [{"summary":
+     "Find the strict break-even condition against independent physical trials",
+     "name": "Research.checkpointAgainstNative",
+     "kind": "extension"},
+    {"summary":
+     "Check the switch from native trials to a reusable virtual setup",
+     "name": "Research.nativeCheckpointExample",
+     "kind": "extension"}],
+   "id": "solar-checkpoint-native-comparison",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "When independent native trials supply the same experiment, a reusable simulated prefix wins on work exactly when its cost plus checkpoint overhead is smaller than the accumulated difference between one native trial and one virtual continuation. The comparison assumes the checkpoint can actually be reused.",
+   "article": "can-a-solar-system-simulate-a-planet"},
+  {"type": "conclusion",
    "title": "Identical local records can conceal different joint laws",
    "proofs":
    [{"summary":
@@ -2574,6 +2634,12 @@
    "body":
    "In an additive work budget the costs of the same continuations cancel, even when they differ. A budget that admits only checkpointing still leaves two counts of the past.",
    "article": "the-price-of-another-world"},
+  {"type": "conclusion",
+   "title": "Exact readback prices independent records, not output addresses",
+   "id": "independent-record-capacity",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "For n binary records with all joint patterns admissible, an archive that by itself supports exact retrieval at every address needs at least n bits, and n suffice. When every address repeats one shared bit, a single saved bit suffices. Applying this bound to observer measure requires a premise connecting qualifying histories to independently variable records."},
   {"type": "conclusion",
    "title": "Local insensitivity characterizes separate deterministic updates",
    "proofs":
@@ -3950,6 +4016,26 @@
    "self-simulation-prerequisites-explains-description-execution-distinction",
    "from": "self-simulation-prerequisites"},
   {"type": "explains",
+   "to": "physical-reproduction-cost",
+   "id": "solar-capacity-informs-reproduction-cost",
+   "from": "solar-simulation-capacity"},
+  {"type": "explains",
+   "to": "uneven-quantum-fidelity",
+   "id": "solar-capacity-informs-uneven-fidelity",
+   "from": "solar-simulation-capacity"},
+  {"type": "explains",
+   "to": "checkpoint-savings",
+   "id": "solar-checkpoint-uses-checkpoint-savings",
+   "from": "solar-checkpoint-native-comparison"},
+  {"type": "depends-on",
+   "to": "solar-simulation-capacity",
+   "id": "solar-checkpoint-constrained-by-capacity",
+   "from": "solar-checkpoint-native-comparison"},
+  {"type": "depends-on",
+   "to": "checkpoint-sufficiency",
+   "id": "independent-records-use-checkpoint-sufficiency",
+   "from": "independent-record-capacity"},
+  {"type": "explains",
    "to": "joint-record-access",
    "note":
    "Arrival of both records is a geometric condition. Recovery of the law also depends on the error process.",
@@ -4039,6 +4125,12 @@
    "to": "reachable-world-scenery",
    "id": "local-circuit-budget-explains-deferred-work",
    "from": "local-circuit-budget"},
+  {"type": "explains",
+   "to": "local-circuit-budget",
+   "note":
+   "The same assumed resources provide a comparison budget. The host need not share our physics.",
+   "id": "local-circuit-budget-uses-solar-comparison",
+   "from": "solar-simulation-capacity"},
   {"type": "explains",
    "to": "reachable-world-scenery",
    "note":
