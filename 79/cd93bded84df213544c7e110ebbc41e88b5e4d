@@ -1,0 +1,30 @@
+Research/Cosmology.lean
+  h_b4e8fce3b624b4 3,8-36,83-96,135-138,150
+Research/Identifiability.md
+  h_b4e8fce3b624b4 1-89
+Research/IslandUniverseOutline.md
+  h_b4e8fce3b624b4 7
+Research/README.md
+  h_b4e8fce3b624b4 7-10
+Research/RecordNoise.lean
+  h_b4e8fce3b624b4 1-47
+_data/library.json
+  h_b4e8fce3b624b4 3-11,233,1127,1213,1688-1757
+_posts/2026-12-23-the-island-universe.md
+  h_b4e8fce3b624b4 71
+_posts/2026-12-23-when-two-labs-compare-notes.md
+  h_b4e8fce3b624b4 1-27
+assets/argument-graphs/epistemic-map.json
+  h_b4e8fce3b624b4 312-323,368-370,2466-2530,3836-3863
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "79cd93bded84df213544c7e110ebbc41e88b5e4d",
+  "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
