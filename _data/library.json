@@ -50,6 +50,10 @@
       "Research.matchingMajority",
       "Research.finerEvidenceWitness"
     ],
+    "how-many-times-did-yesterday-happen": [
+      "Research.competingMeasures",
+      "Research.branchingAfterEvidence"
+    ],
     "the-island-universe": [
       "Research.islandFactorization",
       "Research.islandEvolution",
@@ -318,6 +322,7 @@
         "continued-coherence",
         "simulation-is-relational",
         "when-worlds-make-worlds",
+        "how-many-times-did-yesterday-happen",
         "the-architecture-of-many-worlds"
       ],
       "related": [
@@ -1970,6 +1975,26 @@
       "kind": "counterexample",
       "label": "Our counterexample",
       "claim": "evidence-threshold",
+      "papers": []
+    },
+    "Research.competingMeasures": {
+      "code": "/-- Both candidate measures satisfy the replication premise. They sacrifice\ndifferent invariances, so the hypotheses above are separately realizable. -/\ntheorem competingMeasures :\n    countsCopies executionMass ∧ futureIndependent executionMass ∧\n    ¬ sharingInvariant executionMass ∧\n    countsCopies pathMass ∧ sharingInvariant pathMass ∧ ¬ futureIndependent pathMass := by\n  refine ⟨fun _ _ => rfl, fun _ _ => rfl, ?_, fun _ _ => rfl, fun _ _ _ _ => rfl, ?_⟩\n  · intro invariant\n    exact absurd (invariant 2 2 (by decide) (by decide)) (by decide)\n  · intro independent\n    exact absurd (independent 2 (by decide)) (by decide)",
+      "file": "Research/Branching.lean",
+      "summary": "Check both counting rules against the premises",
+      "name": "Research.competingMeasures",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "past-counts",
+      "papers": []
+    },
+    "Research.branchingAfterEvidence": {
+      "code": "/-- The same past vs a fixed reference class. A common positive retention\nrate cannot erase a difference between execution and path measures. -/\ntheorem branchingAfterEvidence (paths base rate : Rat)\n    (many : 1 < paths) (hb : 0 < base) (hr : 0 < rate) (hu : rate ≤ 1) :\n    ∃ single replicated,\n      conditionalShare 1 base rate rate = some single ∧\n      conditionalShare paths base rate rate = some replicated ∧ single < replicated := by\n  rw [neutralEvidence 1 base rate (by decide) (by grind) (by grind) hr hu,\n      neutralEvidence paths base rate (by grind) (by grind) (by grind) hr hu]\n  exact ⟨_, _, rfl, rfl, (shareComparison 1 base paths base (by grind) (by grind)).mpr\n    (Rat.mul_lt_mul_of_pos_right many hb)⟩",
+      "file": "Research/Branching.lean",
+      "summary": "Test the disagreement after a common filter",
+      "name": "Research.branchingAfterEvidence",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "past-counts",
       "papers": []
     },
     "Research.cheaperButDisputed": {

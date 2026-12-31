@@ -6,7 +6,7 @@ argument_graph: epistemic-map
 argument_graph_view: the-price-of-another-world
 ---
 
-Three researchers want different continuations of the same simulated day. They can run the common past three times or save it once at midnight. Reaching midnight costs forty units of work, and the three continuations cost five, fifteen, and thirty. They have a hundred units available.
+Three researchers want different continuations of the same simulated day. They can run the common past three times or [save it once at midnight]({{ '/how-many-times-did-yesterday-happen/' | relative_url }}). Reaching midnight costs forty units of work, and the three continuations cost five, fifteen, and thirty. They have a hundred units available.
 
 Running all three from scratch costs 170. Saving midnight once and spending eight units on storage and copying brings the bill down to 98.
 
