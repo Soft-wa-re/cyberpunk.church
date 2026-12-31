@@ -1,0 +1,21 @@
+Research/ArchitectureOfManyWorldsOutline.md
+  s_8c6eee44836236::t_142a338b7f601b 1-10
+Research/Map.lean
+  s_8c6eee44836236::t_34eb5ead9ab5a0 218,223,232,238-239,241-246,248-253,255,257-259,265,272,278,283,291,299,307-315,321,1057
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0fe349dd93952902611e1b1989c1738d1e5d8b2c",
+  "prompts": {},
+  "sessions": {
+    "s_8c6eee44836236": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cbda-1699-73c0-ac64-02b2aa1216a6",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
