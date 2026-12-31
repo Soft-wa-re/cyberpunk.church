@@ -1,0 +1,29 @@
+_config.yml
+  s_4c414fbab68540::t_3da5ad2df8ccde 48,54,58
+AGENTS.md
+  s_4c414fbab68540::t_3da5ad2df8ccde 1-2,4-11
+  s_4c414fbab68540::t_2a937ad17c422b 3
+outline.md
+  s_4c414fbab68540::t_3da5ad2df8ccde 3-4
+missions.md
+  s_4c414fbab68540::t_dd9eaabb3ed51b 1-2,4
+  s_4c414fbab68540::t_995bf3e053ca0a 3,5-38
+review-notes.md
+  s_4c414fbab68540::t_2a937ad17c422b 3-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "04d329c5a92a02065a9f669458b49fb4b472e8ce",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}

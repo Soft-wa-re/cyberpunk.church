@@ -1,0 +1,82 @@
+Research/README.md
+  s_4c414fbab68540::t_e9e12e7e04c037 79-80,140-142
+_posts/2026-12-23-the-island-universe.md
+  s_4c414fbab68540::t_4cc759ccb2a7af 35
+  s_4c414fbab68540::t_e2250e794c1b5e 31-32
+_posts/2026-12-28-where-should-we-expect-to-be.md
+  s_4c414fbab68540::t_e9e12e7e04c037 30
+  s_4c414fbab68540::t_4cc759ccb2a7af 29
+  s_4c414fbab68540::t_e2250e794c1b5e 33
+_posts/2026-12-23-the-price-of-another-world.md
+  s_4c414fbab68540::t_87e33ee9765ef1 44
+_posts/2026-08-19-simulation-is-a-relationship.md
+  s_4c414fbab68540::t_84ef7d0ecc62fb 14,16,22-26,28,32,34,38,42
+  s_4c414fbab68540::t_0ab4ddf35f3e1a 44
+  s_4c414fbab68540::t_e2250e794c1b5e 18-19
+_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md
+  s_4c414fbab68540::t_4cc759ccb2a7af 37
+  s_4c414fbab68540::t_e9e12e7e04c037 13
+  s_4c414fbab68540::t_87e33ee9765ef1 19,25
+_posts/2026-12-23-the-architecture-of-many-worlds.md
+  s_4c414fbab68540::t_0ab4ddf35f3e1a 11
+Research/Map.lean
+  s_4c414fbab68540::t_8fba744eba9b5b 1284
+  s_4c414fbab68540::t_e2250e794c1b5e 1164
+_posts/2026-08-20-when-worlds-make-worlds.md
+  s_4c414fbab68540::t_84ef7d0ecc62fb 14,16,18,20,22,24,26,28,32
+_posts/2026-08-17-what-receives-measure.md
+  s_4c414fbab68540::t_87e33ee9765ef1 20,26
+_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md
+  s_4c414fbab68540::t_84ef7d0ecc62fb 14,16,22,24,28,32,34,36
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_4c414fbab68540::t_8fba744eba9b5b 14,24
+_posts/2026-12-23-when-two-labs-compare-notes.md
+  s_4c414fbab68540::t_e9e12e7e04c037 16,20
+  s_4c414fbab68540::t_e2250e794c1b5e 14
+_posts/2026-08-22-what-is-an-ai-nursery.md
+  s_4c414fbab68540::t_4cc759ccb2a7af 35
+  s_4c414fbab68540::t_e9e12e7e04c037 45
+  s_4c414fbab68540::t_3a4ff8c29e1dce 31,37,43,47
+_posts/2026-12-23-when-evidence-beats-multiplicity.md
+  s_4c414fbab68540::t_4cc759ccb2a7af 28
+_posts/2026-12-23-can-you-simulate-a-world-backward.md
+  s_4c414fbab68540::t_e9e12e7e04c037 14,16
+_posts/2026-12-23-can-observer-measure-survive-optimization.md
+  s_4c414fbab68540::t_e9e12e7e04c037 36
+_posts/2026-12-23-which-observers-count.md
+  s_4c414fbab68540::t_87e33ee9765ef1 20
+_data/library.json
+  s_4c414fbab68540::t_ca39d27b9d98b3 1027,1072,1165,1213,1257
+  s_4c414fbab68540::t_1255b3b375c624 151-152,509-533
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_53869ac1c78594 268
+  s_4c414fbab68540::t_26617092d24560 134,466,727-739,2135-2147
+missions.md
+  s_4c414fbab68540::t_e2250e794c1b5e 13
+Research/Cosmology.lean
+  s_4c414fbab68540::t_e2250e794c1b5e 441
+_posts/2026-08-14-where-is-everybody.md
+  s_4c414fbab68540::t_e2250e794c1b5e 44
+Research/Literature.lean
+  s_4c414fbab68540::t_e2250e794c1b5e 79-89,92-96
+_posts/2026-08-16-more-copies-are-not-more-probability.md
+  s_4c414fbab68540::t_e2250e794c1b5e 24-26
+_research/baxter-2001.md
+  s_4c414fbab68540::t_e2250e794c1b5e 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ae622f98d20e8ecb5494734824f093dcbbcec825",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
