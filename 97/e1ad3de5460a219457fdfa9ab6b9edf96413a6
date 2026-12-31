@@ -1,0 +1,23 @@
+Research/EverettianSimulation.md
+  s_53cc4932ab8a3a::t_a9918f374dd6f5 140-141,144
+  s_53cc4932ab8a3a::t_66f2269a8f27f0 145
+test/return_lab.rb
+  s_53cc4932ab8a3a::t_5c7e070fb6f315 108,119,129,131
+  s_53cc4932ab8a3a::t_a9918f374dd6f5 109-118,120-128,130,132-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "97e1ad3de5460a219457fdfa9ab6b9edf96413a6",
+  "prompts": {},
+  "sessions": {
+    "s_53cc4932ab8a3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c50b-9e84-7121-a77a-d72230fe6c78",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}

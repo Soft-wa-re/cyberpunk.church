@@ -1,0 +1,36 @@
+_posts/2026-12-23-the-architecture-of-many-worlds.md
+  s_53cc4932ab8a3a::t_cdf59fe9806164 4,13,19-22,58,66-68,72,91,104-111,116,119-120,128
+  s_53cc4932ab8a3a::t_f627012338eb83 11,15-18,23,90,117-118,129
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_53cc4932ab8a3a::t_cdf59fe9806164 32-38,93-110,117-119
+_posts/2026-12-23-the-island-universe.md
+  s_53cc4932ab8a3a::t_cdf59fe9806164 31,39-56
+  s_53cc4932ab8a3a::t_9c8d49a8705644 57
+Research/ArchitectureOfManyWorldsOutline.md
+  s_53cc4932ab8a3a::t_383f6c1f581ecf 3-5
+Research/IslandUniverseOutline.md
+  s_53cc4932ab8a3a::t_383f6c1f581ecf 3,9
+  s_53cc4932ab8a3a::t_3e4d6f057dd06d 10
+_posts/2026-12-23-when-two-labs-compare-notes.md
+  s_53cc4932ab8a3a::t_0343d2322903a1 13,28-35
+_posts/2026-12-23-where-does-erased-information-go.md
+  s_53cc4932ab8a3a::t_758e12a300232b 24-31
+_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md
+  s_53cc4932ab8a3a::t_f410b60b490bc1 55-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4e33a34c40a0f7a7ffafa2ce63aafed5da481f40",
+  "prompts": {},
+  "sessions": {
+    "s_53cc4932ab8a3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c50b-9e84-7121-a77a-d72230fe6c78",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}

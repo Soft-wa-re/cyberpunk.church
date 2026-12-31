@@ -1,0 +1,44 @@
+_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md
+  s_53cc4932ab8a3a::t_01816fb34afa41 40
+  s_53cc4932ab8a3a::t_e0877324a904c6 41
+outline.md
+  s_53cc4932ab8a3a::t_0c943f69808357 17-18
+missions.md
+  s_53cc4932ab8a3a::t_0c943f69808357 11-12
+_posts/2026-08-21-the-differential-multiplicity-principle.md
+  s_53cc4932ab8a3a::t_a9918f374dd6f5 30-31
+_posts/2026-12-23-the-island-universe.md
+  s_53cc4932ab8a3a::t_01816fb34afa41 4
+  s_53cc4932ab8a3a::t_36ccb2292d0a88 13-23
+Research/BranchingUniverse.md
+  s_53cc4932ab8a3a::t_0c943f69808357 67-85
+otherQuestions.md
+  s_53cc4932ab8a3a::t_0c943f69808357 11-12
+Research/README.md
+  s_53cc4932ab8a3a::t_0c943f69808357 19-20
+_posts/2026-08-14-where-is-everybody.md
+  s_53cc4932ab8a3a::t_01816fb34afa41 44
+  s_53cc4932ab8a3a::t_3165776562364c 45-46
+_posts/2026-12-23-the-price-of-another-world.md
+  s_53cc4932ab8a3a::t_01816fb34afa41 45-51
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_53cc4932ab8a3a::t_24f69d6b0e16af 95,97,99-101,103,105-119
+index.html
+  s_53cc4932ab8a3a::t_18b40311085c68 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "48482ea6721123f59b01a9f617e05178922c6d03",
+  "prompts": {},
+  "sessions": {
+    "s_53cc4932ab8a3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c50b-9e84-7121-a77a-d72230fe6c78",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+Research/EverettianSimulation.md
+  s_53cc4932ab8a3a::t_07b0179b94c267 61,78-82
+Research/Cosmology.lean
+  s_53cc4932ab8a3a::t_7c82b79ec10fd3 725
+Research/Map.lean
+  s_53cc4932ab8a3a::t_f42b8104cfebc1 103-108,720-725,1128,1146,1189
+_posts/2026-08-14-where-is-everybody.md
+  s_53cc4932ab8a3a::t_b8817f82a75b4e 38-45
+_posts/2026-08-20-when-worlds-make-worlds.md
+  s_53cc4932ab8a3a::t_6ecb6b66eb1545 38-45
+_posts/2026-08-21-the-differential-multiplicity-principle.md
+  s_53cc4932ab8a3a::t_400a5106284ead 28-29
+_posts/2026-12-23-how-many-times-did-yesterday-happen.md
+  s_53cc4932ab8a3a::t_56d757008c9557 37-42
+_posts/2026-12-23-the-price-of-another-world.md
+  s_53cc4932ab8a3a::t_be93f9741a9e57 39-46
+_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md
+  s_53cc4932ab8a3a::t_463944bed858ff 30-39
+_posts/2026-12-28-where-should-we-expect-to-be.md
+  s_53cc4932ab8a3a::t_c5639663956cb7 37-38
+assets/argument-graphs/epistemic-map.json
+  s_53cc4932ab8a3a::t_bf500a3d09a3d6 63-67,89-93,141-143,550-552,1486-1496,4257-4280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3842e9425b0f816b14d7b92568b023c7b074727d",
+  "prompts": {},
+  "sessions": {
+    "s_53cc4932ab8a3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c50b-9e84-7121-a77a-d72230fe6c78",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
