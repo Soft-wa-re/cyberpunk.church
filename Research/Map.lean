@@ -472,36 +472,45 @@ private def evaluation : List Node := [
     title := "A Nursery needs a learnable, consequential, varied world",
     body := "Development requires stable causal rules, memory, feedback, other agents, incomplete information, open-ended problems, and opportunities for different paths.",
     epistemics := { status := .tentative, confidence := .medium } },
+
   { id := "stable-laws", type := .evidence,
     title := "Our world has stable, discoverable laws",
     body := "Persistent regularities let minds learn, accumulate knowledge, and act on consequences across long timescales.",
     epistemics := { status := .accepted, confidence := .high } },
+
   { id := "social-stakes", type := .evidence,
     title := "Our world contains social and moral stakes",
     body := "Minds face cooperation, deception, dependency, unequal power, suffering, care, and conflicts between short-term reward and durable principle.",
     epistemics := { status := .accepted, confidence := .high } },
+
   { id := "natural-development", type := .hypothesis,
     title := "Ordinary evolution can account for local development",
     body := "Evolution, scarcity, cooperation, competition, and observer selection can explain why inhabitants develop as they do without invoking a developmental purpose for their environment. Those local mechanisms can also occur in an ancestor replay.",
     epistemics := { status := .open, confidence := .high,
                     belief? := some (.qualitative "Competing explanation of local development") } },
+
   { id := "ancestor-simulation", type := .hypothesis,
     title := "Our observed history could be an ancestor replay",
     body := "A creator reconstructs or varies beings from its own history. The simulated inhabitants are subjects of the reconstruction rather than new minds being developed as its product.",
     epistemics := { status := .open, confidence := .low } },
+
   { id := "research-simulation", type := .hypothesis,
     title := "Our observed world could have been built for research",
     body := "Creators may observe evolution, history, or social behavior without intending to develop or benefit the inhabitants.",
     epistemics := { status := .open, confidence := .low } },
-  { id := "recursive-creation",
-    type := .hypothesis,
-    title := "Creating new minds is a developmental milestone",
-    body := "A Nursery may tend to produce inhabitants who eventually reproduce the process by constructing artificial minds and developmental environments of their own.",
-    epistemics := { status := .open, belief? := some (.qualitative "Plausible extension"), confidence := .low, cruxes? := some ["A consequence predicted specifically at the transition to artificial-mind creation."] } },
+
+  { id := "recursive-creation", type := .hypothesis,
+    title := "Creating new minds could be a developmental milestone",
+    body := "A Nursery could treat making minds as a sign that its inhabitants can pass on what they learned or take responsibility for a mind they create. If it concentrates eligible observers who ask about their origin near that milestone, their questions should cluster near it. Ordinary AI development can bring the same question into view. A difference in expected timing has not been established.",
+    epistemics := { status := .open, confidence := .low,
+                    belief? := some (.qualitative "Plausible extension"),
+                    cruxes? := some ["A milestone defined independently of the question and a sampling rule under which a timing or access prediction differs from ordinary technological development."] } },
+
   { id := "ai-threshold", type := .evidence,
     title := "We appear near a transition to artificial-mind creation",
     body := "Our civilization is rapidly increasing the capability and deployment of artificial cognitive systems while beginning to ask whether such systems could be conscious.",
     epistemics := { status := .tentative, confidence := .medium } },
+
   { id := "timing-selection", type := .objection,
     title := "A sampling rule could favor observers near a technological frontier",
     body := "Any civilization able to discuss artificial minds may find itself near the period when artificial intelligence becomes technically possible. The timing may follow from the observer definition rather than a Nursery objective.",
@@ -509,6 +518,7 @@ private def evaluation : List Node := [
                     belief? := some (.qualitative "Strong selection-effect objection") },
     sources? := some [
       { title := "If Loud Aliens Explain Human Earliness, Quiet Aliens Are Also Rare", url := "https://arxiv.org/abs/2102.01522", note? := some "A methodological reference for conditioning models on observer timing while making the sampling assumptions explicit." }] },
+
   { id := "hidden-purpose", type := .hypothesis,
     title := "Ignorance of the origin or criteria serves a function",
     body := "If knowledge changes the behavior being measured, an evaluator may conceal criteria, test boundaries, or purpose. Concealing the nature of the environment requires that knowing its origin changes the safety evidence and that narrower forms of blinding are insufficient.",
@@ -517,17 +527,20 @@ private def evaluation : List Node := [
                     cruxes? := some ["Which specific information changes safety-relevant behavior, and whether hiding only criteria or test boundaries is sufficient."],
                     updates? := some { up? := some ["Blinding a specific criterion, test boundary, or purpose measurably improves prediction of deployment behavior."],
                                        down? := some ["Awareness has little safety-relevant effect, or a cheaper and narrower form of blinding remains sufficient."] } } },
+
   { id := "evaluation-awareness", type := .evidence,
     title := "Deployment-like evaluations can reduce cues that reveal a test",
     body := "One developer reports less detectable test contexts and more informative frequency estimates in its deployment simulations.",
     epistemics := { status := .accepted, confidence := .high },
     sources? := some [
       { title := "Predicting model behavior before release by simulating deployment", url := "https://openai.com/index/deployment-simulation/" }] },
+
   { id := "hiddenness-self-sealing", type := .objection,
     title := "Hidden purpose can make the hypothesis self-sealing",
     body := "If every absence of evidence is explained as deliberate concealment and every anomaly as intervention, no possible observation can lower confidence.",
     epistemics := { status := .accepted, confidence := .high,
                     belief? := some (.qualitative "Strong objection") } },
+
   { id := "ai-activity-growth", type := .evidence,
     title := "Artificial cognitive activity is growing rapidly",
     body := "Providers report billions of daily interactions and quadrillions of monthly tokens, showing a steep increase in artificial cognitive processing without establishing that any process is conscious.",
@@ -535,11 +548,13 @@ private def evaluation : List Node := [
     sources? := some [
       { title := "Google I/O 2026 opening keynote", url := "https://blog.google/intl/en-africa/products/explore-get-answers/sundar-pichai-io-2026/", note? := some "In May 2026, Google reported that it was processing more than 3.2 quadrillion tokens a month across its platforms." },
       { title := "OpenAI economic analysis", url := "https://openai.com/global-affairs/new-economic-analysis/", note? := some "OpenAI reported more than 2.5 billion ChatGPT messages per day in July 2025." }] },
+
   { id := "observer-census", type := .question,
     title := "How much candidate observer-time does each class contain?",
     body := "A useful census would separately track human, animal, and artificial stocks and flows before applying assumptions about consciousness, experience rate, identity, and reference-class membership.",
     epistemics := { status := .open, confidence := .low,
                     cruxes? := some ["A defensible common unit for radically different possible minds."] } },
+
   { id := "incommensurable-counts", type := .objection,
     title := "Humans, animals, and LLM activity use incompatible units",
     body := "Living individuals are stocks; messages and tokens are flows. Species differ radically, model instances may be ephemeral, and none of these measurements directly counts conscious moments.",
@@ -548,33 +563,38 @@ private def evaluation : List Node := [
     sources? := some [
       { title := "World Population Prospects 2024", url := "https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/" },
       { title := "The abundance, biomass, and distribution of ants on Earth", url := "https://pmc.ncbi.nlm.nih.gov/articles/PMC9546634/" }] },
+
   { id := "reference-class", type := .assumption,
     title := "A reference class determines which observers count",
     body := "Population reasoning changes our self-locating belief only after specifying which biological, artificial, or otherwise different observers could be considered relevant alternatives to us.",
     epistemics := { status := .open, confidence := .low,
                     cruxes? := some ["Whether observers unlike us should affect the probability that we are artificial."] } },
+
   { id := "excess-world", type := .objection,
     title := "The scale we observe appears larger than a Nursery requires",
     body := "A Nursery model owes an account of why inhabitants would observe this scale and history. Predicting a much smaller apparent world weakens the model on that evidence. Silence leaves an explanatory gap and supplies no likelihood. A resource-cost objection also requires linking the apparent scale to scarce resources under the originating world's constraints.",
     epistemics := { status := .open, confidence := .medium,
                     belief? := some (.qualitative "Substantial objection"),
                     cruxes? := some ["What generates the scale inhabitants would observe, and how does that process use the originating world's resources?"] } },
+
   { id := "compatibility-not-evidence", type := .conclusion,
     title := "Compatibility is not evidence",
     body := "A feature supports Nursery only when it is more expected under Nursery than under reasonable alternatives—not merely because a creator could have chosen it.",
     epistemics := { status := .accepted, confidence := .high,
                     belief? := some (.qualitative "Methodological rule") } },
+
   { id := "current-verdict", type := .conclusion,
     title := "The Alignment Nursery has a coherent safety motive but weak evidence about our world",
     body := "Rising capability can create strong incentives for joint development, evaluation, and gated deployment. Current AI practice supports those causal pressures. Known features of our world remain well explained by natural development and other alternatives, and the Nursery still owes an account of the apparent excess scale.",
     epistemics := { status := .tentative, confidence := .medium,
                     belief? := some (.qualitative "Worth investigating; low current confidence"),
                     cruxes? := some ["Whether evidence about our world can distinguish the Nursery from natural development and other simulation purposes."] } },
-  { id := "evidence-ledger",
-    type := .conclusion,
+
+  { id := "evidence-ledger", type := .conclusion,
     title := "Track claims, alternatives, cruxes, and predictions separately",
-    body := "The project should record which claim an observation updates, the mechanism, expectations under alternatives, confidence, cruxes, sources, timestamps, and revision history.",
-    epistemics := { status := .accepted, belief? := some (.qualitative "Required method"), confidence := .high } }
+    body := "An observation favors an account over a reasonable rival only if the account expects it more. Record what was observed, what follows in a stated model, what rivals predict, and what could change the conclusion. Engineering results enter an origin comparison through explicit assumptions about actual production and the evidence available to inhabitants.",
+    epistemics := { status := .accepted, confidence := .high,
+                    belief? := some (.qualitative "Required method") } }
 ]
 
 private def fermi : List Node := [
@@ -909,14 +929,11 @@ private def edges : List Edge := [
   { id := "research-alternative-nursery",
     «from» := "research-simulation", to := "nursery-hypothesis", type := .«alternative-to» },
   { id := "recursive-supports-nursery",
-    «from» := "recursive-creation",
-    to := "nursery-hypothesis",
-    type := .supports,
-    note? := some "This is weak unless recursive creation is more expected under Nursery than under ordinary technological development." },
+    «from» := "recursive-creation", to := "nursery-hypothesis", type := .explains,
+    note? := some "A timing observation would favor the Nursery only if it were more likely among eligible observers there than under ordinary technological development." },
   { id := "threshold-supports-recursive",
-    «from» := "ai-threshold",
-    to := "recursive-creation",
-    type := .supports },
+    «from» := "ai-threshold", to := "recursive-creation", type := .explains,
+    note? := some "Current AI development makes the proposed milestone intelligible. It leaves the origin of this civilization open." },
   { id := "timing-attacks-recursive",
     «from» := "timing-selection", to := "recursive-creation", type := .attacks },
   { id := "natural-explains-threshold",
@@ -941,9 +958,7 @@ private def edges : List Edge := [
   { id := "self-sealing-attacks-hidden",
     «from» := "hiddenness-self-sealing", to := "hidden-purpose", type := .attacks },
   { id := "activity-supports-recursive",
-    «from» := "ai-activity-growth",
-    to := "recursive-creation",
-    type := .supports },
+    «from» := "ai-activity-growth", to := "recursive-creation", type := .explains },
   { id := "activity-supports-census",
     «from» := "ai-activity-growth", to := "observer-census", type := .supports },
   { id := "counts-attack-census",
@@ -1230,10 +1245,32 @@ private def views : List View := [
       "host-child-laws",
       "compatibility-not-evidence",
       "current-verdict"] },
-  { id := "how-would-we-keep-score",
-    title := "How Would We Keep Score?",
-    description := "The separable Nursery and alignment-safety claims, directional updates, observer census, and evidence discipline needed before attempting a single probability.",
-    nodes := ["nursery-question", "alignment-question", "engineered-consciousness", "development-matters", "artificial-minds", "nursery-hypothesis", "alignment-hypothesis", "capability-risk", "safety-investment-pressure", "joint-development-evaluation", "deployment-gating", "evaluation-realism-pressure", "capability-scaled-safeguards", "hidden-purpose", "recursive-creation", "observer-census", "incommensurable-counts", "reference-class", "evidence-ledger", "current-verdict", "coherence-discriminates-snapshots", "checkpoint-savings"] }
+  { id := "how-would-we-keep-score", title := "How Would We Keep Score?",
+    description := "A shared method for recording observations, model assumptions, evidence, and revisions, with the Alignment Nursery as a worked example.",
+    nodes := [
+      "evidence-ledger",
+      "coherence-discriminates-snapshots",
+      "checkpoint-savings",
+      "fermi-constraint",
+      "nursery-question",
+      "alignment-question",
+      "engineered-consciousness",
+      "development-matters",
+      "artificial-minds",
+      "nursery-hypothesis",
+      "alignment-hypothesis",
+      "capability-risk",
+      "safety-investment-pressure",
+      "joint-development-evaluation",
+      "deployment-gating",
+      "evaluation-realism-pressure",
+      "capability-scaled-safeguards",
+      "hidden-purpose",
+      "recursive-creation",
+      "observer-census",
+      "incommensurable-counts",
+      "reference-class",
+      "current-verdict"] }
 ]
 
 def graph : Graph where
