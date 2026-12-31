@@ -1,0 +1,30 @@
+Research/BranchingUniverse.lean
+  h_b4e8fce3b624b4 129-133,143-151,160-161,165-168,189-190,200-202,208-209
+Research/Cosmology.lean
+  h_b4e8fce3b624b4 248-258,399-407,459-463
+Research/Map.lean
+  h_b4e8fce3b624b4 1111
+Research/README.md
+  h_b4e8fce3b624b4 69,85-127
+_data/library.json
+  h_b4e8fce3b624b4 94-105,240-241,330,2427-2476,2630-2639,2680-2719
+_posts/2026-08-21-the-differential-multiplicity-principle.md
+  h_b4e8fce3b624b4 32
+_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md
+  h_b4e8fce3b624b4 1-40
+assets/argument-graphs/epistemic-map.json
+  h_b4e8fce3b624b4 73,465-479,510,512,517,3099-3121,3270-3280,3304-3326,4669-4688,4695-4702,4743-4746,4767-4770
+test/argument_graph_test.rb
+  h_b4e8fce3b624b4 80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "055a33f0ebb7947967b4cf25b9492e25e579f585",
+  "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
