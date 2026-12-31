@@ -16,17 +16,17 @@
   {"title": "What Receives Measure?",
    "nodes":
    ["measure-target-question",
+    "multiplicity-not-probability",
     "self-location",
     "reference-class",
     "observer-history-measure",
     "measure-rule-unsettled",
     "observer-census",
     "incommensurable-counts",
-    "boltzmann-snapshot-problem",
-    "multiplicity-not-probability"],
+    "boltzmann-snapshot-problem"],
    "id": "what-receives-measure",
    "description":
-   "Candidate units for anthropic reasoning, the observer-history proposal, and why choosing a domain does not yet supply a weighting rule."},
+   "What changes when a census counts people, moments, copies, or connected histories."},
   {"title": "Continued Coherence and the Snapshot Problem",
    "nodes":
    ["observer-history-measure",
@@ -911,7 +911,7 @@
     "belief":
     {"value": "Promising domain; weighting unresolved", "type": "qualitative"}},
    "body":
-   "Persistent causal histories preserve identity, sequential evidence, and the process generating an observer rather than treating every instantaneous observer-state as an isolated draw."},
+   "Weighting persistent causal histories makes the distinction between generated history and remembered history explicit. An observer-moment model can also describe sequential evidence if it specifies how moments are linked."},
   {"type": "objection",
    "title": "Choosing observer histories does not specify their weights",
    "id": "measure-rule-unsettled",

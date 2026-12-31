@@ -52,6 +52,8 @@ Searched the public web and GitHub-indexed results by author, title, simulation 
 
 ## Foundations and the branching result
 
+[What Receives Measure?](../_posts/2026-08-17-what-receives-measure.md) distinguishes census at a time, accumulated experience over an interval and temporally connected histories. Two different states need not be two histories. [Simulation Is a Relationship](../_posts/2026-08-19-simulation-is-a-relationship.md) makes implementation a relation, without an implied multiplier. In [Branching](Branching.lean), `sharingConflict` uses one natural-valued function of executions and delivered paths throughout. Its two equalities also conflict with strict copy sensitivity regardless of the scale used. They say nothing about whether a hardware merge preserves weighted histories. The graph's logical positions remain a hypothesis.
+
 [More Copies](../_posts/2026-08-16-more-copies-are-not-more-probability.md) weights a history by μ(H) times its evidence likelihood. `prefixRefinement` tests the unnormalized sum for every finite group and every old likelihood. Sufficiency distributes each prefix likelihood across its child weights. Necessity uses singleton groups with likelihood one. Rational arithmetic includes signed inputs algebraically. The measure interpretation requires nonnegative weights, likelihoods in [0,1] and disjoint exhaustive alternatives including termination where applicable. Labels, the partition and weights are supplied. No personal identity or existence of a probability measure on infinite paths is proved.
 
 ## Verification and maintenance
