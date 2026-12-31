@@ -1,5 +1,14 @@
 {
   "articles": {
+    "when-evidence-beats-multiplicity": [
+      "Research.posteriorCeiling",
+      "Research.posteriorWitness",
+      "Research.neutralEvidence",
+      "Research.evidenceDirection",
+      "Research.evidenceMajority",
+      "Research.replicationAfterEvidence",
+      "Research.selectionWitness"
+    ],
     "the-price-of-another-world": [
       "Research.checkpointCriterion",
       "Research.checkpointBudget",
@@ -181,7 +190,8 @@
         "differential-multiplicity",
         "simulation-argument",
         "population-and-models",
-        "which-observers-count"
+        "which-observers-count",
+        "when-evidence-beats-multiplicity"
       ],
       "related": [
         "bostrom-2003",
@@ -226,7 +236,8 @@
         "simulation-is-relational",
         "simulation-argument",
         "population-and-models",
-        "which-observers-count"
+        "which-observers-count",
+        "when-evidence-beats-multiplicity"
       ],
       "related": [
         "bostrom-2003",
@@ -869,6 +880,7 @@
       "article_views": [
         "where-is-everybody",
         "which-observers-count",
+        "when-evidence-beats-multiplicity",
         "branching-universe",
         "interstellar-competition"
       ],
@@ -1295,6 +1307,7 @@
       "article_views": [
         "where-is-everybody",
         "which-observers-count",
+        "when-evidence-beats-multiplicity",
         "branching-universe",
         "interstellar-competition"
       ],
@@ -1336,6 +1349,7 @@
       "article_views": [
         "where-is-everybody",
         "which-observers-count",
+        "when-evidence-beats-multiplicity",
         "branching-universe",
         "interstellar-competition"
       ],
@@ -1906,6 +1920,56 @@
       "kind": "counterexample",
       "label": "Our counterexample",
       "claim": "matching-histories",
+      "papers": []
+    },
+    "Research.neutralEvidence": {
+      "code": "/-- Conditioning on equal positive rates leaves even unequal masses unchanged. -/\ntheorem neutralEvidence (S B r : Rat) (hs : 0 ≤ S) (hb : 0 ≤ B)\n    (ht : 0 < S+B) (hr : 0 < r) (hu : r ≤ 1) :\n    conditionalShare S B r r = some (share S (S+B)) := by\n  have pos := Rat.mul_pos ht hr\n  unfold conditionalShare\n  rw [← Rat.add_mul, if_pos (by grind), uniformReplication _ _ _ hr]",
+      "file": "Research/Evidence.lean",
+      "summary": "Preserve shares under equal positive retention",
+      "name": "Research.neutralEvidence",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "evidence-threshold",
+      "papers": []
+    },
+    "Research.evidenceDirection": {
+      "code": "/-- Exact direction of an update, including observations excluding one\nclass entirely. Two initially positive classes and a defined posterior. -/\ntheorem evidenceDirection (S B x y q : Rat) (hs : 0 < S) (hb : 0 < B)\n    (observed : conditionalShare S B x y = some q) :\n    (share S (S+B) < q ↔ y < x) ∧ (q < share S (S+B) ↔ x < y) ∧\n      (q = share S (S+B) ↔ x = y) := by\n  unfold conditionalShare at observed\n  split at observed\n  · obtain ⟨_,_,_,_,_,_,pos⟩ := ‹0 ≤ S ∧ _›\n    cases observed\n    have total : 0 < S+B := by grind\n    have up := shareComparison S B (S*x) (B*y) total pos\n    have down := shareComparison (S*x) (B*y) S B pos total\n    have forward := Rat.mul_lt_mul_left (a := y) (b := x) (Rat.mul_pos hs hb)\n    have reverse := Rat.mul_lt_mul_left (a := x) (b := y) (Rat.mul_pos hs hb)\n    have equal := shareEquality (S*x) (B*y) S B pos total\n    grind\n  · contradiction",
+      "file": "Research/Evidence.lean",
+      "summary": "Characterize increases, decreases and equality",
+      "name": "Research.evidenceDirection",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "evidence-threshold",
+      "papers": []
+    },
+    "Research.evidenceMajority": {
+      "code": "/-- The majority after filtering depends on retained mass. If S > B\ninitially, a strict majority for B is a reversal. -/\ntheorem evidenceMajority (S B x y q : Rat)\n    (observed : conditionalShare S B x y = some q) :\n    (q < 1/2 ↔ S*x < B*y) ∧ (1/2 < q ↔ B*y < S*x) ∧\n      (q = 1/2 ↔ S*x = B*y) := by\n  unfold conditionalShare at observed\n  split at observed\n  · obtain ⟨_,_,_,_,_,_,pos⟩ := ‹0 ≤ S ∧ _›\n    cases observed\n    have two : (0:Rat) < 1+1 := by decide +kernel\n    have left := shareComparison (S*x) (B*y) 1 1 pos two\n    have right := shareComparison 1 1 (S*x) (B*y) two pos\n    have equal := shareEquality (S*x) (B*y) 1 1 pos two\n    rw [show (1:Rat)/2 = share 1 (1+1) by decide +kernel]\n    grind\n  · contradiction",
+      "file": "Research/Evidence.lean",
+      "summary": "Find the majority threshold including ties",
+      "name": "Research.evidenceMajority",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "evidence-threshold",
+      "papers": []
+    },
+    "Research.replicationAfterEvidence": {
+      "code": "/-- N copies per simulated unit followed by a filter. With positive\nretention, the replication criterion applies to the combined factors. -/\ntheorem replicationAfterEvidence (S B N x y : Rat)\n    (hs : 0 < S) (hb : 0 < B) (hn : 0 < N) (hx : 0 < x) (hy : 0 < y) :\n    share S (S+B) < share (S*N*x) (S*N*x+B*y) ↔ y < N*x := by\n  rw [Rat.mul_assoc]\n  exact differentialReplication S B (N*x) y hs hb (Rat.mul_pos hn hx) hy",
+      "file": "Research/Evidence.lean",
+      "summary": "Combine replication and filtering",
+      "name": "Research.replicationAfterEvidence",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "evidence-threshold",
+      "papers": []
+    },
+    "Research.selectionWitness": {
+      "code": "/-- In billions, a thousandfold lead flips when one class matches at\none in ten thousand. Equal rates, a tie and impossible evidence differ. -/\ntheorem selectionWitness :\n    share 1000 1001 = 1000/1001 ∧\n    conditionalShare 1000 1 (1/10000) 1 = some (1/11) ∧\n    conditionalShare 1000 1 (1/1000) 1 = some (1/2) ∧\n    conditionalShare 1000 1 0 0 = none ∧\n    conditionalShare 1000 1 0 1 = some 0 ∧\n    conditionalShare 1000 1 1 0 = some 1 := by decide +kernel",
+      "file": "Research/Evidence.lean",
+      "summary": "Reverse a thousandfold lead and test zero matches",
+      "name": "Research.selectionWitness",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "evidence-threshold",
       "papers": []
     },
     "Research.cheaperButDisputed": {
