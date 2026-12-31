@@ -1,354 +1,48 @@
-# Multiplicity, Measure, and Reproductive Reality
-
-## The central question
+# Cyberpunk Church · Editorial outline
 
 > If possible realities differ both in their ability to create observers and in those observers' ability to create further observer-containing realities, what measure over observer histories results—and where should an observer like us expect to lie in that reproductive structure?
 
-The project proceeds in this order:
+**What is the minimum necessary reality for an observer to exist and experience the world that we experience?** Start with one point of view and work backward. A description sufficient to predict what I will say may still leave out whatever it takes for me to be here.
 
-```text
-What realities and observers are generated?
-    → What receives measure?
-    → Where should an observer expect to be?
-    → How do observer-containing realities reproduce?
-    → How does differential reproduction change the measure?
-    → Why would expensive worlds be generated?
-    → Is an Alignment Nursery one possible purpose?
-```
+**What is the maximum amount of reality that intelligence could bring into existence?** Start with one civilization and work forward. A population of independent minds, a lifetime of experience and a million alternatives to one decision are different achievements. We need to decide which we are trying to maximize.
 
-The AI Nursery and Alignment Nursery remain important applications. They are not the foundation.
+The questions meet when a way of doing less work changes how many lives we think have occurred. This is a proposed organizing argument, open to challenge. It leaves room for a reality with no host, natural parenthood, mathematical existence without execution, or a family with no first member.
 
-## Four constraints the project must not lose
+## A map of possibilities
 
-### Differential Multiplicity Principle
+**Many Maths** asks which structures are possible and when two descriptions pick out the same structure. **Many Physics** asks which structures supply the laws, dynamics, constants and boundary conditions of a physical model. **Many Worlds** asks which histories that model admits and which, if any, occur. **Many Agents** asks who lives through them. These distinctions organize questions. They imply neither four independently existing multiverses nor a unique way of passing from one level to the next. A shared physical history can contain several inhabitants. An inhabitant’s evidence can fit several histories.
 
-Multiplicity is neutral only when the mechanism producing multiplicity is independent of the property being inferred.
+The **Created** ask about our nature, position and origins, including origins without intention. **Architecture** asks what the relationships permit. The **Creators** ask what can emerge from here. Intellectual weight need not follow page count. The [essay questions](missions.md) identify a starting perspective for each reading. Post front matter sets the published order.
 
-If some physical laws or world types generate much more simulated observer measure than others, a multiverse that differentially produces those laws changes the expected location of observers. The neutral case is the special case in which the multiplicity mechanism is conditionally independent of observer fertility under the relevant model, evidence, and seed measure. A covariance statement is meaningful only after that distribution over world types has been specified.
+## What Has to Exist?
 
-### Ontological priority is not anthropic priority
+[Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) separates mathematical existence, physical realization and implementation. [The Architecture of Many Worlds](_posts/2026-12-23-the-architecture-of-many-worlds.md) asks which features could survive a change of dynamics, starting with amplitude addition. Now try to provide [a single point of view](_posts/2026-12-23-the-island-universe.md). Give its owner an instrument, a colleague, and eventually a civilization able to compare records. [Joint experiments](_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md) change which distinctions matter. [Solar resources](_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md) put a conditional price on a calculation and expose what is missing from a price for a life.
 
-A causally upstream or "base" reality receives no automatic self-locating privilege merely because it is upstream.
+## Whose History?
 
-```text
-ontological priority ≠ anthropic priority
-```
+[Yesterday’s observer](_posts/2026-08-17-what-receives-measure.md) raises a question about identity before we count anybody. A remembered past, a [continuing life](_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md) and a [past shared by several futures](_posts/2026-12-23-how-many-times-did-yesterday-happen.md) can agree on today’s evidence. Reversibility, saved state and the conflict between counting rules are the technical studies behind that distinction.
 
-Any preference for base reality must emerge from an actual measure: a prior over worlds, implementation constraints, physical reproduction costs, consciousness requirements, finite resources, or some other defensible weighting rule. In some ontologies there may be no unique base level at all.
+## When Realities Reproduce
 
-### Persistent simulations and snapshots make different predictions
+[The simulation argument](_posts/2026-08-15-are-you-living-in-a-computer-simulation.md) makes the first population claim. [When Worlds Make Worlds](_posts/2026-08-20-when-worlds-make-worlds.md) asks where the resources and new experience come from. [Selection of physical laws](_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md) separates what a parent can produce from what its children can produce. The studies on multiplication and evidence examine how a census becomes a conditional prediction.
 
-Continued coherent experience strongly discriminates against cheap snapshot observers, false-history observers, and Boltzmann-type fluctuations when those models assign low probability to the next coherent observation.
+## Civilization and Cosmic Silence
 
-It does not necessarily discriminate between a persistent faithful simulation and a persistent base world:
+[The quiet sky](_posts/2026-08-14-where-is-everybody.md) poses a problem for stories about successful expansion. [Rival forecasts](_posts/2026-12-23-how-much-of-a-civilization-must-we-simulate.md) put the uses of resources in competition. The frontier study gives the deadlines. [Apparent earliness](_posts/2026-12-23-why-arent-we-in-the-populated-era.md) tests whether the resulting histories could change the population enough to matter.
 
-```text
-P(next evidence | history, persistent simulation)
-    ≈ P(next evidence | history, base)
+## The Purpose of Worlds
 
-P(next evidence | history, snapshot)
-    ≪ P(next evidence | history, persistent world)
-```
+[The AI Nursery](_posts/2026-08-22-what-is-an-ai-nursery.md) treats new minds as an end in themselves. [Our own training worlds](_posts/2026-08-24-are-we-building-ai-nurseries.md) let us investigate part of that mechanism. [Why Here? Why Now?](_posts/2026-08-23-why-here-why-now.md) asks what we can learn by watching that transition. [Scale and suffering](_posts/2026-08-25-is-our-world-nursery-shaped.md) put pressure on proposed purposes. Concealment and report selection have separate studies. [Where Should We Expect to Be?](_posts/2026-12-28-where-should-we-expect-to-be.md) returns to the two limits and asks what would actually change our location in the census.
 
-Observer histories are therefore a necessary domain of analysis, but not an automatic solution. We still need a measure and a model of what generates the histories.
+## Editorial diagnosis and open gaps
 
-### Host physics and child physics may differ
+| At the start of this pass | Response and remaining gap |
+| --- | --- |
+| The taxonomy of worlds omitted the step to a subject. | Test each transition in the opening. There is still no agreed criterion for experience. |
+| The quantum conjecture survived in the [graph](Research/Map.lean) and notes while the essay concentrated on branch selection. | Restore composition across dynamics. Separate observed interference, Everett and the proposed catalogue. Which principles might force quantum structure? |
+| The [intervention results](Research/Identifiability.md) were stronger than the connection to the reader’s freedom to investigate. | Use a second agent and a returning record to put pressure on exact deferral. A bound for an open-ended human life remains missing. |
+| The [sharing conflict](Research/Branching.lean) and [replay limit](Research/ReplayYield.lean) were developed in isolation. | Evaluate work and new experience on the same production schedule. A justified measure could still reverse the conclusion. |
+| The technology essays split a proposed mechanism into isolated observations. | Reconnect development, evaluation and access. Look for contrary evidence and for purposes outside alignment. |
+| Proofs were easier to find than the reason to take a premise seriously. | [How Would We Keep Score?](how-would-we-keep-score.md) distinguishes mathematical experiments from physical evidence. The [research checkpoint](otherQuestions.md) records the unsolved problems. |
 
-A host world with laws `theta_H` may implement a child world with laws `theta_C`:
-
-```text
-theta_H ≠ theta_C
-```
-
-The host requires physics that makes the implementation physically possible and worth its cost. The child requires physics suited to the purpose of the constructed world. We cannot infer that simulation is expensive in the host merely because the physics observed inside the child does not look optimized for computation.
-
-## Formal vocabulary
-
-Introduce notation only when it answers a specific ambiguity.
-
-- `M` — a model or ontology describing which realities and observers are generated.
-- `E` — the evidence available to the observer, including the continuation of a coherent history.
-- `H` — a candidate observer history or implemented causal history.
-- `mu_M(H)` — the measure assigned to `H` under model `M`.
-- `theta_i` — a world type or effective set of physical laws.
-- `K_ij` — expected descendant observer-history measure of type `j` produced per unit parent measure of type `i`.
-- `D` — a world causally develops or refines minds.
-- `T` — a world provides alignment-relevant evidence about minds.
-- `G` — capability, freedom, or access is gated on that evidence.
-
-Self-location takes the general form:
-
-```text
-P(H | E, M) ∝ mu_M(H) × P(E | H, M)
-```
-
-Writing this expression does not solve the measure problem. It exposes where assumptions enter.
-
-# Prelude — Two Dilemmas
-
-## 1. Where Is Everybody?
-
-Job: Introduce the absence of obvious extraterrestrial civilizations and establish the boundary between same-level inference and speculation about upstream realities.
-
-The empty sky constrains combinations of common life, long technological survival, feasible expansion, conspicuous engineering, and adequate searches. It says little about realities outside our causal level.
-
-Destination: A strong constraint can still have a deliberately limited domain.
-
-## 2. Are You Living in a Computer Simulation?
-
-Job: Present Bostrom's Simulation Argument as a special population argument, not a proof and not a complete theory of simulation.
-
-The argument exposes the first foundational problem: multiplying observer instances does not yield a probability until we specify consciousness, reference classes, implementation, and measure.
-
-Destination: Bostrom is the doorway into the project, not its final framework.
-
-# Part I — The Anthropic Foundation
-
-## 3. More Copies Are Not More Probability
-
-Job: Separate multiplicity from measure.
-
-Possible copies can arise through spatial duplication, quantum branching, cosmological reproduction, biological reproduction, constructed worlds, and mathematical or computational plenitude.
-
-The existence of copies does not tell an observer which copy to expect to be. State the Differential Multiplicity Principle and show that neutrality requires independence between the production mechanism and the property being inferred.
-
-Destination: Every population argument owes the reader a measure.
-
-## 4. What Receives Measure?
-
-Job: Make the units explicit before attempting any observer census.
-
-Candidates include worlds, branches, physical implementations, observer instances, observer moments, persistent observer histories, and civilizations or lineages.
-
-Humans, animals, model instances, tokens, and inference calls are not naturally expressed in one unit. Stocks cannot be compared directly with flows. A reference class determines which possible observers are treated as self-locating alternatives.
-
-Destination: `mu(H)` identifies the object of inquiry; it does not specify the weighting rule.
-
-## 5. Continued Coherence and the Snapshot Problem
-
-Job: Use sequential evidence to distinguish persistent-world models from cheap snapshot and false-history models.
-
-If a model creates only a present observer-state with apparent memories, it must also explain why the next observation continues the same stable history. Each ordinary continuation can lower the relative likelihood of ephemeral models.
-
-Do not overclaim. A persistent faithful simulation may predict continued coherence as well as a base world. Continued normal physics can therefore crush some simulation hypotheses while leaving others almost untouched.
-
-Boltzmann brains and snapshot observers are adversarial cases for proposed measures. They are not automatically solved by replacing observer moments with histories, especially when a snapshot contains encoded false memories of a history it never experienced.
-
-Destination: Ask which model generated the causal history, not only which current observer-state exists.
-
-## 6. Simulation Is a Relationship
-
-Job: Define simulation without treating it as a separate species of universe.
-
-Distinguish causal ancestry, physical containment, implementation, intentional construction, observation, and control.
-
-A black-hole daughter universe can have a parent without being a simulation. A civilization can initiate a universe without controlling its development. A mathematical structure can be discussed without positing a unique implementation layer.
-
-Preserve the base-reality question: if we are base, what feature of the measure is supposed to make base observers probable? Being causally upstream is not itself an anthropic weight.
-
-Destination: `simulated` names a relation between levels, while `base` is a position in a relation—not an automatic probability advantage.
-
-## 7. Many-Worlds Without Branch Counting
-
-Job: Use quantum branching as the clearest warning that multiplicity and equal counting are different ideas.
-
-Many-Worlds is not evidence for simulation. It is a stress test: a theory may contain many outcomes while requiring a non-counting measure over them.
-
-Destination: A multiplicity mechanism must arrive with a weighting rule or an explicit admission that the rule is unresolved.
-
-# Part II — The Reproductive Structure of Reality
-
-## 8. When Worlds Make Worlds
-
-Job: Move from a static population of observers to a genealogy of observer-containing realities.
-
-Begin with the intuitive tension:
-
-```text
-simulation replication advantage
-    versus
-physical cost per descendant observer history
-```
-
-Bostrom emphasizes the possible replication advantage. The correction is that minds and worlds consume physical resources, and recursive layers need not reproduce observer measure faster than it is diluted or discounted.
-
-For a finite collection of world types, define:
-
-```text
-m_(n+1) = m_n K
-```
-
-where `K_ij` is measured in descendant observer-history measure, not raw simulations or processor operations.
-
-Destination: The existence of nesting is less important than the measure-weighted reproduction rate.
-
-## 9. Does Recursive Observer Measure Converge?
-
-Job: Make simulation depth a branching-process question.
-
-The total descendant measure is formally:
-
-```text
-m_total = m_0 (I + K + K^2 + ...)
-```
-
-In a finite model it converges when the spectral radius of `K` is below one. At or above one, the model needs a cutoff, normalization, resource constraint, or different measure rule.
-
-Do not turn this toy result into premature cosmology. Its purpose is to show exactly which undefined quantity casual arguments about infinite nesting hide.
-
-Destination: Simulation depth emerges from recursive reproduction; it is not an independent prior penalty.
-
-## 10. Description Cost Is Not Execution Cost
-
-Job: Preserve the correction to the algorithmic-complexity argument.
-
-A deeply recursive generator may have a short description. Running it can still consume enormous time, energy, memory, and error-correction resources.
-
-Algorithmic probability may supply a prior over complete generators. It does not automatically supply the amount of observer measure physically executed at each depth.
-
-Destination: Keep generator priors and physical reproduction rates in separate terms.
-
-## 11. The Differential Multiplicity Principle
-
-Job: State the lemma explicitly and show why variable laws matter.
-
-Neutral multiplicity is the special case in which the mechanism generating worlds is independent of their capacity to produce the observer class under discussion.
-
-If world types differ in habitability, available energy, computation costs, civilization formation, or constructed-world production, multiplicity reweights observer locations.
-
-Destination: A multiverse changes simulation odds whenever it differentially produces simulation-fertile worlds.
-
-## 12. Host Laws, Child Laws, and Simulation Fertility
-
-Job: Generalize the reproduction matrix without projecting our physics upward.
-
-Use `K(theta_i, theta_j)` for descendant observer-history measure with child laws `theta_j` produced by a host with laws `theta_i`.
-
-The host's computation costs constrain production. The child's laws are design variables or inherited outcomes and may serve a different purpose. A host need not simulate its own physics.
-
-Destination: Observed child physics cannot by itself reveal the host's computational fertility.
-
-## 13. Observer-Weighted Selection Over Laws
-
-Job: Explain the surprising consequence of differential reproduction.
-
-Worlds with different laws may become differentially represented down the genealogy of constructed realities. This is selection in an observer-weighted family tree, not necessarily selection among base physical universes.
-
-Smolin provides a conceptual comparison:
-
-```text
-laws → black holes → daughter universes → physical selection
-
-laws → intelligence → constructed worlds → observer-weighted selection
-```
-
-Destination: Physical laws can affect not only whether observers exist, but which descendant law environments dominate observer measure.
-
-# Part III — Why Would Expensive Worlds Be Generated?
-
-## 14. Why Generate an Entire World?
-
-Job: Establish the fixed-cost/value question before selecting a motive.
-
-Candidate purposes include development, alignment evaluation, scientific experiment, historical reconstruction, inference or search over emergent histories, entertainment, art, habitat, preservation, and purposes not represented in human institutions.
-
-The existence of a possible motive does not establish that the motive is common, economical, or relevant to our world.
-
-Destination: Purpose hypotheses are downstream competitors that must earn likelihood differences.
-
-## 15. The AI Nursery
-
-Job: Define development as one candidate purpose.
-
-Let `D` mean that experience inside the world causally contributes to what its artificial inhabitants become. A world containing artificial minds is not a Nursery unless development is part of its function.
-
-Destination: Preserve the broad AI Nursery without importing alignment, hiddenness, or deployment gates into its definition.
-
-## 16. Alignment Testing and the Alignment Nursery
-
-Job: Separate development from testing before describing their intersection.
-
-Let:
-
-- `D` — the world develops or refines minds;
-- `T` — the world generates alignment-relevant evidence;
-- `G` — capability, freedom, or access is gated on that evidence.
-
-Then:
-
-```text
-AI Nursery = D
-Alignment test environment = T + G
-Alignment Nursery = D + T + G
-```
-
-Safety pressure explains why a creator might pay the cost. It is not the foundation of the project and not evidence that our world is such a system.
-
-Development and evaluation may share one environment. That possible economy should be evaluated rather than placed in the definition.
-
-Destination: Alignment Nursery is a precise candidate purpose, not a synonym for every hidden or morally difficult world.
-
-## 17. Worlds as Inference Over Histories
-
-Job: Develop history search as a sibling purpose.
-
-Alignment testing asks roughly:
-
-```text
-P(latent agent properties | observed trajectory)
-```
-
-History search asks roughly:
-
-```text
-P(trajectory | desired endpoint)
-```
-
-Control as inference and Schrödinger bridges offer non-mystical mathematical analogues for conditioning trajectories on endpoint constraints. They do not show that our universe implements such a search.
-
-Destination: Identify what value a rich generative history space might have without converting formal resemblance into evidence of design.
-
-## 18. Quantum History Spaces and Their Limits
-
-Job: Place Many-Worlds, path integrals, quantum search, and postselection in the correct roles.
-
-- Path integrals represent weighted histories; they are not goal-directed optimization.
-- Quantum search can improve some searches without making rare histories free.
-- Postselection demonstrates the power of conditioning on outcomes but is not an ordinary free computational resource.
-- Many-Worlds supplies multiplicity but not an exploitable database merely because branches exist.
-
-Destination: Physics may contain useful architectures for representing or searching histories without providing evidence that this is their purpose.
-
-## 19. Where Should We Expect to Be?
-
-Job: Return every purpose hypothesis to the anthropic foundation.
-
-Compare the likelihood of our evidence under natural reality, persistent faithful simulation, historical reconstruction, AI Nursery, Alignment Nursery, search/inference worlds, and cheap snapshot models.
-
-Do not ask only whether each model can reproduce our evidence. Ask how the measure and reproductive process weight histories containing that evidence.
-
-Destination: Purpose matters only after it changes the distribution over observer histories.
-
-## 20. How Would We Keep Score?
-
-Job: Maintain a version-controlled evidence ledger without inventing automatic Bayesian propagation.
-
-For every observation record the observation independently of its interpretation, the claim it updates, the causal mechanism, expectedness under competing models, direction and approximate magnitude, confidence and cruxes, source and timestamp, and revision history.
-
-The first quantitative outputs should be toy models and sensitivity analyses, not a headline probability of simulation.
-
-# Graph and application structure
-
-The canonical argument graph should have three modules connected by explicit dependencies:
-
-1. **Anthropic foundation** — multiplicity, measure, observer histories, self-location, simulation relations, and adversarial cases.
-2. **Reproductive reality** — reproduction kernels, recursive depth, costs, variable laws, and observer-weighted selection.
-3. **World purposes** — development, alignment testing, history search, and competing purposes.
-
-Case studies such as Bostrom, Many-Worlds, Boltzmann brains, and Smolin attach as tests, examples, objections, or analogues. They are not parallel foundations.
-
-The existing AI Nursery essays remain useful drafts for Part III. Their claims must be revised so that current AI practice supports the plausibility of a proposed engineering motive without being treated as evidence that we inhabit a constructed world.
-
-The application should eventually expose the argument graph, an evidence ledger, timestamped predictions, an observer-census sensitivity tool, finite reproduction-matrix experiments, and convergence/depth sensitivity.
-
-Automatic probability propagation remains out of scope until the measure, units, and conditional dependencies are defensible.
+The [library](https://cyberpunk.church/research/) attributes academic sources. The [Lean index](Research/README.md) records hypotheses and translations. An edge in the argument map is an editorial judgment, including when it connects two proved statements.

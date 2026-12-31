@@ -1,134 +1,96 @@
-# Research Branches and Other Questions
+# Research checkpoint
 
-The project now has a foundation-first [master outline](outline.md). Several subjects previously kept here have moved into that core because the argument cannot be stated cleanly without them:
+**29 December 2026 · Working draft for the author.** The [outline](outline.md) explains why the reading path changed. [Missions](missions.md) gives each essay’s question, including the supporting studies. The author has reread the first two essays since reviewing the opening three at `02922d0`. Their latest revisions await approval. Their examples and the rest of the proposed sequence remain open for review.
 
-- anthropic reasoning and self-location;
-- observer-history measures and observer census problems;
-- simulation as an implementation relationship;
-- Many-Worlds as a measure stress test;
-- recursive observer reproduction;
-- variable host and child laws;
-- Smolin as an analogue for reproductive selection;
-- quantum history spaces as a possible architecture for later purpose hypotheses.
+**Why the direction changed.** We had a better account of how to save a calculation than of what it takes to give someone a life. Start with the minimum reality needed for one point of view, then ask how much reality intelligence could create. The questions meet in a shared history. If a saving comes from running yesterday once, how many additional people experienced yesterday? Until we can answer, the size of a simulation industry tells us very little about where we should expect to lie in a reproductive structure of realities.
 
-This file retains research branches that can deepen those sections but should not silently become premises.
+**What holds up.** An exact answer for one measurement can fail for a later joint experiment. A cheaper schedule can preserve the answers while changing how often the underlying process runs. Copying everyone equally preserves the fraction who see an early sky. A claim that replay explains our timing needs a reason to favor the early part. The [proofs](Research/README.md) cover specified models. The shrinking boxes in the [solar appendix](Research/SolarSystemSimulationAppendix.md) are a separate calculation on paper. Neither gives the cost of sustaining a person.
 
-## Physical Parent Universes
+**Where to resume.** After the author’s read, try question 1 with a signal the observer can bring back. Fix exactly what the host is given and which later interventions it must support. A new question can make yesterday’s missing work due. A useful result would tell us when that bill stays bounded, or show that an apparent bound quietly assumed the answer was already available. Check the literature before formalizing. Question 2 determines whether a saving even belongs in an observer census.
 
-### Can universes have parents?
+**For the next reading.** Does the swing make clear what execution might add to mathematical existence? Can a reader say why the first click can be drawn immediately, what the host must remember and when the second answer comes due? Can we tell what the island’s host has saved and what it still owes both physicists?
 
-Job: Investigate models in which black holes or other transitions produce new expanding regions of spacetime.
+**Later in the book.** Challenge the accounting of new experience in [When Worlds Make Worlds](_posts/2026-08-20-when-worlds-make-worlds.md). Check the proposed motives for creating minds, the suffering objection, the timing of the technology argument and the labelled closing draft. Test each origin claim against a rival in [How Would We Keep Score?](how-would-we-keep-score.md). Check the new source readings before relying on them for publication.
 
-A singularity in general relativity is not evidence of a doorway. It marks a failure of the classical description. Relevant questions include:
+## Why we’re doing this
 
-- Which quantum-gravity or limiting-curvature models replace a black-hole singularity with a bounce or expanding region?
-- Would a child remain connected through a horizon or pinch off causally?
-- Could anything cross the boundary?
-- Could either side observe the other?
+**The Creators and the Created are equally important.** What realities could emerge from ours, and what can the reality we inhabit tell us about where we came from? Autonomous AI, the possibility of self-replicating probes, and the prospect of Solar System-scale computing make the question of what civilizations could bring into existence timely.
 
-Destination: Physical ancestry is one possible relationship between realities. It is not automatically computation, simulation, intention, or design.
+**Existence before execution.** [Many Maths, Many Physics, Many Worlds, Many Agents](_posts/2026-08-19-simulation-is-a-relationship.md) are proposed distinctions. If a mathematical structure already has inhabitants, does running it make more? [Tegmark](_research/tegmark-2007.md) gives a starting point. Compare a description on disk, a recording, a process that responds to interventions and a second execution of it. Specify what each account says exists in each case before asking which is common. The author’s unattended case includes a world deliberately initiated and thereafter running under its own laws. The attended case needs a host for its continuing implementation even if nobody watches. These examples leave other relationships open. Allow several independent roots. A reproduction of a root need not be its own ancestor. Ask separately how to assign a prior to a theory and how to weight observers within it.
 
-Research anchors:
+**One coherent history.** If quantum mechanics gives us a catalogue of possible continuations, how much of it has to be calculated? In an attended world a host might use conscious points of view to decide when a calculation comes due. In [the eraser example](_posts/2026-12-23-the-architecture-of-many-worlds.md#what-could-wait), distinguish the cost of deriving the joint odds from the cost of drawing the next answer. What must survive if a later choice can reveal a correlation invisible in either record alone?
 
-- [The Universe as a Black Hole](https://doi.org/10.1038/240298a0) — R. K. Pathria (1972)
-- [Through a black hole into a new universe?](https://doi.org/10.1016/0370-2693(89)91114-3) — Frolov, Markov, and Mukhanov (1989)
-- [Black holes as possible sources of closed and semiclosed worlds](https://doi.org/10.1103/PhysRevD.41.383) — Frolov, Markov, and Mukhanov (1990)
+**Observer identity.** “I am not the same person I was yesterday. Do I count as two observers?” The question comes before any census of copies or branches. What makes two moments part of one observer’s history, and when should they count separately?
 
-### Was the Big Bang a white hole?
+**Importance and tractability.** The first task below is a manageable mathematical starting point. The questions about identity, origins, and the scope of quantum mechanics are philosophically important even where we lack the premises to formalize them. Formalization makes assumptions and consequences checkable. Scientific discovery also requires evidence that can distinguish accounts of reality.
 
-Job: Test the analogy rather than treating it as an identity.
+When research resumes, we intend to investigate suitable research prizes, essay competitions, and external research challenges, checking their scope and eligibility at that time. We will also keep paying down technical and conceptual debt so that the proofs, graph, and essays remain clear about which claims are established and which still need an argument.
 
-A white hole is the time reverse of a black hole in particular general-relativistic solutions. A standard expanding cosmology is not therefore an ordinary white hole. Ask which additional bounce, brane, holographic, or extra-dimensional assumptions make the comparison meaningful and whether any version differs observationally from ordinary inflationary cosmology.
+## Priorities for a restart
 
-Destination: One boundary might admit radically different descriptions from opposite causal sides, but the Big Bang/white-hole mapping is a family of speculative models.
+### 1. Which records let inhabitants distinguish two models?
 
-Research anchor:
+**Ready for finite mathematics, with a literature check.** This is the most direct way to study what inhabitants could learn about reality under explicit limits on access. [When Two Labs Compare Notes](_posts/2026-12-23-when-two-labs-compare-notes.md) and the [identifiability note](Research/Identifiability.md) give a baseline. Matching and opposing record laws have identical local marginals. The checked examples separate the time needed to collect both records from the effect of correlated readout errors. [AdaptiveCheckpoint](Research/AdaptiveCheckpoint.lean) already handles exact readout under bounded deterministic policies.
 
-- [Out of the White Hole: A Holographic Origin for the Big Bang](https://arxiv.org/abs/1309.1487) — Pourhasan, Afshordi, and Mann (2014)
+**Open assumptions.** Fix the allowed preparations, whether there is side information, which messages can arrive before a deadline, and what a protocol can adapt to. A distinction between joint laws need not identify an upstream implementation. For sampled reports, [selection can hide distinctions](_posts/2026-12-23-which-reports-reach-the-observer.md) that a designated experimenter could observe.
 
-### What does a child universe inherit?
+**Meaningful progress.** Start with the existing two-lab comparison and one bounded extension involving an adaptive choice of which record to query. Compare with [Barnett and Crutchfield on predictive equivalence](https://arxiv.org/abs/1412.2690) and [Pollock et al. on detectable quantum memory](_research/pollock-et-al-2018.md). Seek a matched protocol and lower bound for distinguishing the specified laws, or a counterexample that makes added access useless. A crisp finite case could be an external research challenge. A focused paper would need a result beyond established identification or process-memory bounds.
 
-Job: Separate effective child laws from deeper transition rules.
+**Which task is being priced?** With independently fixed switches, a final reading can require every setting. With settings the host is free to generate, sampling parity first can postpone nearly all the work. Does the implementation owe us the same distribution, those particular settings, or also the conscious life of the person who set them? The author’s conjecture is that an attended simulation could prioritize conscious points of view when deciding what to calculate. It makes no claim that consciousness causes collapse. Include the alarm that would reach a sleeper unbidden as well as the log she chooses to open.
 
-Could constants, dimensionality, symmetries, or low-energy laws vary across a birth event? If observable laws vary, what meta-law governs the transition? What would inheritance and mutation mean physically?
+**How was the island made?** [The Island Universe](_posts/2026-12-23-the-island-universe.md) distinguishes evolving a known earlier state, generating a present and its apparent history, and joining generated and executed regions. Compare all three on the same two laboratories. Charge for a valid starting state, outstanding signals, conservation across the boundary and correlations needed by later experiments. Compare a generated total that can still be filled in exactly with one whose seventh trial already moved the telescope. An earlier conscious life is a stronger requirement than a present observer with evidence of that life.
 
-This is where Smolin's cosmological natural selection belongs as a physical analogue. Its inheritance and small-mutation assumptions are claims within that hypothesis, not general consequences of universe reproduction.
+**A cost question for the same experiment.** [The third reading](_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md#the-third-reading) separates the price of two records from the price of three. [The one-reader calculation](Research/SolarSystemSimulationAppendix.md#one-reader) gives a finite horizon. Can an exact implementation extend that horizon at bounded additional cost per decision? Try a returning signal whose delay the reader chooses. Compare carrying its state, reconstructing it from a charged preparation and doing the whole calculation up front. Let a second reader request the same signal. Count shared work once and require the joint law under both readers’ later choices. A result about the signal would still need a model of the reader before we could price a life.
 
-Destination: Parent and child physics need not match. This supports the core distinction between `theta_H` and `theta_C` without establishing any particular transition mechanism.
+### 2. What does a shared past contribute to an observer census?
 
-Research anchors:
+**Philosophical clarification first, then mathematics.** The answer controls whether cheap branching changes self-location odds. [Can Observer Measure Survive Optimization?](_posts/2026-12-23-can-observer-measure-survive-optimization.md) proves a conflict among sharing invariance, independence from later choices, and strict copy sensitivity when weight depends only on execution and path counts. Finite refinement preserves earlier weights when the disjoint, exhaustive continuations inherit a partition of the prefix's weight.
 
-- [The fate of black hole singularities and the parameters of the standard models of particle physics and cosmology](https://arxiv.org/abs/gr-qc/9404011) — Lee Smolin (1994)
-- [The status of cosmological natural selection](https://arxiv.org/abs/hep-th/0612185) — Lee Smolin (2006)
+**Open assumptions.** Is a second execution, a second independently accessible record, or a second trajectory evidence of another experience? Choosing histories over moments leaves their weights open. A likelihood over observed records also needs a rule for who supplies them. [Schwitzgebel on branching snapshots](_research/schwitzgebel-2013.md), [Bostrom and Kulczycki on evidence-matched populations](_research/bostrom-kulczycki-2011.md), and [Srednicki and Hartle on self-location](https://arxiv.org/abs/0906.0042) give distinct starting points.
 
-## Creator Pathways
+**Meaningful progress.** Fix the same two-prefix example under refinement, hardware sharing, and physical duplication. State what each candidate rule treats as the sampled object and where its predictions diverge. Preserve the open checks on [Pieri's cost-to-frequency premise](_research/pieri-2021.md) and [Kipping's evidence about whether a civilization can produce simulations](_research/kipping-2020.md). For Kipping, start from §2.8 and the finite generation count in equation 7. In both cases, distinguish how evidence changes model weights from how it filters observers within a model. An essay could compare these commitments through one counterexample. A formal extension needs a stated criterion for distinct histories.
 
-### Can we reason about an upstream reality?
+### 3. Can affordable replay produce enough matching histories to explain earliness?
 
-Job: Make the extrapolation problem explicit.
+**Finite mathematics for conditional bounds. Empirical and modeling work for the application.** [Why Aren’t We in the Populated Era?](_posts/2026-12-23-why-arent-we-in-the-populated-era.md) separates when expansion forecloses independent origins from how many observers inhabit mature domains. [ReplayYield](Research/ReplayYield.lean) already checks when an affordable batch closes a stipulated census deficit and how a uniform yield cap combines with contracting work. [How Much of a Rival Must We Simulate?](_posts/2026-12-23-how-much-of-a-civilization-must-we-simulate.md) shows why valuable forecasts can be coarse enough to create no matching histories.
 
-If a creator evolved under physics like ours, our knowledge of energy, computation, evolution, and civilization may constrain it. If our world is implemented under different host laws, our observations may describe only the child environment.
+**Count both ends of a replay.** In a finite census with just two eras, let *E* and *M* be original early and mature observer weights. If replay adds *R* early and *L* late weight, an early majority requires *R − L > M − E*. The existing checked threshold specializes to *L = 0*. Compare plans on newly added weight per unit of work, counting shared preparation once under the chosen identity rule. Maximizing lived time, independent agents or distinct outcomes can recommend different plans.
 
-Which inferences are structural—for example, that some reliable implementation relation exists—and which merely remake the creator in our image?
+**Open assumptions.** We lack the mature-to-early census ratio, a defensible count of newly eligible histories, and a resource cost per history at sufficient fidelity. An independent-record requirement could give a storage bound, but only after showing why the workload needs those records and how storage translates into cumulative work. Expansion, observations, and other investments also compete with compute.
 
-Destination: Same-level technological reasoning and the Fermi Paradox do not automatically constrain an extra-universal host.
+**Meaningful progress.** After questions 1 and 2, price one workload under a stated fidelity and eligibility rule. Ask whether the resulting bound can exclude a replay majority, and whether a coarse forecast could meet the same decision objective. Keep the variable-cost extension of [Bibeau-Delisle and Brassard](_research/bibeau-delisle-brassard-2021.md) on this branch, including the distinction between a bound on every generation and an average across populations. Compare [Hanson et al.](_research/hanson-et-al-2021.md), [Barta](_research/barta-2024.md), and [Saad](_research/saad-2025.md) before positioning a paper. A sharp conditional exclusion is a plausible paper target. An estimate of our own odds would need substantially more evidence.
 
-### Could we become creators?
+**Forecasting before contact.** [A fast frontier](_posts/2026-12-23-what-would-a-fast-frontier-look-like.md) could need its own models and computing capacity before news gets home. A report of early space industry leaves open whether factories now operate autonomously. Price a forecast against the best use of the same resources for a probe. Would resolving individual decisions change where to invest? Could a probe supply a measurement that no number of variations on old data could supply? The answers matter for both the appeal of running histories and the prospects of seeing expansion.
 
-Job: Study one concrete creator pathway without turning it into the definition of creation.
+### 4. What does quantum reconstruction tell us about the information our world preserves?
 
-Could a sufficiently advanced civilization simulate conscious worlds, initiate baby universes, or create long-lived artificial habitats? Would a created world remain observable or controllable? How much survival time, energy, and technological capacity would the pathway require?
+**Reconstruction in our own world.** [Quantum reconstruction](_research/chiribella-et-al-2011.md) asks which assumptions about information are strong enough to recover the quantum rules. Finite classical probability satisfies the five axioms of Chiribella, D’Ariano and Perinotti but fails purification. Real quantum theory allows purification but fails local tomography. [Masanes and Müller](https://arxiv.org/abs/1004.1483) give another starting point. Distinguish what follows in the recovered theory from what every derivation must assume.
 
-The Great Filter bears on creators descended from civilizations governed by physics like ours. It does not constrain every possible upstream implementation.
+**Secondary question about other laws.** The [“What If?” conjecture](https://cyberpunk.church/argument-map/#argument-map?node=quantum-architecture-conjecture) asks whether the way alternatives compose, interfere, and leave records could be shared by realities with different dynamics. A branch within a specified model and a world with different laws are different sorts of alternatives. Shared quantum structure would still leave open which worlds exist, whether they are causally related, and how to weight them. Natural parenthood, if possible, is also distinct from implementation.
 
-Research anchor:
+**Open assumptions.** Which features are meant to carry over, such as composition, interference, or the formation of persistent records? A representation of alternatives leaves open which histories are physically realized and what agents can access or condition on. For natural daughter universes, the transition, causal contact, and inheritance rules are all model-dependent.
 
-- [Is it possible to create a universe in the laboratory by quantum tunneling?](https://doi.org/10.1016/055032139090357J) — Farhi, Guth, and Guven (1990)
+**Meaningful progress.** Compare what we can retrieve by measuring the parts separately and pooling records with what we can retrieve by reuniting the systems. Which information could an implementation discard in each case? Keep [Everettian branching](_research/wallace-2012.md) and [persistent records](_research/gell-mann-hartle-1998.md) separate from the premises that recover quantum theory. This could support an essay competition submission if a future prompt fits. It does not yet give a test of our origin.
 
-### Does a parent count as a creator?
+**Selection of laws.** A parent can choose a world whose inhabitants never reproduce. Compare natural inheritance with [artificial cosmogenesis](_research/vidal-2008.md) and with ongoing computation. Name a physical parameter, justify the production and inheritance rules independently of its measured value, and ask which observers could measure it. A table fitted afterward can accommodate any answer.
 
-Job: Keep causal ancestry, initiation, implementation, design, and control separate.
+Keep the unpublished physical-parent questions together. Can a bounce produce a daughter region, does it remain in causal contact, and what could it inherit? A singularity alone supplies no such mechanism. A white-hole interpretation needs a specific transition and predictions distinguishable from ordinary cosmology. Starting points include [Pathria](https://doi.org/10.1038/240298a0), [Frolov, Markov and Mukhanov on new universes](https://doi.org/10.1016/0370-2693(89)91114-3) and [closed and semiclosed worlds](https://doi.org/10.1103/PhysRevD.41.383), [Pourhasan, Afshordi and Mann](https://arxiv.org/abs/1309.1487), [Farhi, Guth and Guven on initiation by tunneling](https://doi.org/10.1016/055032139090357J), and Smolin on [black-hole reproduction and physical parameters](https://arxiv.org/abs/gr-qc/9404011) and [cosmological natural selection](https://arxiv.org/abs/hep-th/0612185). For an initial comparison, identify each model's mechanism, inheritance premise, and observable consequence.
 
-A universe can cause another universe without designing it. A civilization can initiate a new region without controlling its contents. An implementation substrate need not resemble a digital computer.
+### 5. What observation would favor a world built for development or safety?
 
-Destination: `Creator` is not one relation. Every argument must say which additional property beyond causal priority it requires.
+**Empirical evidence and model specification.** [Is Our World Nursery-Shaped?](_posts/2026-08-25-is-our-world-nursery-shaped.md) compares ordinary development, historical replay, research, and a Nursery. [Are We Building AI Nurseries?](_posts/2026-08-24-are-we-building-ai-nurseries.md) documents components of an engineering rationale. Neither supplies a likelihood for our origin. Our apparent scale and the lack of an observed safety gate remain explanatory challenges.
 
-## Quantum and History-Space Research
+**Purposes beyond safety.** An intelligence might value independent minds for their own sake. Compare what it would let them discover, change or create with what a historian or an evaluator would permit. A proposed benefit to the creator leaves the cost to the inhabitants unexplained. Would the same purpose be served by a life with less suffering?
 
-### What can quantum mechanics actually contribute?
+**Open assumptions.** Specify which safety evidence governs access, what disclosure would change, and why a less elaborate setting would fail. To turn apparent size into a cost objection also requires a model of the originating world's resources. An account silent about visible scale still owes an explanation.
 
-Job: Research mechanisms without using `quantum` as a synonym for mystery or purpose.
+**Meaningful progress.** Before assessing a new observation, write down a prediction that differs from ordinary development and a rival constructed purpose. For the engineering claim, track whether a stated gate actually changes access or whether narrower blinding preserves predictive performance. Start with the separate essays on [the proposed timing milestone](_posts/2026-08-23-why-here-why-now.md) and [hiddenness](_posts/2026-12-28-why-wouldnt-they-tell-us.md). An essay could contrast what the same evidence tells a builder and an inhabitant. A research challenge could ask for rival predictions and explicit failure criteria. Keep speculative moral or religious correspondences and possible continuation after death separate from the evidence ledger. They would require independent accounts of cultural mechanisms, identity, preservation, and operator policy.
 
-Questions promoted to the main outline include:
+## Parked technical branches
 
-- why branch multiplicity does not license equal branch counting;
-- whether a history space can be represented or searched efficiently;
-- how path-integral weights differ from goal-directed optimization;
-- what quantum search can accelerate;
-- why free postselection is not an ordinary computational resource.
 
-Research here should support those distinctions. It should not search for generic quantum features that merely look computational.
+- **Endpoint-conditioned histories and search.** Preserve the distinction between representing alternatives, selecting trajectories, and physically realizing them. [Can You Simulate a World Backward?](_posts/2026-12-23-can-you-simulate-a-world-backward.md) prices one rejection-corrected proposal. A later comparison could revisit [Léonard's Schrödinger bridge survey](https://arxiv.org/abs/1308.0215) and the graph's [history-search branch](https://cyberpunk.church/argument-map/#argument-map?node=worlds-as-history-search). Neither a path sum nor free postselection gives a physical search mechanism.
+- **Spatial recurrence and substituting histories for expansion.** [Garriga and Vilenkin](_research/garriga-vilenkin-2001.md) motivate separating recurrence of some label from recurrence of a designated history. Resume by checking assumptions about dependence, coarse-graining, and limits. Substitution for exploration further needs usable records, a common objective, and an effect on detectable expansion. Compare with the [settlement and occupancy models](_research/carroll-nellenback-2019.md).
+- **Physical self-simulation.** [Wolpert's recursion-theoretic treatment](_research/wolpert-2025.md) motivates specifying a coded simulator and its input-output relation before pursuing a universal or self-referential construction. A computable representation still leaves communication, memory, and execution time to be priced.
 
-### Can a history space be useful without being searched?
-
-Many-Worlds may contain a rich variety of trajectories while providing no agent with access to a cross-branch database. A generative physical process may still be valuable because it samples, instantiates, or weights emergent histories.
-
-Destination: Separate representation, realization, sampling, conditioning, and searchable access.
-
-## Speculative Correspondences
-
-### Why do religions keep telling us how to behave?
-
-This is a possible correspondence, not part of the derivation.
-
-Which themes recur independently? How much do cultural evolution, psychology, cooperation, and group survival already explain? Would an Alignment Nursery independently predict moral development, judgment, restraint, compassion, or transcendence?
-
-Destination: Interesting correspondence; presently weak and highly non-discriminating evidence.
-
-### What happens when we die?
-
-Artificial minds need not cease when one instantiation ends, but nothing in the project implies preservation.
-
-The available possibilities include termination, archival, copying, reintegration, migration, and continuation in another substrate. Every afterlife-like conclusion requires additional assumptions about identity, creator policy, and available implementation.
-
-Destination: Artificial implementation makes some forms of continuation structurally coherent. It does not establish that any continuation occurs.
+These publication formats are possibilities. Priority, originality, venue fit, and competition eligibility remain to be checked against the literature and the relevant call before any submission.

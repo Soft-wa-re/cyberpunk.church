@@ -143,6 +143,10 @@ For [continued coherence](../_posts/2026-08-18-continued-coherence-and-the-snaps
 
 For a numerical quantity *F*, direct reweighting by a nonnegative multiplier *M* of positive mean under *q* preserves the mean of *F* exactly when `Cov_q(M, F) = 0`. It preserves the full distribution of *F* exactly when the conditional mean of *M* is the same at every supported value of *F*.
 
+## Research priorities
+
+The [research checkpoint](../otherQuestions.md) consolidates the unresolved questions and the order in which to revisit them. The proof and source guides above record the technical baseline.
+
 ## Verification and maintenance
 
 The default Lake target imports all proof modules through `Main.lean`. The compiler checks proofs independently of graph validation. For a transitive trust check, put `import Research.Map` and a line such as `#print axioms Research.averagedEfficiency` in a temporary Lean file and run `lake env lean path/to/file.lean`. The automated audit checks all project declarations, including unmapped results. Its dependency allowlist consists of `propext`, `Classical.choice` and `Quot.sound`. No project axioms, proof placeholders or native decision oracles were used.
