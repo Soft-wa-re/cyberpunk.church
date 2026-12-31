@@ -31,6 +31,14 @@
       "Research.checkpointAgainstNative",
       "Research.nativeCheckpointExample"
     ],
+    "can-you-simulate-a-world-backward": [
+      "Research.reverseBoundaryWeight",
+      "Research.endpointWeightFactorization",
+      "Research.reversibleEndpointBias",
+      "Research.exactAcceptanceRate",
+      "Research.endpointSamplingBreakEven",
+      "Research.endpointProposalBreakEven"
+    ],
     "when-two-labs-compare-notes": [
       "Research.jointRecordComparison",
       "Research.bellRecordLaws",
@@ -896,6 +904,7 @@
       "proofs": [],
       "article_views": [
         "where-is-everybody",
+        "can-you-simulate-a-world-backward",
         "which-observers-count",
         "when-evidence-beats-multiplicity",
         "branching-universe",
@@ -1061,6 +1070,7 @@
       "article_views": [
         "worlds-as-history-search",
         "where-is-everybody",
+        "can-you-simulate-a-world-backward",
         "the-architecture-of-many-worlds",
         "branching-universe",
         "interstellar-competition"
@@ -1103,6 +1113,7 @@
       "article_views": [
         "worlds-as-history-search",
         "where-is-everybody",
+        "can-you-simulate-a-world-backward",
         "the-architecture-of-many-worlds",
         "branching-universe",
         "interstellar-competition"
@@ -1193,6 +1204,7 @@
       "article_views": [
         "worlds-as-history-search",
         "can-a-solar-system-simulate-a-planet",
+        "can-you-simulate-a-world-backward",
         "when-two-labs-compare-notes",
         "the-island-universe",
         "the-architecture-of-many-worlds",
@@ -1237,6 +1249,7 @@
       "proofs": [],
       "article_views": [
         "worlds-as-history-search",
+        "can-you-simulate-a-world-backward",
         "the-architecture-of-many-worlds",
         "interstellar-competition"
       ],
@@ -1280,6 +1293,7 @@
       "article_views": [
         "worlds-as-history-search",
         "can-a-solar-system-simulate-a-planet",
+        "can-you-simulate-a-world-backward",
         "when-two-labs-compare-notes",
         "the-island-universe",
         "the-architecture-of-many-worlds",
@@ -1323,6 +1337,7 @@
       "proofs": [],
       "article_views": [
         "where-is-everybody",
+        "can-you-simulate-a-world-backward",
         "which-observers-count",
         "when-evidence-beats-multiplicity",
         "branching-universe",
@@ -1365,6 +1380,7 @@
       "proofs": [],
       "article_views": [
         "where-is-everybody",
+        "can-you-simulate-a-world-backward",
         "which-observers-count",
         "when-evidence-beats-multiplicity",
         "branching-universe",
@@ -1817,6 +1833,66 @@
       "kind": "extension",
       "label": "Our extension",
       "claim": "solar-checkpoint-native-comparison",
+      "papers": []
+    },
+    "Research.reverseBoundaryWeight": {
+      "code": "/-- Reverse evolution carries forward-conditioned weights to complete\nendpoints. The initial prior and past-evidence likelihood survive reversal. -/\ntheorem reverseBoundaryWeight {S : Type} (forward backward : S → S)\n    (undo : Function.RightInverse backward forward)\n    (prior past future : S → Rat) (finish : S) :\n    boundaryWeight forward prior past future (backward finish) =\n      prior (backward finish) * past (backward finish) * future finish := by\n  unfold boundaryWeight\n  rw [undo finish]",
+      "file": "Research/Endpoint.lean",
+      "summary": "Carry the reference weight to a complete endpoint",
+      "name": "Research.reverseBoundaryWeight",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "endpoint-weights",
+      "papers": []
+    },
+    "Research.endpointWeightFactorization": {
+      "code": "/-- An endpoint label alone can supply the correct unnormalized weight\nfor each candidate exactly when that weight is constant on its fibers.\nThe label may omit the information needed to rank candidate histories. -/\ntheorem endpointWeightFactorization {S Label : Type} (forward backward : S → S)\n    (undo : Function.RightInverse backward forward) (label : S → Label)\n    (prior past future : S → Rat) :\n    (∃ score : Label → Rat, ∀ y,\n      score (label y) = boundaryWeight forward prior past future (backward y)) ↔\n    (∀ x y, label x = label y →\n      prior (backward x) * past (backward x) * future x =\n        prior (backward y) * past (backward y) * future y) := by\n  simp only [reverseBoundaryWeight forward backward undo]\n  exact (labelFactorization label _ 0).symm",
+      "file": "Research/Endpoint.lean",
+      "summary": "Characterize when a coarse endpoint can supply the exact candidate weight",
+      "name": "Research.endpointWeightFactorization",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "endpoint-weights",
+      "papers": []
+    },
+    "Research.reversibleEndpointBias": {
+      "code": "/-- Both complete endpoints match the same target with certainty.\nThe reversible update exchanges them, so uniform endpoint selection\nand the reference ensemble produce different weights for the past. -/\ntheorem reversibleEndpointBias :\n    let goal : Bool → Unit := fun _ => ()\n    let prior : Bool → Rat := fun x => if x then 1 else 9\n    let weight := boundaryWeight Bool.not prior (fun _ => 1) (fun _ => 1)\n    (∀ x : Bool, !(!x) = x) ∧ goal false = goal true ∧\n      share (weight (!true)) (weight (!true) + weight (!false)) = 9/10 ∧\n      share 1 (1+1) = 1/2 := by\n  decide +kernel",
+      "file": "Research/Endpoint.lean",
+      "summary": "Show that matching the endpoint can preserve the wrong frequencies",
+      "name": "Research.reversibleEndpointBias",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "endpoint-weights",
+      "papers": []
+    },
+    "Research.exactAcceptanceRate": {
+      "code": "/-- With a fixed proposal distribution and acceptance as the only\nadjustment, an exact normalized target is attainable at rate r precisely\nwhen the accepted mass r * target fits under the proposal at every state.\nThe statement works pointwise, including zero-probability states. -/\ntheorem exactAcceptanceRate {S : Type} (proposal target : S → Rat) (r : Rat)\n    (proposalNonnegative : ∀ x, 0 ≤ proposal x)\n    (targetNonnegative : ∀ x, 0 ≤ target x) (rateNonnegative : 0 ≤ r) :\n    (∃ accept : S → Rat, ∀ x,\n      0 ≤ accept x ∧ accept x ≤ 1 ∧ proposal x * accept x = r * target x) ↔\n      ∀ x, r * target x ≤ proposal x := by\n  constructor\n  · rintro ⟨accept, valid⟩ x\n    obtain ⟨_, upper, mass⟩ := valid x\n    rw [← mass, ← Rat.mul_one (proposal x)]\n    simpa only [Rat.mul_one] using Rat.mul_le_mul_of_nonneg_left upper (proposalNonnegative x)\n  · intro envelope\n    refine ⟨fun x => if proposal x = 0 then 0 else (r * target x) / proposal x, ?_⟩\n    intro x\n    dsimp only\n    have nonnegative := Rat.mul_nonneg rateNonnegative (targetNonnegative x)\n    by_cases absent : proposal x = 0\n    · have cap := envelope x\n      simp [absent]\n      grind\n    · have positive : 0 < proposal x := by have := proposalNonnegative x; grind\n      rw [if_neg absent]\n      refine ⟨by\n        rw [Rat.div_def]\n        exact Rat.mul_nonneg nonnegative (Rat.le_of_lt (Rat.inv_pos.mpr positive)), ?_, ?_⟩\n      · rw [← Rat.not_lt, Rat.lt_div_iff positive, Rat.one_mul, Rat.not_lt]\n        exact envelope x\n      · rw [Rat.mul_comm, Rat.div_mul_cancel absent]",
+      "file": "Research/EndpointSampling.lean",
+      "summary": "Characterize attainable acceptance rates for a fixed proposal",
+      "name": "Research.exactAcceptanceRate",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "endpoint-sampling-cost",
+      "papers": []
+    },
+    "Research.endpointSamplingBreakEven": {
+      "code": "/-- At fixed per-attempt work, work per accepted draw is attempt work\ndivided by the success rate. Clearing positive denominators gives the\nbreak-even test, which includes a tie. -/\ntheorem endpointSamplingBreakEven (reverseWork forwardWork rate hit : Rat)\n    (ratePositive : 0 < rate) (hitPositive : 0 < hit) :\n    reverseWork / rate ≤ forwardWork / hit ↔ reverseWork * hit ≤ forwardWork * rate := by\n  rw [← Rat.not_lt, ← Rat.not_lt, Rat.lt_div_iff ratePositive, Rat.div_def, Rat.mul_assoc,\n    Rat.mul_comm hit⁻¹ rate, ← Rat.mul_assoc, ← Rat.div_def, Rat.div_lt_iff hitPositive]",
+      "file": "Research/EndpointSampling.lean",
+      "summary": "Compare work per accepted draw at fixed attempt costs",
+      "name": "Research.endpointSamplingBreakEven",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "endpoint-sampling-cost",
+      "papers": []
+    },
+    "Research.endpointProposalBreakEven": {
+      "code": "/-- Given positive fixed attempt costs and a positive forward hit rate,\nsome exact acceptance rule matches or beats forward sampling exactly\nwhen its proposal covers every outcome at the break-even rate. -/\ntheorem endpointProposalBreakEven {S : Type} (proposal target : S → Rat)\n    (proposalNonnegative : ∀ x, 0 ≤ proposal x) (targetNonnegative : ∀ x, 0 ≤ target x)\n    (reverseWork forwardWork hit : Rat)\n    (reversePositive : 0 < reverseWork) (forwardPositive : 0 < forwardWork)\n    (hitPositive : 0 < hit) :\n    (∃ rate : Rat, 0 < rate ∧ reverseWork / rate ≤ forwardWork / hit ∧\n      ∃ accept : S → Rat, ∀ x,\n        0 ≤ accept x ∧ accept x ≤ 1 ∧ proposal x * accept x = rate * target x) ↔\n      ∀ x, (reverseWork * hit / forwardWork) * target x ≤ proposal x := by\n  let required := reverseWork * hit / forwardWork\n  have requiredPositive : 0 < required := by\n    rw [Rat.lt_div_iff forwardPositive, Rat.zero_mul]\n    exact Rat.mul_pos reversePositive hitPositive\n  constructor\n  · rintro ⟨rate, positive, faster, rule⟩ x\n    have enough := (endpointSamplingBreakEven _ _ _ _ positive hitPositive).mp faster\n    have lower : required ≤ rate := by\n      rw [← Rat.not_lt, Rat.lt_div_iff forwardPositive]\n      exact Rat.not_lt.mpr (by simpa only [Rat.mul_comm rate forwardWork] using enough)\n    exact Rat.le_trans (Rat.mul_le_mul_of_nonneg_right lower (targetNonnegative x))\n      ((exactAcceptanceRate proposal target rate proposalNonnegative targetNonnegative\n        (Rat.le_of_lt positive)).mp rule x)\n  · intro envelope\n    have rule := (exactAcceptanceRate proposal target required proposalNonnegative targetNonnegative\n      (Rat.le_of_lt requiredPositive)).mpr envelope\n    have tie : forwardWork * required = reverseWork * hit := by\n      unfold required\n      rw [Rat.mul_comm, Rat.div_mul_cancel (Rat.ne_of_gt forwardPositive)]\n    exact ⟨required, requiredPositive,\n      (endpointSamplingBreakEven _ _ _ _ requiredPositive hitPositive).mpr (by rw [tie]; exact Rat.le_refl), rule⟩",
+      "file": "Research/EndpointSampling.lean",
+      "summary": "Combine exact correction and the forward work budget",
+      "name": "Research.endpointProposalBreakEven",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "endpoint-sampling-cost",
       "papers": []
     },
     "Research.jointRecordComparison": {

@@ -3,6 +3,8 @@ import Research.Model
 import Research.AdaptiveCheckpoint
 import Research.Identifiability
 import Research.RecordNoise
+import Research.Endpoint
+import Research.EndpointSampling
 import Research.SolarCompute
 
 namespace Research.Cosmology
@@ -28,6 +30,22 @@ def nodes : List Node := [
     proofs? := some [
       ⟨``Research.checkpointAgainstNative, .extension, "Find the strict break-even condition against independent physical trials"⟩,
       ⟨``Research.nativeCheckpointExample, .extension, "Check the switch from native trials to a reusable virtual setup"⟩] },
+  { id := "endpoint-weights", type := .conclusion, article? := some "can-you-simulate-a-world-backward",
+    title := "Reversing a history retains the need to weight its starting state",
+    body := "In a deterministic reversible model, the reference weight of a complete endpoint comes from the prior and past-evidence likelihood of its inverse state, multiplied by the endpoint likelihood. A coarse endpoint label can determine each candidate's score exactly when candidates sharing it have equal weights. A reversible two-state example makes uniform endpoint selection disagree with the forward-conditioned ensemble.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.reverseBoundaryWeight, .abstraction, "Carry the reference weight to a complete endpoint"⟩,
+      ⟨``Research.endpointWeightFactorization, .extension, "Characterize when a coarse endpoint can supply the exact candidate weight"⟩,
+      ⟨``Research.reversibleEndpointBias, .counterexample, "Show that matching the endpoint can preserve the wrong frequencies"⟩] },
+  { id := "endpoint-sampling-cost", type := .conclusion, article? := some "can-you-simulate-a-world-backward",
+    title := "A cheap endpoint proposal can lose its advantage when corrected",
+    body := "With fixed per-attempt work, forward hit rate h, and a proposal corrected only by rejection, matching forward sampling's expected work per accepted history requires proposal mass at least (reverse work × h / forward work) times target mass at every outcome. A single undersupplied outcome defeats that proposal even if every draw reaches the coarse target.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.exactAcceptanceRate, .abstraction, "Characterize attainable acceptance rates for a fixed proposal"⟩,
+      ⟨``Research.endpointSamplingBreakEven, .abstraction, "Compare work per accepted draw at fixed attempt costs"⟩,
+      ⟨``Research.endpointProposalBreakEven, .extension, "Combine exact correction and the forward work budget"⟩] },
   { id := "joint-record-access", type := .conclusion, article? := some "when-two-labs-compare-notes",
     title := "Identical local records can conceal different joint laws",
     body := "Two labs can each see a fair bit while their joint X parity distinguishes two Bell phases. One prediction shared by both phases incurs at least one-half error on the parity event for one phase. On an integer line with simultaneous records and unit propagation speed, a collection point exists by time h exactly when the separation is at most 2h.",
@@ -218,6 +236,16 @@ def edges : List Edge := [
     «from» := "independent-record-capacity", to := "represented-positions", type := .explains },
   { id := "independent-records-use-checkpoint-sufficiency",
     «from» := "independent-record-capacity", to := "checkpoint-sufficiency", type := .«depends-on» },
+  { id := "endpoint-cost-depends-on-endpoint-weights",
+    «from» := "endpoint-sampling-cost", to := "endpoint-weights", type := .«depends-on» },
+  { id := "endpoint-cost-constrains-history-search",
+    «from» := "endpoint-sampling-cost", to := "worlds-as-history-search", type := .explains },
+  { id := "endpoint-weights-use-checkpoint-factorization",
+    «from» := "endpoint-weights", to := "checkpoint-sufficiency", type := .«depends-on» },
+  { id := "endpoint-weights-qualify-history-search",
+    «from» := "endpoint-weights", to := "worlds-as-history-search", type := .explains },
+  { id := "endpoint-weights-qualify-replay-matches",
+    «from» := "endpoint-weights", to := "faithful-evidence", type := .explains },
   { id := "joint-record-noise-qualifies-joint-access",
     «from» := "joint-record-noise", to := "joint-record-access", type := .explains,
     note? := some "Arrival of both records is a geometric condition. Recovery of the law also depends on the error process." },
@@ -325,6 +353,10 @@ def views : List View := [
     description := "How much work reaches one reader in a local circuit, compared with two ways to run a planet.",
     nodes := ["local-circuit-budget", "independent-record-capacity", "checkpoint-sufficiency", "reachable-world-scenery", "solar-simulation-capacity", "solar-checkpoint-native-comparison", "checkpoint-savings",
       "physical-reproduction-cost", "uneven-quantum-fidelity"] },
+  { id := "can-you-simulate-a-world-backward", title := "Can You Simulate a World Backward?",
+    description := "Reversible trajectories, endpoint selection, and the weights needed to recover a reference ensemble.",
+    nodes := ["endpoint-weights", "endpoint-sampling-cost", "checkpoint-sufficiency", "worlds-as-history-search",
+      "faithful-evidence", "matching-histories"] },
   { id := "when-two-labs-compare-notes", title := "When Two Labs Compare Notes",
     description := "How paired records let a Bell test reject explanations based on advance local instructions.",
     nodes := ["joint-record-access", "bell-coordination", "joint-record-noise", "correlated-islands", "uneven-quantum-fidelity",
