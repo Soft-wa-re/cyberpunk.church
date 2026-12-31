@@ -1229,7 +1229,7 @@
     "confidence": "low",
     "belief": {"type": "unknown"}},
    "body":
-   "Physical reproduction cost creates a demand for purpose: a high-fidelity world needs to produce enough value for its creator to justify the resources spent implementing its histories."},
+   "If producing a world uses resources scarce to its builder, its expected value can be compared with the available alternatives. The apparent scale of a world does not establish that those resources are scarce upstream."},
   {"type": "hypothesis",
    "title":
    "Constructed worlds could serve as search or inference environments over histories",
@@ -1243,7 +1243,7 @@
     "belief":
     {"value": "Speculative candidate purpose", "type": "qualitative"}},
    "body":
-   "A creator interested in rare emergent outcomes might value a world-generator as a way to represent, sample, or condition distributions over long trajectories rather than as a reconstruction of one fixed past."},
+   "A creator might use a world-generator to explore variations on a history or omit detail that inhabitants cannot test. In one speculative quantum catalogue model, recorded alternatives serve as weighted continuations once their interference can no longer affect any available experiment. Pursuing one supplies the next state, and unpursued histories are never run. Selection can be detected only through a change in the probabilities of accessible records or their correlations."},
   {"type": "claim",
    "title":
    "Quantum theory provides weighted representations of possible histories",
@@ -1255,7 +1255,7 @@
    "id": "quantum-history-space",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "Sum-over-histories formulations assign amplitudes to alternative trajectories. This supplies mathematical history structure but does not imply that every history is an accessible database entry or that the dynamics search for a desired result."},
+   "Sum-over-histories formulations assign amplitudes to alternative trajectories and combine them to compute predictions under specified dynamics and boundary conditions. A contribution to an amplitude need not correspond to a distinct accessible record."},
   {"type": "hypothesis",
    "title":
    "Quantum structure could extend across realities with different dynamics",
@@ -1345,7 +1345,7 @@
    "body":
    "Given a suitable preparation procedure and a way to recognize successful outcomes, amplitude amplification can provide a quadratic improvement over repeated independent sampling. It does not make exponentially rare histories free or supply the success criterion by itself."},
   {"type": "claim",
-   "title": "Free postselection would be extraordinarily powerful",
+   "title": "Quantum computation with free postselection has the power of PP",
    "sources":
    [{"url": "https://arxiv.org/abs/quant-ph/0412187",
      "title":
@@ -1360,7 +1360,7 @@
     {"value": "Useful limit, not a proposed physical resource",
      "type": "qualitative"}},
    "body":
-   "Postselection formalizes conditioning on a chosen measurement outcome, but treating arbitrary postselection as a free operation yields computational power beyond ordinary quantum computation. It is a boundary case, not an available history-search mechanism."},
+   "Free postselection lets a quantum computer condition on a chosen measurement outcome of nonzero probability at no cost. That model has the power of PP. PP contains ordinary bounded-error quantum computation (BQP), and the containment is widely believed to be strict. Whether it is strict remains open. Free postselection is an idealized resource for history search."},
   {"type": "objection",
    "title":
    "Representing many histories does not make rare-history search cheap",
@@ -3572,16 +3572,6 @@
    "to": "bostrom-not-proof",
    "id": "reference-supports-not-proof",
    "from": "reference-class"},
-  {"type": "alternative-to",
-   "to": "alignment-hypothesis",
-   "id": "history-search-alternative-alignment",
-   "from": "worlds-as-history-search"},
-  {"type": "alternative-to",
-   "to": "research-simulation",
-   "note":
-   "History search is more specific than generic research but need not develop or evaluate the inhabitants.",
-   "id": "history-search-alternative-research",
-   "from": "worlds-as-history-search"},
   {"type": "explains",
    "to": "layers-of-possibility",
    "id": "structure-raises-realization",

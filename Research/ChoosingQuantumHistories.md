@@ -1,0 +1,11 @@
+# Choosing which quantum histories to follow
+
+Unpublished draft for [The Architecture of Many Worlds](../_posts/2026-12-23-the-architecture-of-many-worlds.md). The material below comes from In Defense of Simulating with Quantum Mechanics and Can You Simulate a World Backward?.
+
+An operator studying one island's industrial transition could run forward from many starting points or propose full states that match a desired endpoint. Unitary evolution can be reversed from a full state. A description of the transition leaves many such states possible. Finding and checking good proposals is part of the cost of working backward. [Léonard on endpoint-conditioned histories](https://arxiv.org/abs/1308.0215)
+
+An implementation can carry the full coherent evolution or approximate alternatives separately when available experiments cannot recover the discarded interference. Choosing only favored outcomes to continue can also change how often inhabitants encounter each kind of record. [Wallace on emergent branching](../_research/wallace-2012.md) · [Gell-Mann and Hartle on persistent records](https://arxiv.org/abs/gr-qc/9509054)
+
+A simulator studying a transition might favor surprising but possible histories. For a self-location argument, the histories need to contain qualifying observers, and the selection policy enters the count of histories matching our evidence. A useful mathematical comparison is Daley’s review of trajectories for open quantum systems. It samples outcomes with the probabilities of the specified dynamics. Choosing outcomes for their interest is a different rule, and would need to justify any claim that inhabitants still see the same statistics. [Daley, §III.A](https://arxiv.org/pdf/1405.6694#page=10)
+
+In a sum-over-histories calculation, the particular dynamics and boundary conditions set the amplitudes of possible paths. Those amplitudes combine before calculating a probability. A path in the calculation need not correspond to a history with its own durable record. Using a catalogue of separately weighted options requires specifying the records and the experiments for which interference between them can be ignored. [Feynman’s formulation](https://doi.org/10.1103/RevModPhys.20.367)
