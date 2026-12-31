@@ -105,4 +105,4 @@ In the eraser we replaced a list of possible pairs of laboratory histories with 
 
 **Just how much of the alternatives must be catalogued, represented, retained, or calculated?**
 
-The Island Universe asks what happens when the physicist goes home and leaves the detector running.
+[The Island Universe]({{ '/the-island-universe/' | relative_url }}) asks what happens when the physicist goes home and leaves the detector running.

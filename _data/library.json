@@ -1,5 +1,12 @@
 {
   "articles": {
+    "the-island-universe": [
+      "Research.islandFactorization",
+      "Research.islandEvolution",
+      "Research.diagonalBlindSpot",
+      "Research.remotePulseComparison",
+      "Research.spatialDiversityLimit"
+    ],
     "when-worlds-make-worlds": [
       "Research.cumulativeDemandBound",
       "Research.cumulativeReproductionBudget",
@@ -1666,6 +1673,46 @@
         "schwitzgebel-2013"
       ]
     },
+    "Research.islandFactorization": {
+      "code": "/-- Exact criterion for two separate update functions. Defaults witness\nnonempty state spaces. They do not constrain the actual initial state. -/\ntheorem islandFactorization {A B : Type} (a₀ : A) (b₀ : B) (step : A × B → A × B) :\n    isolated step ↔ ∃ f : A → A, ∃ g : B → B, ∀ a b, step (a,b) = (f a, g b) := by\n  constructor\n  · rintro ⟨localA, localB⟩\n    obtain ⟨f, hf⟩ := (labelFactorization Prod.fst (fun p => (step p).1) a₀).mp\n      (by\n        rintro ⟨a, b⟩ ⟨a', b'⟩ same\n        change a = a' at same\n        subst a'\n        exact localA a b b')\n    obtain ⟨g, hg⟩ := (labelFactorization Prod.snd (fun p => (step p).2) b₀).mp\n      (by\n        rintro ⟨a, b⟩ ⟨a', b'⟩ same\n        change b = b' at same\n        subst b'\n        exact localB b a a')\n    exact ⟨f, g, fun a b => Prod.ext (hf (a,b)).symm (hg (a,b)).symm⟩\n  · rintro ⟨f,g,h⟩\n    constructor <;> intros <;> simp only [h]",
+      "file": "Research/Islands.lean",
+      "summary": "Factor a joint update into two local functions",
+      "name": "Research.islandFactorization",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "island-factorization",
+      "papers": []
+    },
+    "Research.islandEvolution": {
+      "code": "/-- The same local functions work at every finite horizon, even when\ninitial states are correlated. This is a functional statement about outputs. -/\ntheorem islandEvolution {A B : Type} (a₀ : A) (b₀ : B) (step : A × B → A × B)\n    (h : isolated step) :\n    ∃ f : A → A, ∃ g : B → B, ∀ a b n,\n      evolve step (a,b) n = (evolve f a n, evolve g b n) := by\n  obtain ⟨f,g,splitStep⟩ := (islandFactorization a₀ b₀ step).mp h\n  refine ⟨f,g, fun a b n => ?_⟩\n  induction n with\n  | zero => rfl\n  | succ n ih => simp only [evolve, ih, splitStep]",
+      "file": "Research/Islands.lean",
+      "summary": "Iterate both local functions for any finite time",
+      "name": "Research.islandEvolution",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "island-factorization",
+      "papers": []
+    },
+    "Research.diagonalBlindSpot": {
+      "code": "/-- Swap and identity agree on every equal-input experiment, although a\nswap cannot be implemented from separate local inputs on the full domain. -/\ntheorem diagonalBlindSpot :\n    (∀ b : Bool, Prod.swap (b,b) = (b,b)) ∧\n    isolated (id : Bool × Bool → Bool × Bool) ∧\n    ¬ isolated (Prod.swap : Bool × Bool → Bool × Bool) := by\n  refine ⟨fun _ => rfl, ⟨fun _ _ _ => rfl, fun _ _ _ => rfl⟩, fun h => ?_⟩\n  exact Bool.false_ne_true (h.1 false false true)",
+      "file": "Research/Islands.lean",
+      "summary": "Compare identity and swap on equal bits",
+      "name": "Research.diagonalBlindSpot",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "correlated-islands",
+      "papers": []
+    },
+    "Research.remotePulseComparison": {
+      "code": "/-- The same remote preparation is allowed in a stationary system and a\nnearest-neighbor relay. An endpoint observer sees identical passive\nhistories, and a pulse distinguishes the two exactly at its travel time. -/\ntheorem remotePulseComparison (distance : Nat) (remote : 0 < distance) :\n    let prepare (pulse : Bool) (i : Nat) := pulse && decide (i = distance)\n    let stationary (pulse : Bool) (t : Nat) := evolve id (prepare pulse) t 0\n    let relay (pulse : Bool) (t : Nat) := evolve (fun s j => s (j + 1)) (prepare pulse) t 0\n    (∀ t, stationary false t = relay false t) ∧\n    (∀ pulse t, t < distance → stationary pulse t = relay pulse t) ∧\n    stationary true distance = false ∧ relay true distance = true := by\n  dsimp only\n  have stationary (pulse : Bool) (t : Nat) :\n      evolve id (fun i : Nat => pulse && decide (i = distance)) t 0 = false := by\n    induction t with\n    | zero => simp [evolve, Nat.ne_of_lt remote]\n    | succ t ih => exact ih\n  refine ⟨fun t => ?_, fun pulse t early => ?_, stationary true distance, ?_⟩\n  · rw [stationary false t, shiftBoundary]\n    rfl\n  · rw [stationary pulse t, shiftBoundary, Nat.zero_add]\n    simp [Nat.ne_of_lt early]\n  · rw [shiftBoundary, Nat.zero_add]\n    simp",
+      "file": "Research/Identifiability.lean",
+      "summary": "Find the first endpoint observation that distinguishes a stationary system from a relay",
+      "name": "Research.remotePulseComparison",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "correlated-islands",
+      "papers": []
+    },
     "Research.reversibleSplitter": {
       "code": "theorem reversibleSplitter (x y : Rat) :\n    splitter (splitter (x,y)) = (x,y) ∧\n    (splitter (x,y)).1 * (splitter (x,y)).1 +\n      (splitter (x,y)).2 * (splitter (x,y)).2 = x*x + y*y := by\n  simp only [splitter, Prod.mk.injEq]\n  grind",
       "file": "Research/Architecture.lean",
@@ -1798,6 +1845,16 @@
         "arrighi-dowek-2011",
         "blume-kohout-zurek-2006"
       ]
+    },
+    "Research.spatialDiversityLimit": {
+      "code": "/-- Independent islands cannot supply distinct local experiments from\ntoo few local seeds, however diverse the remote environments become.\nThe collision is the same pair for all finite horizons. -/\ntheorem spatialDiversityLimit {regions seeds : Nat} {E : Type}\n    (more : seeds < regions) (seed : Fin regions → Fin seeds) (env : Fin regions → E)\n    (step : Fin seeds × E → Fin seeds × E) (sep : isolated step) :\n    ∃ i j, i ≠ j ∧ ∀ n,\n      (evolve step (seed i, env i) n).1 = (evolve step (seed j, env j) n).1 := by\n  obtain ⟨i,j,ne,same⟩ := repeatedPast more seed\n  obtain ⟨f,g,h⟩ := islandEvolution (seed i) (env i) step sep\n  exact ⟨i,j,ne,fun n => by rw [h,h,same]⟩",
+      "file": "Research/Architecture.lean",
+      "summary": "Combine finite recurrence and island evolution",
+      "name": "Research.spatialDiversityLimit",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "spatial-seed-limit",
+      "papers": []
     },
     "Research.cumulativeDemandBound": {
       "code": "/-- A uniform contraction charges each generation's work to a loss of\nremaining capacity. The bound is independent of the chosen depth. -/\ntheorem cumulativeDemandBound (demand : Nat → Rat) (q : Rat) (strict : q < 1)\n    (nonnegative : ∀ n, 0 ≤ demand n)\n    (contracts : ∀ n, demand (n+1) ≤ q * demand n) (n : Nat) :\n    cumulativeDemand demand n ≤ demand 0 / (1-q) := by\n  have telescope (k : Nat) :\n      (1-q) * cumulativeDemand demand k + demand k ≤ demand 0 := by\n    induction k with\n    | zero => simpa only [cumulativeDemand, Rat.mul_zero, Rat.zero_add] using (Rat.le_refl : demand 0 ≤ demand 0)\n    | succ k ih =>\n      have next := contracts k\n      simp only [cumulativeDemand]\n      grind\n  rw [← Rat.not_lt, Rat.div_lt_iff (by grind : 0 < 1-q), Rat.mul_comm _ (1-q)]\n  have := telescope n\n  have := nonnegative n\n  grind",
