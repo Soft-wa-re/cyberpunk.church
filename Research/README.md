@@ -65,6 +65,10 @@ The [book outline](../outline.md) gives the chapter sequence. Several chapters s
 
 - **The Island Universe** and **The Price of Another World** use [Islands](Islands.lean). `islandFactorization` tests local dependence on a full product, `islandEvolution` iterates it, and `diagonalBlindSpot` shows why correlated observations are insufficient. `islandFactorization` and `insufficientCheckpoint` both use `labelFactorization`. The latter obtains conflicting outputs from `divergentContinuations`. These are deterministic finite-time statements without a physical isolation or cosmological recurrence claim.
 
+### Matching histories and finer evidence
+
+Let *P* be the number of producer histories, *f* the fraction containing a match, and *A* the average matching weight among those that contain any. Let *Q* other matching histories average *C* matching weight each. With *PfA* positive and at least *N* faithful copies per producer, the original matching weight is *PfA + QC* and the replayed weight is at least *NPfA*. A strict replay majority follows if *(N − 1)PfA > QC*. The condition is necessary too if the replayed weight equals its lower bound. Extra copies may give a majority even if that lower bound falls short.
+
 ### Reproductive depth and work
 
 For one kind of world, write `R_sim` for the direct descendant observer weight divided by the parent observer weight, with positive parent weight. Use the same rule for counting lives at both levels. For several types, `K_ij` is the expected weight of direct descendants of type `j` per unit of parent weight of type `i`. With a fixed linear reproduction rule and a row vector `m_n` of weights in generation `n`, the next vector is `m_(n+1) = m_n K`. These weights track observers rather than runs, running instances, or operations. [When Worlds Make Worlds](../_posts/2026-08-20-when-worlds-make-worlds.md)

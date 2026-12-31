@@ -36,6 +36,11 @@
       "Research.chshCoordinationBound",
       "Research.adaptiveSelectedBit"
     ],
+    "which-observers-count": [
+      "Research.matchingHistoryBound",
+      "Research.matchingMajority",
+      "Research.finerEvidenceWitness"
+    ],
     "the-island-universe": [
       "Research.islandFactorization",
       "Research.islandEvolution",
@@ -129,7 +134,8 @@
         "more-copies-are-not-more-probability",
         "when-worlds-make-worlds",
         "simulation-argument",
-        "population-and-models"
+        "population-and-models",
+        "which-observers-count"
       ],
       "related": [
         "bostrom-kulczycki-2011",
@@ -174,7 +180,8 @@
         "more-copies-are-not-more-probability",
         "differential-multiplicity",
         "simulation-argument",
-        "population-and-models"
+        "population-and-models",
+        "which-observers-count"
       ],
       "related": [
         "bostrom-2003",
@@ -218,7 +225,8 @@
         "what-receives-measure",
         "simulation-is-relational",
         "simulation-argument",
-        "population-and-models"
+        "population-and-models",
+        "which-observers-count"
       ],
       "related": [
         "bostrom-2003",
@@ -860,6 +868,7 @@
       "proofs": [],
       "article_views": [
         "where-is-everybody",
+        "which-observers-count",
         "branching-universe",
         "interstellar-competition"
       ],
@@ -1285,6 +1294,7 @@
       "proofs": [],
       "article_views": [
         "where-is-everybody",
+        "which-observers-count",
         "branching-universe",
         "interstellar-competition"
       ],
@@ -1325,6 +1335,7 @@
       "proofs": [],
       "article_views": [
         "where-is-everybody",
+        "which-observers-count",
         "branching-universe",
         "interstellar-competition"
       ],
@@ -1865,6 +1876,36 @@
       "kind": "extension",
       "label": "Our extension",
       "claim": "joint-record-noise",
+      "papers": []
+    },
+    "Research.matchingHistoryBound": {
+      "code": "/-- Our finite version of Bostrom & Kulczycki's second patch (pp. 3–5).\nOf P producer histories a fraction f contain matches, averaging A matches\namong those. Interpret f as a fraction only when f ≤ 1. Q counts other\nhistories with matches, averaging C. S counts simulated matches. Faithful replication supplies the lower bound. -/\ntheorem matchingHistoryBound (P f A Q C N S : Rat)\n    (hp : 0 < P) (hf : 0 < f) (ha : 0 < A) (hq : 0 ≤ Q) (hc : 0 ≤ C)\n    (hn : 0 < N) (copies : N*(P*f)*A ≤ S) :\n    share (N*(P*f)*A) (N*(P*f)*A + (Q*C + P*f*A)) ≤\n      share S (S + (Q*C + P*f*A)) :=\n  patchLowerBound (P*f) Q N A C S (Rat.mul_pos hp hf) hq hn ha hc copies",
+      "file": "Research/Evidence.lean",
+      "summary": "Bound the simulated share among matches",
+      "name": "Research.matchingHistoryBound",
+      "kind": "restricted",
+      "label": "Restricted model",
+      "claim": "matching-histories",
+      "papers": []
+    },
+    "Research.matchingMajority": {
+      "code": "/-- A sufficient producer coverage condition for a strict majority of\nmatches. No inference that the observer knows all relevant evidence. -/\ntheorem matchingMajority (P f A Q C N S : Rat)\n    (hp : 0 < P) (hf : 0 < f) (ha : 0 < A) (hq : 0 ≤ Q) (hc : 0 ≤ C)\n    (hn : 0 < N) (copies : N*(P*f)*A ≤ S) (coverage : Q*C < (N-1)*(P*f)*A) :\n    1/2 < share S (S + (Q*C + P*f*A)) := by\n  have lower := matchingHistoryBound P f A Q C N S hp hf ha hq hc hn copies\n  have := Rat.mul_pos (Rat.mul_pos hp hf) ha\n  have := Rat.mul_nonneg hq hc\n  have := Rat.mul_pos (Rat.mul_pos hn (Rat.mul_pos hp hf)) ha\n  have more := shareComparison 1 1 (N*(P*f)*A) (Q*C + P*f*A) (by decide +kernel) (by grind)\n  rw [show (1:Rat)/2 = share 1 (1+1) by decide +kernel]\n  grind",
+      "file": "Research/Evidence.lean",
+      "summary": "Give a sufficient condition for a matching majority",
+      "name": "Research.matchingMajority",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "matching-histories",
+      "papers": []
+    },
+    "Research.finerEvidenceWitness": {
+      "code": "/-- Example of the no-defeater issue. Two of ten producers have one\nmatch each, eight other histories have one each, and there are ten copies\nper producer. A finer observation keeps 1 of 20 versus 5 of 10 matches. -/\ntheorem finerEvidenceWitness :\n    let producers : Rat := 10\n    let fraction : Rat := 1/5\n    let hits := producers*fraction\n    let simulated := 10*hits\n    let base := 8+hits\n    8 < (10-1)*hits ∧ share simulated (simulated+base) = 2/3 ∧\n      conditionalShare simulated base (1/20) (1/2) = some (1/6) := by\n  decide +kernel",
+      "file": "Research/Evidence.lean",
+      "summary": "Reverse a majority with a finer observation",
+      "name": "Research.finerEvidenceWitness",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "matching-histories",
       "papers": []
     },
     "Research.cheaperButDisputed": {
