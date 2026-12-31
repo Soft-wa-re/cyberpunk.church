@@ -1,0 +1,19 @@
+_posts/2026-08-17-what-receives-measure.md
+  s_4c414fbab68540::t_45ce6d04e7b6a9 14,16,18,20,22-24,26,28,30,32,34,36,38,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fd622c913b259e850f0721127bd8b6ebeb8007df",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
