@@ -47,6 +47,13 @@ With N equal-weight simulated realities and one unsimulated root in Kipping’s 
 
 Searched the public web and GitHub-indexed results by author, title, simulation hypothesis, Lean 4 and formalization, and inspected the pinned Init/Std API for finite counting and rational cancellation. An adjacent [Lean project](https://recognitionphysics.org/encyclopedia/information-simulation-hypothesis-structure-simulation-implies-church-turing/) discusses Church–Turing implications. No exact translation of the results above surfaced. This search cannot establish priority. “Our” identifies modeling or proof choices here.
 
+## Proofs across the book
+
+
+## Foundations and the branching result
+
+[More Copies](../_posts/2026-08-16-more-copies-are-not-more-probability.md) weights a history by μ(H) times its evidence likelihood. `prefixRefinement` tests the unnormalized sum for every finite group and every old likelihood. Sufficiency distributes each prefix likelihood across its child weights. Necessity uses singleton groups with likelihood one. Rational arithmetic includes signed inputs algebraically. The measure interpretation requires nonnegative weights, likelihoods in [0,1] and disjoint exhaustive alternatives including termination where applicable. Labels, the partition and weights are supplied. No personal identity or existence of a probability measure on infinite paths is proved.
+
 ## Verification and maintenance
 
 The default Lake target imports all proof modules through `Main.lean`. The compiler checks proofs independently of graph validation. For a transitive trust check, put `import Research.Map` and a line such as `#print axioms Research.averagedEfficiency` in a temporary Lean file and run `lake env lean path/to/file.lean`. The automated audit checks all project declarations, including unmapped results. Its dependency allowlist consists of `propext`, `Classical.choice` and `Quot.sound`. No project axioms, proof placeholders or native decision oracles were used.
