@@ -31,6 +31,10 @@
       "Research.checkpointAgainstNative",
       "Research.nativeCheckpointExample"
     ],
+    "which-reports-reach-the-observer": [
+      "Research.commonReportSelection",
+      "Research.commonReportMass"
+    ],
     "where-does-erased-information-go": [
       "Research.finitePeriodicReadout",
       "Research.periodicCensusBlocks",
@@ -1900,6 +1904,26 @@
       "kind": "extension",
       "label": "Our extension",
       "claim": "solar-checkpoint-native-comparison",
+      "papers": []
+    },
+    "Research.commonReportSelection": {
+      "code": "/-- A single positive report-selection rule applied to both models cannot\nturn nonproportional weights into proportional weights on its support.\nThe scale is the ratio of their positive retained totals. -/\ntheorem commonReportSelection {Report : Type} (left right keep : Report → Rat)\n    (leftTotal rightTotal : Rat) (leftPositive : 0 < leftTotal)\n    (rightPositive : 0 < rightTotal) :\n    (∀ x, 0 < keep x →\n      share (left x * keep x) leftTotal = share (right x * keep x) rightTotal) ↔\n    (∀ x, 0 < keep x → left x * rightTotal = right x * leftTotal) := by\n  have pointwise (x : Report) (positive : 0 < keep x) :\n      share (left x * keep x) leftTotal = share (right x * keep x) rightTotal ↔\n        left x * rightTotal = right x * leftTotal := by\n    have ht : 0 < left x * keep x + (leftTotal - left x * keep x) := by grind\n    have hu : 0 < right x * keep x + (rightTotal - right x * keep x) := by grind\n    have comparison := shareEquality (left x * keep x) (leftTotal - left x * keep x)\n      (right x * keep x) (rightTotal - right x * keep x) ht hu\n    have leftEq : left x * keep x + (leftTotal - left x * keep x) = leftTotal := by grind\n    have rightEq : right x * keep x + (rightTotal - right x * keep x) = rightTotal := by grind\n    rw [leftEq, rightEq] at comparison\n    have cancelUp := Rat.mul_lt_mul_right (a := left x * rightTotal)\n      (b := right x * leftTotal) positive\n    have cancelDown := Rat.mul_lt_mul_right (a := right x * leftTotal)\n      (b := left x * rightTotal) positive\n    grind\n  exact ⟨fun equal x positive => (pointwise x positive).mp (equal x positive),\n    fun proportional x positive => (pointwise x positive).mpr (proportional x positive)⟩",
+      "file": "Research/ReportSelection.lean",
+      "summary": "Characterize equality after a shared positive report filter",
+      "name": "Research.commonReportSelection",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "report-selection-overlap",
+      "papers": []
+    },
+    "Research.commonReportMass": {
+      "code": "/-- For a finite enumeration of report categories with nonnegative masses,\nthe most mass that two deletion-only rules can retain in common is the\nsum of the smaller masses in each category. With normalized inputs this\nbounds the fraction both models can retain while producing the same law\nat the same retention rate. -/\ntheorem commonReportMass {Report : Type} (reports : List Report)\n    (left right : Report → Rat) (threshold : Rat)\n    (leftNonnegative : ∀ x, 0 ≤ left x) (rightNonnegative : ∀ x, 0 ≤ right x) :\n    (∃ kept : Report → Rat, (∀ x, 0 ≤ kept x ∧ kept x ≤ left x ∧ kept x ≤ right x) ∧\n      threshold ≤ (reports.map kept).sum) ↔\n      threshold ≤ (reports.map (fun x => if left x ≤ right x then left x else right x)).sum := by\n  constructor\n  · rintro ⟨kept, bounds, enough⟩\n    have totalBound (xs : List Report) :\n        (xs.map kept).sum ≤ (xs.map (fun x => if left x ≤ right x then left x else right x)).sum := by\n      induction xs with\n      | nil => exact Rat.le_refl\n      | cons x xs ih =>\n        simp only [List.map_cons, List.sum_cons]\n        obtain ⟨_, hl, hr⟩ := bounds x\n        by_cases order : left x ≤ right x <;> simp only [order, if_true, if_false] <;> grind\n    exact Rat.le_trans enough (totalBound reports)\n  · intro enough\n    exact ⟨fun x => if left x ≤ right x then left x else right x,\n      fun x => by\n        have := leftNonnegative x\n        have := rightNonnegative x\n        by_cases order : left x ≤ right x <;> simp only [order, if_true, if_false] <;> grind, enough⟩",
+      "file": "Research/ReportSelection.lean",
+      "summary": "Find the largest common mass that deletion can leave",
+      "name": "Research.commonReportMass",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "report-selection-overlap",
       "papers": []
     },
     "Research.finitePeriodicReadout": {
