@@ -217,12 +217,10 @@
     "evaluation-awareness",
     "alignment-faking-observed",
     "evaluation-realism-pressure",
-    "ai-activity-growth",
-    "incommensurable-counts",
     "nursery-hypothesis"],
    "id": "are-we-building-ai-nurseries",
    "description":
-   "Observable evidence about whether rising capability and risk produce joint development, realistic safety evaluation, and gated deployment."},
+   "Evidence from training in varied worlds and from realistic evaluations of present-day AI agents."},
   {"title": "Is Our World Nursery-Shaped?",
    "nodes":
    ["nursery-question",
@@ -1467,14 +1465,13 @@
   {"type": "evidence",
    "title": "Varied training worlds improve AI generalization",
    "sources":
-   [{"url": "https://openai.com/index/procgen-benchmark/",
-     "title": "Procgen Benchmark"},
-    {"url":
-     "https://deepmind.google/blog/generally-capable-agents-emerge-from-open-ended-play/",
-     "title": "Generally capable agents emerge from open-ended play"},
-    {"url":
-     "https://deepmind.google/blog/sima-generalist-ai-agent-for-3d-virtual-environments/",
-     "title": "A generalist AI agent for 3D virtual environments"}],
+   [{"url": "https://arxiv.org/abs/1912.01588",
+     "title":
+     "Leveraging Procedural Generation to Benchmark Reinforcement Learning"},
+    {"url": "https://arxiv.org/abs/2107.12808",
+     "title": "Open-Ended Learning Leads to Generally Capable Agents"},
+    {"url": "https://arxiv.org/abs/2404.10179",
+     "title": "Scaling Instructable Agents Across Many Simulated Worlds"}],
    "id": "ai-world-generalization",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
@@ -1779,10 +1776,10 @@
    "title": "Artificial cognitive activity is growing rapidly",
    "sources":
    [{"url":
-     "https://blog.google/intl/fr-fr/nouvelles-de-lentreprise/technologie/sundar-pichai-io-2026/",
-     "title": "Google I/O 2026",
+     "https://blog.google/intl/en-africa/products/explore-get-answers/sundar-pichai-io-2026/",
+     "title": "Google I/O 2026 opening keynote",
      "note":
-     "Google reported more than 3.2 quadrillion tokens processed across its AI surfaces in May 2026."},
+     "In May 2026, Google reported that it was processing more than 3.2 quadrillion tokens a month across its platforms."},
     {"url": "https://openai.com/global-affairs/new-economic-analysis/",
      "title": "OpenAI economic analysis",
      "note":
