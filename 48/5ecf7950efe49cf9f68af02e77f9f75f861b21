@@ -1,0 +1,20 @@
+Research/Map.lean
+  h_b4e8fce3b624b4 1287-1308
+_data/library.json
+  h_b4e8fce3b624b4 313,965,1137,1182,1275,1323,1367,1414,1460
+_posts/2026-12-28-where-should-we-expect-to-be.md
+  h_b4e8fce3b624b4 1-49
+assets/argument-graphs/epistemic-map.json
+  h_b4e8fce3b624b4 261-287
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "485ecf7950efe49cf9f68af02e77f9f75f861b21",
+  "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
