@@ -1,6 +1,8 @@
 import Research.Literature
 import Research.Expansion
+import Research.ReplayYield
 import Research.FrontierForecast
+import Research.GrowingCensus
 
 namespace Research.InterstellarCompetition
 
@@ -217,6 +219,32 @@ def nodes : List Node := [
     body := "A forecaster might concentrate detailed runs around events that bear on a particular decision. This could concentrate matching observers there if the runs contain conscious minds and the sampling rule gives those periods extra weight. Ordinary history can also put observers near important decisions of their own. No difference in expected timing has been established.",
     epistemics := { status := .open, confidence := .low,
                     cruxes? := some ["Which periods would someone outside the world run in detail, and how often would observers like us see those periods under ordinary development?"] } },
+  { id := "early-replay-census", type := .conclusion, article? := some "why-arent-we-in-the-populated-era",
+    title := "Replay can make early observations typical only by covering the census deficit",
+    body := "In a finite census with original early mass E, original mature mass M, and replay mass R only in the early group, the early group has a strict majority exactly when R exceeds M − E. Originals are the compared source histories outside the replays. If M exceeds positive E and replay achieves that majority, the replay share within the early group exceeds (M − E) / M. A bound on eligible replay mass can rule out a replay majority in that census.",
+    epistemics := { status := .accepted, confidence := .high,
+                    premises? := some "The census is finite, uses one observer-measure rule, and counts replay only in the early group. The mature-to-early ratio and eligible yield are open.",
+                    empiricalSupport? := some "Available observations do not establish either a population of mature extraterrestrial observers or a count of eligible replay histories." },
+    proofs? := some [
+      ⟨``Research.earlyReplayThreshold, .extension, "Find the replay mass needed for an early majority"⟩,
+      ⟨``Research.earlyReplayBudgetLimit, .extension, "Rule out a replay majority with a binding resource ceiling"⟩,
+      ⟨``Research.earlyReplaySimulatedFloor, .extension, "Bound the simulated share among early histories"⟩,
+      ⟨``Research.affordableReplayMajority, .synthesis, "Test budget, native-trial savings, and an early majority on the same replay batch"⟩] },
+  { id := "growing-census-youngness", type := .conclusion, article? := some "why-arent-we-in-the-populated-era",
+    title := "A growing population can make long-lived sites look young in a snapshot",
+    body := "If all earlier sites survive and total site count grows by at least a factor g each step, the share of sites at least k steps old is at most 1/g^k. A common reporting cutoff can also favor fast reports by admitting them from more recent, larger cohorts. These are finite census effects under specified weighting and cutoff rules.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.growingCensusAgeBound, .abstraction, "Bound the old-site fraction under sustained growth"⟩,
+      ⟨``Research.delayedReportCutoff, .abstraction, "Compute the effect of differing reporting delays"⟩,
+      ⟨``Research.delayedReportReversal, .extension, "Show when delay reverses a per-trial majority"⟩] },
+  { id := "replay-yield-ceiling", type := .conclusion, article? := some "why-arent-we-in-the-populated-era",
+    title := "A uniform replay yield cap can rule out an early majority",
+    body := "If work in each generation contracts by a common factor q below one and newly counted early replay mass per unit of work is uniformly bounded, the starting work divided by one minus q, multiplied by that yield ceiling, bounds all finite replay censuses. If this maximum does not exceed the original mature-to-early deficit, early observations cannot take a strict majority.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.cumulativeReplayYield, .synthesis, "Convert a cumulative work ceiling to an eligible replay ceiling"⟩,
+      ⟨``Research.contractingReplayCannotDominate, .synthesis, "Rule out a strict early majority with a replay yield cap"⟩] },
   { id := "earliness-and-replay", type := .hypothesis,
     title := "An expansionist civilization could replay its pre-expansion era",
     body := "Saad considers an early grabby civilization that replays parts of its ancestry. Such replays could help explain why simulated inhabitants see cosmic earliness and no grabby phase. Using this as an origin explanation requires an allocation policy that runs the replays, conscious observers whose evidence matches ours, and a census comparing them with competing sources of the same evidence.",
@@ -305,6 +333,19 @@ def edges : List Edge := [
   { id := "observer-gap-uses-checkpoint-savings",
     «from» := "competition-observer-gap", to := "checkpoint-savings", type := .«depends-on»,
     note? := some "Sharing work can change how many times a shared past is executed. Observer weight still needs a convention." },
+  { id := "early-replay-census-prices-earliness-replay",
+    «from» := "early-replay-census", to := "earliness-and-replay", type := .explains },
+  { id := "early-replay-census-uses-matching-histories",
+    «from» := "early-replay-census", to := "matching-histories", type := .«depends-on» },
+  { id := "growing-census-qualifies-earliness-replay",
+    «from» := "growing-census-youngness", to := "earliness-and-replay", type := .«alternative-to»,
+    note? := some "A census of growing settlements can favor local youth without generating artificial histories." },
+  { id := "growing-census-informs-stale-contact",
+    «from» := "growing-census-youngness", to := "stale-contact-evidence", type := .explains },
+  { id := "replay-yield-depends-on-cumulative-work",
+    «from» := "replay-yield-ceiling", to := "cumulative-reproduction-work", type := .«depends-on» },
+  { id := "replay-yield-depends-on-early-census",
+    «from» := "replay-yield-ceiling", to := "early-replay-census", type := .«depends-on» },
   { id := "earliness-replay-depends-on-observer-gap",
     «from» := "earliness-and-replay", to := "competition-observer-gap", type := .«depends-on» },
   { id := "earliness-replay-depends-on-grabby-deadline",
@@ -333,5 +374,13 @@ def forecastView : View :=
       "competitive-forecasting", "forecast-decision-value",
       "decision-sufficient-forecast", "forecast-fidelity", "robust-policy-comparisons",
       "competition-observer-gap", "forecast-decision-proximity"] }
+
+def earlinessView : View :=
+  { id := "why-arent-we-in-the-populated-era", title := "Why Aren’t We in the Populated Era?",
+    description := "The conditions under which replay can make a civilization's early stage typical.",
+    nodes := ["grabby-origin-deadline", "earliness-and-replay", "early-replay-census",
+      "replay-yield-ceiling", "cumulative-reproduction-work", "growing-census-youngness",
+      "stale-contact-evidence", "matching-histories",
+      "competition-observer-gap", "competitive-forecasting"] }
 
 end Research.InterstellarCompetition

@@ -718,6 +718,7 @@ private def edges : List Edge := [
   { id := "work-frames-creation", «from» := "work-without-measure", to := "limits-of-creation", type := .explains },
   { id := "creation-informs-location", «from» := "limits-of-creation", to := "self-location", type := .explains,
     note? := some "Capacity matters only through the histories actually produced, their weights and the evidence they supply." },
+  { id := "yield-illustrates-creation", «from» := "replay-yield-ceiling", to := "limits-of-creation", type := .explains },
   { id := "cost-informs-creation", «from» := "physical-reproduction-cost", to := "limits-of-creation", type := .explains },
   { id := "multiplicity-raises-question",
     «from» := "observer-multiplicity", to := "multiplicity-question", type := .explains },
@@ -1108,7 +1109,21 @@ private def views : List View := [
       "research-simulation"] },
   { id := "when-worlds-make-worlds", title := "When Worlds Make Worlds",
     description := "The competition between simulated-observer replication and physical reproduction cost, represented by a measure-weighted reproduction kernel.",
-    nodes := ["world-reproduction", "limits-of-creation", "work-without-measure", "artificial-cosmogenesis", "reproduction-kernel", "simulation-replication-advantage", "physical-reproduction-cost", "recursive-observer-reproduction", "reproduction-convergence", "cumulative-reproduction-work", "architecture-budget", "description-execution-distinction", "multiplicity-not-probability", "observer-history-measure", "mostly-simulated", "abundant-compute"] },
+    nodes := [
+      "world-reproduction",
+      "limits-of-creation", "work-without-measure", "replay-yield-ceiling", "artificial-cosmogenesis",
+      "reproduction-kernel",
+      "simulation-replication-advantage",
+      "physical-reproduction-cost",
+      "recursive-observer-reproduction",
+      "reproduction-convergence",
+      "cumulative-reproduction-work",
+      "architecture-budget",
+      "description-execution-distinction",
+      "multiplicity-not-probability",
+      "observer-history-measure",
+      "mostly-simulated",
+      "abundant-compute"] },
   { id := "differential-multiplicity", title := "The Differential Multiplicity Principle",
     description := "When equal mean multipliers preserve a group’s share and what changes if parents can produce worlds with different laws.",
     nodes := [
@@ -1290,6 +1305,8 @@ def graph : Graph where
   papers := Literature.papers ++ BranchingUniverse.papers ++ InterstellarCompetition.papers
   nodes := measure ++ reproduction ++ worlds ++ nurseries ++ evaluation ++ fermi ++ simulation ++ Literature.nodes ++ Cosmology.nodes ++ BranchingUniverse.nodes ++ InterstellarCompetition.nodes
   edges := edges ++ Literature.edges ++ Cosmology.edges ++ BranchingUniverse.edges ++ InterstellarCompetition.edges
-  views := views ++ Literature.views ++ Cosmology.views ++ [BranchingUniverse.view, InterstellarCompetition.view, InterstellarCompetition.frontierView, InterstellarCompetition.forecastView]
+  views := views ++ Literature.views ++ Cosmology.views ++ [BranchingUniverse.view, InterstellarCompetition.view,
+    InterstellarCompetition.frontierView, InterstellarCompetition.forecastView,
+    InterstellarCompetition.earlinessView]
 
 end Research
