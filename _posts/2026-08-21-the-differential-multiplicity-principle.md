@@ -2,8 +2,7 @@
 layout: post
 title: "The Differential Multiplicity Principle"
 date: "2026-08-21"
-section: "Reproductive Reality"
-order: 2
+section: "When Realities Reproduce"
 argument_graph: epistemic-map
 argument_graph_view: differential-multiplicity
 tags:
