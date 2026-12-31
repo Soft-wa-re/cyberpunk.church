@@ -40,7 +40,7 @@ The first reading was due when **he** saw it. His decision changes where the tel
 
 Where did the host get the night shift, the telescope or the friendship that makes a call at that hour forgivable?
 
-**An executed world.** Start earlier and let the physics run. Yesterday’s conversation, the decision to work late and the alignment of the instruments all have a common past. If a saved state from midnight carries everything that can still matter, the host can pick up there. Somebody has already done the work of getting to midnight.
+**An executed world.** Start earlier and let the physics run. Yesterday’s conversation, the decision to work late and the alignment of the instruments all have a common past. If [a saved state from midnight]({{ '/the-price-of-another-world/' | relative_url }}) carries everything that can still matter, the host can pick up there. Somebody has already done the work of getting to midnight.
 
 **A generated world.** Start at midnight. Imagine an AI capable of constructing a physical state for the town, complete with working instruments, two people who remember yesterday’s conversation and a message on both phones arranging the shift. Perhaps [neither of them lived through yesterday]({{ '/continued-coherence-and-the-snapshot-problem/' | relative_url }}). How much of yesterday can the host leave open? A word neither friend remembers might survive on a recording. A word they both remember might have changed what one of them did next. The present has to support the lives that go on from here, including any attempt to investigate yesterday.
 

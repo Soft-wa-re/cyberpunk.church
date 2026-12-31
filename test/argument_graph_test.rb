@@ -76,6 +76,18 @@ class ResearchLibraryTest < Minitest::Test
     assert_empty library["papers"].fetch("touil-2024")["proofs"]
     assert_includes library["papers"].fetch("vidal-2003")["proofs"], "Research.signObstruction"
     assert_equal "counterexample", library["proofs"].fetch("Research.signObstruction")["kind"]
+    assert_includes library["articles"].fetch("the-price-of-another-world"), "Research.archivedExpansion"
+  end
+
+  def test_checkpoint_proofs_are_shared_by_the_paper_and_article
+    library = ResearchLibrary.build(@graph, sources: PROOF_SOURCES)
+    paper = library["papers"].fetch("schwitzgebel-2013").fetch("proofs")
+    article = library["articles"].fetch("the-price-of-another-world")
+
+    assert_includes paper, "Research.checkpointCriterion"
+    assert_includes article, "Research.checkpointCriterion"
+    assert_includes paper, "Research.checkpointBudget"
+    assert_includes article, "Research.checkpointBudget"
   end
 
   def test_missing_theorem_is_rejected

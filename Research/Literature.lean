@@ -237,7 +237,7 @@ def nodes : List Node := [
     proofs? := some [
       ⟨``Research.averagedEfficiency, .synthesis, "Combine the resource and model bounds"⟩],
     sources? := some [hierarchy.cite, kipping.cite] },
-  { id := "checkpoint-savings", type := .conclusion,
+  { id := "checkpoint-savings", type := .conclusion, article? := some "the-price-of-another-world",
     title := "Checkpoint reuse pays only below an overhead threshold",
     body := "The shared schedule assumes a copyable classical checkpoint. Both schedules pay for the same N continuations, which can have different costs. Sharing saves work exactly when overhead is below the work avoided by removing N−1 prefix executions. A budget admits only the shared schedule exactly when there are strict savings.",
     epistemics := { status := .accepted, confidence := .high },

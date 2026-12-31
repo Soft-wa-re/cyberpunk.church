@@ -40,7 +40,7 @@ A mathematical investigation earns its place if it finds the distinguishing expe
 2. **Name the claim and its rivals.** Say what each would lead us to expect and whose observations enter the comparison. For a construction claim, name the alternative way to do the job and compare what each method can deliver under the same budget.
 3. **Say what would change the verdict.** Use a directional update when all we can justify is which account expected the observation more. A numerical update needs justified likelihoods and weights, including how the evidence was selected. Date the prediction and preserve revisions.
 
-The [argument map](#argument-map?node=evidence-ledger){:.mapped-claim} keeps claims, sources and proofs together. A proof gives the result under stated premises. An editorial edge records the reasoning connecting claims. For example, a checkpoint that makes replay cheaper tells us about construction. Inferring anything about our own origin also takes evidence or assumptions about who runs replays, who lives in them and which observations they make.
+The [argument map](#argument-map?node=evidence-ledger){:.mapped-claim} keeps claims, sources and proofs together. A proof gives the result under stated premises. An editorial edge records the reasoning connecting claims. For example, a [checkpoint that makes replay cheaper]({{ '/the-price-of-another-world/' | relative_url }}) tells us about construction. Inferring anything about our own origin also takes evidence or assumptions about who runs replays, who lives in them and which observations they make.
 
 ## Worked example: The Alignment Nursery
 

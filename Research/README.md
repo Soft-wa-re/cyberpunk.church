@@ -61,6 +61,7 @@ Searched the public web and GitHub-indexed results by author, title, simulation 
 
 The [book outline](../outline.md) gives the chapter sequence. Several chapters share results from the views in [Cosmology](Cosmology.lean). Read the graph for attribution and the declarations for exact hypotheses.
 
+- **The Island Universe** and **The Price of Another World** use [Islands](Islands.lean). `islandFactorization` tests local dependence on a full product, `islandEvolution` iterates it, and `diagonalBlindSpot` shows why correlated observations are insufficient. `islandFactorization` and `insufficientCheckpoint` both use `labelFactorization`. The latter obtains conflicting outputs from `divergentContinuations`. These are deterministic finite-time statements without a physical isolation or cosmological recurrence claim.
 
 ### Reproductive depth and work
 

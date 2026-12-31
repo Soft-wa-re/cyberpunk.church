@@ -1,5 +1,19 @@
 {
   "articles": {
+    "the-price-of-another-world": [
+      "Research.checkpointCriterion",
+      "Research.checkpointBudget",
+      "Research.separatingBudget",
+      "Research.cheaperButDisputed",
+      "Research.labelFactorization",
+      "Research.insufficientCheckpoint",
+      "Research.localCheckpoint",
+      "Research.shiftCheckpointExact",
+      "Research.interventionProjection",
+      "Research.adaptiveCheckpointExact",
+      "Research.laterProbeBreaksCheckpoint",
+      "Research.archivedExpansion"
+    ],
     "when-two-labs-compare-notes": [
       "Research.jointRecordComparison",
       "Research.bellRecordLaws",
@@ -310,6 +324,7 @@
         "when-worlds-make-worlds",
         "world-priors-and-execution",
         "history-and-work",
+        "the-price-of-another-world",
         "the-island-universe",
         "in-defense-of-simulating-with-quantum-mechanics"
       ],
@@ -684,6 +699,7 @@
       ],
       "article_views": [
         "when-worlds-make-worlds",
+        "the-price-of-another-world",
         "branching-universe"
       ],
       "related": [
@@ -1780,6 +1796,16 @@
       "claim": "joint-record-noise",
       "papers": []
     },
+    "Research.cheaperButDisputed": {
+      "code": "/-- A budget can separate implementations without settling the mass\nassigned to the very same shared checkpoint by the two rules. -/\ntheorem cheaperButDisputed (past overhead : Nat) (costs : List Nat)\n    (saves : overhead < (costs.length - 1) * past) :\n    (∃ budget, checkpointCost past overhead costs ≤ budget ∧\n      budget < independentCost past costs) ∧\n    executionMass 1 costs.length < pathMass 1 costs.length := by\n  refine ⟨(separatingBudget past overhead costs).mpr saves, ?_⟩\n  change 1 < costs.length\n  by_cases h : 1 < costs.length\n  · exact h\n  · rw [show costs.length - 1 = 0 by omega, Nat.zero_mul] at saves\n    omega",
+      "file": "Research/Branching.lean",
+      "summary": "Separate affordability from observer accounting",
+      "name": "Research.cheaperButDisputed",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "work-without-measure",
+      "papers": []
+    },
     "Research.islandFactorization": {
       "code": "/-- Exact criterion for two separate update functions. Defaults witness\nnonempty state spaces. They do not constrain the actual initial state. -/\ntheorem islandFactorization {A B : Type} (a₀ : A) (b₀ : B) (step : A × B → A × B) :\n    isolated step ↔ ∃ f : A → A, ∃ g : B → B, ∀ a b, step (a,b) = (f a, g b) := by\n  constructor\n  · rintro ⟨localA, localB⟩\n    obtain ⟨f, hf⟩ := (labelFactorization Prod.fst (fun p => (step p).1) a₀).mp\n      (by\n        rintro ⟨a, b⟩ ⟨a', b'⟩ same\n        change a = a' at same\n        subst a'\n        exact localA a b b')\n    obtain ⟨g, hg⟩ := (labelFactorization Prod.snd (fun p => (step p).2) b₀).mp\n      (by\n        rintro ⟨a, b⟩ ⟨a', b'⟩ same\n        change b = b' at same\n        subst b'\n        exact localB b a a')\n    exact ⟨f, g, fun a b => Prod.ext (hf (a,b)).symm (hg (a,b)).symm⟩\n  · rintro ⟨f,g,h⟩\n    constructor <;> intros <;> simp only [h]",
       "file": "Research/Islands.lean",
@@ -1818,6 +1844,76 @@
       "kind": "synthesis",
       "label": "Our synthesis",
       "claim": "correlated-islands",
+      "papers": []
+    },
+    "Research.labelFactorization": {
+      "code": "/-- A deterministic output factors through a label exactly when it is\nconstant on each fiber. The fallback is used only for unrealized labels. -/\ntheorem labelFactorization {State Label Output : Type} (label : State → Label)\n    (output : State → Output) (fallback : Output) :\n    (∀ x y, label x = label y → output x = output y) ↔\n      ∃ read : Label → Output, ∀ x, read (label x) = output x := by\n  classical\n  constructor\n  · intro constant\n    let read (l : Label) : Output :=\n      if h : ∃ x, label x = l then output (Classical.choose h) else fallback\n    refine ⟨read, fun x => ?_⟩\n    have existsState : ∃ y, label y = label x := ⟨x, rfl⟩\n    unfold read\n    rw [dif_pos existsState]\n    exact constant _ x (Classical.choose_spec existsState)\n  · rintro ⟨read, h⟩ x y same\n    rw [← h x, ← h y, same]",
+      "file": "Research/Histories.lean",
+      "summary": "Characterize when a label suffices for a deterministic output",
+      "name": "Research.labelFactorization",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "checkpoint-sufficiency",
+      "papers": []
+    },
+    "Research.insufficientCheckpoint": {
+      "code": "/-- If complete pairs are distinct but past labels collide, no single\ndeterministic continuation function on those labels can realize the data. -/\ntheorem insufficientCheckpoint {regions labels : Nat} {α : Type}\n    (more : labels < regions) (past : Fin regions → Fin labels) (future : Fin regions → α)\n    (unique : ∀ i j, past i = past j → future i = future j → i = j) :\n    ¬ ∃ resume : Fin labels → α, ∀ i, resume (past i) = future i := by\n  obtain ⟨i,j,_,same,different⟩ := divergentContinuations more past future unique\n  intro replay\n  exact different ((labelFactorization past future (future i)).mpr replay i j same)",
+      "file": "Research/Islands.lean",
+      "summary": "Apply the criterion to repeated past labels",
+      "name": "Research.insufficientCheckpoint",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "checkpoint-sufficiency",
+      "papers": []
+    },
+    "Research.localCheckpoint": {
+      "code": "/-- The prefix of the initial state in the endpoint's backward cone\nsuffices to replay all endpoint readouts through the chosen horizon. -/\ntheorem localCheckpoint {S : Type} (fallback : S) (step : (Nat → S) → Nat → S)\n    (radius horizon : Nat)\n    (locality : ∀ x y i, (∀ j, j ≤ i + radius → i ≤ j + radius → x j = y j) →\n      step x i = step y i) :\n    ∃ replay : (Fin (horizon * radius + 1) → S) → Fin (horizon + 1) → S,\n      ∀ x t, replay (fun j => x j.val) t = evolve step x t.val 0 := by\n  let checkpoint (x : Nat → S) (j : Fin (horizon * radius + 1)) := x j.val\n  let transcript (x : Nat → S) (t : Fin (horizon + 1)) := evolve step x t.val 0\n  obtain ⟨replay, correct⟩ := (labelFactorization checkpoint transcript (fun _ => fallback)).mp (by\n    intro x y same\n    funext t\n    apply propagationCone step radius locality\n    intro j upper _\n    have ht : t.val ≤ horizon := by omega\n    have hj : j < horizon * radius + 1 := by\n      have bound := Nat.mul_le_mul_right radius ht\n      omega\n    exact congrFun same ⟨j, hj⟩)\n  exact ⟨replay, fun x t => congrFun (correct x) t⟩",
+      "file": "Research/Identifiability.lean",
+      "summary": "Replay an endpoint transcript from its backward cone",
+      "name": "Research.localCheckpoint",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "checkpoint-sufficiency",
+      "papers": []
+    },
+    "Research.shiftCheckpointExact": {
+      "code": "/-- For the shift, every sufficient checkpoint distinguishes all different\nprefixes. This also gives a sufficient condition for any label scheme. -/\ntheorem shiftCheckpointExact {S Label : Type} (fallback : S) (horizon : Nat)\n    (label : (Nat → S) → Label) :\n    (∃ replay : Label → Fin (horizon + 1) → S,\n      ∀ x t, replay (label x) t = evolve (fun s j => s (j + 1)) x t.val 0) ↔\n    (∀ x y, label x = label y → ∀ j : Fin (horizon + 1), x j.val = y j.val) := by\n  simp only [shiftBoundary, Nat.zero_add]\n  let window (x : Nat → S) (t : Fin (horizon + 1)) := x t.val\n  simpa only [funext_iff, window] using\n    (labelFactorization label window (fun _ => fallback)).symm",
+      "file": "Research/Identifiability.lean",
+      "summary": "Characterize every exact endpoint checkpoint for a shift",
+      "name": "Research.shiftCheckpointExact",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "checkpoint-sufficiency",
+      "papers": []
+    },
+    "Research.interventionProjection": {
+      "code": "/-- From the projected initial state, deterministic visible dynamics match\nthe projection of full dynamics after each available action sequence. The\npremise quantifies over the given action set. It gives a condition for equal\nprojected observations, leaving the causal origin of the full state open. -/\ntheorem interventionProjection {State View Action : Type}\n    (project : State → View) (step : State → Action → State)\n    (viewStep : View → Action → View)\n    (commutes : ∀ s a, project (step s a) = viewStep (project s) a)\n    (initial : State) (actions : List Action) :\n    project (actions.foldl step initial) = actions.foldl viewStep (project initial) := by\n  induction actions generalizing initial with\n  | nil => rfl\n  | cons action rest ih =>\n    simp only [List.foldl_cons, ih, commutes]",
+      "file": "Research/Identifiability.lean",
+      "summary": "Preserve responses when each allowed action respects a projection",
+      "name": "Research.interventionProjection",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "checkpoint-sufficiency",
+      "papers": []
+    },
+    "Research.adaptiveCheckpointExact": {
+      "code": "/-- For the checkpoint-sufficiency node. A deterministic checkpoint is exact\niff each saved label identifies a single joint transcript for every allowed policy. -/\ntheorem adaptiveCheckpointExact {State Action Record Label : Type}\n    (step : State → Action → State × Record) (save : State → Label) (budget : Nat) :\n    AdaptiveCheckpoint step save budget ↔\n      ∀ x y, save x = save y → ∀ policy : ProbePolicy Action Record budget,\n        policy.transcript step x = policy.transcript step y := by\n  unfold AdaptiveCheckpoint\n  simpa only [funext_iff] using\n    (labelFactorization save (fun state (policy : ProbePolicy Action Record budget) => policy.transcript step state)\n      (fun _ => [])).symm",
+      "file": "Research/AdaptiveCheckpoint.lean",
+      "summary": "Characterize exact deterministic checkpoints for bounded adaptive policies",
+      "name": "Research.adaptiveCheckpointExact",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "checkpoint-sufficiency",
+      "papers": []
+    },
+    "Research.laterProbeBreaksCheckpoint": {
+      "code": "/-- For the checkpoint-sufficiency node. Repeating the durable readout\ncan use the record alone. Allowing the hidden readout invalidates that\ncheckpoint in one probe, without any feedback. -/\ntheorem laterProbeBreaksCheckpoint :\n    (∀ budget, AdaptiveCheckpoint\n      (fun (state : Bool × Bool) (_ : Unit) => checkpointProbeStep state .readRecord)\n      Prod.fst budget) ∧\n    ¬ AdaptiveCheckpoint checkpointProbeStep Prod.fst 1 := by\n  constructor\n  · intro budget\n    apply (adaptiveCheckpointExact _ _ _).2\n    intro x y same policy\n    induction policy with\n    | stop => rfl\n    | probe action next ih =>\n      change x.1 :: (next x.1).transcript _ x = y.1 :: (next y.1).transcript _ y\n      rw [← same, ih x.1]\n  · intro sufficient\n    have same := (adaptiveCheckpointExact _ _ _).1 sufficient\n      (true, false) (true, true) rfl (.probe .readHiddenBit (fun _ => .stop))\n    exact (by decide : [false] ≠ [true]) same",
+      "file": "Research/AdaptiveCheckpoint.lean",
+      "summary": "Show how a new probe invalidates a checkpoint that preserves repeated readouts",
+      "name": "Research.laterProbeBreaksCheckpoint",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "checkpoint-sufficiency",
       "papers": []
     },
     "Research.adaptiveSelectedBit": {
@@ -1971,6 +2067,16 @@
       "kind": "synthesis",
       "label": "Our synthesis",
       "claim": "spatial-seed-limit",
+      "papers": []
+    },
+    "Research.archivedExpansion": {
+      "code": "/-- A checkpoint schedule must fit both an external archive alphabet and\nthe original independent-run budget, including k additional child jobs.\nThe archive encodes labels, not full histories. I/O is charged to overhead. -/\ntheorem archivedExpansion (symbols past overhead child k : Nat) (costs : List Nat)\n    (nonempty : 0 < costs.length) :\n    ((∃ write : Fin costs.length → Fin symbols, ∃ read : Fin symbols → Fin costs.length,\n        ∀ h, read (write h) = h) ∧\n      checkpointCost past overhead costs + k * child ≤ independentCost past costs) ↔\n      costs.length ≤ symbols ∧ overhead + k * child ≤ (costs.length - 1) * past := by\n  rw [checkpointBudget past overhead (k * child) costs nonempty]\n  constructor\n  · rintro ⟨⟨write, read, correct⟩, budget⟩\n    exact ⟨fragmentCapacity write read correct, budget⟩\n  · rintro ⟨room, budget⟩\n    refine ⟨⟨fun i => i.castLE room,\n      fun j => if h : j.val < costs.length then ⟨j.val, h⟩ else ⟨0, nonempty⟩, ?_⟩, budget⟩\n    intro i\n    simp [i.isLt]",
+      "file": "Research/Architecture.lean",
+      "summary": "Test archive capacity and extra work together",
+      "name": "Research.archivedExpansion",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "archive-budget",
       "papers": []
     },
     "Research.cumulativeDemandBound": {

@@ -9,7 +9,7 @@ We asked a narrower question. When would the operator save work? Let *P* be the 
     Independent runs    N × (P + F)
     Shared checkpoint   P + N × F + O
 
-For at least one run, [sharing saves work](#argument-map?node=checkpoint-savings){:.mapped-claim} exactly when *O < (N − 1) × P*. The shared work model also allows unequal continuation costs. Both schedules run the same continuations, and the shared one needs a copyable checkpoint or a way to prepare the required state within the overhead. The calculation is ours.
+For at least one run, [sharing saves work](#argument-map?node=checkpoint-savings){:.mapped-claim} exactly when *O < (N − 1) × P*. The shared [work model]({{ '/the-price-of-another-world/' | relative_url }}) also allows unequal continuation costs. Both schedules run the same continuations, and the shared one needs a copyable checkpoint or a way to prepare the required state within the overhead. The calculation is ours.
 
 Our branching argument shows what happens if sharing a computation and adding later continuations must both preserve the weight of the past.
 
