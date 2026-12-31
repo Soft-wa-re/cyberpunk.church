@@ -1,0 +1,30 @@
+Research/RivalForecasting.md
+  s_4c414fbab68540::t_bbe6f797159b17 1-15
+_posts/2026-12-23-how-much-of-a-civilization-must-we-simulate.md
+  s_4c414fbab68540::t_bbe6f797159b17 1-38
+Research/FrontierForecast.lean
+  s_4c414fbab68540::t_bbe6f797159b17 1-52
+Research/InterstellarCompetition.lean
+  s_4c414fbab68540::t_bbe6f797159b17 3,189-204,215-219,270-274,279-288,328-335
+  s_4c414fbab68540::t_883e20daf3ffe5 336
+Research/Map.lean
+  s_4c414fbab68540::t_bbe6f797159b17 1293
+Research/EverettianSimulation.md
+  s_4c414fbab68540::t_bbe6f797159b17 87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d3e3cc19d3ef79955e58a2ee7d90c0d2471256d8",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
