@@ -126,29 +126,23 @@ def papers : List Paper := [bostrom, patch, kipping, hierarchy, branching, pieri
 def nodes : List Node := [
   { id := "mathematical-universe", type := .hypothesis,
     title := "Tegmark identifies physical reality with a mathematical structure",
-    body := "On this view a self-aware part of a structure could be an inhabitant. What makes a part conscious and how to weight possible observers remain disputed.",
-    epistemics := { status := .open, confidence := .low }, sources? := some [tegmark.cite] },
+    body := "On this view a self-aware part of a structure could be an inhabitant. What makes a part conscious and how to weight possible observers remain disputed.", sources? := some [tegmark.cite] },
   { id := "quantum-reconstruction", type := .claim,
     title := "Information principles can constrain the form of physical theory",
-    body := "Chiribella, D’Ariano and Perinotti recover finite-dimensional complex quantum theory from five operational axioms plus purification in their framework. Classical probability satisfies the five alone. The result leaves open which dynamics a world follows and whether other realities would meet these requirements.",
-    epistemics := { status := .accepted, confidence := .high }, sources? := some [reconstruction.cite] },
+    body := "Chiribella, D’Ariano and Perinotti recover finite-dimensional complex quantum theory from five operational axioms plus purification in their framework. Classical probability satisfies the five alone. The result leaves open which dynamics a world follows and whether other realities would meet these requirements.", sources? := some [reconstruction.cite] },
   { id := "intervention-memory", type := .claim,
     title := "A sequence of interventions can reveal memory absent from a local state",
-    body := "Correlations with an environment may affect future experiments. Which memory is detectable depends on the available operations and records.",
-    epistemics := { status := .accepted, confidence := .high }, sources? := some [processMemory.cite] },
+    body := "Correlations with an environment may affect future experiments. Which memory is detectable depends on the available operations and records.", sources? := some [processMemory.cite] },
   { id := "artificial-cosmogenesis", type := .hypothesis,
     title := "Intelligence might participate in cosmic reproduction",
-    body := "Vidal considers simulating cosmic evolution and the further possibility of producing a universe. A physical transition, an implementation and the presence of observers are separate questions.",
-    epistemics := { status := .open, confidence := .low }, sources? := some [cosmogenesis.cite] },
+    body := "Vidal considers simulating cosmic evolution and the further possibility of producing a universe. A physical transition, an implementation and the presence of observers are separate questions.", sources? := some [cosmogenesis.cite] },
   { id := "baxter-planetarium", type := .hypothesis,
     title := "An artificial universe could explain an apparently empty sky",
     body := "Baxter proposes an artificial universe designed to appear empty. In the publisher’s abstract he estimates that a perfect simulation of a coherent human culture spanning about 100 light-years would exceed any generator’s capacity.",
-    epistemics := { status := .open, confidence := .low },
     sources? := some [baxter.cite] },
   { id := "two-class-replication", type := .conclusion,
     title := "Relative replication determines which share grows",
     body := "For positive rational masses and multipliers, the first of two classes gains share exactly when its multiplier is larger. Our shareComparison and differentialReplication prove this for fixed per-copy weights. No general independence condition follows.",
-    epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.uniformReplication, .extension, "Explain why uniform replication preserves a share"⟩,
       ⟨``Research.shareComparison, .extension, "Compare shares using each class and its complement"⟩,
@@ -159,7 +153,6 @@ def nodes : List Node := [
   { id := "common-population-estimate", type := .claim,
     title := "Can a common ancestral population stand in for both groups?",
     body := "Bostrom's original estimate uses the same H in replayed and source populations. With survival fraction p and mean runs N per posthuman civilization, originalCancellation verifies the reduction to pN/(pN+1) for positive H. Its adequacy for unequal populations is disputed.",
-    epistemics := { status := .tentative, confidence := .low },
     proofs? := some [
       ⟨``Research.originalCancellation, .translation, "Cancel a common ancestral population"⟩],
     sources? := some [bostrom.cite] },
@@ -167,7 +160,6 @@ def nodes : List Node := [
   { id := "unequal-ancestors", type := .objection,
     title := "A small producer can skew the estimate",
     body := "One civilization of size 3X stops. One of size X runs N copies. For positive X and N, patchCounterexample verifies the authors' strict discrepancy. The actual share N/(N+4) is below N/(N+2).",
-    epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.patchCounterexample, .publishedCounterexample, "Show why the original estimate is too high"⟩],
     sources? := some [patch.cite] },
@@ -175,13 +167,11 @@ def nodes : List Node := [
   { id := "ancestral-disparity", type := .assumption,
     title := "The first patch limits ancestral population disparity",
     body := "Let s > 0 producers each run at least N full copies, with N above 9,900. Their mean ancestral size Hs is positive. Others have mean Hn with 1,000,000 Hn ≤ N Hs. Simulated population must reach at least N s Hs. Applicability to actual civilizations is unknown.",
-    epistemics := { status := .unknown, confidence := .low },
     sources? := some [patch.cite] },
 
   { id := "patched-fractions", type := .conclusion,
     title := "A bounded disparity restores a numerical disjunction",
     body := "In the finite first patch, at most 1% reach posthumanity, at most 1% of those run at least N simulations, or at least 99% of people are simulated. patchLowerBound, patchThreshold and patchedDisjunction verify the arithmetic. patchWitness checks a feasible low-share case.",
-    epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.patchLowerBound, .translation, "Bound the share from below"⟩,
       ⟨``Research.patchThreshold, .translation, "Derive the 10,000 to one threshold"⟩,
@@ -192,13 +182,11 @@ def nodes : List Node := [
   { id := "equal-reality-weights", type := .assumption,
     title := "Kipping's existence-only comparison gives each reality equal weight",
     body := "Within Kipping’s simulation model, sample N simulated realities and one unsimulated root uniformly. The alternative includes only the unsimulated reality. Give both models equal prior odds and equal positive likelihood for existence. Whether these choices describe our evidence is open.",
-    epistemics := { status := .open, confidence := .low },
     sources? := some [kipping.cite] },
 
   { id := "finite-bayesian-ceiling", type := .conclusion,
     title := "More simulations raise the average toward a fixed ceiling",
     body := "equalPosterior and kippingBase verify the equal-odds calculation. Base probability is 1/2 + 1/(2(N+1)). kippingGrowth proves the simulated average increases strictly yet stays below half at every finite count. averageCeiling generalizes the bound to any fixed positive posterior model weight.",
-    epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.equalPosterior, .translation, "Normalize equal prior masses and likelihoods"⟩,
       ⟨``Research.kippingBase, .translation, "Compute the base probability in equation 22"⟩,
@@ -209,7 +197,6 @@ def nodes : List Node := [
   { id := "posterior-weight", type := .conclusion, article? := some "when-evidence-beats-multiplicity",
     title := "Evidence can also move the model ceiling",
     body := "For a positive posterior model weight and positive matching non-replay mass within that model, the simulated average lies below that updated weight. Equal prior odds alone do not impose a half ceiling. This extends Kipping's existence-only comparison with a worked example in which the models give the observation different likelihoods.",
-    epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.posteriorCeiling, .synthesis, "Apply the ceiling after updating model weights"⟩,
       ⟨``Research.posteriorWitness, .counterexample, "Cross one half by changing model likelihoods"⟩],
@@ -218,7 +205,6 @@ def nodes : List Node := [
   { id := "averaged-counting-error", type := .conclusion,
     title := "Model averaging preserves a counting error at fixed positive weight",
     body := "Our equalWeightBridge identifies the common-population formula with Kipping's algebra after matching units. Our averagedCounterexample proves that multiplying both estimates by the same positive model weight preserves the overestimate from unequal ancestral sizes.",
-    epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.equalWeightBridge, .synthesis, "Match the two formulas under common weighting"⟩,
       ⟨``Research.averagedCounterexample, .synthesis, "Preserve the counting error under fixed weighting"⟩],
@@ -227,7 +213,6 @@ def nodes : List Node := [
   { id := "finite-descendant-share", type := .conclusion,
     title := "A finite hierarchy bounds the descendant share",
     body := "At positive starting population and constant positive ratio r between adjacent generations, recursiveBound verifies that descendants account for less than r of total population. The ceiling is useful when r is below one. No physical estimate of r is assumed.",
-    epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.recursiveBound, .translation, "Bound the simulated share at finite depth"⟩,
       ⟨``Research.efficiencyBound, .translation, "Bound reproduction by execution efficiency"⟩],
@@ -236,7 +221,6 @@ def nodes : List Node := [
   { id := "weighted-descendant-ceiling", type := .conclusion,
     title := "Model uncertainty scales the finite population bound",
     body := "Our recursiveAverage proves an upper bound of w times r for a positive posterior weight w on the finite hierarchy and zero simulated mass in the alternative. This variant samples population within the hierarchy. Kipping's original comparison samples realities.",
-    epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.recursiveAverage, .synthesis, "Apply model uncertainty to the hierarchy"⟩],
     sources? := some [hierarchy.cite, kipping.cite] },
@@ -244,7 +228,6 @@ def nodes : List Node := [
   { id := "execution-efficiency-bound", type := .conclusion,
     title := "Environmental work can tighten the population ceiling",
     body := "Let L be the positive product of capable fraction, dedicated fraction and relative computing capacity. At environmental overhead C ≥ L and positive efficiency e, efficiencyBound verifies 0 < Le/(1+C) < e. Our averagedEfficiency bounds the finite simulated average below w times e for fixed positive model weight w. No value for e is inferred.",
-    epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.averagedEfficiency, .synthesis, "Combine the resource and model bounds"⟩],
     sources? := some [hierarchy.cite, kipping.cite] },
@@ -252,7 +235,6 @@ def nodes : List Node := [
   { id := "checkpoint-savings", type := .conclusion, article? := some "the-price-of-another-world",
     title := "Checkpoint reuse pays only below an overhead threshold",
     body := "The shared schedule assumes a copyable classical checkpoint. Both schedules pay for the same N continuations, which can have different costs. Sharing saves work exactly when overhead is below the work avoided by removing N−1 prefix executions. A budget admits only the shared schedule exactly when there are strict savings.",
-    epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.checkpointCriterion, .abstraction, "Find strict savings with unequal continuation costs"⟩,
       ⟨``Research.checkpointBudget, .extension, "Price extra jobs within the original budget"⟩,
@@ -262,7 +244,6 @@ def nodes : List Node := [
   { id := "cost-frequency-premise", type := .hypothesis,
     title := "Will cheaper simulations actually run more often?",
     body := "Pieri's weak heuristic assigns n times as many runs to the cheapest class as to a class costing n times more. weakSimplicity verifies only that common normalization preserves this ratio for positive denominator counts. Inferring how often observers find themselves in either class additionally requires an allocation policy and a rule for which conscious histories count.",
-    epistemics := { status := .open, confidence := .low },
     proofs? := some [
       ⟨``Research.weakSimplicity, .restricted, "Preserve the count ratio under normalization"⟩],
     sources? := some [pieri.cite] },
@@ -270,14 +251,12 @@ def nodes : List Node := [
   { id := "branch-allocation", type := .hypothesis,
     title := "Does cheaper branching shift observer measure?",
     body := "Our open conjecture is that checkpoint savings favor histories with many continuations under realistic allocation policies. This needs a distribution over workloads, a reuse policy and a rule for weighting shared prefixes. Counting completed runs alone cannot settle it.",
-    epistemics := { status := .open, confidence := .low,
-                    cruxes? := some ["Would a shared prefix receive mass once per execution or once per completed path?"] },
+    epistemics? := some { cruxes? := some ["Would a shared prefix receive mass once per execution or once per completed path?"] },
     sources? := some [branching.cite, pieri.cite] },
 
   { id := "repeating-pasts", type := .conclusion,
     title := "Finitely many pasts force some repetition",
     body := "repeatedPast gives two distinct regions with the same past when regions outnumber labels. somePastRecurs proves that some label occurs arbitrarily late in any countably infinite sequence over finitely many labels. Both are counting results.",
-    epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.repeatedPast, .restricted, "Find a repeated past in finitely many regions"⟩,
       ⟨``Research.somePastRecurs, .restricted, "Show some past recurs arbitrarily late"⟩],
@@ -286,7 +265,6 @@ def nodes : List Node := [
   { id := "designated-history-limit", type := .objection,
     title := "Counting cannot pick out our history",
     body := "Our uniqueFirstPast counterexample assigns one label to the first region and another to every later region. Recurrence of our particular past needs additional physical or probabilistic assumptions.",
-    epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.uniqueFirstPast, .counterexample, "Give a first history that never repeats"⟩],
     sources? := some [regions.cite] },
@@ -294,7 +272,6 @@ def nodes : List Node := [
   { id := "alternative-futures", type := .conclusion,
     title := "Distinct complete histories can share a past",
     body := "Our divergentContinuations proves that if region count exceeds past labels and complete past–future pairs are distinct, two regions share a past but differ later. Spatial repetition alone implies neither a shared computer nor a cost saving.",
-    epistemics := { status := .accepted, confidence := .high },
     proofs? := some [
       ⟨``Research.divergentContinuations, .extension, "Force distinct futures under an extra premise"⟩],
     sources? := some [regions.cite, branching.cite] },
@@ -302,7 +279,6 @@ def nodes : List Node := [
   { id := "self-simulation-prerequisites", type := .question,
     title := "When can an executing universe simulate itself?",
     body := "Wolpert studies self-simulation under explicit computability premises. A work estimate already assumes the history can be executed. Formalizing the encoding, evaluation and recursion assumptions remains open here.",
-    epistemics := { status := .open, confidence := .low },
     sources? := some [wolpert.cite] }
 ]
 

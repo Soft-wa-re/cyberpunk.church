@@ -22,7 +22,7 @@ Elan selects the pinned toolchain in this directory. The npm scripts run Ruby un
 
 `npm run build` regenerates the graph, browser bundle and social card before building `_site/`. Commit the generated assets with source changes. GitHub Pages can serve the checked-in assets through Jekyll without running Lean. For local preview run `JEKYLL_NO_BUNDLER_REQUIRE=true bundle exec jekyll serve` after building.
 
-[CI](.github/workflows/verify.yml) runs the pinned Lean build, theorem audit, freshness and layout checks, and a production Jekyll build. It compares the generated JSON, JavaScript, and SVG byte-for-byte. Font rasterization varies by platform, so CI regenerates and checks the social PNG dimensions while the local check compares the PNG byte-for-byte. The atlas shows checked formal results separately from premise assessments, editorial confidence, and empirical support.
+[CI](.github/workflows/verify.yml) runs the pinned Lean build, theorem audit, freshness and layout checks, and a production Jekyll build. It compares the generated JSON, JavaScript, and SVG byte-for-byte. Font rasterization varies by platform, so CI regenerates and checks the social PNG dimensions while the local check compares the PNG byte-for-byte. The atlas shows checked conclusions alongside their premises, evidence, and unresolved questions.
 
 ## Extend the map
 
@@ -32,13 +32,11 @@ Add a record to the appropriate topic list in `Research/Map.lean`. Reuse its ID 
   { id := "sample-claim", type := .claim,
     title := "The instrument drifted",
     body := "The zero reading changed during the run.",
-    epistemics := { status := .tentative, confidence := .low,
-                    belief? := some .unknown,
-                    cruxes? := some ["Was the reference stable?"],
-                    updates? := some { down? := some ["A repeat test finds a faulty reference."] } } }
+    epistemics? := some { cruxes? := some ["Was the reference stable?"],
+                         updates? := some { down? := some ["A repeat test finds a faulty reference."] } } }
 ```
 
-Use the same shape for an observation (`.evidence`), challenge (`.objection`), explicit premise (`.assumption`), open proposal (`.hypothesis` with `.open`), question or conclusion. Cite evidence with `sources? := some [{ title := "Calibration log", url := "/log/" }]`. Omit an unrecorded belief. Use `.qualitative "Weak evidence"` for a judgment or `.probability { numerator := 25, places := 2 }` for 0.25. Lean checks the decimal lies in [0, 1].
+Use `type` to distinguish evidence, objections, assumptions, hypotheses, questions, claims and conclusions. Cite evidence with `sources? := some [{ title := "Calibration log", url := "/log/" }]`. Use `epistemics?` when you have a premise, empirical support, a crux, or a directional update to record. For a numerical estimate, state what it measures, the assumptions used to derive it, and the source. A view can specify a default node with `focus?`.
 
 Add relationships to `edges` after defining both endpoints. Use unique lowercase kebab-case IDs.
 
@@ -47,7 +45,7 @@ Add relationships to `edges` after defining both endpoints. Use unique lowercase
     to := "sample-claim", type := .supports }
 ```
 
-Use `.attacks` for a challenge and `.assumes` from a claim to its premise. Support expresses evidential weight. Even `.entails` records an author's assertion of logical consequence. No graph label establishes truth.
+Use `.attacks` for a challenge and `.assumes` from a claim to its premise. A `.supports` edge records why a claim bears on another. An `.entails` edge records an author's assertion of logical consequence. Use the linked proofs to check formal consequences and [the scoring reference](how-would-we-keep-score.md) for the evidence needed to update a claim.
 
 ## Formal results
 

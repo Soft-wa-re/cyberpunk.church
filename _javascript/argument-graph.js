@@ -22,7 +22,6 @@ const RELATION_PHRASES = {
   "alternative-to": "is an alternative to"
 };
 
-const capitalize = (value) => value ? value.charAt(0).toUpperCase() + value.slice(1) : "";
 const GRAPH_TARGET_PATTERN = /^#argument-map\?node=([a-z0-9]+(?:-[a-z0-9]+)*)$/;
 
 function graphTargetFromHash(hash = window.location.hash) {
@@ -41,13 +40,6 @@ function appendMeta(container, label, value) {
   const row = element("div", "argument-graph__meta-row");
   row.append(element("dt", "", label), element("dd", "", value));
   container.append(row);
-}
-
-function beliefLabel(belief) {
-  if (!belief) return null;
-  if (belief.type === "probability") return `${Math.round(belief.value * 100)}%`;
-  if (belief.type === "qualitative") return belief.value;
-  return "Unknown";
 }
 
 function selectGraphView(canonicalGraph, viewId) {
@@ -70,6 +62,7 @@ function selectGraphView(canonicalGraph, viewId) {
     ...canonicalGraph,
     title: view.title,
     description: view.description || canonicalGraph.description,
+    focus: view.focus,
     nodes,
     edges,
     activeView: view.id,
@@ -83,7 +76,7 @@ function renderOverview(container, graph) {
   container.append(
     element("p", "argument-graph__inspector-kicker", "Map overview"),
     element("h3", "argument-graph__inspector-title", graph.title),
-    element("p", "argument-graph__inspector-body", graph.description || "Select a node to inspect its reasoning and epistemic metadata.")
+    element("p", "argument-graph__inspector-body", graph.description || "Select a node to inspect its reasoning and sources.")
   );
 
   const counts = element("dl", "argument-graph__meta");
@@ -105,14 +98,9 @@ function renderInspector(container, graph, node) {
   if (node.body) container.append(element("p", "argument-graph__inspector-body", node.body));
 
   const epistemics = node.epistemics || {};
-  const metadata = element("dl", "argument-graph__meta");
-  appendMeta(metadata, "Status", capitalize(epistemics.status));
-  appendMeta(metadata, "Belief", beliefLabel(epistemics.belief));
-  appendMeta(metadata, "Editorial confidence", capitalize(epistemics.confidence));
-  if (metadata.children.length) container.append(metadata);
 
   for (const [heading, detail] of [
-    ["Premise assessment", epistemics.premises],
+    ["Premises", epistemics.premises],
     ["Empirical support", epistemics.empiricalSupport],
   ]) {
     if (!detail) continue;
@@ -123,7 +111,7 @@ function renderInspector(container, graph, node) {
 
   if (epistemics.cruxes?.length) {
     const section = element("section", "argument-graph__detail-section");
-    section.append(element("h4", "", "Cruxes"));
+    section.append(element("h4", "", "What remains unresolved"));
     const list = element("ul", "argument-graph__detail-list");
     epistemics.cruxes.forEach((crux) => list.append(element("li", "", crux)));
     section.append(list);
@@ -131,8 +119,8 @@ function renderInspector(container, graph, node) {
   }
 
   [
-    ["up", "Raises this claim"],
-    ["down", "Lowers this claim"]
+    ["up", "What would strengthen the case"],
+    ["down", "What would weaken the case"]
   ].forEach(([direction, heading]) => {
     const observations = epistemics.updates?.[direction];
     if (!observations?.length) return;
@@ -268,7 +256,7 @@ function cytoscapeStyles() {
         "text-background-opacity": 0.92,
         "text-background-padding": 2,
         "text-rotation": "autorotate",
-        width: "data(weight)"
+        width: 2
       }
     },
     {
@@ -340,8 +328,7 @@ function graphElements(graph, positions) {
       id: edge.id,
       source: edge.from,
       target: edge.to,
-      type: edge.type,
-      weight: edge.strength === undefined ? 2 : 1 + (edge.strength * 3)
+      type: edge.type
     }
   }));
 
@@ -546,7 +533,10 @@ async function initializeGraph(root) {
       cy.resize();
       if (!syncTargetFromUrl()) {
         fitGraph();
-        const initialNode = nodeById.get(root.dataset.initialNode) || graph.nodes.find((node) => node.type === "question") || graph.nodes[0];
+        const initialNode = nodeById.get(root.dataset.initialNode)
+          || nodeById.get(graph.focus)
+          || graph.nodes.find((node) => node.type === "question")
+          || graph.nodes[0];
         if (initialNode) selectNode(initialNode.id);
       }
     });

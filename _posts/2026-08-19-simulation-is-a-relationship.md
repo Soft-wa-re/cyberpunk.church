@@ -53,13 +53,13 @@ Notice what happens to our question about origins if the first account is right.
 
 Suppose one universe can give rise to another. How long does the daughter need its parent?
 
-In [Lee Smolin’s proposal](https://arxiv.org/abs/hep-th/0612185), a black hole can give rise to a daughter universe. Imagine that from then on the daughter evolves under its own laws. Its parent gave it a beginning and [need never compute another moment of its history](#argument-map?node=causal-ancestry-not-simulation){:.mapped-claim}. Call this an **unattended** world. Even if a civilization deliberately set the process in motion, the world could go on without it.
+In [Lee Smolin’s proposal](https://arxiv.org/abs/hep-th/0612185), a black hole can give rise to a daughter universe. If the daughter evolves independently as proposed, it is an **unattended** world. Its parent gave it a beginning and [need never compute another moment of its history](#argument-map?node=causal-ancestry-not-simulation){:.mapped-claim}. Whether black holes give rise to such daughters remains an open physical question.
 
-Now imagine that our afternoon in the park takes place in an **attended** world. Somewhere a machine is still doing the work. Its operators might have chosen the laws and initial conditions. They might even be able to stop the calculation or change its course. They could also have left it running long after the last of them lost interest.
+Now imagine that our afternoon in the park takes place in an **attended** world. It depends on a host to keep implementing it. Somewhere a machine is still doing the work. Its operators might have chosen the laws and initial conditions. They might even be able to stop the calculation or change its course. They could also have left it running long after the last of them lost interest.
 
 Imagine switching off every computer in the parent universe. In the first story the swing keeps moving. In the second we have just stopped the process that moved it.
 
-These are two possibilities among others. Knowing who started a world would still leave us asking what keeps it going and who, if anyone, can intervene.
+Either kind of world could have a natural or intentional origin. A civilization could deliberately set an unattended world in motion and leave it to evolve. Knowing how a world began still leaves us asking what keeps it going and who, if anyone, can intervene.
 
 When we ask what could have produced the world we inhabit, we take the perspective of **the Created**. Our answer might involve no intelligence at all. When we ask what worlds and minds could emerge from ours, we take the perspective of **the Creators**. One civilization can be both. Questions about the rules relating these possibilities belong to **Architecture**.
 
