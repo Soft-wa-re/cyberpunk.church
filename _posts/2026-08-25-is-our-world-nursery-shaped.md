@@ -3,7 +3,7 @@ layout: post
 title: "Is Our World Nursery-Shaped?"
 date: "2026-08-25"
 section: "Why would anyone make us?"
-order: 18
+order: 9
 argument_graph: epistemic-map
 argument_graph_view: is-our-world-nursery-shaped
 tags:
@@ -42,7 +42,7 @@ See [Why Here? Why Now?]({{ '/why-here-why-now/' | relative_url }}) for timing a
 
 Why would a world for developing and evaluating minds on one planet include billions of galaxies, billions of years of history before those minds, mass extinctions, and immense suffering? Those are features of the world we observe. How much it would cost an originating reality to produce those features is a separate question.
 
-The cost objection is strongest against a model in which the apparent scale requires scarce upstream resources. To estimate that cost, we would need the [originating world's constraints]({{ '/simulation-is-a-relationship/#the-hosts-physics-is-not-the-childs-physics' | relative_url }}) and a reason those constraints make a larger or longer world more expensive. Suppose one life can be run just in time. A billion galaxies might cost the Nursery only what it takes to produce their effects on that life, including the light we collect. That could answer why its makers could afford such a sky. Why give us that sky in the first place?
+The cost objection is strongest against a model in which the apparent scale requires scarce upstream resources. To estimate that cost, we would need the [originating world's constraints]({{ '/simulation-is-a-relationship/#the-hosts-physics-is-not-the-childs-physics' | relative_url }}) and a reason those constraints make a larger or longer world more expensive. Suppose [one life can be run just in time]({{ '/the-island-universe/' | relative_url }}). A billion galaxies might cost the Nursery only what it takes to produce their effects on that life, including the light we collect. That could answer why its makers could afford such a sky. Why give us that sky in the first place?
 
 The Alignment Nursery has one answer. [If a rich environment is already needed to produce or refine the minds, it can also be used to gather safety evidence.](#argument-map?node=joint-development-evaluation){:.mapped-claim} That explains why a builder might reuse the environment. It leaves open how much of the observed scale and history either task requires.
 

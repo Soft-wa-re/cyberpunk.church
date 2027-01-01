@@ -1,5 +1,26 @@
 {
   "articles": {
+    "when-two-labs-compare-notes": [
+      "Research.jointRecordComparison",
+      "Research.bellRecordLaws",
+      "Research.phaseBlindParityError",
+      "Research.jointRecordMeeting",
+      "Research.independentRecordContrast",
+      "Research.recordErrorRange",
+      "Research.recordNoiseCanErase"
+    ],
+    "in-defense-of-simulating-with-quantum-mechanics": [
+      "Research.chshLocalBound",
+      "Research.chshCoordinationBound",
+      "Research.adaptiveSelectedBit"
+    ],
+    "the-island-universe": [
+      "Research.islandFactorization",
+      "Research.islandEvolution",
+      "Research.diagonalBlindSpot",
+      "Research.remotePulseComparison",
+      "Research.spatialDiversityLimit"
+    ],
     "when-worlds-make-worlds": [
       "Research.cumulativeDemandBound",
       "Research.cumulativeReproductionBudget",
@@ -214,6 +235,7 @@
         "when-worlds-make-worlds",
         "differential-multiplicity",
         "simulation-argument",
+        "when-two-labs-compare-notes",
         "the-island-universe",
         "in-defense-of-simulating-with-quantum-mechanics",
         "interstellar-competition"
@@ -1107,6 +1129,7 @@
       ],
       "article_views": [
         "worlds-as-history-search",
+        "when-two-labs-compare-notes",
         "the-island-universe",
         "the-architecture-of-many-worlds",
         "in-defense-of-simulating-with-quantum-mechanics",
@@ -1192,6 +1215,7 @@
       "proofs": [],
       "article_views": [
         "worlds-as-history-search",
+        "when-two-labs-compare-notes",
         "the-island-universe",
         "the-architecture-of-many-worlds",
         "in-defense-of-simulating-with-quantum-mechanics",
@@ -1666,6 +1690,146 @@
         "schwitzgebel-2013"
       ]
     },
+    "Research.jointRecordComparison": {
+      "code": "/-- Both models use one equally weighted binary seed. One copies the\nseed and one flips the second record. Every one-record score has the same\nexpected value, while equality of the two records distinguishes the laws. -/\ntheorem jointRecordComparison :\n    let aligned (seed : Bool) := (seed, seed)\n    let opposed (seed : Bool) := (seed, !seed)\n    (∀ score : Bool → Nat,\n      score (aligned false).1 + score (aligned true).1 =\n        score (opposed false).1 + score (opposed true).1) ∧\n    (∀ score : Bool → Nat,\n      score (aligned false).2 + score (aligned true).2 =\n        score (opposed false).2 + score (opposed true).2) ∧\n    (∀ seed, (aligned seed).1 = (aligned seed).2) ∧\n    (∀ seed, (opposed seed).1 ≠ (opposed seed).2) := by\n  dsimp\n  refine ⟨fun _ => rfl, fun _ => Nat.add_comm _ _, fun _ => rfl, ?_⟩\n  intro seed\n  cases seed <;> decide",
+      "file": "Research/Identifiability.lean",
+      "summary": "Give indistinguishable local records with perfectly distinguishable joint records",
+      "name": "Research.jointRecordComparison",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "joint-record-access",
+      "papers": []
+    },
+    "Research.bellRecordLaws": {
+      "code": "/-- For the joint-record-access node. Z records agree in law, and each\nX marginal is uniform. The joint X parity identifies the relative sign. -/\ntheorem bellRecordLaws :\n    (∀ l r : Bool, bellRecordProbability false false l r = bellRecordProbability true false l r) ∧\n    (∀ phase outcome : Bool,\n      bellRecordProbability phase true outcome false + bellRecordProbability phase true outcome true = 1/2 ∧\n      bellRecordProbability phase true false outcome + bellRecordProbability phase true true outcome = 1/2) ∧\n    (∀ phase : Bool, bellRecordProbability phase true false false +\n      bellRecordProbability phase true true true = if phase then 0 else 1) := by\n  decide +kernel",
+      "file": "Research/Architecture.lean",
+      "summary": "Check the joint Z law, local X laws and phase-sensitive X parity for two Bell states",
+      "name": "Research.bellRecordLaws",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "joint-record-access",
+      "papers": []
+    },
+    "Research.phaseBlindParityError": {
+      "code": "/-- For the joint-record-access node. If both phases share a checkpoint\nlabel, the decoder has one prediction for the equal-X-record event. The\nleast uniform error is 1/2, attained by giving that event probability 1/2. -/\ntheorem phaseBlindParityError (error : Rat) :\n    (∃ prediction : Rat, 0 ≤ prediction ∧ prediction ≤ 1 ∧\n      (∀ phase : Bool,\n        let target := bellRecordProbability phase true false false +\n          bellRecordProbability phase true true true\n        target - error ≤ prediction ∧ prediction ≤ target + error)) ↔ (1/2 : Rat) ≤ error := by\n  constructor\n  · rintro ⟨prediction, _, _, correct⟩\n    have pos := (correct false).1\n    have neg := (correct true).2\n    simp [bellRecordLaws.2.2] at pos neg\n    grind\n  · intro enough\n    refine ⟨1/2, by decide +kernel, by decide +kernel, fun phase => ?_⟩\n    cases phase <;> simp [bellRecordLaws.2.2] <;> grind",
+      "file": "Research/Architecture.lean",
+      "summary": "Find the best uniform parity error after merging the two phase labels",
+      "name": "Research.phaseBlindParityError",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "joint-record-access",
+      "papers": []
+    },
+    "Research.jointRecordMeeting": {
+      "code": "/-- Two records are made simultaneously at sites 0 and distance. With unit\npropagation speed on an integer line, some receiver between the sites can\ncollect both by horizon exactly when the two forward cones overlap. -/\ntheorem jointRecordMeeting (distance horizon : Nat) :\n    (∃ site : Nat, site ≤ distance ∧ site ≤ horizon ∧ distance - site ≤ horizon) ↔\n      distance ≤ 2 * horizon := by\n  constructor\n  · rintro ⟨site, between, left, right⟩\n    omega\n  · intro fits\n    exact ⟨distance - horizon, by omega, by omega, by omega⟩",
+      "file": "Research/Identifiability.lean",
+      "summary": "Characterize when a receiver can collect both records",
+      "name": "Research.jointRecordMeeting",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "joint-record-access",
+      "papers": []
+    },
+    "Research.chshLocalBound": {
+      "code": "/-- For the bell-coordination node. A fixed shared seed gives separate\nbinary response tables. At least one of the four CHSH inputs must fail. -/\ntheorem chshLocalBound (a0 a1 b0 b1 : Bool) :\n    [a0 == b0, a0 == b1, a1 == b0, a1 != b1].count true ≤ 3 := by\n  cases a0 <;> cases a1 <;> cases b0 <;> cases b1 <;> decide",
+      "file": "Research/Architecture.lean",
+      "summary": "Check the deterministic CHSH truth-table bound",
+      "name": "Research.chshLocalBound",
+      "kind": "restricted",
+      "label": "Restricted model",
+      "claim": "bell-coordination",
+      "papers": []
+    },
+    "Research.chshCoordinationBound": {
+      "code": "/-- For the bell-coordination node. If the host selects a joint-access\nmode independently of the settings, its trial fraction must cover the\ngap above a local 3/4 win rate, even granting perfect joint play. -/\ntheorem chshCoordinationBound (jointFraction localRate jointRate : Rat)\n    (nonnegative : 0 ≤ jointFraction) (atMostOne : jointFraction ≤ 1)\n    (localCap : localRate ≤ 3/4) (jointCap : jointRate ≤ 1) :\n    4 * ((1 - jointFraction) * localRate + jointFraction * jointRate) - 3 ≤ jointFraction := by\n  have hLocal := Rat.mul_le_mul_of_nonneg_left localCap\n    (show 0 ≤ 1 - jointFraction by grind)\n  have hJoint := Rat.mul_le_mul_of_nonneg_left jointCap nonnegative\n  have upper := Rat.le_trans (Rat.add_le_add_right.mpr hLocal) (Rat.add_le_add_left.mpr hJoint)\n  have scaled := Rat.mul_le_mul_of_nonneg_left upper (by decide +kernel : (0 : Rat) ≤ 4)\n  have ceiling : 4 * ((1 - jointFraction) * (3/4) + jointFraction * 1) = 3 + jointFraction := by\n    have quarter : (4 : Rat) * (3/4) = 3 := by decide +kernel\n    grind\n  rw [ceiling] at scaled\n  grind",
+      "file": "Research/Architecture.lean",
+      "summary": "Convert an excess CHSH score into a joint-access fraction",
+      "name": "Research.chshCoordinationBound",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "bell-coordination",
+      "papers": []
+    },
+    "Research.independentRecordContrast": {
+      "code": "/-- Independently flipped readouts preserve the distinction between two\nopposite parity laws by the product of the instruments' signed biases.\nThe formulas compare the probability that the two recorded bits agree. -/\ntheorem independentRecordContrast (left right : Rat) :\n    ((1 - left) * (1 - right) + left * right) -\n        (left * (1 - right) + (1 - left) * right) =\n      (1 - 2 * left) * (1 - 2 * right) := by\n  grind",
+      "file": "Research/RecordNoise.lean",
+      "summary": "Compute contrast under independent readout errors",
+      "name": "Research.independentRecordContrast",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "joint-record-noise",
+      "papers": []
+    },
+    "Research.recordErrorRange": {
+      "code": "/-- Given marginal error rates, characterize exactly which probabilities\nof a single error are possible. The existential is the probability that\nboth instruments err. The four inequalities require nonnegative weights\nfor the four joint error outcomes, whose weights then sum to one. -/\ntheorem recordErrorRange (left right single : Rat) :\n    (∃ both : Rat, 0 ≤ both ∧ 0 ≤ left - both ∧ 0 ≤ right - both ∧\n      0 ≤ 1 - left - right + both ∧ single = left + right - 2 * both) ↔\n      left - right ≤ single ∧ right - left ≤ single ∧\n      single ≤ left + right ∧ single ≤ 2 - left - right := by\n  constructor\n  · rintro ⟨both, nonnegative, leftOnly, rightOnly, neither, parity⟩\n    grind\n  · rintro ⟨leftGap, rightGap, upper, complement⟩\n    let both := (left + right - single) / 2\n    have twice : 2 * both = left + right - single := by\n      unfold both\n      rw [Rat.mul_comm, Rat.div_mul_cancel (by decide)]\n    refine ⟨both, ?_, ?_, ?_, ?_, by grind⟩ <;>\n      rw [← Rat.not_lt, ← Rat.mul_lt_mul_left (by decide : (0 : Rat) < 2)] <;> grind",
+      "file": "Research/RecordNoise.lean",
+      "summary": "Translate the Fréchet bounds to exactly one error",
+      "name": "Research.recordErrorRange",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "joint-record-noise",
+      "papers": []
+    },
+    "Research.recordNoiseCanErase": {
+      "code": "/-- If neither instrument errs more than half the time, unknown\ndependence can erase the correlation contrast exactly when their\nerror rates add to at least one half. The error law is held fixed\nacross the two preparations and is independent of the true cards. -/\ntheorem recordNoiseCanErase (left right : Rat)\n    (leftHalf : left ≤ 1 / 2) (rightHalf : right ≤ 1 / 2) :\n    (∃ both : Rat, 0 ≤ both ∧ 0 ≤ left - both ∧ 0 ≤ right - both ∧\n      0 ≤ 1 - left - right + both ∧ 1 / 2 = left + right - 2 * both) ↔\n      1 / 2 ≤ left + right := by\n  rw [recordErrorRange]\n  have half : (1 : Rat) / 2 + 1 / 2 = 1 := by decide +kernel\n  grind",
+      "file": "Research/RecordNoise.lean",
+      "summary": "Find when uncalibrated dependence can erase the distinction",
+      "name": "Research.recordNoiseCanErase",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "joint-record-noise",
+      "papers": []
+    },
+    "Research.islandFactorization": {
+      "code": "/-- Exact criterion for two separate update functions. Defaults witness\nnonempty state spaces. They do not constrain the actual initial state. -/\ntheorem islandFactorization {A B : Type} (a₀ : A) (b₀ : B) (step : A × B → A × B) :\n    isolated step ↔ ∃ f : A → A, ∃ g : B → B, ∀ a b, step (a,b) = (f a, g b) := by\n  constructor\n  · rintro ⟨localA, localB⟩\n    obtain ⟨f, hf⟩ := (labelFactorization Prod.fst (fun p => (step p).1) a₀).mp\n      (by\n        rintro ⟨a, b⟩ ⟨a', b'⟩ same\n        change a = a' at same\n        subst a'\n        exact localA a b b')\n    obtain ⟨g, hg⟩ := (labelFactorization Prod.snd (fun p => (step p).2) b₀).mp\n      (by\n        rintro ⟨a, b⟩ ⟨a', b'⟩ same\n        change b = b' at same\n        subst b'\n        exact localB b a a')\n    exact ⟨f, g, fun a b => Prod.ext (hf (a,b)).symm (hg (a,b)).symm⟩\n  · rintro ⟨f,g,h⟩\n    constructor <;> intros <;> simp only [h]",
+      "file": "Research/Islands.lean",
+      "summary": "Factor a joint update into two local functions",
+      "name": "Research.islandFactorization",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "island-factorization",
+      "papers": []
+    },
+    "Research.islandEvolution": {
+      "code": "/-- The same local functions work at every finite horizon, even when\ninitial states are correlated. This is a functional statement about outputs. -/\ntheorem islandEvolution {A B : Type} (a₀ : A) (b₀ : B) (step : A × B → A × B)\n    (h : isolated step) :\n    ∃ f : A → A, ∃ g : B → B, ∀ a b n,\n      evolve step (a,b) n = (evolve f a n, evolve g b n) := by\n  obtain ⟨f,g,splitStep⟩ := (islandFactorization a₀ b₀ step).mp h\n  refine ⟨f,g, fun a b n => ?_⟩\n  induction n with\n  | zero => rfl\n  | succ n ih => simp only [evolve, ih, splitStep]",
+      "file": "Research/Islands.lean",
+      "summary": "Iterate both local functions for any finite time",
+      "name": "Research.islandEvolution",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "island-factorization",
+      "papers": []
+    },
+    "Research.diagonalBlindSpot": {
+      "code": "/-- Swap and identity agree on every equal-input experiment, although a\nswap cannot be implemented from separate local inputs on the full domain. -/\ntheorem diagonalBlindSpot :\n    (∀ b : Bool, Prod.swap (b,b) = (b,b)) ∧\n    isolated (id : Bool × Bool → Bool × Bool) ∧\n    ¬ isolated (Prod.swap : Bool × Bool → Bool × Bool) := by\n  refine ⟨fun _ => rfl, ⟨fun _ _ _ => rfl, fun _ _ _ => rfl⟩, fun h => ?_⟩\n  exact Bool.false_ne_true (h.1 false false true)",
+      "file": "Research/Islands.lean",
+      "summary": "Compare identity and swap on equal bits",
+      "name": "Research.diagonalBlindSpot",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "correlated-islands",
+      "papers": []
+    },
+    "Research.remotePulseComparison": {
+      "code": "/-- The same remote preparation is allowed in a stationary system and a\nnearest-neighbor relay. An endpoint observer sees identical passive\nhistories, and a pulse distinguishes the two exactly at its travel time. -/\ntheorem remotePulseComparison (distance : Nat) (remote : 0 < distance) :\n    let prepare (pulse : Bool) (i : Nat) := pulse && decide (i = distance)\n    let stationary (pulse : Bool) (t : Nat) := evolve id (prepare pulse) t 0\n    let relay (pulse : Bool) (t : Nat) := evolve (fun s j => s (j + 1)) (prepare pulse) t 0\n    (∀ t, stationary false t = relay false t) ∧\n    (∀ pulse t, t < distance → stationary pulse t = relay pulse t) ∧\n    stationary true distance = false ∧ relay true distance = true := by\n  dsimp only\n  have stationary (pulse : Bool) (t : Nat) :\n      evolve id (fun i : Nat => pulse && decide (i = distance)) t 0 = false := by\n    induction t with\n    | zero => simp [evolve, Nat.ne_of_lt remote]\n    | succ t ih => exact ih\n  refine ⟨fun t => ?_, fun pulse t early => ?_, stationary true distance, ?_⟩\n  · rw [stationary false t, shiftBoundary]\n    rfl\n  · rw [stationary pulse t, shiftBoundary, Nat.zero_add]\n    simp [Nat.ne_of_lt early]\n  · rw [shiftBoundary, Nat.zero_add]\n    simp",
+      "file": "Research/Identifiability.lean",
+      "summary": "Find the first endpoint observation that distinguishes a stationary system from a relay",
+      "name": "Research.remotePulseComparison",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "correlated-islands",
+      "papers": []
+    },
+    "Research.adaptiveSelectedBit": {
+      "code": "/-- For the feedback-probe-budget node. Read only individual input bits.\nThe first input selects which of the other two is wanted. Two adaptive\nprobes suffice, but no decoder with at most two fixed probes can be exact. -/\ntheorem adaptiveSelectedBit :\n    (∃ policy : ProbePolicy (Fin 3) Bool 2,\n      ∀ bits, ((policy.transcript (fun state i => (state, state i)) bits).getLastD false) =\n        selectedBit bits) ∧\n    (∀ reads : List (Fin 3), reads.length ≤ 2 →\n      ¬ ∃ decode : List Bool → Bool, ∀ bits, decode (reads.map bits) = selectedBit bits) := by\n  constructor\n  · exact ⟨readSelectedBit, fun _ => rfl⟩\n  · intro reads short\n    rintro ⟨decode, correct⟩\n    obtain ⟨bit, missing⟩ := missingBit reads short\n    -- For either missing data bit, set the selector to choose that bit.\n    -- For a missing selector, set the two data bits to different values.\n    let baseline (i : Fin 3) : Bool := selectorWitness bit i\n    let flipped (i : Fin 3) : Bool := if i = bit then !baseline i else baseline i\n    have same : reads.map baseline = reads.map flipped := by\n      apply List.map_congr_left\n      intro i present\n      have different : i ≠ bit := fun eq => missing (eq ▸ present)\n      simp [flipped, different]\n    have changes : ∀ bit : Fin 3,\n        selectedBit (selectorWitness bit) ≠\n        selectedBit (fun i => if i = bit then !selectorWitness bit i\n          else selectorWitness bit i) := by decide\n    exact changes bit ((correct baseline).symm.trans ((congrArg decode same).trans (correct flipped)))",
+      "file": "Research/AdaptiveCheckpoint.lean",
+      "summary": "Separate adaptive and fixed probe budgets on a selector task",
+      "name": "Research.adaptiveSelectedBit",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "feedback-probe-budget",
+      "papers": []
+    },
     "Research.reversibleSplitter": {
       "code": "theorem reversibleSplitter (x y : Rat) :\n    splitter (splitter (x,y)) = (x,y) ∧\n    (splitter (x,y)).1 * (splitter (x,y)).1 +\n      (splitter (x,y)).2 * (splitter (x,y)).2 = x*x + y*y := by\n  simp only [splitter, Prod.mk.injEq]\n  grind",
       "file": "Research/Architecture.lean",
@@ -1798,6 +1962,16 @@
         "arrighi-dowek-2011",
         "blume-kohout-zurek-2006"
       ]
+    },
+    "Research.spatialDiversityLimit": {
+      "code": "/-- Independent islands cannot supply distinct local experiments from\ntoo few local seeds, however diverse the remote environments become.\nThe collision is the same pair for all finite horizons. -/\ntheorem spatialDiversityLimit {regions seeds : Nat} {E : Type}\n    (more : seeds < regions) (seed : Fin regions → Fin seeds) (env : Fin regions → E)\n    (step : Fin seeds × E → Fin seeds × E) (sep : isolated step) :\n    ∃ i j, i ≠ j ∧ ∀ n,\n      (evolve step (seed i, env i) n).1 = (evolve step (seed j, env j) n).1 := by\n  obtain ⟨i,j,ne,same⟩ := repeatedPast more seed\n  obtain ⟨f,g,h⟩ := islandEvolution (seed i) (env i) step sep\n  exact ⟨i,j,ne,fun n => by rw [h,h,same]⟩",
+      "file": "Research/Architecture.lean",
+      "summary": "Combine finite recurrence and island evolution",
+      "name": "Research.spatialDiversityLimit",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "spatial-seed-limit",
+      "papers": []
     },
     "Research.cumulativeDemandBound": {
       "code": "/-- A uniform contraction charges each generation's work to a loss of\nremaining capacity. The bound is independent of the chosen depth. -/\ntheorem cumulativeDemandBound (demand : Nat → Rat) (q : Rat) (strict : q < 1)\n    (nonnegative : ∀ n, 0 ≤ demand n)\n    (contracts : ∀ n, demand (n+1) ≤ q * demand n) (n : Nat) :\n    cumulativeDemand demand n ≤ demand 0 / (1-q) := by\n  have telescope (k : Nat) :\n      (1-q) * cumulativeDemand demand k + demand k ≤ demand 0 := by\n    induction k with\n    | zero => simpa only [cumulativeDemand, Rat.mul_zero, Rat.zero_add] using (Rat.le_refl : demand 0 ≤ demand 0)\n    | succ k ih =>\n      have next := contracts k\n      simp only [cumulativeDemand]\n      grind\n  rw [← Rat.not_lt, Rat.div_lt_iff (by grind : 0 < 1-q), Rat.mul_comm _ (1-q)]\n  have := telescope n\n  have := nonnegative n\n  grind",

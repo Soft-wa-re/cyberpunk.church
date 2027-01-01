@@ -291,6 +291,7 @@ def nodes : List Node := [
 def edges : List Edge := [
   { id := "structure-raises-realization", «from» := "mathematical-universe", to := "layers-of-possibility", type := .explains },
   { id := "reconstruction-frames-conjecture", «from» := "quantum-reconstruction", to := "quantum-architecture-conjecture", type := .explains },
+  { id := "interventions-constrain-deferral", «from» := "intervention-memory", to := "reachable-world-scenery", type := .explains },
   { id := "cosmogenesis-illustrates-reproduction", «from» := "artificial-cosmogenesis", to := "world-reproduction", type := .explains },
   { id := "efficiency-uses-weighted-bound",
     «from» := "execution-efficiency-bound", to := "weighted-descendant-ceiling", type := .«depends-on» },
