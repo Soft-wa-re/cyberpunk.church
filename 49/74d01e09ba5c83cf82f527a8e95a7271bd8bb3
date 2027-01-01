@@ -1,71 +1,110 @@
 AGENTS.md
   s_4c414fbab68540::t_1e0633b521bffc 1-11
+  s_4c414fbab68540::t_c3cc127ae04b07 1-11
 README.md
   s_4c414fbab68540::t_298e301879f2de 5-6
+  s_4c414fbab68540::t_cb4e43f183ce7b 5-6
 Research/Cosmology.lean
   s_4c414fbab68540::t_7393e4f93010b3 7,35-41,298-304,435-437,467-469
+  h_b4e8fce3b624b4 7,35-41,298-300,301-304,435-437,467-469
 Research/Earliness.lean
   s_4c414fbab68540::t_a39c60c646afb7 1-46
+  h_b4e8fce3b624b4 1-46
 Research/EverettianSimulation.md
   s_4c414fbab68540::t_023984a972c3af 87,95
+  s_4c414fbab68540::t_bbe6f797159b17 87
+  h_b4e8fce3b624b4 95
 Research/Expansion.lean
   s_4c414fbab68540::t_e2af2af2faaf45 1-59
 Research/FrontierForecast.lean
   s_4c414fbab68540::t_d52a7e8e7218ea 1-52
+  s_4c414fbab68540::t_bbe6f797159b17 1-52
 Research/GrowingCensus.lean
   s_4c414fbab68540::t_ab0810c6dc6ecf 1-48
+  h_b4e8fce3b624b4 1-48
 Research/GrowingPopulationsAndReportingDelays.md
   s_4c414fbab68540::t_1d93842f7f9627 1-9
+  h_b4e8fce3b624b4 1-9
 Research/Identifiability.md
   s_4c414fbab68540::t_929247700efb11 53,79
+  h_b4e8fce3b624b4 53,79
 Research/InterstellarCompetition.lean
   s_4c414fbab68540::t_fee0cc10c7c6d0 2-5,122-137,191-206,217-247,267-276,298-302,307-316,336-348,363-385
+  s_4c414fbab68540::t_f78121196af3c7 2,122-137,267-276,363-368
+  s_4c414fbab68540::t_bbe6f797159b17 4,191-206,217-221,298-302,307-316,369-376
+  s_4c414fbab68540::t_883e20daf3ffe5 377
+  h_b4e8fce3b624b4 3,5,222-247,336-348,378-385
 Research/Map.lean
   s_4c414fbab68540::t_58478e6e48af8a 721,980-982,1115-1129,1233-1243,1287-1308,1344-1346
+  h_b4e8fce3b624b4 721,980-982,1115-1129,1233-1243,1287-1308,1344-1346
 Research/README.md
   s_4c414fbab68540::t_810713b9d2dc5d 146-149
+  s_4c414fbab68540::t_7e042258335016 146-149
 Research/ReplayYield.lean
   s_4c414fbab68540::t_acde19feb381af 1-71
+  h_b4e8fce3b624b4 1-71
 Research/ReportSelection.lean
   s_4c414fbab68540::t_46d1ab150275e5 1-61
+  h_b4e8fce3b624b4 1-61
 Research/RivalForecasting.md
   s_4c414fbab68540::t_daf4ca841183ae 1-15
+  s_4c414fbab68540::t_bbe6f797159b17 1-15
 _data/library.json
   s_4c414fbab68540::t_dd336f3b6f82f8 34-37,115-138,313,886-887,921-922,965,970-972,1012-1013,1054-1055,1095-1096,1137,1141-1142,1182,1186-1187,1232-1233,1275,1323,1367,1414,1419-1421,1460,1465-1467,1918-1937,2791-2840,2864-2993
+  s_4c414fbab68540::t_96c69b843155b2 115-121,886-887,921-922,970,1012-1013,1054-1055,1095-1096,1141-1142,1186-1187,1232-1233,1419,1465,2791-2840
+  h_b4e8fce3b624b4 34-37,128-138,313,965,971-972,1137,1182,1275,1323,1367,1414,1420-1421,1460,1466-1467,1918-1937,2904-2993
 _posts/2026-08-14-where-is-everybody.md
   s_4c414fbab68540::t_03eba25051f57e 42
 _posts/2026-08-22-what-is-an-ai-nursery.md
   s_4c414fbab68540::t_3006ebbe519989 39
+  h_b4e8fce3b624b4 39
 _posts/2026-08-25-is-our-world-nursery-shaped.md
   s_4c414fbab68540::t_49e29c1d9564e7 39
+  h_b4e8fce3b624b4 39
 _posts/2026-12-23-how-much-of-a-civilization-must-we-simulate.md
   s_4c414fbab68540::t_813796f0cf4bc8 1-38
+  s_4c414fbab68540::t_bbe6f797159b17 1-38
 _posts/2026-12-23-what-would-a-fast-frontier-look-like.md
   s_4c414fbab68540::t_32076e3925867b 1-43
 _posts/2026-12-23-which-reports-reach-the-observer.md
   s_4c414fbab68540::t_3636fc05f58ff1 1-27
+  h_b4e8fce3b624b4 1-26,27
 _posts/2026-12-23-why-arent-we-in-the-populated-era.md
   s_4c414fbab68540::t_39cb70ac60ad2f 1-38
+  h_b4e8fce3b624b4 1-38
 _posts/2026-12-28-where-should-we-expect-to-be.md
   s_4c414fbab68540::t_b55a51aaee6a1a 1-49
+  h_b4e8fce3b624b4 1-49
 _posts/2026-12-28-why-wouldnt-they-tell-us.md
   s_4c414fbab68540::t_61c12921621b5f 1-28
+  h_b4e8fce3b624b4 1-28
 assets/argument-graphs/epistemic-map.json
   s_4c414fbab68540::t_7e9162e48a6e42 66,201-213,261-287,381-389,470,576-578,588-589,592-595,606-648,2745-2759,3456-3490,3629-3658,3685-3755,3844-3847,4366-4371,4711-4724,5047-5066,5109-5118,5127-5146,5185-5210
+  s_4c414fbab68540::t_79b7c3e8d2b232 576-578,606-617,3456-3490,5047-5066
+  h_b4e8fce3b624b4 66,201-213,261-287,381-389,470,593-595,633-648,2745-2759,3695-3755,3844-3847,4366-4371,4711-4716,4717-4724,5185-5210
 missions.md
   s_4c414fbab68540::t_1fb70944497c86 1-67
+  s_4c414fbab68540::t_2b88aff6556e4f 1-67
 otherQuestions.md
   s_4c414fbab68540::t_0f174b068806f4 1,3,5,7,9,11,13,15,17,19,21,23,25,27,29,31,33,35,37,39,41,43,45,47,49,51,53,55,57,59,61,63,65,67,69,71,73,75,77,79,81,83,85,87,89,92-94,96
+  s_4c414fbab68540::t_90a05f58c2c73d 1,3,5,7,9,11,13,15,17,19,21,23,25,27,29,31,33,35,37,39,41,43,45,47,49,51,53,55,57,59,61,63,65,67,69,71,73,75,77,79,81,83,85,87,89,92-94,96
 outline.md
   s_4c414fbab68540::t_0dcf712c13e426 1,5,7,9,11,13,15,17,19,21,23,25,27,29,31,33,35,37,39-46,48
+  s_4c414fbab68540::t_82483a69e53f31 1,5,7,9,11,13,15,17,19,21,23,25,27,29,31,33,35,37,39-46,48
 review-notes.md
   s_4c414fbab68540::t_bb30680e850b41 1-551
+  s_4c414fbab68540::t_d205ca4d5680b6 1-551
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.8",
   "base_commit_sha": "4974d01e09ba5c83cf82f527a8e95a7271bd8bb3",
   "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  },
   "sessions": {
     "s_4c414fbab68540": {
       "agent_id": {
