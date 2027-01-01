@@ -3,7 +3,7 @@ layout: post
 title: "Are We Building AI Nurseries?"
 date: "2026-08-24"
 section: "Why would anyone make us?"
-order: 16
+order: 7
 argument_graph: epistemic-map
 argument_graph_view: are-we-building-ai-nurseries
 tags:

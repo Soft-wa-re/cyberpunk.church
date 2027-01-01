@@ -3,7 +3,7 @@ layout: post
 title: "Where Is Everybody?"
 date: "2026-08-14"
 section: "Where should we expect to be?"
-order: 19
+order: 16
 argument_graph: epistemic-map
 argument_graph_view: where-is-everybody
 ---

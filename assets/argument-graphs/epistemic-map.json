@@ -309,14 +309,32 @@
    "id": "history-and-work",
    "description":
    "When do repeated histories save work, and what else would connect work to measure?"},
+  {"title": "When Two Labs Compare Notes",
+   "nodes":
+   ["joint-record-access",
+    "bell-coordination",
+    "joint-record-noise",
+    "correlated-islands",
+    "uneven-quantum-fidelity",
+    "checkpoint-sufficiency",
+    "record-cone"],
+   "id": "when-two-labs-compare-notes",
+   "description":
+   "How paired records let a Bell test reject explanations based on advance local instructions."},
   {"title": "The Island Universe",
    "nodes":
-   ["intervention-memory",
+   ["reachable-world-scenery",
+    "intervention-memory",
+    "third-reading",
+    "local-circuit-budget",
     "baxter-planetarium",
     "uneven-quantum-fidelity",
     "island-factorization",
+    "correlated-islands",
+    "checkpoint-sufficiency",
     "description-execution-distinction",
     "self-simulation-prerequisites",
+    "spatial-seed-limit",
     "repeating-pasts"],
    "id": "the-island-universe",
    "description":
@@ -340,14 +358,21 @@
    "Which quantum principles could survive a change of dynamics, and when selection would affect the records we see."},
   {"title": "In Defense of Simulating with Quantum Mechanics",
    "nodes":
-   ["intervention-memory",
+   ["third-reading",
+    "intervention-memory",
+    "reachable-world-scenery",
+    "local-circuit-budget",
     "uneven-quantum-fidelity",
     "phase-memory",
     "fragment-records",
     "coefficient-sign",
     "record-cone",
     "emergent-branches",
-    "description-execution-distinction"],
+    "checkpoint-sufficiency",
+    "description-execution-distinction",
+    "joint-record-access",
+    "bell-coordination",
+    "feedback-probe-budget"],
    "id": "in-defense-of-simulating-with-quantum-mechanics",
    "description":
    "When can locality, records, or limited entanglement let us omit detail while preserving the available experiments?"},
@@ -359,6 +384,7 @@
     "coefficient-sign",
     "record-cone",
     "redundancy-front",
+    "spatial-seed-limit",
     "cumulative-reproduction-work",
     "historical-substitution",
     "checkpoint-savings",
@@ -1229,7 +1255,7 @@
     "confidence": "low",
     "belief": {"type": "unknown"}},
    "body":
-   "Physical reproduction cost creates a demand for purpose: a high-fidelity world needs to produce enough value for its creator to justify the resources spent implementing its histories."},
+   "If producing a world uses resources scarce to its builder, its expected value can be compared with the available alternatives. The apparent scale of a world does not establish that those resources are scarce upstream."},
   {"type": "hypothesis",
    "title":
    "Constructed worlds could serve as search or inference environments over histories",
@@ -1243,7 +1269,7 @@
     "belief":
     {"value": "Speculative candidate purpose", "type": "qualitative"}},
    "body":
-   "A creator interested in rare emergent outcomes might value a world-generator as a way to represent, sample, or condition distributions over long trajectories rather than as a reconstruction of one fixed past."},
+   "A creator might use a world-generator to explore variations on a history or omit detail that inhabitants cannot test. In one speculative quantum catalogue model, recorded alternatives serve as weighted continuations once their interference can no longer affect any available experiment. Pursuing one supplies the next state, and unpursued histories are never run. Selection can be detected only through a change in the probabilities of accessible records or their correlations."},
   {"type": "claim",
    "title":
    "Quantum theory provides weighted representations of possible histories",
@@ -1255,7 +1281,7 @@
    "id": "quantum-history-space",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "Sum-over-histories formulations assign amplitudes to alternative trajectories. This supplies mathematical history structure but does not imply that every history is an accessible database entry or that the dynamics search for a desired result."},
+   "Sum-over-histories formulations assign amplitudes to alternative trajectories and combine them to compute predictions under specified dynamics and boundary conditions. A contribution to an amplitude need not correspond to a distinct accessible record."},
   {"type": "hypothesis",
    "title":
    "Quantum structure could extend across realities with different dynamics",
@@ -1345,7 +1371,7 @@
    "body":
    "Given a suitable preparation procedure and a way to recognize successful outcomes, amplitude amplification can provide a quadratic improvement over repeated independent sampling. It does not make exponentially rare histories free or supply the success criterion by itself."},
   {"type": "claim",
-   "title": "Free postselection would be extraordinarily powerful",
+   "title": "Quantum computation with free postselection has the power of PP",
    "sources":
    [{"url": "https://arxiv.org/abs/quant-ph/0412187",
      "title":
@@ -1360,7 +1386,7 @@
     {"value": "Useful limit, not a proposed physical resource",
      "type": "qualitative"}},
    "body":
-   "Postselection formalizes conditioning on a chosen measurement outcome, but treating arbitrary postselection as a free operation yields computational power beyond ordinary quantum computation. It is a boundary case, not an available history-search mechanism."},
+   "Free postselection lets a quantum computer condition on a chosen measurement outcome of nonzero probability at no cost. That model has the power of PP. PP contains ordinary bounded-error quantum computation (BQP), and the containment is widely believed to be strict. Whether it is strict remains open. Free postselection is an idealized resource for history search."},
   {"type": "objection",
    "title":
    "Representing many histories does not make rare-history search cheap",
@@ -2443,6 +2469,79 @@
    "body":
    "Wolpert studies self-simulation under explicit computability premises. A work estimate already assumes the history can be executed. Formalizing the encoding, evaluation and recursion assumptions remains open here."},
   {"type": "conclusion",
+   "title": "Identical local records can conceal different joint laws",
+   "proofs":
+   [{"summary":
+     "Give indistinguishable local records with perfectly distinguishable joint records",
+     "name": "Research.jointRecordComparison",
+     "kind": "counterexample"},
+    {"summary":
+     "Check the joint Z law, local X laws and phase-sensitive X parity for two Bell states",
+     "name": "Research.bellRecordLaws",
+     "kind": "synthesis"},
+    {"summary":
+     "Find the best uniform parity error after merging the two phase labels",
+     "name": "Research.phaseBlindParityError",
+     "kind": "extension"},
+    {"summary": "Characterize when a receiver can collect both records",
+     "name": "Research.jointRecordMeeting",
+     "kind": "extension"}],
+   "id": "joint-record-access",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "The parity calculation assumes ideal preparations and identical measurement bases in each test. The collection deadline assumes propagation on an integer line.",
+    "empiricalSupport":
+    "Bell experiments test stronger measurement-setting dependence; these proofs check the ideal record laws and a separate timing model.",
+    "confidence": "high"},
+   "body":
+   "Two labs can each see a fair bit while their joint X parity distinguishes two Bell phases. One prediction shared by both phases incurs at least one-half error on the parity event for one phase. On an integer line with simultaneous records and unit propagation speed, a collection point exists by time h exactly when the separation is at most 2h.",
+   "article": "when-two-labs-compare-notes"},
+  {"type": "conclusion",
+   "title": "CHSH bounds the fraction of classical trials needing joint access",
+   "sources":
+   [{"url": "https://www.nature.com/articles/nature15759",
+     "title":
+     "Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres"},
+    {"url": "https://arxiv.org/abs/1511.03189",
+     "title": "Strong Loophole-Free Test of Local Realism"}],
+   "proofs":
+   [{"summary": "Check the deterministic CHSH truth-table bound",
+     "name": "Research.chshLocalBound",
+     "kind": "restricted"},
+    {"summary": "Convert an excess CHSH score into a joint-access fraction",
+     "name": "Research.chshCoordinationBound",
+     "kind": "synthesis"}],
+   "id": "bell-coordination",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "Settings are independent of the shared classical state and of the mode. The bound is on the trial fraction within this architecture. A general resource bound would need a model of communication, time, or energy.",
+    "empiricalSupport":
+    "Hensen et al. recorded 196 wins in 245 trials and reported p ≤ 0.039 for the local model. Shalm et al. obtained an adjusted p-value as low as 2.3 × 10⁻⁷ in a later Bell test using photons, accounting for measured predictability in the settings. These tests constrain local response models under the Bell assumptions.",
+    "confidence": "high"},
+   "body":
+   "Local classical response tables can share instructions in advance. If each uses only its own setting, and settings are uniformly chosen independently of the instructions, they win at most three of four setting pairs on average. If a host chooses a joint-access mode independently of those settings, a joint-access fraction q permits a win rate of at most (3 + q) / 4.",
+   "article": "in-defense-of-simulating-with-quantum-mechanics"},
+  {"type": "conclusion",
+   "title":
+   "Joint tests constrain the law only as far as the instruments are calibrated",
+   "proofs":
+   [{"summary": "Compute contrast under independent readout errors",
+     "name": "Research.independentRecordContrast",
+     "kind": "abstraction"},
+    {"summary": "Translate the Fréchet bounds to exactly one error",
+     "name": "Research.recordErrorRange",
+     "kind": "abstraction"},
+    {"summary": "Find when uncalibrated dependence can erase the distinction",
+     "name": "Research.recordNoiseCanErase",
+     "kind": "extension"}],
+   "id": "joint-record-noise",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "With binary readout errors independent of the cards, the agreement contrast depends on the probability of exactly one error. Independent errors multiply their signed reliability factors. If each instrument errs at most half the time and the dependence is unknown, the contrast can vanish exactly when the two marginal error rates sum to at least one half.",
+   "article": "when-two-labs-compare-notes"},
+  {"type": "conclusion",
    "title": "The match rate among producers matters",
    "id": "matching-histories",
    "epistemics": {"status": "accepted", "confidence": "high"},
@@ -2456,10 +2555,94 @@
    "In an additive work budget the costs of the same continuations cancel, even when they differ. A budget that admits only checkpointing still leaves two counts of the past."},
   {"type": "conclusion",
    "title": "Local insensitivity characterizes separate deterministic updates",
+   "proofs":
+   [{"summary": "Factor a joint update into two local functions",
+     "name": "Research.islandFactorization",
+     "kind": "abstraction"},
+    {"summary": "Iterate both local functions for any finite time",
+     "name": "Research.islandEvolution",
+     "kind": "extension"}],
    "id": "island-factorization",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "On a full nonempty product of states, a deterministic step splits exactly when neither output changes under variation of the remote input. This extends to every finite horizon."},
+   "On a full nonempty product of states, a deterministic step splits exactly when neither output changes under variation of the remote input. This extends to every finite horizon.",
+   "article": "the-island-universe"},
+  {"type": "objection",
+   "title": "Correlated initial conditions can conceal coupling",
+   "proofs":
+   [{"summary": "Compare identity and swap on equal bits",
+     "name": "Research.diagonalBlindSpot",
+     "kind": "counterexample"},
+    {"summary":
+     "Find the first endpoint observation that distinguishes a stationary system from a relay",
+     "name": "Research.remotePulseComparison",
+     "kind": "synthesis"}],
+   "id": "correlated-islands",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "Identity and swap agree whenever both input bits agree. Only identity splits on the full input domain. Agreement on the observed input domain can conceal a coupling that a wider set of interventions would expose.",
+   "article": "the-island-universe"},
+  {"type": "hypothesis",
+   "title": "A host could prioritize conscious lives when scheduling a world",
+   "id": "reachable-world-scenery",
+   "epistemics":
+   {"status": "open",
+    "cruxes":
+    ["Can a host sustain the process that gives rise to a life, including the cost of preparing its initial state and carrying forward everything that can affect later decisions?"],
+    "confidence": "low"},
+   "body":
+   "An attended world could give priority to sustaining conscious points of view. The host must account for both chosen inquiries and events that reach inhabitants unbidden. An exact implementation must preserve the relevant physical behavior, joint records and consequences of later interventions, whether it evolves an earlier state, generates a consistent present or combines the two. The scheduling proposal leaves the measurement laws alone."},
+  {"type": "conclusion",
+   "title": "A third reading can bring every switch into the calculation",
+   "sources":
+   [{"url": "https://arxiv.org/pdf/1009.6126#page=2",
+     "title": "Monz et al., 14-qubit entanglement: creation and coherence",
+     "note":
+     "Experimental use of parity to probe coherence. The switches and the access calculation are our example."}],
+   "id": "third-reading",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "Fixed measurement basis, arbitrary settings, no cached parity or other information about them. This counts lookups for the specified records, not total simulation work.",
+    "confidence": "high"},
+   "body":
+   "In the ideal three-qubit GHZ example, any two recorded outputs are uniform together. The parity of all three equals the parity of the phase switches. Sampling a pair needs no switch lookups. Completing it exactly for every setting needs every switch if access is by individual classical reads alone."},
+  {"type": "conclusion",
+   "title": "A finite region can reproduce an exact local experiment",
+   "sources":
+   [{"url": "https://arxiv.org/pdf/0707.1454#page=9",
+     "title": "Evenbly and Vidal, Algorithms for entanglement renormalization",
+     "note":
+     "Exact cancellation outside a past causal cone in a particular network. The grid budget is our illustration."},
+    {"url": "https://arxiv.org/pdf/2106.11974#page=25",
+     "title": "Ciccarello et al., Quantum collision models",
+     "note":
+     "A separate model where independent incoming systems interact once and can be traced out."}],
+   "id": "local-circuit-budget",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "At most one gate per site per layer. All preparation and control obey the same locality rule. The numerical comparison checks work and live qubits only.",
+    "confidence": "high"},
+   "body":
+   "In a d-dimensional nearest-neighbor circuit starting from independent zeros, a box of side b + 2D suffices for all local interactions in a central block of side b through D layers. One slot per site per layer suffices. With r layers remaining after a gate, only gates touching the output cube of side b + 2r need be included. Summing those volumes gives a smaller reservation for the same experiment. Neither schedule gives a minimum cost or a price for a human life."},
+  {"type": "conclusion",
+   "title": "Repeated labels may be insufficient to resume a world",
+   "id": "checkpoint-sufficiency",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "A deterministic replay from labels exists exactly when equal labels have equal required outputs. For adaptive probes this means preserving the joint transcript of each allowed policy. A two-bit toy world shows how a checkpoint can fail once a policy can probe a hidden bit. Conversely, when every allowed action respects a projection, an observer with only projected readouts sees the same responses for the full and projected dynamics."},
+  {"type": "conclusion",
+   "title": "Feedback can reduce the number of probes a task needs",
+   "proofs":
+   [{"summary": "Separate adaptive and fixed probe budgets on a selector task",
+     "name": "Research.adaptiveSelectedBit",
+     "kind": "synthesis"}],
+   "id": "feedback-probe-budget",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "In a three-bit task, the first bit selects which other bit to return. Two individual reads suffice when the second depends on the first. Every fixed list of at most two reads leaves two inputs with the same readouts and different answers. This prices probes in a deterministic access model.",
+   "article": "in-defense-of-simulating-with-quantum-mechanics"},
   {"type": "hypothesis",
    "title": "A quantum simulator could vary fidelity across regions",
    "sources":
@@ -2608,6 +2791,17 @@
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
    "A bit introduced at the endpoint of a deterministic half-line with radius r can have at most nr + 1 distinct perfect one-site readers after n steps, even if each decoder differs."},
+  {"type": "conclusion",
+   "title": "More isolated regions can repeat the same trajectory",
+   "proofs":
+   [{"summary": "Combine finite recurrence and island evolution",
+     "name": "Research.spatialDiversityLimit",
+     "kind": "synthesis"}],
+   "id": "spatial-seed-limit",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "Under one deterministic isolated dynamics, two equal complete local seeds agree forever, even with different remote environments. Counting sites can overstate experimental diversity.",
+   "article": "the-island-universe"},
   {"type": "conclusion",
    "title": "A concurrent capacity bound can coexist with unbounded total work",
    "proofs":
@@ -3572,16 +3766,6 @@
    "to": "bostrom-not-proof",
    "id": "reference-supports-not-proof",
    "from": "reference-class"},
-  {"type": "alternative-to",
-   "to": "alignment-hypothesis",
-   "id": "history-search-alternative-alignment",
-   "from": "worlds-as-history-search"},
-  {"type": "alternative-to",
-   "to": "research-simulation",
-   "note":
-   "History search is more specific than generic research but need not develop or evaluate the inhabitants.",
-   "id": "history-search-alternative-research",
-   "from": "worlds-as-history-search"},
   {"type": "explains",
    "to": "layers-of-possibility",
    "id": "structure-raises-realization",
@@ -3590,6 +3774,10 @@
    "to": "quantum-architecture-conjecture",
    "id": "reconstruction-frames-conjecture",
    "from": "quantum-reconstruction"},
+  {"type": "explains",
+   "to": "reachable-world-scenery",
+   "id": "interventions-constrain-deferral",
+   "from": "intervention-memory"},
   {"type": "explains",
    "to": "world-reproduction",
    "id": "cosmogenesis-illustrates-reproduction",
@@ -3703,6 +3891,34 @@
    "id":
    "self-simulation-prerequisites-explains-description-execution-distinction",
    "from": "self-simulation-prerequisites"},
+  {"type": "explains",
+   "to": "joint-record-access",
+   "note":
+   "Arrival of both records is a geometric condition. Recovery of the law also depends on the error process.",
+   "id": "joint-record-noise-qualifies-joint-access",
+   "from": "joint-record-noise"},
+  {"type": "explains",
+   "to": "correlated-islands",
+   "id": "joint-records-explain-correlated-islands",
+   "from": "joint-record-access"},
+  {"type": "explains",
+   "to": "uneven-quantum-fidelity",
+   "note":
+   "A model matching each local observation can fail a joint comparison once the records can meet.",
+   "id": "joint-records-constrain-uneven-fidelity",
+   "from": "joint-record-access"},
+  {"type": "explains",
+   "to": "uneven-quantum-fidelity",
+   "note":
+   "Saving local response tables and a shared classical seed cannot by itself reproduce the full CHSH law.",
+   "id": "bell-coordination-informs-uneven-fidelity",
+   "from": "bell-coordination"},
+  {"type": "explains",
+   "to": "checkpoint-sufficiency",
+   "note":
+   "A checkpoint sufficient for individual output laws may omit correlations needed by a joint readout.",
+   "id": "joint-records-inform-checkpoint-sufficiency",
+   "from": "joint-record-access"},
   {"type": "depends-on",
    "to": "patched-fractions",
    "id": "matching-histories-depends-on-patched-fractions",
@@ -3728,6 +3944,50 @@
    "id": "island-factorization-explains-description-execution-distinction",
    "from": "island-factorization"},
   {"type": "explains",
+   "to": "island-factorization",
+   "id": "correlated-islands-explains-island-factorization",
+   "from": "correlated-islands"},
+  {"type": "depends-on",
+   "to": "alternative-futures",
+   "id": "checkpoint-sufficiency-depends-on-alternative-futures",
+   "from": "checkpoint-sufficiency"},
+  {"type": "explains",
+   "to": "checkpoint-savings",
+   "id": "checkpoint-sufficiency-explains-checkpoint-savings",
+   "from": "checkpoint-sufficiency"},
+  {"type": "depends-on",
+   "to": "checkpoint-sufficiency",
+   "note":
+   "Each local output factors through that island's input by the shared label criterion.",
+   "id": "island-factorization-depends-on-checkpoint-sufficiency",
+   "from": "island-factorization"},
+  {"type": "explains",
+   "to": "third-reading",
+   "id": "joint-access-explains-third-reading",
+   "from": "joint-record-access"},
+  {"type": "explains",
+   "to": "reachable-world-scenery",
+   "note":
+   "An exact saving for a restricted set of readings can disappear when an alarm uses the joint result.",
+   "id": "third-reading-explains-deferred-work",
+   "from": "third-reading"},
+  {"type": "explains",
+   "to": "local-circuit-budget",
+   "note":
+   "The checked deterministic example illustrates locality. The quantum circuit calculation is separate.",
+   "id": "cone-explains-local-circuit-budget",
+   "from": "record-cone"},
+  {"type": "explains",
+   "to": "reachable-world-scenery",
+   "id": "local-circuit-budget-explains-deferred-work",
+   "from": "local-circuit-budget"},
+  {"type": "explains",
+   "to": "reachable-world-scenery",
+   "note":
+   "The deterministic checkpoint example illustrates a constraint on deferred computation. A new observation can require information an earlier description omitted.",
+   "id": "checkpoint-sufficiency-explains-reachable-world-scenery",
+   "from": "checkpoint-sufficiency"},
+  {"type": "explains",
    "to": "uneven-quantum-fidelity",
    "note":
    "The deterministic causal cone illustrates the finite-horizon argument. The quantum results have their own hypotheses.",
@@ -3739,6 +3999,18 @@
    "An approximation that drops phase may fail when later recombination is available.",
    "id": "phase-memory-explains-uneven-quantum-fidelity",
    "from": "phase-memory"},
+  {"type": "explains",
+   "to": "uneven-quantum-fidelity",
+   "note":
+   "A coarse description must retain what the specified later observations need.",
+   "id": "checkpoint-sufficiency-explains-uneven-quantum-fidelity",
+   "from": "checkpoint-sufficiency"},
+  {"type": "explains",
+   "to": "uneven-quantum-fidelity",
+   "note":
+   "A policy can target the next probe using a record, so the simulator's workload depends on the intervention schedule.",
+   "id": "feedback-probes-inform-uneven-fidelity",
+   "from": "feedback-probe-budget"},
   {"type": "explains",
    "to": "description-execution-distinction",
    "id": "uneven-quantum-fidelity-explains-description-execution-distinction",
@@ -3773,6 +4045,18 @@
    "to": "fragment-records",
    "id": "record-cone-explains-fragment-records",
    "from": "record-cone"},
+  {"type": "depends-on",
+   "to": "island-factorization",
+   "id": "spatial-seed-limit-depends-on-island-factorization",
+   "from": "spatial-seed-limit"},
+  {"type": "depends-on",
+   "to": "repeating-pasts",
+   "id": "spatial-seed-limit-depends-on-repeating-pasts",
+   "from": "spatial-seed-limit"},
+  {"type": "explains",
+   "to": "historical-substitution",
+   "id": "spatial-seed-limit-explains-historical-substitution",
+   "from": "spatial-seed-limit"},
   {"type": "explains",
    "to": "historical-substitution",
    "id": "emergent-branches-explains-historical-substitution",

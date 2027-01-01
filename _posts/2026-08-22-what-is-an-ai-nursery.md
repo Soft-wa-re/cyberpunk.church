@@ -3,7 +3,7 @@ layout: post
 title: "What Is an AI Nursery?"
 date: "2026-08-22"
 section: "Why would anyone make us?"
-order: 15
+order: 6
 argument_graph: epistemic-map
 argument_graph_view: what-is-an-ai-nursery
 tags:
