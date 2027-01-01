@@ -1,0 +1,51 @@
+serve.sh
+  s_4c414fbab68540::t_c3cf6098bdbec2 19-20
+Research/Map.lean
+  s_4c414fbab68540::t_0f6c592058b2d4 12,16,21,26,30,35,42,46,50,54,58,63,67,71,78,82,87,96,100,105,109,114,118,123,127,131,135,140,144,148,152,164,168,173,179,184,189,200,210,214,242,246,253,258,263,273,278,285,298,302,307,312,320,328,344,352,360,368,385,389,393,397,401,405,410,414,425,438,450,462,467,471,476,486,490,494,499,503,507,511,515,519,523,535,539,543,547,551,555
+  s_4c414fbab68540::t_77bd38d4fa5cc3 86,91,480,1155-1156,1159-1162
+how-would-we-keep-score.md
+  s_4c414fbab68540::t_29647833ec3c36 94
+  s_4c414fbab68540::t_23de073b294e51 95
+  s_4c414fbab68540::t_72854e46d6e270 9,11-13,15,19,97,101-105,119
+  s_4c414fbab68540::t_addb9dc839f946 14,16,39,70,72-76,80-82,84,92,113-114,116-118,120,127
+  s_4c414fbab68540::t_597b9895f1f1d0 17-18,25-31,45-47,55-61,63,65-68,85-86,88-91,93,96,106-109,115,121-123
+.github/workflows/verify.yml
+  s_4c414fbab68540::t_a17b5023e08c9d 6,36-38,40,45-48,51-71,73-75
+  s_4c414fbab68540::t_a1d0d4a72cbac3 72
+  s_4c414fbab68540::t_f101f2bf452fb1 49-50
+Research/Literature.lean
+  s_4c414fbab68540::t_0f6c592058b2d4 129,132,135,138,254
+_javascript/argument-graph.js
+  s_4c414fbab68540::t_393f027a5fb495 65,79,103,114,122-123,259,331,536-539
+Research/Model.lean
+  s_4c414fbab68540::t_0f6c592058b2d4 70,89,140-144,158-159
+test/Graph.lean
+  s_4c414fbab68540::t_3ea9b77b4bb2da 57-58
+  s_4c414fbab68540::t_0f6c592058b2d4 7,9-10,28-29,39,48
+_posts/2026-08-19-simulation-is-a-relationship.md
+  s_4c414fbab68540::t_77bd38d4fa5cc3 56,58,62
+README.md
+  s_4c414fbab68540::t_77bd38d4fa5cc3 25,35-36,39,48
+Research/Cosmology.lean
+  s_4c414fbab68540::t_0f6c592058b2d4 19,78,90,116,139,142,166,185,189,196,222
+Research/InterstellarCompetition.lean
+  s_4c414fbab68540::t_0f6c592058b2d4 204,208,236
+_includes/head-custom-google-analytics.html
+  s_4c414fbab68540::t_f101f2bf452fb1 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f31da9a0f48d44f571e08651a8c9e55f8c76fb0d",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
