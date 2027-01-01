@@ -4,6 +4,7 @@ import Research.Identifiability
 import Research.RecordNoise
 import Research.Endpoint
 import Research.EndpointSampling
+import Research.ReportSelection
 import Research.VisibleReset
 import Research.PeriodicCensus
 import Research.SolarCompute
@@ -31,6 +32,13 @@ def nodes : List Node := [
     proofs? := some [
       ⟨``Research.checkpointAgainstNative, .extension, "Find the strict break-even condition against independent physical trials"⟩,
       ⟨``Research.nativeCheckpointExample, .extension, "Check the switch from native trials to a reusable virtual setup"⟩] },
+  { id := "report-selection-overlap", type := .conclusion, article? := some "which-reports-reach-the-observer",
+    title := "The overlap of two report laws bounds how much selection can conceal",
+    body := "With a common positive filter, the selected laws agree exactly when their original weights are proportional on the surviving categories. With different deletion-only filters and equal retention, the most mass they can retain in common is the sum of the smaller weights per category. For report laws split 90/10 and 10/90, the overlap is 20%. Even with unequal retention, the smaller archive cannot exceed that overlap if the two archives have the same proportions.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.commonReportSelection, .extension, "Characterize equality after a shared positive report filter"⟩,
+      ⟨``Research.commonReportMass, .abstraction, "Find the largest common mass that deletion can leave"⟩] },
   { id := "periodic-observer-census", type := .conclusion, article? := some "where-does-erased-information-go",
     title := "An equal-step census of a finite reversible world has a stable cycle average",
     body := "A bounded state-based readout repeats after a period no longer than the finite complete state space. With one sampling ticket per step, the discrepancy between the accumulated matching weight and the cycle mean times the elapsed step count is at most the number of steps in the partial cycle. This regularizes a time census under the specified measure.",
@@ -287,6 +295,13 @@ def edges : List Edge := [
     «from» := "independent-record-capacity", to := "represented-positions", type := .explains },
   { id := "independent-records-use-checkpoint-sufficiency",
     «from» := "independent-record-capacity", to := "checkpoint-sufficiency", type := .«depends-on» },
+  { id := "independent-records-inform-replay-yield",
+    «from» := "independent-record-capacity", to := "replay-yield-ceiling", type := .explains,
+    note? := some "A capacity bound could constrain eligible replay only with additional assumptions about record independence and lifetime work." },
+  { id := "report-overlap-qualifies-joint-records",
+    «from» := "report-selection-overlap", to := "joint-record-access", type := .explains },
+  { id := "report-overlap-relates-to-evidence-threshold",
+    «from» := "report-selection-overlap", to := "evidence-threshold", type := .explains },
   { id := "endpoint-cost-depends-on-endpoint-weights",
     «from» := "endpoint-sampling-cost", to := "endpoint-weights", type := .«depends-on» },
   { id := "endpoint-cost-constrains-history-search",
@@ -417,6 +432,9 @@ def views : List View := [
     nodes := ["visible-reset-memory", "finite-recurrence-arrow", "periodic-observer-census",
       "observer-history-measure", "independent-record-capacity", "endpoint-weights",
       "uneven-quantum-fidelity", "checkpoint-sufficiency"] },
+  { id := "which-reports-reach-the-observer", title := "Which Reports Reach the Observer?",
+    description := "How report selection can conceal differences in physical predictions.",
+    nodes := ["report-selection-overlap", "joint-record-access", "joint-record-noise", "evidence-threshold"] },
   { id := "can-you-simulate-a-world-backward", title := "Can You Simulate a World Backward?",
     description := "Reversible trajectories, endpoint selection, and the weights needed to recover a reference ensemble.",
     nodes := ["endpoint-weights", "endpoint-sampling-cost", "checkpoint-sufficiency", "worlds-as-history-search",
@@ -446,7 +464,9 @@ def views : List View := [
       "description-execution-distinction"] },
   { id := "can-observer-measure-survive-optimization", title := "Can Observer Measure Survive Optimization?",
     description := "Which assumptions conflict, and what would an additional input buy us?",
-    nodes := ["branching-conflict", "sharing-premise", "future-premise", "independent-record-capacity", "checkpoint-sufficiency", "represented-positions", "prefix-refinement", "two-class-replication", "past-counts", "observer-history-measure", "measure-rule-unsettled", "branch-allocation"] },
+    nodes := ["branching-conflict", "sharing-premise", "future-premise",
+      "independent-record-capacity", "checkpoint-sufficiency", "replay-yield-ceiling", "represented-positions", "prefix-refinement", "two-class-replication", "past-counts",
+      "observer-history-measure", "measure-rule-unsettled", "branch-allocation"] },
   { id := "the-island-universe", title := "The Island Universe",
     description := "What a host prioritizing conscious lives must preserve across executed, generated and hybrid histories.",
     nodes := ["reachable-world-scenery", "intervention-memory", "third-reading", "local-circuit-budget", "baxter-planetarium", "uneven-quantum-fidelity", "island-factorization", "correlated-islands", "checkpoint-sufficiency", "description-execution-distinction",
