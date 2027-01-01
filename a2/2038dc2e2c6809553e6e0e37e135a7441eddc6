@@ -1,0 +1,63 @@
+Research/AdaptiveCheckpoint.lean
+  s_4c414fbab68540::t_98ffa35dc9bbb0 1-127
+Research/ArchitectureOfManyWorldsOutline.md
+  s_4c414fbab68540::t_a93dca65c1a161 1-10
+Research/BranchingUniverse.lean
+  s_4c414fbab68540::t_a686da96345dca 119-123,156-161
+Research/BranchingUniverse.md
+  s_4c414fbab68540::t_846c7557f78dea 1-83
+Research/ChoosingQuantumHistories.md
+  s_4c414fbab68540::t_5b4f6c6ac09172 1-11
+Research/Cosmology.lean
+  s_4c414fbab68540::t_4b0f161d558634 2-4,9-41,50,53-89,91-97,113-126,139-160,167-172,178-181,184-185,194-196
+Research/EverettianSimulation.md
+  s_4c414fbab68540::t_b4a3737e505fef 1-115
+Research/Identifiability.lean
+  s_4c414fbab68540::t_656d827179cba7 1-109
+Research/Identifiability.md
+  s_4c414fbab68540::t_1238acce023d22 1-89
+Research/IslandUniverseOutline.md
+  s_4c414fbab68540::t_c20e4fe057de76 1-9
+Research/Literature.lean
+  s_4c414fbab68540::t_61f4b8a60c06d9 294
+Research/Map.lean
+  s_4c414fbab68540::t_99483c5535643c 218,223,232,238-239,241-246,248-253,255,257-259,265,272,278,283,291,299,307-315,321,1057
+Research/README.md
+  s_4c414fbab68540::t_0afcf2ccafe3fe 7-16
+Research/RecordNoise.lean
+  s_4c414fbab68540::t_a6a4abffeae0a9 1-47
+_data/library.json
+  s_4c414fbab68540::t_cedbe9a5e2ad57 3-23,238,1132,1218,1693-1832,1966-1975
+_posts/2026-08-25-is-our-world-nursery-shaped.md
+  s_4c414fbab68540::t_3a603f6c2824b9 45
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_4c414fbab68540::t_ea8dd64de4ac18 1-97
+_posts/2026-12-23-the-architecture-of-many-worlds.md
+  s_4c414fbab68540::t_186d998df0a411 1-108
+_posts/2026-12-23-the-island-universe.md
+  s_4c414fbab68540::t_4caa16ee2e7f3a 1-79
+_posts/2026-12-23-when-two-labs-compare-notes.md
+  s_4c414fbab68540::t_1bb51fcc7ba2c4 1-27
+_research/baxter-2001.md
+  s_4c414fbab68540::t_97f510c9ec5139 5
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_88bbb5821df8ad 312-323,326-329,333-334,337,361-364,371-375,387,1258,1272,1284,1374,1389,2471-2543,2558-2564,2568-2645,2794-2804,3777-3780,3894-3921,3946-3989,4002-4013,4048-4059
+index.html
+  s_4c414fbab68540::t_065660bf14b66e 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a22038dc2e2c6809553e6e0e37e135a7441eddc6",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
