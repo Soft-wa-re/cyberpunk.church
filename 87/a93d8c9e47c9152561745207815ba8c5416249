@@ -1,0 +1,37 @@
+Research/BranchingUniverse.lean
+  s_8c6eee44836236::t_82f1ed6fee770f 2,119-127,136-138
+Research/CumulativeBudget.lean
+  s_8c6eee44836236::t_d267d2c90897aa 1-110
+Research/Map.lean
+  s_8c6eee44836236::t_3ef621238c6a30 102-107,114,119,126,131,138,144,151,157,164,169,175,180-189,191,197-198,200,202-203,205-208,460-461,591,593,595-597,602,607,612,617-620,622,634-638,712,717-718,985-986,1051,1053-1067
+Research/README.md
+  s_8c6eee44836236::t_6ea6e05dbeda73 53-60,67-68,71-72
+Research/ReproductionBudget.lean
+  s_8c6eee44836236::t_3b85ff56d5c32b 1-64
+_data/library.json
+  s_8c6eee44836236::t_0ace5879e5605f 2-9,1802-1841
+_posts/2026-08-15-are-you-living-in-a-computer-simulation.md
+  s_8c6eee44836236::t_9c973e10a9d931 11,13,15,17,19-20,23,25,27,29,31,33-34,36,40,42,44,46,51
+_posts/2026-08-20-when-worlds-make-worlds.md
+  s_8c6eee44836236::t_cb18d186890884 14,16,18,20,22,24,26,28,30-32,34,36,38,40,42,44,46,48,50,52,54,56,58
+_posts/2026-08-21-the-differential-multiplicity-principle.md
+  s_8c6eee44836236::t_24876c4e378822 15,17,19,21,23,25,27,29,31,33
+assets/argument-graphs/epistemic-map.json
+  s_8c6eee44836236::t_c7de8822d86301 64-66,72,74,77,85,96,368,1003-1008,1132,1137-1138,1140-1142,1146,1164,1168-1172,1181,1695,1945-1948,1952,1978,1982,2619-2641,2893-2910,3055,3067-3070,3549,3551-3552,3734-3739
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "87a93d8c9e47c9152561745207815ba8c5416249",
+  "prompts": {},
+  "sessions": {
+    "s_8c6eee44836236": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2cbda-1699-73c0-ac64-02b2aa1216a6",
+        "model": "unknown"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
