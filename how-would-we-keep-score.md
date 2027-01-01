@@ -6,72 +6,97 @@ argument_graph: epistemic-map
 argument_graph_view: how-would-we-keep-score
 ---
 
-Mara draws a vial from the last tray and slips it into the reader. The result comes back just above the cutoff. She writes it down and reaches for a fresh sample.
+Eventually every discussion of simulation theory reaches a number.
 
-Centuries later, a research team reconstructs the experiment in a computer. They run it a million times. In every run, Mara sees the same reading and reaches for another vial.
+Ten percent. Fifty percent. Ninety-nine point nine.
 
-The team agrees on how many runs are in the log. How many scientists saw the reading?
+The number arrives long before its units.
 
-Suppose we know the computer can sustain a conscious scientist and each run gives her a separate experience. We have a million new witnesses to the result. Would that make you any more likely to think you live in a simulation? It would matter whether anyone was likely to make so many runs, and whether the people in them had evidence like yours. That reading is a good reason for Mara to reach for another vial. It gives her little reason to think she was made.
+Suppose a civilization runs a single history up to midnight and then tries a million different ways of spending tomorrow. How many times did each of us live through yesterday if that’s how our world works?
 
-Eventually every discussion of simulation theory reaches a number. Ten percent. Fifty percent. Ninety-nine point nine.
+If we count complete histories, yesterday appears a million times. If we count how often the civilization had to calculate yesterday, the answer is once. The very shortcut that might put a million tomorrows within reach calls a million yesterdays into question.
 
-The number arrives long before its units. I would like to know where in the calculation we decided how many people saw the reading.
+We have two questions we’d like to answer.
+
+**How little of a reality does it take to sustain one conscious point of view?**
+
+**How much reality could intelligence bring into existence?**
+
+The closer we get to answering the first, the more interesting the second becomes. If we can work out what can safely be left uncalculated, we can ask how many lives a civilization could sustain with the resources of a solar system. If some of those lives belong to people who can make worlds of their own, how much of all conscious experience might eventually owe its existence to intelligence?
+
+We could find out tomorrow that nobody made us and still have the whole of that future to investigate.
+
+## Where does the multiplication happen?
+
+In [Simulation Is a Relationship]({{ '/simulation-is-a-relationship/' | relative_url }}) we distinguished Many Maths, Many Physics, Many Worlds and Many Agents. There are opportunities for multiplication all the way through. A mathematical structure may admit several physical interpretations. One set of laws may allow many histories. A single history can contain billions of people.
+
+Then the people get hold of the mathematics.
+
+If the right mathematical relationships already suffice for experience, what does executing them add? If a physical process is required, could one such process start a universe that goes on evolving independently? A civilization that had to supply the energy for every subsequent moment of that universe would face a very different limit on how many it could make.
+
+Now take the hypothesis that we live in one of the worlds somebody made. Even a census of every such world would leave us asking who lived in them, how much weight to give their experiences and how often they’d see what we see compared with inhabitants of worlds nobody made.
+
+The first useful calculation is therefore not the probability that the hypothesis is true.
+
+It is a map of what would have to be true first.
 
 ## Mathematics as an experimental laboratory
 
-We cannot leave the universe to inspect its construction. We can put inhabitants in a mathematical world, specify what they can prepare and read, then ask whether two candidate laws would ever give them different answers.
+We can’t step outside our universe to inspect the machinery. We can give a mathematical world laws, give its inhabitants instruments and see how much of the machinery they could ever discover.
 
-Give one of the inhabitants the job of finding out whether a signal can travel along a line of bits. She can watch the left end. She has two proposals to consider. One law leaves every bit alone. The other moves the whole pattern one place to the left at each tick.
+Take a line of bits. Under one law every bit stays put. Under another the whole pattern moves one place to the left at each tick. Let the inhabitants record what arrives at the left end for a billion years. If the line starts out full of zeros, the two laws give them identical archives.
 
-She has a billion years of records. Every entry is a zero.
+Now let them set a single bit a hundred places away to one. Under the second law it arrives a hundred ticks later. Under the first it never arrives.
 
-If the line started out entirely full of zeros, she could have saved herself the billion years. Now let her set a single bit a hundred places away to one. Under the second law she sees it arrive a hundred ticks later. Under the first it never arrives.
+A billion years of observation did less to settle the question than the ability to change one bit.
 
-Whether she **can make that preparation** is part of the physics of the question.
+We can turn the experiment around. How much of the line does a computer have to keep? For the original experiment a program that always prints zero will do. Give the inhabitants the freedom to send a message of their choosing and the program has to deliver that message at the right time under the second law. It might still get away with keeping a schedule of arrivals. Does it ever have to calculate the intervening journey?
 
-There are several kinds of result here.
+[Quantum mechanics gives us a much more demanding version of that question.]({{ '/the-architecture-of-many-worlds/' | relative_url }}) Could we calculate one observation now and defer the second until someone chooses what to measure, yet still get the right correlations when the records meet? What information has to survive in the meantime for every choice of measurement still open to us?
 
-- A **proof** can cover every allowed distance and time, or every experiment in a precisely specified class.
-- A **computational experiment** can find a pulse or counterexample we overlooked. Agreement on the histories we sampled leaves the others open.
-- **Physical evidence** comes from what our instruments actually record and the conditions under which they record it.
-- **Philosophical reasoning** asks what would make the inhabitants of the model subjects of experience in the first place.
-- A **conjecture** might identify our own world with one candidate. An observation favors it over a particular rival when the conjecture gives that observation a higher likelihood under the same observation protocol. Another rival may predict it just as well.
+A computational experiment can catch a proposed shortcut giving the wrong answer. A proof can rule out a whole family of shortcuts, or establish that one works for every experiment the inhabitants can perform. Our instruments tell us which correlations a model of *our* world has to reproduce. Whether reproducing them gives anybody an experience takes a further philosophical argument.
 
-### The string theory problem
+We’ve already run into a difficulty with yesterday. Suppose we want sharing the calculation to leave yesterday’s weight alone. We also want a decision to add another future to leave yesterday alone. Then two independent runs serving two futures count the same as one run serving two futures, which counts the same as one run serving one future.
 
-There are two quite different ways to run out of experiments. In string theory, different choices for how extra dimensions are compactified can lead to different low-energy physics. Showing that one construction can accommodate a measured feature leaves the problem of why that construction should be realized. [Douglas and Kachru](https://arxiv.org/abs/hep-th/0610102) discuss the search for predictions across these possibilities. An observation beyond current experimental reach could still discriminate in principle.
+[For a rule that knows only the number of runs and futures]({{ '/can-observer-measure-survive-optimization/' | relative_url }}), we’ve just ruled out giving two independent copies more weight than one. If we want the extra weight, which intuition are we prepared to give up? Or what else about the two copies makes them distinct?
 
-Now imagine trying to measure the circumference of a circular dimension with a string. The string can travel around the circle. It can also wrap around it. On a larger circle the allowed momenta are more closely spaced, while a string wound once around it has to stretch farther.
+That’s progress. We know precisely where three appealing answers to three different questions get us into trouble.
 
-In the circle example of [T-duality](https://arxiv.org/pdf/0908.0333#page=212), we can invert the radius in string units and exchange the roles of momentum and winding. The spectrum of energies comes out the same. What one description calls a measurement of a large radius has a translation in the other. Before counting two possible worlds, ask what would distinguish them after translating the observables too.
+### How many universes did we just count?
 
-Our problem resembles the first when we choose a creator’s resources, motives and sampling policy after seeing the world. It resembles the second when every experiment available to inhabitants has the same law in two descriptions. Even then, agreement for those inhabitants alone need not make the external processes identical. They could differ in who else exists.
+In string theory, different ways of curling up extra dimensions can lead to different low-energy physics. Several candidates might agree with everything we can measure today and disagree about an experiment we don’t yet know how to perform. [Douglas and Kachru](https://arxiv.org/abs/hep-th/0610102) discuss the difficulty of extracting predictions from so many possibilities.
 
-A mathematical investigation earns its place if it finds the distinguishing experiment, proves why no permitted experiment works, or identifies the extra premise needed to decide. None of these results requires us to pretend we have performed an experiment outside our universe.
+There’s a second reason two candidates might be hard to tell apart.
 
-## How to record an update
+A string can travel around a circular dimension. It can also wrap around it. On a larger circle the allowed momenta are more closely spaced, while a string wound once around it has to stretch farther. In the circle example of [T-duality](https://arxiv.org/pdf/0908.0333#page=212), invert the radius in string units and exchange momentum and winding. The spectrum of energies comes out the same. Even the measurements have a translation from one description to the other.
 
-Suppose a developer announces that an AI system has failed a safety evaluation.
+In the first case we might need a better experiment. In the second we may have written down the same physics twice. Count both descriptions as inhabited universes and we risk duplicating everybody in them with a change of vocabulary.
 
-What happened to it?
+Now run the same program on two computers. The inhabitants might have no experiment that tells them which machine they’re on. Does that entitle us to count the two executions as one experience?
 
-Perhaps the developer had planned to let the system spend money on behalf of its users. The following morning we find that it can still recommend a purchase, but somebody has to approve it. Did the test make the difference? We would like to see the release plan as it stood the day before the results came in.
+## How much experience?
 
-We can do a little better next time. Suppose the developer publishes the threshold for the next release in advance. We write down what access we expect the system to get if it falls short. A second failure followed by unrestricted purchasing would give us a reason to doubt how much the test governs access. If the release is cancelled for lack of money, we may learn very little about it either way.
+Could artificial minds eventually account for most of the time spent conscious? We can work out what it would take even while we disagree about whether any exist today.
 
-What would we want to find in our notebook a year later?
+For a comparison of time spent conscious, one proposed contribution to **expected observer-time** is
 
-1. **What we saw.** Keep the announcement, the dated release plan and a record of what users could actually do. Give a source for each.
-2. **What we thought explained it.** Which decision did the test influence? What else could have produced the same restriction?
-3. **What we expected next.** Date the prediction. Include outcomes that would strengthen the case, weaken it or leave it where it was. Keep a failed prediction alongside the result and any revision.
-4. **How far we moved.** Sometimes we can say only which account expected the observation more. If we give a number, record the prior, the likelihoods and how we came to select this case.
+`active duration × consciousness probability × relative experience rate × reference-class weight`
 
-The [argument map](#argument-map?node=evidence-ledger){:.mapped-claim} keeps claims, sources, proofs, and objections together. A proof gives the result under stated premises. An edge can mark a dependency or explain how one claim bears on another. Calculating an update across several links takes a probability model that specifies their dependencies and accounts for shared evidence. For example, a [checkpoint that makes replay cheaper]({{ '/the-price-of-another-world/' | relative_url }}) tells us about construction. To infer anything about our origin, we still need an account of who runs replays, who lives in them, and which observations they make.
+The rate asks how much experience a process would have per hour *if conscious*. The last factor says whose experiences we include and how much weight we give them. We may have no defensible common clock for minds as different as ours and theirs. Keep the raw counts of people, animals, active processes, messages, tokens and computation separate so we can [try different answers]({{ '/what-receives-measure/' | relative_url }}).
+
+Give a million identical runs an hour apiece. Suppose each conscious run would count for one human hour and we put the chance that this kind of machine is conscious at one in a thousand. That gives us a thousand hours in expectation. If the only uncertainty is whether this design supports consciousness, the machines actually contribute a million hours or none.
+
+Now ask how far we have to turn down our estimate of machine consciousness before natural processes account for most of the expected observer-time. If the artificial share wins only above ninety percent, nearly everything hangs on our theory of consciousness. If it wins even at one chance in a million, the scale of artificial activity is doing extraordinary work. If including insects reverses the answer, we’ve found another disagreement worth having.
+
+Two researchers ninety percentage points apart on the simulation question might agree down to the last joule on [the cost of a replay]({{ '/the-price-of-another-world/' | relative_url }}). The [argument map](#argument-map?node=evidence-ledger){:.mapped-claim} should let them find the first place their calculations part company. Perhaps one counts yesterday once for every future and the other counts it once. No improvement in the energy estimate will settle that.
 
 ## Would anybody build an Alignment Nursery?
 
-An [AI Nursery]({{ '/what-is-an-ai-nursery/' | relative_url }}) in our own world would require engineered subjects, a setting chosen for them, and experience that actually contributes to their development. The strict Alignment Nursery adds a consequence. Later access depends on what the evaluation finds. We can assess whether that gate would work before asking whether anyone put one here.
+We’re in an unusual position with [one proposed account of our origins]({{ '/what-is-an-ai-nursery/' | relative_url }}). We’re starting to make some of the decisions we’ve attributed to our makers.
+
+Suppose the minds are the product. Could the world in which a mind grows up also be the best place to find out whether to trust it with greater freedom? In an Alignment Nursery, what happens there helps decide what the mind gets to do next.
+
+Developers already report using tests that resemble deployment and tying safeguards to capabilities.[^preparedness][^deployment-simulation] We can watch how those practices fare. Experience in an environment might make an agent much better at its job while leaving us wondering whether anybody experienced the training.
 
 | Claim | What would strengthen the case | What would weaken the case |
 | --- | --- | --- |
@@ -83,44 +108,30 @@ An [AI Nursery]({{ '/what-is-an-ai-nursery/' | relative_url }}) in our own world
 | Hidden information | Blinding specific information improves predictions of safety-relevant behavior | Awareness matters little, or narrower forms of blinding suffice |
 | [Gated deployment](#argument-map?node=deployment-gating){:.mapped-claim} | An adequate safety case materially changes access or autonomy | Access expands despite safety failures |
 
-Developer reports document deployment-like tests and rules that tie safeguards to capabilities.[^preparedness][^deployment-simulation] The release plan and the purchasing restriction would help us fill in the last row. We could still have no idea how to fill in the first. Varied training can show that experience helps an agent learn while leaving open whether anybody experienced the training.
+Take the last row. Before the next release, record the promised access, the published safety threshold and what we expect to be withheld if the system fails. Then check what users can actually do. Unrestricted access after a serious failure would count against the gate. Cancellation for lack of funding might tell us very little.
 
-## Are we living in one?
+Keep the dated prediction beside the outcome, its sources, competing explanations and any revision. A failed prediction is particularly worth keeping. Over several releases we can compare changes in autonomy, time and money spent on evaluation, how readily systems recognize tests and which failures still turn up in use.
 
-Suppose we managed to fill in all seven rows in favor of building a Nursery. We might even have built one. What would we expect to find here tomorrow morning that we would have been less likely to find if we lived in an ancestor replay?
+Even if we built a working Nursery, we’d have two more questions about [our own world]({{ '/is-our-world-nursery-shaped/' | relative_url }}).
 
 | Claim | What would strengthen the case | What would weaken the case |
 | --- | --- | --- |
 | Artificial inhabitants here | A specified feature of our experience is more likely if our minds were engineered | The feature is more likely if our minds arose without engineering |
 | Nursery purpose here | An observation favors a world chosen for development over a replay, a forecast, or a world with no maker | A specified Nursery prediction fails where a rival expected the observed result |
 
-Mara might learn to check a borderline reading in any of those worlds. The team running a replay might be glad to see her double-check. What would tell us that they chose the experiment **so that** she would learn? [Is Our World Nursery-Shaped?]({{ '/is-our-world-nursery-shaped/' | relative_url }})
+An ancestor replay could reproduce our entire history of AI safety research. To favor the conjecture that the point of that history was to educate *us*, we need some feature of it that a Nursery would make more likely than a replay would. If both predict the same rate of success, a successful safety test leaves the odds between them unchanged.
 
-## Keep the units attached
+That’s why probabilities don’t travel automatically along the arrows in the map. One release decision may bear on several claims. Counting it afresh at every step would let a single observation do the work of several independent ones. Sometimes we can defend the direction of a change. To say how far to move we need starting odds, how likely the evidence was under each account and how it came to our attention.
 
-Come back to the million replays. Give the original experience of seeing the reading a weight of one. Suppose each conscious replay adds another experience of equal weight. How confident would we have to be that Mara experiences the reading in the replays for them to outweigh the original in expectation?
+## What would count as progress?
 
-At one chance in a million we get a tie. At one chance in a thousand we get a thousand such experiences in expectation.
+There’s a difference between discovering how to sustain a conscious life at a thousandth of the cost we thought necessary and discovering how to include the same life in a thousand histories. Either could be a spectacular engineering achievement. Only the first tells us we’ve lowered the price of a life.
 
-Suppose all the replays are exact duplicates and the only thing we are uncertain about is whether this kind of machine can be conscious. On those assumptions, the replays add either a million experiences or zero. There is no outcome with a thousand.
+I’d like to know whether intelligence can bring more conscious experience into existence than the processes that gave rise to intelligence in the first place. I’d also like to know if there’s a reason it can’t. Either discovery would change what I expect of our future, even if neither changed my estimate of who made us.
 
-And if we disagree about whether repeating an experience gives it any more weight, we disagreed before we did the multiplication.
+The goal is not to make the final number large.
 
-For minds that differ in speed, duration or kind, even the unit takes some work. Population counts, messages, tokens, active instances and compute measure different things. One proposed way to weight a process is
-
-`active duration × consciousness probability × relative experience rate × reference-class weight`
-
-Use an experience rate conditional on consciousness. A common rate may be indefensible for very different minds. Keep the raw quantities separate, vary the uncertain conversions, and find where the conclusion changes.
-
-We can turn the calculation around for a whole population. If artificial observer-time dominates only when we assign roughly a 90 percent chance of consciousness to the artificial processes, the result leans heavily on that judgment. If it dominates even at one chance in a million, the assumed scale of artificial activity is doing much more of the work. We can find that threshold before we venture an estimate of the probability that an LLM is conscious. If including insects reverses the answer again, pay attention to what the census calls an observer. [What Receives Measure?]({{ '/what-receives-measure/' | relative_url }})
-
-## The number comes last
-
-We could agree down to the last joule on the cost of running the experiment. We could agree that Mara sees the reading. We could even agree on how many people saw it and still disagree about how to use that count to locate ourselves among the people who have ever lived.
-
-We may find that two people who disagree by ninety percentage points about the probability of living in a simulation disagree about only one thing.
-
-It would be nice to find out what it is.
+The goal is to know exactly what could change our minds.
 
 ## Notes
 
