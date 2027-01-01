@@ -64,7 +64,7 @@ Lean resolves the declaration names and supplies compiler-recorded source ranges
 
 ## Publish an essay
 
-Set `section` to the chapter name. Give main readings a unique numeric `order` and keep each chapter contiguous. The homepage and previous and next links use that sequence. Omit `order` for a supporting study and use an existing chapter’s exact `section` name so it appears alongside the main readings. Tags do not affect navigation. Keep the dated filename stable when editing a display title to preserve the URL.
+Use the [publication roadmap](outline.md#publication-roadmap) to choose a primary question. Copy its exact heading from [the homepage](index.html) into `section`. The homepage lists every question, including those with no articles yet. Give main readings a unique numeric `order` consistent with the homepage sequence for previous and next links. Omit `order` for a supporting study. Keep dated filenames stable to preserve URLs.
 
 For the argument map, add a view with `id`, `title`, `description` and a nonempty `nodes` list. Every edge with both endpoints in that list appears automatically. Include these fields using your view ID.
 

@@ -2,7 +2,7 @@
 layout: post
 title: "The Differential Multiplicity Principle"
 date: "2026-08-21"
-section: "When Realities Reproduce"
+section: "Can realities reproduce?"
 argument_graph: epistemic-map
 argument_graph_view: differential-multiplicity
 tags:

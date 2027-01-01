@@ -1,6 +1,14 @@
 # Research Branches and Other Questions
 
-The project now has a foundation-first [master outline](outline.md). Several subjects previously kept here have moved into that core because the argument cannot be stated cleanly without them:
+## Publication checkpoint · 1 January 2027
+
+The [nine milestones](outline.md#publication-roadmap) group the existing readings and the 19 drafts awaiting review. Keep the library foundation separate. After the existing article updates and homepage, begin the new essays with *The Architecture of Many Worlds*. Review roughly one article per week and activate links as their destinations appear.
+
+For each release, use the corresponding [homepage questions](index.html) to ask what the article contributes and what remains open. The technical work can follow its own dependencies. In particular, the question of which records can be compared matters both to just-in-time calculation and to what inhabitants can infer about their origins.
+
+## Research branches
+
+The [original argument outline](outline.md#original-argument-outline) draws together several subjects previously kept here:
 
 - anthropic reasoning and self-location;
 - observer-history measures and observer census problems;

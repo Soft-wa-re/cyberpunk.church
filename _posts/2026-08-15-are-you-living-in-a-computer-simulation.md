@@ -2,7 +2,7 @@
 layout: post
 title: "Are You Living in a Computer Simulation?"
 date: "2026-08-15"
-section: "When Realities Reproduce"
+section: "Can realities reproduce?"
 order: 9
 argument_graph: epistemic-map
 argument_graph_view: simulation-argument

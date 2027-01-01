@@ -2,7 +2,7 @@
 layout: post
 title: "Simulation Is a Relationship"
 date: "2026-08-19"
-section: "What Has to Exist?"
+section: "What does it mean to exist and be counted?"
 order: 1
 argument_graph: epistemic-map
 argument_graph_view: simulation-is-relational
