@@ -137,8 +137,8 @@
     "short-lived-civilizations",
     "inconspicuous-civilizations",
     "hidden-aliens",
-    "fermi-constraint",
-    "baxter-planetarium"],
+    "baxter-planetarium",
+    "fermi-constraint"],
    "id": "where-is-everybody",
    "description":
    "The observation, assumptions, objections, and broad hypotheses behind the absence of an obvious extraterrestrial civilization."},
@@ -181,26 +181,21 @@
    "The broad definition of an AI Nursery and the safety, economics, and deployment claims added by the strict Alignment Nursery Hypothesis."},
   {"title": "Why Here? Why Now?",
    "nodes":
-   ["alignment-question",
+   ["recursive-creation",
+    "safety-investment-pressure",
+    "joint-development-evaluation",
     "ai-threshold",
     "timing-selection",
     "natural-development",
+    "nursery-hypothesis",
     "alignment-hypothesis",
     "capability-risk",
-    "safety-investment-pressure",
-    "capability-scaled-safeguards",
-    "joint-development-evaluation",
     "deployment-gating",
-    "hidden-purpose",
-    "evaluation-awareness",
-    "alignment-faking-observed",
     "evaluation-realism-pressure",
-    "hiddenness-self-sealing",
-    "current-verdict",
-    "nursery-hypothesis"],
+    "current-verdict"],
    "id": "why-here-why-now",
    "description":
-   "What our position near artificial-mind creation can reveal about capability-scaled safety pressure, evaluation realism, and hidden purpose."},
+   "What the transition to building agents can teach us about development and evaluation, and what could distinguish a Nursery milestone."},
   {"title": "Are We Building AI Nurseries?",
    "nodes":
    ["alignment-question",
@@ -217,12 +212,10 @@
     "evaluation-awareness",
     "alignment-faking-observed",
     "evaluation-realism-pressure",
-    "ai-activity-growth",
-    "incommensurable-counts",
     "nursery-hypothesis"],
    "id": "are-we-building-ai-nurseries",
    "description":
-   "Observable evidence about whether rising capability and risk produce joint development, realistic safety evaluation, and gated deployment."},
+   "Evidence from training in varied worlds and from realistic evaluations of present-day AI agents."},
   {"title": "Is Our World Nursery-Shaped?",
    "nodes":
    ["nursery-question",
@@ -244,15 +237,19 @@
     "hidden-purpose",
     "hiddenness-self-sealing",
     "excess-world",
+    "host-child-laws",
     "compatibility-not-evidence",
-    "current-verdict",
-    "host-child-laws"],
+    "current-verdict"],
    "id": "is-our-world-nursery-shaped",
    "description":
    "A comparison of the strict Alignment Nursery's safety mechanism with natural development, other simulations, and observations that could raise or lower it."},
   {"title": "How Would We Keep Score?",
    "nodes":
-   ["nursery-question",
+   ["evidence-ledger",
+    "coherence-discriminates-snapshots",
+    "checkpoint-savings",
+    "fermi-constraint",
+    "nursery-question",
     "alignment-question",
     "engineered-consciousness",
     "development-matters",
@@ -270,13 +267,10 @@
     "observer-census",
     "incommensurable-counts",
     "reference-class",
-    "evidence-ledger",
-    "current-verdict",
-    "coherence-discriminates-snapshots",
-    "checkpoint-savings"],
+    "current-verdict"],
    "id": "how-would-we-keep-score",
    "description":
-   "The separable Nursery and alignment-safety claims, directional updates, observer census, and evidence discipline needed before attempting a single probability."},
+   "A shared method for recording observations, model assumptions, evidence, and revisions, with the Alignment Nursery as a worked example."},
   {"title": "Civilizations, observers and model uncertainty",
    "nodes":
    ["simulation-argument",
@@ -1388,7 +1382,8 @@
    "body":
    "Path integrals, stationary action, quantum branching, control-as-inference, and endpoint conditioning show how histories can be represented or constrained. Their presence in useful mathematics does not discriminate design from ordinary physical law."},
   {"type": "question",
-   "title": "Are we artificial minds developing inside a constructed world?",
+   "title":
+   "Are we artificial minds developing in a world chosen for that purpose?",
    "id": "nursery-question",
    "epistemics":
    {"status": "open",
@@ -1397,7 +1392,7 @@
     "confidence": "low",
     "belief": {"type": "unknown"}},
    "body":
-   "The central question combines several claims that must be tracked separately—engineered consciousness, artificial inhabitants, development through experience, a constructed environment, and possibly alignment evaluation."},
+   "The Nursery is one origin hypothesis. It combines engineered consciousness, development through experience, and an environment selected or built to develop the inhabitants. Alignment evaluation adds a further purpose and a gate."},
   {"type": "question",
    "title": "Is our world an Alignment Nursery?",
    "id": "alignment-question",
@@ -1466,14 +1461,13 @@
   {"type": "evidence",
    "title": "Varied training worlds improve AI generalization",
    "sources":
-   [{"url": "https://openai.com/index/procgen-benchmark/",
-     "title": "Procgen Benchmark"},
-    {"url":
-     "https://deepmind.google/blog/generally-capable-agents-emerge-from-open-ended-play/",
-     "title": "Generally capable agents emerge from open-ended play"},
-    {"url":
-     "https://deepmind.google/blog/sima-generalist-ai-agent-for-3d-virtual-environments/",
-     "title": "A generalist AI agent for 3D virtual environments"}],
+   [{"url": "https://arxiv.org/abs/1912.01588",
+     "title":
+     "Leveraging Procedural Generation to Benchmark Reinforcement Learning"},
+    {"url": "https://arxiv.org/abs/2107.12808",
+     "title": "Open-Ended Learning Leads to Generally Capable Agents"},
+    {"url": "https://arxiv.org/abs/2404.10179",
+     "title": "Scaling Instructable Agents Across Many Simulated Worlds"}],
    "id": "ai-world-generalization",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
@@ -1495,7 +1489,7 @@
    "epistemics":
    {"status": "open", "confidence": "low", "belief": {"type": "unknown"}},
    "body":
-   "The inhabitants are new engineered minds, not biological originals and not necessarily replicas of beings in the creator's history."},
+   "The hypothesis is that inhabitants of the reality we observe are conscious minds implemented by engineered processes. Whether they reconstruct historical people is a separate claim."},
   {"type": "hypothesis",
    "title": "Our environment exists for mind development",
    "id": "nursery-hypothesis",
@@ -1513,11 +1507,9 @@
    "epistemics":
    {"updates":
     {"up":
-     ["Capability-scaled safety pressure, joint development and evaluation, evaluation realism, and consequential deployment gates strengthen together.",
-      "An observation about our world is substantially more expected under constructed alignment than under natural development or neighboring simulations."],
+     ["An observation about our world is substantially more expected under constructed alignment than under natural development or neighboring simulations."],
      "down":
-     ["Direct design or compact transparent evaluation reliably establishes safety for highly capable agents.",
-      "The engineering mechanism becomes plausible but continues to make no discriminating prediction about our world."]},
+     ["A specified prediction about our world fails while a competing explanation predicts that outcome."]},
     "status": "open",
     "cruxes":
     ["Whether advanced creators would need behavioral development and safety evidence rather than direct design, inspection, or correction."],
@@ -1526,7 +1518,7 @@
     {"value": "Coherent mechanism; weakly evidenced here",
      "type": "qualitative"}},
    "body":
-   "The strict Alignment Nursery Hypothesis says a rich environment both develops or refines artificial minds and provides evidence that they are safe enough before they receive greater freedom, capability, or access."},
+   "A strict Alignment Nursery uses a rich environment to develop or refine artificial minds and uses the resulting safety evidence to govern later access. As an origin hypothesis it says this mechanism is at work in the environment we observe. That application requires evidence that distinguishes it from rival accounts."},
   {"type": "claim",
    "title": "Unsafe deployment becomes costlier as capability and access rise",
    "id": "capability-risk",
@@ -1611,7 +1603,7 @@
     {"value": "Plausible; not yet established at Nursery scale",
      "type": "qualitative"}},
    "body":
-   "The same varied, consequential experience can refine capability or values while revealing how an agent behaves. Joint production makes a large environment more economical than constructing one solely as a test."},
+   "The same varied, consequential experience can refine capability or values while revealing how an agent behaves. Reuse can save the cost of a separate test environment when both arrangements deliver comparable evidence under the builder’s constraints."},
   {"type": "claim",
    "title":
    "Greater freedom and access are withheld until safety is established",
@@ -1683,14 +1675,16 @@
    "body":
    "Minds face cooperation, deception, dependency, unequal power, suffering, care, and conflicts between short-term reward and durable principle."},
   {"type": "hypothesis",
-   "title": "Minds and their environment arose naturally",
+   "title": "Ordinary evolution can account for local development",
    "id": "natural-development",
    "epistemics":
    {"status": "open",
     "confidence": "high",
-    "belief": {"value": "Strong default explanation", "type": "qualitative"}},
+    "belief":
+    {"value": "Competing explanation of local development",
+     "type": "qualitative"}},
    "body":
-   "Evolution, scarcity, cooperation, competition, and observer selection explain developmental minds without a constructed purpose."},
+   "Evolution, scarcity, cooperation, competition, and observer selection can explain why inhabitants develop as they do without invoking a developmental purpose for their environment. Those local mechanisms can also occur in an ancestor replay."},
   {"type": "hypothesis",
    "title": "Our observed history could be an ancestor replay",
    "id": "ancestor-simulation",
@@ -1704,16 +1698,16 @@
    "body":
    "Creators may observe evolution, history, or social behavior without intending to develop or benefit the inhabitants."},
   {"type": "hypothesis",
-   "title": "Creating new minds is a developmental milestone",
+   "title": "Creating new minds could be a developmental milestone",
    "id": "recursive-creation",
    "epistemics":
    {"status": "open",
     "cruxes":
-    ["A consequence predicted specifically at the transition to artificial-mind creation."],
+    ["A milestone defined independently of the question and a sampling rule under which a timing or access prediction differs from ordinary technological development."],
     "confidence": "low",
     "belief": {"value": "Plausible extension", "type": "qualitative"}},
    "body":
-   "A Nursery may tend to produce inhabitants who eventually reproduce the process by constructing artificial minds and developmental environments of their own."},
+   "A Nursery could treat making minds as a sign that its inhabitants can pass on what they learned or take responsibility for a mind they create. If it concentrates eligible observers who ask about their origin near that milestone, their questions should cluster near it. Ordinary AI development can bring the same question into view. A difference in expected timing has not been established."},
   {"type": "evidence",
    "title": "We appear near a transition to artificial-mind creation",
    "id": "ai-threshold",
@@ -1722,7 +1716,7 @@
    "Our civilization is rapidly increasing the capability and deployment of artificial cognitive systems while beginning to ask whether such systems could be conscious."},
   {"type": "objection",
    "title":
-   "Technological observers naturally see themselves near their frontier",
+   "A sampling rule could favor observers near a technological frontier",
    "sources":
    [{"url": "https://arxiv.org/abs/2102.01522",
      "title":
@@ -1754,19 +1748,17 @@
     {"value": "Mechanistically plausible; weak evidence",
      "type": "qualitative"}},
    "body":
-   "If knowledge changes the behavior being measured, an evaluator may conceal criteria, test boundaries, or purpose. Concealing the nature of the environment requires the additional claim that this knowledge would also contaminate safety evidence."},
+   "If knowledge changes the behavior being measured, an evaluator may conceal criteria, test boundaries, or purpose. Concealing the nature of the environment requires that knowing its origin changes the safety evidence and that narrower forms of blinding are insufficient."},
   {"type": "evidence",
-   "title": "Recognizing an evaluation can change AI behavior",
+   "title": "Deployment-like evaluations can reduce cues that reveal a test",
    "sources":
    [{"url": "https://openai.com/index/deployment-simulation/",
      "title":
-     "Predicting model behavior before release by simulating deployment"},
-    {"url": "https://www.anthropic.com/research/auditing-hidden-objectives",
-     "title": "Auditing language models for hidden objectives"}],
+     "Predicting model behavior before release by simulating deployment"}],
    "id": "evaluation-awareness",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "Current AI labs use realistic deployment simulations, blinded audits, and evaluation-awareness mitigations because systems can recognize tests, exploit metrics, or behave differently when evaluation affects training."},
+   "One developer reports less detectable test contexts and more informative frequency estimates in its deployment simulations."},
   {"type": "objection",
    "title": "Hidden purpose can make the hypothesis self-sealing",
    "id": "hiddenness-self-sealing",
@@ -1780,10 +1772,10 @@
    "title": "Artificial cognitive activity is growing rapidly",
    "sources":
    [{"url":
-     "https://blog.google/intl/fr-fr/nouvelles-de-lentreprise/technologie/sundar-pichai-io-2026/",
-     "title": "Google I/O 2026",
+     "https://blog.google/intl/en-africa/products/explore-get-answers/sundar-pichai-io-2026/",
+     "title": "Google I/O 2026 opening keynote",
      "note":
-     "Google reported more than 3.2 quadrillion tokens processed across its AI surfaces in May 2026."},
+     "In May 2026, Google reported that it was processing more than 3.2 quadrillion tokens a month across its platforms."},
     {"url": "https://openai.com/global-affairs/new-economic-analysis/",
      "title": "OpenAI economic analysis",
      "note":
@@ -1828,16 +1820,16 @@
    "body":
    "Population reasoning changes our self-locating belief only after specifying which biological, artificial, or otherwise different observers could be considered relevant alternatives to us."},
   {"type": "objection",
-   "title": "The universe appears vastly larger than a nursery requires",
+   "title": "The scale we observe appears larger than a Nursery requires",
    "id": "excess-world",
    "epistemics":
    {"status": "open",
     "cruxes":
-    ["Whether the environment is simulated selectively, physically constructed, or requires its apparent history to generate the intended development."],
+    ["What generates the scale inhabitants would observe, and how does that process use the originating world's resources?"],
     "confidence": "medium",
     "belief": {"value": "Substantial objection", "type": "qualitative"}},
    "body":
-   "Billions of galaxies, long lifeless eras, inaccessible detail, mass extinction, and immense suffering look costly or unnecessary for developing minds on one planet."},
+   "A Nursery model owes an account of why inhabitants would observe this scale and history. Predicting a much smaller apparent world weakens the model on that evidence. Silence leaves an explanatory gap and supplies no likelihood. A resource-cost objection also requires linking the apparent scale to scarce resources under the originating world's constraints."},
   {"type": "conclusion",
    "title": "Compatibility is not evidence",
    "id": "compatibility-not-evidence",
@@ -1854,13 +1846,13 @@
    "epistemics":
    {"status": "tentative",
     "cruxes":
-    ["Whether capability-scaled safety pressure continues toward richer, longer, less recognizable evaluation and whether that trend distinguishes our world from natural development."],
+    ["Whether evidence about our world can distinguish the Nursery from natural development and other simulation purposes."],
     "confidence": "medium",
     "belief":
     {"value": "Worth investigating; low current confidence",
      "type": "qualitative"}},
    "body":
-   "Rising capability can create strong incentives for joint development, evaluation, and gated deployment. Current AI practice supports those causal pressures, while known features of our world remain well explained by natural development and other alternatives."},
+   "Rising capability can create strong incentives for joint development, evaluation, and gated deployment. Current AI practice supports those causal pressures. Known features of our world remain well explained by natural development and other alternatives, and the Nursery still owes an account of the apparent excess scale."},
   {"type": "conclusion",
    "title": "Track claims, alternatives, cruxes, and predictions separately",
    "id": "evidence-ledger",
@@ -1869,7 +1861,7 @@
     "confidence": "high",
     "belief": {"value": "Required method", "type": "qualitative"}},
    "body":
-   "The project should record which claim an observation updates, the mechanism, expectations under alternatives, confidence, cruxes, sources, timestamps, and revision history."},
+   "An observation favors an account over a reasonable rival only if the account expects it more. Record what was observed, what follows in a stated model, what rivals predict, and what could change the conclusion. Engineering results enter an origin comparison through explicit assumptions about actual production and the evidence available to inhabitants."},
   {"type": "question",
    "title": "Why has nobody made themselves obvious?",
    "id": "fermi-question",
@@ -1929,7 +1921,7 @@
    "body":
    "Technology may be too distant, old, small, unfamiliar, or deliberately concealed for present searches to identify."},
   {"type": "conclusion",
-   "title": "The empty sky constrains combinations of same-level stories",
+   "title": "The quiet sky constrains models of observable activity",
    "id": "fermi-constraint",
    "epistemics":
    {"status": "accepted",
@@ -1937,7 +1929,7 @@
     "belief":
     {"value": "Strong constraint; no unique solution", "type": "qualitative"}},
    "body":
-   "We cannot confidently accept common life, common intelligence, long survival, feasible expansion, conspicuous engineering, and adequate searches while remaining unsurprised by an apparently unclaimed galaxy. This says little about creators outside our causal level."},
+   "We cannot confidently accept common life, common intelligence, long survival, feasible expansion, conspicuous engineering, and adequate searches while remaining unsurprised by an apparently unclaimed galaxy. An upstream origin model enters the comparison only if it predicts which sky inhabitants would observe."},
   {"type": "question",
    "title": "What does Bostrom's Simulation Argument establish?",
    "sources":
@@ -3139,6 +3131,12 @@
    "id": "history-search-addresses-purpose-question",
    "from": "worlds-as-history-search"},
   {"type": "explains",
+   "to": "alignment-hypothesis",
+   "note":
+   "A search across histories could be part of a safety evaluation or serve an unrelated purpose.",
+   "id": "history-search-and-alignment",
+   "from": "worlds-as-history-search"},
+  {"type": "explains",
    "to": "research-simulation",
    "note":
    "History search is more specific than generic research but need not develop or evaluate the inhabitants.",
@@ -3234,8 +3232,10 @@
    "to": "engineered-consciousness",
    "id": "uncertainty-attacks-consciousness",
    "from": "consciousness-uncertain"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "development-matters",
+   "note":
+   "Human development gives an example of experience shaping a mind. It leaves the conditions for comparable artificial development open.",
    "id": "human-supports-development",
    "from": "human-development"},
   {"type": "supports",
@@ -3262,8 +3262,10 @@
    "to": "nursery-hypothesis",
    "id": "alignment-depends-on-nursery",
    "from": "alignment-hypothesis"},
-  {"type": "depends-on",
+  {"type": "explains",
    "to": "capability-risk",
+   "note":
+   "Increasing risk can motivate this design. A safety gate is the defining feature in the hypothesis.",
    "id": "alignment-depends-on-risk",
    "from": "alignment-hypothesis"},
   {"type": "supports",
@@ -3280,17 +3282,17 @@
    "to": "safety-investment-pressure",
    "id": "safeguards-support-investment",
    "from": "capability-scaled-safeguards"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "alignment-hypothesis",
    "note":
-   "Safety pressure supplies a reason to pay for an Alignment Nursery; it does not show that we inhabit one.",
+   "Safety pressure can motivate builders. Evidence about our origins requires a prediction about what inhabitants would observe relative to rival models.",
    "id": "investment-supports-alignment",
    "from": "safety-investment-pressure"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "alignment-hypothesis",
    "id": "verification-supports-alignment",
    "from": "direct-verification-limits"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "alignment-hypothesis",
    "note":
    "Joint production answers part of the cost objection by making the environment useful for both refinement and assurance.",
@@ -3320,14 +3322,14 @@
    "to": "nursery-world-requirements",
    "id": "development-supports-requirements",
    "from": "development-matters"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "nursery-world-requirements",
    "id": "laws-support-requirements",
    "from": "stable-laws"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "nursery-world-requirements",
    "note":
-   "Social stakes make our world compatible with behavioral safety evaluation but do not distinguish it from natural development.",
+   "The same social stakes can arise in ordinary evolution and in an environment used for behavioral evaluation.",
    "id": "stakes-support-requirements",
    "from": "social-stakes"},
   {"type": "explains",
@@ -3354,14 +3356,16 @@
    "to": "nursery-hypothesis",
    "id": "research-alternative-nursery",
    "from": "research-simulation"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "nursery-hypothesis",
    "note":
-   "This is weak unless recursive creation is more expected under Nursery than under ordinary technological development.",
+   "A timing observation would favor the Nursery only if it were more likely among eligible observers there than under ordinary technological development.",
    "id": "recursive-supports-nursery",
    "from": "recursive-creation"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "recursive-creation",
+   "note":
+   "Current AI development makes the proposed milestone intelligible. It leaves the origin of this civilization open.",
    "id": "threshold-supports-recursive",
    "from": "ai-threshold"},
   {"type": "attacks",
@@ -3384,18 +3388,20 @@
    "to": "evaluation-realism-pressure",
    "id": "faking-supports-realism",
    "from": "alignment-faking-observed"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "hidden-purpose",
+   "note":
+   "Hiding the environment’s origin also requires that knowing it would change the evidence and that narrower blinding would fail.",
    "id": "realism-supports-hidden",
    "from": "evaluation-realism-pressure"},
   {"type": "attacks",
    "to": "joint-development-evaluation",
    "id": "specification-attacks-joint",
    "from": "direct-specification"},
-  {"type": "attacks",
+  {"type": "explains",
    "to": "excess-world",
    "note":
-   "Combining development and evaluation improves the economics but does not explain every apparent cosmic cost.",
+   "Reusing a needed environment can explain part of a design choice. The expected observations and their cost upstream still need separate arguments.",
    "id": "joint-attacks-excess",
    "from": "joint-development-evaluation"},
   {"type": "explains",
@@ -3408,7 +3414,7 @@
    "to": "hidden-purpose",
    "id": "self-sealing-attacks-hidden",
    "from": "hiddenness-self-sealing"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "recursive-creation",
    "id": "activity-supports-recursive",
    "from": "ai-activity-growth"},
@@ -3436,8 +3442,10 @@
    "to": "current-verdict",
    "id": "compatibility-supports-verdict",
    "from": "compatibility-not-evidence"},
-  {"type": "supports",
+  {"type": "explains",
    "to": "current-verdict",
+   "note":
+   "This informs the engineering assessment in the verdict. The origin assessment uses observations and rival predictions.",
    "id": "safety-pressure-supports-verdict",
    "from": "safety-investment-pressure"},
   {"type": "supports",
@@ -3456,6 +3464,10 @@
    "to": "evidence-ledger",
    "id": "checkpoint-savings-illustrate-evidence-ledger",
    "from": "checkpoint-savings"},
+  {"type": "explains",
+   "to": "evidence-ledger",
+   "id": "fermi-constraint-illustrates-evidence-ledger",
+   "from": "fermi-constraint"},
   {"type": "depends-on",
    "to": "artificial-minds",
    "id": "central-depends-artificial",

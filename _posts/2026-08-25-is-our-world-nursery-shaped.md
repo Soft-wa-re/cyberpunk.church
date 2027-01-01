@@ -10,126 +10,54 @@ tags:
   - AI Nursery
 ---
 
-Our world is compatible with an AI Nursery.
+[What we see gives little reason to favor an Alignment Nursery over its rivals](#argument-map?node=current-verdict){:.mapped-claim}. The scale and history of our world are still things a Nursery needs to explain.
 
-That is nearly the weakest thing we can say about it.
-
-A broad Nursery needs stable rules, consequences, other agents, difficult choices, and enough variation for development. Our world contains all of them. Natural evolution predicts them too.
-
-The stricter **Alignment Nursery** adds a causal claim, not just another resemblance:
-
-> [The environment develops or refines artificial minds and helps establish that they are safe enough before they receive greater freedom, capability, or access.](#argument-map?node=alignment-hypothesis){:.mapped-claim}
-
-That version has a stronger motive—safety—and a more demanding structure.
-
-## The safety chain
-
-The strict hypothesis depends on several links:
-
-1. A creator can construct conscious artificial minds.
-2. Greater capability and access make unsafe deployment more costly.
-3. Direct design or inspection cannot fully establish behavior under novel, high-stakes conditions.
-4. Rich experience can both develop the mind and reveal safety-relevant behavior.
-5. Recognizable tests become less predictive as agents model or game them.
-6. Deployment is gated on the resulting safety case.
-
-If any middle link fails, a civilization-scale Alignment Nursery becomes harder to justify. The creator might build finished minds directly, use short transparent tests, correct failures after deployment, or accept the risk.
-
-The chain also clarifies what current AI practice can update. Our safety frameworks, evaluations, and deployment decisions bear on links two through six. They do not directly update whether we are artificial.
+Would a world that [uses development to decide when its inhabitants can be trusted with wider access](#argument-map?node=alignment-hypothesis){:.mapped-claim} lead us to expect the world we see?
 
 ## The same observation has several explanations
 
 Consider one fact: human minds develop slowly through embodied experience, social interaction, and culture.
 
-Under **natural development**, evolution produces flexible learners because environments are too varied for genes to specify every response.
+Under **ordinary evolutionary development**, evolution produces flexible learners because environments are too varied for genes to specify every response. This explains how minds arise locally without requiring a developmental purpose for the world.
 
 Under an **ancestor simulation**, the process appears because the simulation reproduces biological history.
 
 Under a **research simulation**, development is the process being studied.
 
-Under a broad **AI Nursery**, experience produces minds the creator wants.
+Under a broad **AI Nursery**, an intelligence chose the environment to develop minds.
 
 Under an **Alignment Nursery**, the same experience also contributes to a safety case before wider deployment.
 
-All five predict development. Only the last predicts the complete safety chain.
+These accounts can share the same local evolutionary history. Their difference is what they propose about how that history came to occur and whether anyone chose it for a purpose. The strict hypothesis adds a developmental evaluation and a consequential gate. We have no observation of such a gate in our world.
 
-## Social stakes are necessary, not distinctive
+## What do social stakes tell us?
 
 An Alignment Nursery should contain opportunities for cooperation, deception, dependency, unequal power, care, and conflict between immediate reward and durable principle. A questionnaire cannot show what an agent does when nobody appears to be watching or when power removes an external constraint.
 
-Our world contains those situations.
+Organisms competing for resources while depending on one another also face these situations. [Social and moral difficulty favors the Nursery only if the observed pattern is more likely under that hypothesis than under natural development.](#argument-map?node=compatibility-not-evidence){:.mapped-claim}
 
-It also contains the ordinary consequences of organisms competing for resources while depending on one another. Evolution and culture explain both cooperation and conflict without an evaluator.
+See [Why Here? Why Now?]({{ '/why-here-why-now/' | relative_url }}) for timing and Why Wouldn’t They Tell Us? for hiddenness.
 
-[Social and moral difficulty satisfies a design requirement; it is not evidence of design unless the Alignment Nursery predicts a pattern that natural development does not.](#argument-map?node=compatibility-not-evidence){:.mapped-claim}
+## The scale a Nursery has to explain
 
-## Hiddenness comes in layers
+Why would a world for developing and evaluating minds on one planet include billions of galaxies, billions of years of history before those minds, mass extinctions, and immense suffering? Those are features of the world we observe. How much it would cost an originating reality to produce those features is a separate question.
 
-If agents can game evaluation, an evaluator may hide criteria or test boundaries.
+The cost objection is strongest against a model in which the apparent scale requires scarce upstream resources. To estimate that cost, we would need the [originating world's constraints]({{ '/simulation-is-a-relationship/#the-hosts-physics-is-not-the-childs-physics' | relative_url }}) and a reason those constraints make a larger or longer world more expensive. Suppose one life can be run just in time. A billion galaxies might cost the Nursery only what it takes to produce their effects on that life, including the light we collect. That could answer why its makers could afford such a sky. Why give us that sky in the first place?
 
-We do not know the origin or purpose of our world, but that observation does not tell us which layer of ignorance—if any—is functional.
+The Alignment Nursery has one answer. [If a rich environment is already needed to produce or refine the minds, it can also be used to gather safety evidence.](#argument-map?node=joint-development-evaluation){:.mapped-claim} That explains why a builder might reuse the environment. It leaves open how much of the observed scale and history either task requires.
 
-The causal progression should be explicit:
+In an ordinary cosmological account, the wider universe is part of the process that produced our local conditions. [The apparent excess scale remains an objection to the Nursery until its model explains why inhabitants should see a world like this.](#argument-map?node=excess-world){:.mapped-claim} A Nursery model might show that a smaller world would lose something necessary for development, or show how its generative process would naturally yield the same apparent scale. A model that predicts a much smaller observed world fares worse on this evidence. A model silent about size still owes an explanation and supplies no likelihood for the comparison.
 
-- hide the criterion if agents optimize the visible metric;
-- hide the test boundary if behavior changes between evaluation and deployment;
-- make contexts realistic if synthetic tests produce different behavior;
-- extend the horizon if short tests miss persistent strategies;
-- hide the environment's nature only if knowing it is artificial would contaminate the safety evidence.
+## What would a cheaper world leave out?
 
-Current deployment simulations and alignment-faking experiments support pressure toward realistic or less recognizable tests.[^deployment-simulation][^alignment-faking] They do not establish the final step.
+Even if galaxies were free, suffering would remain.
 
-That distinction prevents Hidden Purpose from becoming self-sealing. Evidence for evaluation awareness cannot automatically count as evidence that the universe must hide its creator.
+Suppose a smaller world, a shorter childhood or a less brutal evolutionary history would develop equally capable minds. A creator concerned with the welfare of those minds would have a reason to choose it. A designer interested only in performance might have quite different priorities. Before explaining a particular hardship as a lesson, ask who was supposed to learn it, whether the victim ever had the opportunity, and what a less destructive lesson would have failed to teach.
 
-## The economics are better, not solved
+This objection depends on the purpose and values we attribute to the creator. It bears especially hard on a benevolent Nursery. A hypothesis that allows every conceivable motive can accommodate any amount of suffering at the price of predicting almost nothing.
 
-The excess-world objection remains substantial.
+## What would discriminate?
 
-Why use billions of galaxies, billions of years of lifeless history, mass extinction, inaccessible detail, and immense suffering to develop and evaluate minds on one planet?
+A consequential gate would be informative if the hypothesis specified in advance which access is withheld, which safety evidence governs it, and why ordinary development or a different simulated purpose would rarely produce that pattern. A result from our own AI evaluations can update the [engineering mechanism]({{ '/are-we-building-ai-nurseries/' | relative_url }}), while that likelihood comparison addresses the origin claim.
 
-The Alignment Nursery has a better answer than a pure examination story. [If a rich environment is already needed to produce or refine the minds, using the same environment to gather safety evidence combines two expensive problems.](#argument-map?node=joint-development-evaluation){:.mapped-claim} The world is not built solely as a test.
-
-That improves the economics without explaining every apparent cost. A joint process could still be far smaller, shorter, and less cruel than our universe appears to be. Selective simulation, physical construction, or a generative history may reduce the cost, but each adds assumptions.
-
-Under naturalism, the wider universe is not an educational expense. It is simply the process that produced our local conditions. Apparent excess therefore continues to count against the Nursery until the model explains why the scale contributes to development or assurance.
-
-## The observation program
-
-The best near-term evidence will come from our own AI trajectory, not from labeling features of the cosmos.
-
-The safety mechanism should gain confidence if, as systems become more capable:
-
-- estimated harms and control difficulty rise with autonomy and access;
-- safety work receives increasing resources;
-- stronger safety cases are required before broader deployment;
-- direct inspection and short tests fail to predict behavior under novel conditions;
-- development and evaluation converge in richer, persistent environments;
-- evaluation awareness forces more deployment-like and longer-horizon tests.
-
-It should lose confidence if:
-
-- capability does not increase the cost of unsafe deployment;
-- compact transparent evaluations remain predictive at high capability;
-- desired values can be directly specified and verified;
-- realistic developmental environments add no safety information;
-- access expands independently of safety evidence without creating corrective pressure.
-
-These outcomes update whether an Alignment Nursery is a rational design. They do not by themselves update the final inference that our world is one. That requires some observation more expected under constructed alignment than under natural development and neighboring simulation hypotheses.
-
-## The current verdict
-
-The broad AI Nursery is coherent but underspecified. It tells us that artificial minds develop inside a constructed environment without explaining why a creator pays for the process.
-
-The Alignment Nursery supplies the strongest concrete motive identified here: the cost of deploying unsafe intelligence may justify extraordinary investment, and one rich environment can combine development with safety evaluation.
-
-Current AI practice supports pieces of that causal mechanism. Frontier developers scale safeguards with capability, use deployment-like evaluation, and study behavior that can vary with evaluation context.[^preparedness]
-
-[Our world remains weak evidence.](#argument-map?node=current-verdict){:.mapped-claim} Its developmental and moral structure is also expected under natural evolution, its hidden origin is what naturalism predicts, and its apparent scale is difficult to justify.
-
-The hypothesis is now more rigorous because it can lose. The next question is not whether another feature of our world can be made to fit. It is whether the safety pressures we have named continue to emerge, and whether any resulting prediction distinguishes an Alignment Nursery from its alternatives.
-
-## Notes
-
-[^deployment-simulation]: OpenAI, [“Predicting model behavior before release by simulating deployment”](https://openai.com/index/deployment-simulation/) (2026).
-[^alignment-faking]: Anthropic, [“Alignment faking in large language models”](https://www.anthropic.com/research/alignment-faking) (2024). The result is a controlled demonstration, not evidence that all capable systems will deceive evaluators.
-[^preparedness]: OpenAI, [“Our updated Preparedness Framework”](https://openai.com/index/updating-our-preparedness-framework/) (2025); see also Google DeepMind's [Frontier Safety Framework](https://deepmind.google/blog/introducing-the-frontier-safety-framework/).
+Until we can say what would count as such a gate, the clearest burden on the Nursery is to explain why its inhabitants would see so much world.
