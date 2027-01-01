@@ -1,0 +1,59 @@
+Research/BranchingUniverse.lean
+  s_4c414fbab68540::t_b80457b39899f7 129-133,143-151,160-161,165-168,189-190,200-202,208-209
+Research/ChoosingQuantumHistories.md
+  s_4c414fbab68540::t_940528e3d3e7c5 3,5
+Research/Cosmology.lean
+  s_4c414fbab68540::t_1993802970659d 5-8,34-73,248-258,270-285,290-299,399-407,415-423,459-463
+Research/Endpoint.lean
+  s_4c414fbab68540::t_b1f9425efd7746 1-48
+Research/EndpointSampling.lean
+  s_4c414fbab68540::t_7c8e58b7a9a857 1-81
+Research/EverettianSimulation.md
+  s_4c414fbab68540::t_aa7551709913cb 28,30,41
+Research/FiniteRecurrence.lean
+  s_4c414fbab68540::t_3a1e2dfc5caceb 1-72
+Research/FiniteReversibleRecurrence.md
+  s_4c414fbab68540::t_cbca29e7e6d4f4 1-11
+Research/Map.lean
+  s_4c414fbab68540::t_197b3f14a082f9 1111
+Research/PeriodicCensus.lean
+  s_4c414fbab68540::t_67e1f115b24fdf 1-99
+Research/README.md
+  s_4c414fbab68540::t_dabddaee6235d0 69,85-133
+Research/VisibleReset.lean
+  s_4c414fbab68540::t_c8e9a4c6b93fa8 1-42
+_data/library.json
+  s_4c414fbab68540::t_c0673df6f9dfcb 34-52,94-105,240-241,327,330,370,934,1100,1143,1234-1235,1280,1324-1325,1369,1412,1867-2016,2427-2476,2630-2639,2680-2719
+_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md
+  s_4c414fbab68540::t_9b343d28f2fe0c 32
+_posts/2026-08-21-the-differential-multiplicity-principle.md
+  s_4c414fbab68540::t_ec2dbd151b7abd 32
+_posts/2026-12-23-can-you-simulate-a-world-backward.md
+  s_4c414fbab68540::t_1a029885d03e8e 1-27
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_4c414fbab68540::t_0bdd9a669da3e0 30
+_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md
+  s_4c414fbab68540::t_33cd238cf8b16e 1-40
+_posts/2026-12-23-where-does-erased-information-go.md
+  s_4c414fbab68540::t_cde44a856c4887 1-23
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_c8c1e47e67f4a2 73,327-350,465-479,510,512,517,2644-2737,3099-3121,3270-3280,3304-3326,4409-4440,4449-4468,4669-4688,4695-4702,4743-4746,4767-4770
+test/argument_graph_test.rb
+  s_4c414fbab68540::t_9225b7e503d986 80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "764997edb104eea4cb763490a7451bc968708083",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
