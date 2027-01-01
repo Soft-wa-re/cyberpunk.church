@@ -33,7 +33,7 @@ It is worth writing the inference down. Within a specified population let *S* an
     odds of simulated to original given E
         = (S / B) × P(E | simulated) / P(E | original)
 
-The first factor can be enormous. One fact can reverse the result if sufficiently few simulated observers know it. Count people who remember the event, and a billion empty reconstructions add nothing. A further question is [how much credence to give a model]({{ '/research/kipping-2020/' | relative_url }}) that produces a billion conscious ones.
+The first factor can be enormous. [One fact can reverse the result]({{ '/when-evidence-beats-multiplicity/' | relative_url }}) if sufficiently few simulated observers know it. Count [people who remember the event]({{ '/which-observers-count/' | relative_url }}), and a billion empty reconstructions add nothing. A further question is [how much credence to give a model]({{ '/research/kipping-2020/' | relative_url }}) that produces a billion conscious ones.
 
 ## What if we are not the ancestors?
 
