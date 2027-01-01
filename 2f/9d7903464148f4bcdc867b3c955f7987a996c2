@@ -1,47 +1,74 @@
 Research/Cosmology.lean
   s_4c414fbab68540::t_90152021902624 1,64,67-92,99-120,122,125-137,217-218,235-236,241-248,251-258,261-262,265-279,332-345,348-353
+  s_4c414fbab68540::t_293496484419f0 64,67-75,235-236,241-242,332-336
+  h_b4e8fce3b624b4 1,86-92,99-120,122,125-137,217-218,253-258,261-262,265-279,342-345,348-350,351-353
 Research/EverettianSimulation.md
   s_4c414fbab68540::t_1d502d2401f0e1 55,107
+  h_b4e8fce3b624b4 55,107
 Research/Identifiability.md
   s_4c414fbab68540::t_b101effe94faab 35,81
+  h_b4e8fce3b624b4 35,81
 Research/IndependentRecords.lean
   s_4c414fbab68540::t_d8d7bc277fcd99 1-70
+  h_b4e8fce3b624b4 1-70
 Research/Literature.lean
   s_4c414fbab68540::t_ddc72ffe0a45b5 158,166,174,180,191,197,208-209,217,226,235,243,251,261,269,276,285,293,301
+  s_4c414fbab68540::t_d6f15e0f9b1596 158,166,174,180,191,197,208-209,217,226,235,243,251,261,269,276,285,293,301
 Research/README.md
   s_4c414fbab68540::t_e7216692745e77 66-67,70-75
+  s_4c414fbab68540::t_aba76ae02e1a45 70-73
+  s_4c414fbab68540::t_e3fe4c2f19b99d 66,74-75
+  h_b4e8fce3b624b4 67
 _data/library.json
   s_4c414fbab68540::t_4b7c0564389e68 3-11,48-67,161-162,207-209,253-255,336-337,899-900,1326-1327,1368-1369,1912-2011,2022-2111
+  s_4c414fbab68540::t_37361d825407d0 48-52,161-162,207,253,899,1326,1368,1912-1941
+  h_b4e8fce3b624b4 53-56,57-67,336,337,1992-2011,2022-2111
 _posts/2026-08-15-are-you-living-in-a-computer-simulation.md
   s_4c414fbab68540::t_58fe7881bea765 36
+  s_4c414fbab68540::t_b666b4fb9b9d14 36
 _posts/2026-08-17-what-receives-measure.md
   s_4c414fbab68540::t_bf73696e46d2cc 24
+  h_b4e8fce3b624b4 24
 _posts/2026-08-20-when-worlds-make-worlds.md
   s_4c414fbab68540::t_eebbec42303b51 26
+  h_b4e8fce3b624b4 26
 _posts/2026-12-23-can-observer-measure-survive-optimization.md
   s_4c414fbab68540::t_0075bad247ad5d 1-57
+  h_b4e8fce3b624b4 1-57
 _posts/2026-12-23-how-many-times-did-yesterday-happen.md
   s_4c414fbab68540::t_9c58bd10be559e 1-47
+  h_b4e8fce3b624b4 1-44,45,46-47
 _posts/2026-12-23-the-price-of-another-world.md
   s_4c414fbab68540::t_82853aa0eb5ef4 9
+  h_b4e8fce3b624b4 9
 _posts/2026-12-23-when-evidence-beats-multiplicity.md
   s_4c414fbab68540::t_d072497e89f6d9 1-27
+  s_4c414fbab68540::t_85909e17c92de3 1-27
 _posts/2026-12-23-which-observers-count.md
   s_4c414fbab68540::t_afcfa137606824 1-19
 _research/bostrom-kulczycki-2011.md
   s_4c414fbab68540::t_ed4cc6139414f7 15
 _research/kipping-2020.md
   s_4c414fbab68540::t_28731f1fae02e5 25
+  s_4c414fbab68540::t_379461503ee5d6 25
 _research/schwitzgebel-2013.md
   s_4c414fbab68540::t_5460ea2d7cc766 14
+  h_b4e8fce3b624b4 14
 assets/argument-graphs/epistemic-map.json
   s_4c414fbab68540::t_67fedd098ce9b5 338-372,377,388-404,2318-2319,2676-2685,2689-2733,2745-2785,2788-2800,2804-2823,4215-4218,4251-4254,4263-4278,4283-4298,4303-4306,4311-4340
+  s_4c414fbab68540::t_a8d6f2700cfe66 338-349,2676-2685,2689-2696,4251-4254,4263-4266
+  h_b4e8fce3b624b4 364-372,377,388-404,2720-2733,2745-2785,2788-2800,2804-2823,4215-4218,4287-4298,4303-4306,4311-4340
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.8",
   "base_commit_sha": "2f9d7903464148f4bcdc867b3c955f7987a996c2",
   "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  },
   "sessions": {
     "s_4c414fbab68540": {
       "agent_id": {
