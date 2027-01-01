@@ -50,7 +50,7 @@ For example, a host can retain a hidden clock or log while exposing exactly the 
 
 ## The sampling qualification
 
-Equivalent laws for a designated experimenter do not by themselves identify the distribution of reports from a sampled observer. Suppose both architectures contain equally many reports of outcomes 0 and 1 before selection. If one selection protocol retains both equally, the sampled probability of 1 is one half. If another retains all the 1 reports and half the 0 reports, it becomes two thirds. The observable difference belongs to the combined model of dynamics and selection. Which Reports Reach the Observer? gives a finite criterion for a shared report filter and a sharp limit when two models can lose different reports. Srednicki and Hartle make the analogous dependence on a self-location rule explicit in cosmology. [Srednicki and Hartle](https://arxiv.org/abs/0906.0042)
+Equivalent laws for a designated experimenter do not by themselves identify the distribution of reports from a sampled observer. Suppose both architectures contain equally many reports of outcomes 0 and 1 before selection. If one selection protocol retains both equally, the sampled probability of 1 is one half. If another retains all the 1 reports and half the 0 reports, it becomes two thirds. The observable difference belongs to the combined model of dynamics and selection. [Which Reports Reach the Observer?](../_posts/2026-12-23-which-reports-reach-the-observer.md) gives a finite criterion for a shared report filter and a sharp limit when two models can lose different reports. Srednicki and Hartle make the analogous dependence on a self-location rule explicit in cosmology. [Srednicki and Hartle](https://arxiv.org/abs/0906.0042)
 
 ## Where the research could advance
 
@@ -76,7 +76,7 @@ Imagine eight laboratories each leave a one-bit result for a later reader. We re
 
 If every laboratory always reports the same shared bit, the eight addresses can all read one saved bit. Even physically separate laboratory runs could produce perfectly correlated results. The count of admissible joint patterns, rather than the number of places that can read one, sets the bound here. This is the elementary counting interpretation of bits in information theory. [Shannon](https://www.princeton.edu/~wbialek/rome/refs/shannon_48.pdf)
 
-This gives a conditional route from an observer census to a resource constraint. If each counted history needs one additional, independently variable record and all those records must remain available at once, a fixed memory budget limits how many such histories the archive can support. We would still need to show that the records are required for those histories, and price their duration or the work of producing them before applying a lifetime yield ceiling.
+This gives a conditional route from an [observer census to a resource constraint](../_posts/2026-12-23-why-arent-we-in-the-populated-era.md). If each counted history needs one additional, independently variable record and all those records must remain available at once, a fixed memory budget limits how many such histories the archive can support. We would still need to show that the records are required for those histories, and price their duration or the work of producing them before applying a lifetime yield ceiling.
 
 [IndependentRecords.lean](IndependentRecords.lean) checks the exact and probabilistic storage bounds. [Existing archive proof anchors](https://cyberpunk.church/can-observer-measure-survive-optimization/#Research.independentRecordBits)
 

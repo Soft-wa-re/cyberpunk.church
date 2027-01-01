@@ -2,6 +2,8 @@
 
 An evolving book using Jekyll and the Hacker theme. [Research/Map.lean](Research/Map.lean) assembles the canonical argument graph, including [literature nodes and views](Research/Literature.lean). Lean exports schema v1 JSON for the existing Cytoscape inspector and deterministic layout. Ruby checks article references and writes or compares the export.
 
+How little reality could sustain one point of view? How much could intelligence bring into existence? [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) opens with the relation between mathematical structure and lived experience. [Where Should We Expect to Be?](_posts/2026-12-28-where-should-we-expect-to-be.md) asks what the reproduction of realities could mean for our own position. See the [outline](outline.md), [essay questions](missions.md), [research checkpoint](otherQuestions.md) and [technical notes](Research/README.md).
+
 ## Set up and build
 
 Use Node.js, Ruby with Bundler, librsvg for the social card, and Elan for Lean. On macOS, from the repository root, run

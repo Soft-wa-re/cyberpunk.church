@@ -718,6 +718,7 @@ private def edges : List Edge := [
   { id := "work-frames-creation", «from» := "work-without-measure", to := "limits-of-creation", type := .explains },
   { id := "creation-informs-location", «from» := "limits-of-creation", to := "self-location", type := .explains,
     note? := some "Capacity matters only through the histories actually produced, their weights and the evidence they supply." },
+  { id := "yield-illustrates-creation", «from» := "replay-yield-ceiling", to := "limits-of-creation", type := .explains },
   { id := "cost-informs-creation", «from» := "physical-reproduction-cost", to := "limits-of-creation", type := .explains },
   { id := "multiplicity-raises-question",
     «from» := "observer-multiplicity", to := "multiplicity-question", type := .explains },
@@ -976,6 +977,9 @@ private def edges : List Edge := [
     note? := some "The scale inhabitants see does not determine what supplying it costs the host." },
   { id := "self-sealing-attacks-hidden",
     «from» := "hiddenness-self-sealing", to := "hidden-purpose", type := .attacks },
+  { id := "report-selection-illustrates-hiddenness-cost",
+    «from» := "report-selection-overlap", to := "hidden-purpose", type := .explains,
+    note? := some "The 90/10 comparison quantifies how much a deletion-only filter must hide for those two laws. A world-level hiddenness claim needs its own expected records and filtering assumptions." },
   { id := "activity-supports-recursive",
     «from» := "ai-activity-growth", to := "recursive-creation", type := .explains },
   { id := "activity-supports-census",
@@ -1108,7 +1112,21 @@ private def views : List View := [
       "research-simulation"] },
   { id := "when-worlds-make-worlds", title := "When Worlds Make Worlds",
     description := "The competition between simulated-observer replication and physical reproduction cost, represented by a measure-weighted reproduction kernel.",
-    nodes := ["world-reproduction", "limits-of-creation", "work-without-measure", "artificial-cosmogenesis", "reproduction-kernel", "simulation-replication-advantage", "physical-reproduction-cost", "recursive-observer-reproduction", "reproduction-convergence", "cumulative-reproduction-work", "architecture-budget", "description-execution-distinction", "multiplicity-not-probability", "observer-history-measure", "mostly-simulated", "abundant-compute"] },
+    nodes := [
+      "world-reproduction",
+      "limits-of-creation", "work-without-measure", "replay-yield-ceiling", "artificial-cosmogenesis",
+      "reproduction-kernel",
+      "simulation-replication-advantage",
+      "physical-reproduction-cost",
+      "recursive-observer-reproduction",
+      "reproduction-convergence",
+      "cumulative-reproduction-work",
+      "architecture-budget",
+      "description-execution-distinction",
+      "multiplicity-not-probability",
+      "observer-history-measure",
+      "mostly-simulated",
+      "abundant-compute"] },
   { id := "differential-multiplicity", title := "The Differential Multiplicity Principle",
     description := "When equal mean multipliers preserve a group’s share and what changes if parents can produce worlds with different laws.",
     nodes := [
@@ -1212,6 +1230,17 @@ private def views : List View := [
       "deployment-gating",
       "evaluation-realism-pressure",
       "current-verdict"] },
+  { id := "why-wouldnt-they-tell-us", title := "Why Wouldn't They Tell Us?",
+    description := "What each form of concealment would need to achieve and what evidence could count against it.",
+    nodes := [
+      "hidden-purpose",
+      "hiddenness-self-sealing",
+      "alignment-hypothesis",
+      "evaluation-awareness",
+      "alignment-faking-observed",
+      "evaluation-realism-pressure",
+      "report-selection-overlap",
+      "natural-development"] },
   { id := "are-we-building-ai-nurseries", title := "Are We Building AI Nurseries?",
     description := "Evidence from training in varied worlds and from realistic evaluations of present-day AI agents.",
     nodes := [
@@ -1255,6 +1284,28 @@ private def views : List View := [
       "host-child-laws",
       "compatibility-not-evidence",
       "current-verdict"] },
+  { id := "where-should-we-expect-to-be", title := "Where Should We Expect to Be?",
+    description := "What different origins would lead an observer like us to see, and what is missing before we can place ourselves among them.",
+    nodes := [
+      "self-location",
+      "limits-of-creation", "layers-of-possibility", "quantum-architecture-conjecture", "replay-yield-ceiling",
+      "measure-rule-unsettled",
+      "evidence-ledger",
+      "coherence-discriminates-snapshots",
+      "coherence-neutral-persistent",
+      "fermi-constraint",
+      "matching-histories",
+      "early-replay-census",
+      "competition-observer-gap",
+      "forecast-decision-proximity",
+      "excess-world",
+      "timing-selection",
+      "alignment-hypothesis",
+      "deployment-gating",
+      "reachable-world-scenery",
+      "worlds-as-history-search",
+      "bell-coordination",
+      "checkpoint-sufficiency"] },
   { id := "how-would-we-keep-score", title := "How Would We Keep Score?",
     description := "A shared method for recording observations, model assumptions, evidence, and revisions, with the Alignment Nursery as a worked example.",
     nodes := [
@@ -1290,6 +1341,8 @@ def graph : Graph where
   papers := Literature.papers ++ BranchingUniverse.papers ++ InterstellarCompetition.papers
   nodes := measure ++ reproduction ++ worlds ++ nurseries ++ evaluation ++ fermi ++ simulation ++ Literature.nodes ++ Cosmology.nodes ++ BranchingUniverse.nodes ++ InterstellarCompetition.nodes
   edges := edges ++ Literature.edges ++ Cosmology.edges ++ BranchingUniverse.edges ++ InterstellarCompetition.edges
-  views := views ++ Literature.views ++ Cosmology.views ++ [BranchingUniverse.view, InterstellarCompetition.view]
+  views := views ++ Literature.views ++ Cosmology.views ++ [BranchingUniverse.view, InterstellarCompetition.view,
+    InterstellarCompetition.frontierView, InterstellarCompetition.forecastView,
+    InterstellarCompetition.earlinessView]
 
 end Research
