@@ -11,60 +11,34 @@ tags:
   - Measure
 ---
 
-Imagine an observer instantiated for one instant with your present perceptions and apparent memories.
+Imagine someone who exists for one instant with your present perceptions and apparent memories.
 
-That state could be produced without producing the life it remembers. A simulator could construct only the final frame. A fluctuation could assemble a mind with a false past. If anthropic reasoning counts compatible observer-moments, the observer may qualify at far lower cost than an entire coherent life.
+That state could be produced without producing the life it remembers. A designer could construct only the final frame. A fluctuation could assemble a mind with a false past. If we count any moment that matches our evidence, either snapshot can count alongside a moment from a continuing life.
 
 > [A snapshot observer can match present evidence without possessing the history that evidence appears to record.](#argument-map?node=snapshot-observers){:.mapped-claim}
 
-This is not merely a strange possibility. It is a test of our measure.
-
 ## Tomorrow is new evidence
 
-At this moment, a sufficiently exact snapshot and a persistent observer can be observationally identical. The models differ in what happens next.
+At this moment, a sufficiently exact snapshot and a continuing life can look the same from inside. Tomorrow gives us something else to check. Memories carry forward, records still agree, and the physical rules we tested yesterday still work.
 
-Let `E<=t` be everything observed through today, and let `E(t+1)` be another ordinary interval in which memories remain connected, records agree, and the same physical regularities continue.
+[Each ordinary day counts against accounts that gave us only a convincing present](#argument-map?node=coherence-discriminates-snapshots){:.mapped-claim}. Compare what each account expects next in light of everything we have seen so far. A snapshot model that also expects orderly successors may fare differently.
 
-For a cheap snapshot model:
+## Whose tomorrow?
 
-```text
-P(E(t+1) | E<=t, snapshot)
-    <<
-P(E(t+1) | E<=t, persistent history)
-```
+There is a trap here. Suppose a machine makes a separate snapshot for every day in a diary. Each remembers the earlier entries and has a convincing recollection of writing them. Friday’s snapshot includes the satisfaction of seeing Thursday’s prediction come true. On the terms of the example nobody went from Thursday to Friday.
 
-[Each additional period of ordinary, connected experience is evidence against models that cheaply produce only the present observer-state.](#argument-map?node=coherence-discriminates-snapshots){:.mapped-claim}
+Two experiments have come apart. Follow Thursday’s observer and ask what she experiences next. Or draw a present observer from the machine’s output and ask what she remembers. The first experiment needs a rule for following a person. The second can find evidence of apparent continuity in every draw.
 
-This update accumulates. A hypothesis optimized to explain one frame must repeatedly pay for unexpected continuation. A persistent process predicts continuation from the start.
+A third possibility is to start a genuine continuing life on Friday with Thursday’s diary already in place. Every subsequent entry could be authentic. Even running known reversible laws backward from a partial record would leave open which past prepared it.
 
-That is the precise value of continued coherence. It does not prove that our apparent history is real. It discriminates between models that predict a continuing history and models that predict little beyond the current state.
+## Two ways to get a persistent history
 
-## What coherence does not tell us
-
-Now compare base reality with a faithful, persistent simulation. If both implement the same continuing dynamics, then normal physics tomorrow may be about equally likely under either:
-
-```text
-P(E(t+1) | E<=t, persistent simulation)
-    approximately equals
-P(E(t+1) | E<=t, base world)
-```
-
-> [Continued coherence can strongly disfavor snapshots while providing almost no evidence between base reality and a faithful persistent simulation.](#argument-map?node=coherence-neutral-persistent){:.mapped-claim}
-
-This distinction matters because “simulated” and “momentary” are often allowed to blur together. They are independent properties. A simulated life might be as causally stable as a base life. A base cosmology might generate short-lived accidental observers.
+[A persistent simulation and a world without a host could be equally likely to give us another ordinary day](#argument-map?node=coherence-neutral-persistent){:.mapped-claim}. In that case tomorrow’s observations support both equally. Whether the life continues and whether another process runs it are separate questions.
 
 ## The Boltzmann-brain stress test
 
-Boltzmann brains sharpen the same problem. In some cosmological models, random fluctuations can produce isolated observers with apparently ordinary memories. If those observers dominate the relevant measure, the theory predicts that our orderly observations are profoundly atypical. That is generally treated as a pathology of the cosmological model or its measure, not as an attractive explanation of our evidence.[^boltzmann]
+In some cosmological models, random fluctuations could produce isolated minds with apparent memories. These are called Boltzmann brains. [If such moments swamp continuing lives in the count](#argument-map?node=boltzmann-snapshot-problem){:.mapped-claim}, the model makes our repeated orderly observations hard to explain. [Counting whole histories still leaves the choice of weights open](#argument-map?node=measure-rule-unsettled){:.mapped-claim}.[^boltzmann]
 
-[Any proposed observer measure must explain why coherent histories are not overwhelmed by cheap, false-history observer-states.](#argument-map?node=boltzmann-snapshot-problem){:.mapped-claim}
+The force of an ordinary day is prospective. If one account gives me little chance of a coherent next experience and another gives me a good chance, the next experience matters. Friday’s diary alone cannot tell me whether anybody lived through Thursday.
 
-Counting histories instead of moments may help, but it does not solve the problem automatically. We still need a rule that determines how duration, likelihood, implementation, and causal continuity contribute to `mu(H)`.
-
-[Observer-history measure is a framework for stating the problem, not a finished answer.](#argument-map?node=measure-rule-unsettled){:.mapped-claim}
-
-We have nevertheless learned something observable: another coherent day moves probability away from hypotheses that expected only a convincing present. It need not move probability away from all simulations.
-
-That leaves a different question. What exactly makes one world a simulation of another?
-
-[^boltzmann]: Sean M. Carroll, [“Why Boltzmann Brains Are Bad”](https://arxiv.org/abs/1702.00850) (2017), develops the case that a cosmology dominated by observers arising from fluctuations fails as a successful account of our orderly data.
+[^boltzmann]: Sean M. Carroll, [“Why Boltzmann Brains Are Bad”](https://arxiv.org/abs/1702.00850) (2017).

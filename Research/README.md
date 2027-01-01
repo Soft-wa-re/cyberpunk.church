@@ -2,6 +2,8 @@
 
 Start with [Multiplicity](Multiplicity.lean), then [Simulation](Simulation.lean) and [Averaging](Averaging.lean). [Histories](Histories.lean) is independent. All declarations below are in `Research`. Run `lake build` from the repository root. [Map](Map.lean) records the arguments and citations. The notes below review how the proofs correspond to the sources. Graph edges remain editorial.
 
+The two questions start from different inputs. For construction, specify the resources and dynamics of the builder and the fidelity needed in the descendant world. For origins, specify the observations available to inhabitants, rival accounts that predict them, and any observer-selection rule. [Simulation Is a Relationship](../_posts/2026-08-19-simulation-is-a-relationship.md) gives the shared vocabulary.
+
 ## Reading the mathematics
 
 `share part total` is rational division. Use positive totals and parts between zero and the total for population shares. For a probability interpretation, specify the sampled unit, reference class, selection weights and evidence. Running a computation twice, instantiating two conscious observers and doubling probability mass are three separate claims. The proofs establish none of those identifications.
@@ -44,6 +46,17 @@ With N equal-weight simulated realities and one unsimulated root in Kipping’s 
 ### Prior formalization search
 
 Searched the public web and GitHub-indexed results by author, title, simulation hypothesis, Lean 4 and formalization, and inspected the pinned Init/Std API for finite counting and rational cancellation. An adjacent [Lean project](https://recognitionphysics.org/encyclopedia/information-simulation-hypothesis-structure-simulation-implies-church-turing/) discusses Church–Turing implications. No exact translation of the results above surfaced. This search cannot establish priority. “Our” identifies modeling or proof choices here.
+
+## Proofs across the book
+
+
+## Foundations and the branching result
+
+[What Receives Measure?](../_posts/2026-08-17-what-receives-measure.md) distinguishes census at a time, accumulated experience over an interval and temporally connected histories. Two different states need not be two histories. [Simulation Is a Relationship](../_posts/2026-08-19-simulation-is-a-relationship.md) makes implementation a relation, without an implied multiplier. In [Branching](Branching.lean), `sharingConflict` uses one natural-valued function of executions and delivered paths throughout. Its two equalities also conflict with strict copy sensitivity regardless of the scale used. They say nothing about whether a hardware merge preserves weighted histories. The graph's logical positions remain a hypothesis.
+
+[More Copies](../_posts/2026-08-16-more-copies-are-not-more-probability.md) weights a history by μ(H) times its evidence likelihood. `prefixRefinement` tests the unnormalized sum for every finite group and every old likelihood. Sufficiency distributes each prefix likelihood across its child weights. Necessity uses singleton groups with likelihood one. Rational arithmetic includes signed inputs algebraically. The measure interpretation requires nonnegative weights, likelihoods in [0,1] and disjoint exhaustive alternatives including termination where applicable. Labels, the partition and weights are supplied. No personal identity or existence of a probability measure on infinite paths is proved.
+
+For [continued coherence](../_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md), let `E<=t` stand for the observations through time `t`, and let `E(t+1)` be the next interval of orderly experience. Apply `evidenceDirection` to the current masses and the two conditional likelihoods of `E(t+1)` given `E<=t` under the same observation and selection protocol. Higher likelihood favors that model given a defined update. If both models assign positive likelihood to the full observed sequence, their successive conditional likelihood ratios multiply. Each update uses all evidence so far, so independence across days is unnecessary. In a census of false-history states and continuing lives, `mu(H)` is the assigned weight of history `H`. How that weight depends on duration, implementation, or causal continuity remains open.
 
 ## Verification and maintenance
 
