@@ -12,34 +12,6 @@ inductive Relation where
   | supports | attacks | contradicts | entails | assumes | «depends-on» | explains | «alternative-to»
   deriving ToJson
 
-inductive Status where
-  | «open» | tentative | accepted | rejected | unknown
-  deriving ToJson
-
-inductive Confidence where
-  | low | medium | high
-  deriving ToJson
-
-/-- Exact decimal numerator / 10^places, including both endpoints. -/
-structure UnitDecimal where
-  numerator : Nat
-  places : Nat
-  bounded : numerator ≤ 10 ^ places := by decide
-
-instance : ToJson UnitDecimal where
-  toJson x := .num ⟨x.numerator, x.places⟩
-
-inductive Belief where
-  | probability (value : UnitDecimal)
-  | qualitative (value : String)
-  | unknown
-
-instance : ToJson Belief where
-  toJson
-    | .probability p => Json.mkObj [("type", "probability"), ("value", toJson p)]
-    | .qualitative q => Json.mkObj [("type", "qualitative"), ("value", toJson q)]
-    | .unknown => Json.mkObj [("type", "unknown")]
-
 -- Derived JSON omits absent fields and drops the trailing '?'.
 structure Updates where
   up? : Option (List String) := none
@@ -47,11 +19,8 @@ structure Updates where
   deriving ToJson
 
 structure Epistemics where
-  status : Status
-  confidence : Confidence
   premises? : Option String := none
   empiricalSupport? : Option String := none
-  belief? : Option Belief := none
   cruxes? : Option (List String) := none
   updates? : Option Updates := none
   deriving ToJson
@@ -98,7 +67,7 @@ structure Node where
   type : Kind
   title : String
   body : String
-  epistemics : Epistemics
+  epistemics? : Option Epistemics := none
   article? : Option String := none
   proofs? : Option (List ProofRef) := none
   sources? : Option (List Source) := none
@@ -110,7 +79,6 @@ structure Edge where
   to : String
   type : Relation
   note? : Option String := none
-  strength? : Option UnitDecimal := none
   deriving ToJson
 
 structure View where
@@ -118,6 +86,7 @@ structure View where
   title : String
   description : String
   nodes : List String
+  focus? : Option String := none
   deriving ToJson
 
 structure Graph where
@@ -168,11 +137,11 @@ def Graph.validate (g : Graph) : Except String Unit := do
       unless g.views.any (fun v => v.id == slug && v.nodes.contains n.id) do
         throw s!"{n.id}: article view {slug} must include its claim"
     requireText n.id n.title
-    if let some text := n.epistemics.premises? then requireText n.id text
-    if let some text := n.epistemics.empiricalSupport? then requireText n.id text
-    if let some (.qualitative q) := n.epistemics.belief? then requireText n.id q
-    for c in n.epistemics.cruxes?.getD [] do requireText n.id c
-    if let some u := n.epistemics.updates? then
+    let epistemics := n.epistemics?.getD {}
+    if let some text := epistemics.premises? then requireText n.id text
+    if let some text := epistemics.empiricalSupport? then requireText n.id text
+    for c in epistemics.cruxes?.getD [] do requireText n.id c
+    if let some u := epistemics.updates? then
       let directions := [u.up?, u.down?].reduceOption
       if directions.isEmpty then throw s!"{n.id}: missing update direction"
       for items in directions do
@@ -186,6 +155,8 @@ def Graph.validate (g : Graph) : Except String Unit := do
   for v in g.views do
     requireText v.id v.title
     if v.nodes.isEmpty then throw s!"empty view {v.id}"
+    if let some focus := v.focus? then
+      unless v.nodes.contains focus do throw s!"view {v.id}: focus {focus} is outside the view"
     checkIds s!"node in view {v.id}" v.nodes
     for id in v.nodes do
       unless ids.contains id do throw s!"view {v.id}: missing node '{id}'"

@@ -311,6 +311,7 @@
         "simulation-is-relational",
         "simulation-argument",
         "where-should-we-expect-to-be",
+        "how-would-we-keep-score",
         "population-and-models",
         "which-observers-count",
         "when-evidence-beats-multiplicity"
@@ -610,6 +611,7 @@
       "status": "Reviewed · No Lean proof",
       "proofs": [],
       "article_views": [
+        "how-would-we-keep-score",
         "the-island-universe",
         "in-defense-of-simulating-with-quantum-mechanics"
       ],

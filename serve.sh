@@ -16,7 +16,8 @@ trap 'kill "$JEKYLL_PID" 2>/dev/null || true' EXIT
 
 while kill -0 "$JEKYLL_PID" 2>/dev/null; do
   if nc -z 127.0.0.1 4000; then
-    open http://127.0.0.1:4000 || echo "Open http://127.0.0.1:4000 manually"
+    url=http://127.0.0.1:4000
+    open -a "Microsoft Edge" "$url" || open "$url" || echo "Open $url manually"
     break
   fi
   sleep 0.2
