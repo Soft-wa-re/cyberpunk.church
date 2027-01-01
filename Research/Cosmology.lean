@@ -2,10 +2,31 @@ import Research.Model
 import Research.AdaptiveCheckpoint
 import Research.Identifiability
 import Research.RecordNoise
+import Research.SolarCompute
 
 namespace Research.Cosmology
 
 def nodes : List Node := [
+  { id := "solar-simulation-capacity", type := .conclusion,
+    article? := some "can-a-solar-system-simulate-a-planet",
+    title := "Planet capacity depends on the workload and the resource that runs out first",
+    body := "A conditional thousand-year growth projection is capped by useful work per joule and available power. With separately specified live-state budgets the worked coarse model fits, while the worked direct quantum discretization exceeds both budgets. The checked arithmetic takes workload sizes, efficiency and accessible hardware as premises for builders operating under the assumed physics. Transferring those bounds to our origins requires a comparable host and a justified target workload. The article separately estimates ideal heat rejection and compares the assumed energy costs with the Landauer limit for irreversible erasure.",
+    epistemics := { status := .accepted, confidence := .high,
+                    premises? := some "Useful operation costs, live-state demands, and device densities are scenario inputs. Sustaining the mass-conversion rate also requires heat rejection at the assumed power.",
+                    empiricalSupport? := some "Measured solar luminosity and hardware benchmarks anchor parts of the scenario. No planet simulation at either specified workload has been demonstrated." },
+    proofs? := some [
+      ⟨``Research.simultaneousWorldsExact, .abstraction, "Combine live-state and throughput limits for identical workloads"⟩,
+      ⟨``Research.sharedEnvironmentCapacity, .extension, "Reserve a shared environment's capacity before sizing the resident population"⟩,
+      ⟨``Research.solarDecadeProjection, .extension, "Check the power-limited millennium projection"⟩,
+      ⟨``Research.solarWorkloadExamples, .synthesis, "Evaluate the separately priced classical and quantum scenarios"⟩] },
+  { id := "solar-checkpoint-native-comparison", type := .conclusion,
+    article? := some "can-a-solar-system-simulate-a-planet",
+    title := "Reusable checkpoints can pay for a costly simulated setup",
+    body := "When independent native trials supply the same experiment, a reusable simulated prefix wins on work exactly when its cost plus checkpoint overhead is smaller than the accumulated difference between one native trial and one virtual continuation. The comparison assumes the checkpoint can actually be reused.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.checkpointAgainstNative, .extension, "Find the strict break-even condition against independent physical trials"⟩,
+      ⟨``Research.nativeCheckpointExample, .extension, "Check the switch from native trials to a reusable virtual setup"⟩] },
   { id := "joint-record-access", type := .conclusion, article? := some "when-two-labs-compare-notes",
     title := "Identical local records can conceal different joint laws",
     body := "Two labs can each see a fair bit while their joint X parity distinguishes two Bell phases. One prediction shared by both phases incurs at least one-half error on the parity event for one phase. On an integer line with simultaneous records and unit propagation speed, a collection point exists by time h exactly when the separation is at most 2h.",
@@ -43,9 +64,15 @@ def nodes : List Node := [
     title := "The match rate among producers matters",
     body := "Our finite model of the second patch counts histories containing the specified evidence, then people matching it. Faithful copies of matching observers give a lower bound under a specified counting rule. Additional evidence can reverse a majority when the two groups match it at different rates.",
     epistemics := { status := .accepted, confidence := .high } },
-  { id := "work-without-measure", type := .conclusion,
+  { id := "work-without-measure", type := .conclusion, article? := some "the-price-of-another-world",
     title := "A cheaper schedule does not choose a measure",
     body := "In an additive work budget the costs of the same continuations cancel, even when they differ. A budget that admits only checkpointing still leaves two counts of the past.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.cheaperButDisputed, .synthesis, "Separate affordability from observer accounting"⟩] },
+  { id := "independent-record-capacity", type := .conclusion,
+    title := "Exact readback prices independent records, not output addresses",
+    body := "For n binary records with all joint patterns admissible, an archive that by itself supports exact retrieval at every address needs at least n bits, and n suffice. When every address repeats one shared bit, a single saved bit suffices. Applying this bound to observer measure requires a premise connecting qualifying histories to independently variable records.",
     epistemics := { status := .accepted, confidence := .high } },
   { id := "island-factorization", type := .conclusion, article? := some "the-island-universe",
     title := "Local insensitivity characterizes separate deterministic updates",
@@ -84,10 +111,18 @@ def nodes : List Node := [
         note? := some "Exact cancellation outside a past causal cone in a particular network. The grid budget is our illustration." },
       { title := "Ciccarello et al., Quantum collision models", url := "https://arxiv.org/pdf/2106.11974#page=25",
         note? := some "A separate model where independent incoming systems interact once and can be traced out." }] },
-  { id := "checkpoint-sufficiency", type := .conclusion,
+  { id := "checkpoint-sufficiency", type := .conclusion, article? := some "the-price-of-another-world",
     title := "Repeated labels may be insufficient to resume a world",
     body := "A deterministic replay from labels exists exactly when equal labels have equal required outputs. For adaptive probes this means preserving the joint transcript of each allowed policy. A two-bit toy world shows how a checkpoint can fail once a policy can probe a hidden bit. Conversely, when every allowed action respects a projection, an observer with only projected readouts sees the same responses for the full and projected dynamics.",
-    epistemics := { status := .accepted, confidence := .high } },
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.labelFactorization, .abstraction, "Characterize when a label suffices for a deterministic output"⟩,
+      ⟨``Research.insufficientCheckpoint, .extension, "Apply the criterion to repeated past labels"⟩,
+      ⟨``Research.localCheckpoint, .synthesis, "Replay an endpoint transcript from its backward cone"⟩,
+      ⟨``Research.shiftCheckpointExact, .synthesis, "Characterize every exact endpoint checkpoint for a shift"⟩,
+      ⟨``Research.interventionProjection, .extension, "Preserve responses when each allowed action respects a projection"⟩,
+      ⟨``Research.adaptiveCheckpointExact, .extension, "Characterize exact deterministic checkpoints for bounded adaptive policies"⟩,
+      ⟨``Research.laterProbeBreaksCheckpoint, .counterexample, "Show how a new probe invalidates a checkpoint that preserves repeated readouts"⟩] },
   { id := "feedback-probe-budget", type := .conclusion,
     article? := some "in-defense-of-simulating-with-quantum-mechanics",
     title := "Feedback can reduce the number of probes a task needs",
@@ -110,6 +145,16 @@ def nodes : List Node := [
 ]
 
 def edges : List Edge := [
+  { id := "solar-capacity-informs-reproduction-cost",
+    «from» := "solar-simulation-capacity", to := "physical-reproduction-cost", type := .explains },
+  { id := "solar-capacity-informs-uneven-fidelity",
+    «from» := "solar-simulation-capacity", to := "uneven-quantum-fidelity", type := .explains },
+  { id := "solar-checkpoint-uses-checkpoint-savings",
+    «from» := "solar-checkpoint-native-comparison", to := "checkpoint-savings", type := .explains },
+  { id := "solar-checkpoint-constrained-by-capacity",
+    «from» := "solar-checkpoint-native-comparison", to := "solar-simulation-capacity", type := .«depends-on» },
+  { id := "independent-records-use-checkpoint-sufficiency",
+    «from» := "independent-record-capacity", to := "checkpoint-sufficiency", type := .«depends-on» },
   { id := "joint-record-noise-qualifies-joint-access",
     «from» := "joint-record-noise", to := "joint-record-access", type := .explains,
     note? := some "Arrival of both records is a geometric condition. Recovery of the law also depends on the error process." },
@@ -155,6 +200,9 @@ def edges : List Edge := [
     note? := some "The checked deterministic example illustrates locality. The quantum circuit calculation is separate." },
   { id := "local-circuit-budget-explains-deferred-work",
     «from» := "local-circuit-budget", to := "reachable-world-scenery", type := .explains },
+  { id := "local-circuit-budget-uses-solar-comparison",
+    «from» := "solar-simulation-capacity", to := "local-circuit-budget", type := .explains,
+    note? := some "The same assumed resources provide a comparison budget. The host need not share our physics." },
   { id := "checkpoint-sufficiency-explains-reachable-world-scenery",
     «from» := "checkpoint-sufficiency", to := "reachable-world-scenery", type := .explains,
     note? := some "The deterministic checkpoint example illustrates a constraint on deferred computation. A new observation can require information an earlier description omitted." },
@@ -175,10 +223,17 @@ def edges : List Edge := [
 ]
 
 def views : List View := [
+  { id := "can-a-solar-system-simulate-a-planet", title := "Can a Solar System Simulate a Planet?",
+    description := "How much work reaches one reader in a local circuit, compared with two ways to run a planet.",
+    nodes := ["local-circuit-budget", "independent-record-capacity", "checkpoint-sufficiency", "reachable-world-scenery", "solar-simulation-capacity", "solar-checkpoint-native-comparison", "checkpoint-savings",
+      "physical-reproduction-cost", "uneven-quantum-fidelity"] },
   { id := "when-two-labs-compare-notes", title := "When Two Labs Compare Notes",
     description := "How paired records let a Bell test reject explanations based on advance local instructions.",
     nodes := ["joint-record-access", "bell-coordination", "joint-record-noise", "correlated-islands", "uneven-quantum-fidelity",
       "checkpoint-sufficiency", "record-cone"] },
+  { id := "the-price-of-another-world", title := "The Price of Another World",
+    description := "What a saved state must retain, what sharing can save, and why cost alone does not determine observer weight.",
+    nodes := ["work-without-measure", "archive-budget", "checkpoint-savings", "checkpoint-sufficiency", "alternative-futures", "cost-frequency-premise", "physical-reproduction-cost", "branch-allocation", "description-execution-distinction"] },
   { id := "the-island-universe", title := "The Island Universe",
     description := "What a host prioritizing conscious lives must preserve across executed, generated and hybrid histories.",
     nodes := ["reachable-world-scenery", "intervention-memory", "third-reading", "local-circuit-budget", "baxter-planetarium", "uneven-quantum-fidelity", "island-factorization", "correlated-islands", "checkpoint-sufficiency", "description-execution-distinction",

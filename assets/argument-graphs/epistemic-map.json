@@ -309,6 +309,20 @@
    "id": "history-and-work",
    "description":
    "When do repeated histories save work, and what else would connect work to measure?"},
+  {"title": "Can a Solar System Simulate a Planet?",
+   "nodes":
+   ["local-circuit-budget",
+    "independent-record-capacity",
+    "checkpoint-sufficiency",
+    "reachable-world-scenery",
+    "solar-simulation-capacity",
+    "solar-checkpoint-native-comparison",
+    "checkpoint-savings",
+    "physical-reproduction-cost",
+    "uneven-quantum-fidelity"],
+   "id": "can-a-solar-system-simulate-a-planet",
+   "description":
+   "How much work reaches one reader in a local circuit, compared with two ways to run a planet."},
   {"title": "When Two Labs Compare Notes",
    "nodes":
    ["joint-record-access",
@@ -321,6 +335,20 @@
    "id": "when-two-labs-compare-notes",
    "description":
    "How paired records let a Bell test reject explanations based on advance local instructions."},
+  {"title": "The Price of Another World",
+   "nodes":
+   ["work-without-measure",
+    "archive-budget",
+    "checkpoint-savings",
+    "checkpoint-sufficiency",
+    "alternative-futures",
+    "cost-frequency-premise",
+    "physical-reproduction-cost",
+    "branch-allocation",
+    "description-execution-distinction"],
+   "id": "the-price-of-another-world",
+   "description":
+   "What a saved state must retain, what sharing can save, and why cost alone does not determine observer weight."},
   {"title": "The Island Universe",
    "nodes":
    ["reachable-world-scenery",
@@ -385,6 +413,7 @@
     "record-cone",
     "redundancy-front",
     "spatial-seed-limit",
+    "archive-budget",
     "cumulative-reproduction-work",
     "historical-substitution",
     "checkpoint-savings",
@@ -2355,7 +2384,8 @@
    "id": "checkpoint-savings",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "The shared schedule assumes a copyable classical checkpoint. Both schedules pay for the same N continuations, which can have different costs. Sharing saves work exactly when overhead is below the work avoided by removing N−1 prefix executions. A budget admits only the shared schedule exactly when there are strict savings."},
+   "The shared schedule assumes a copyable classical checkpoint. Both schedules pay for the same N continuations, which can have different costs. Sharing saves work exactly when overhead is below the work avoided by removing N−1 prefix executions. A budget admits only the shared schedule exactly when there are strict savings.",
+   "article": "the-price-of-another-world"},
   {"type": "hypothesis",
    "title": "Will cheaper simulations actually run more often?",
    "sources":
@@ -2469,6 +2499,52 @@
    "body":
    "Wolpert studies self-simulation under explicit computability premises. A work estimate already assumes the history can be executed. Formalizing the encoding, evaluation and recursion assumptions remains open here."},
   {"type": "conclusion",
+   "title":
+   "Planet capacity depends on the workload and the resource that runs out first",
+   "proofs":
+   [{"summary":
+     "Combine live-state and throughput limits for identical workloads",
+     "name": "Research.simultaneousWorldsExact",
+     "kind": "abstraction"},
+    {"summary":
+     "Reserve a shared environment's capacity before sizing the resident population",
+     "name": "Research.sharedEnvironmentCapacity",
+     "kind": "extension"},
+    {"summary": "Check the power-limited millennium projection",
+     "name": "Research.solarDecadeProjection",
+     "kind": "extension"},
+    {"summary":
+     "Evaluate the separately priced classical and quantum scenarios",
+     "name": "Research.solarWorkloadExamples",
+     "kind": "synthesis"}],
+   "id": "solar-simulation-capacity",
+   "epistemics":
+   {"status": "accepted",
+    "premises":
+    "Useful operation costs, live-state demands, and device densities are scenario inputs. Sustaining the mass-conversion rate also requires heat rejection at the assumed power.",
+    "empiricalSupport":
+    "Measured solar luminosity and hardware benchmarks anchor parts of the scenario. No planet simulation at either specified workload has been demonstrated.",
+    "confidence": "high"},
+   "body":
+   "A conditional thousand-year growth projection is capped by useful work per joule and available power. With separately specified live-state budgets the worked coarse model fits, while the worked direct quantum discretization exceeds both budgets. The checked arithmetic takes workload sizes, efficiency and accessible hardware as premises for builders operating under the assumed physics. Transferring those bounds to our origins requires a comparable host and a justified target workload. The article separately estimates ideal heat rejection and compares the assumed energy costs with the Landauer limit for irreversible erasure.",
+   "article": "can-a-solar-system-simulate-a-planet"},
+  {"type": "conclusion",
+   "title": "Reusable checkpoints can pay for a costly simulated setup",
+   "proofs":
+   [{"summary":
+     "Find the strict break-even condition against independent physical trials",
+     "name": "Research.checkpointAgainstNative",
+     "kind": "extension"},
+    {"summary":
+     "Check the switch from native trials to a reusable virtual setup",
+     "name": "Research.nativeCheckpointExample",
+     "kind": "extension"}],
+   "id": "solar-checkpoint-native-comparison",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "When independent native trials supply the same experiment, a reusable simulated prefix wins on work exactly when its cost plus checkpoint overhead is smaller than the accumulated difference between one native trial and one virtual continuation. The comparison assumes the checkpoint can actually be reused.",
+   "article": "can-a-solar-system-simulate-a-planet"},
+  {"type": "conclusion",
    "title": "Identical local records can conceal different joint laws",
    "proofs":
    [{"summary":
@@ -2549,10 +2625,21 @@
    "Our finite model of the second patch counts histories containing the specified evidence, then people matching it. Faithful copies of matching observers give a lower bound under a specified counting rule. Additional evidence can reverse a majority when the two groups match it at different rates."},
   {"type": "conclusion",
    "title": "A cheaper schedule does not choose a measure",
+   "proofs":
+   [{"summary": "Separate affordability from observer accounting",
+     "name": "Research.cheaperButDisputed",
+     "kind": "synthesis"}],
    "id": "work-without-measure",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "In an additive work budget the costs of the same continuations cancel, even when they differ. A budget that admits only checkpointing still leaves two counts of the past."},
+   "In an additive work budget the costs of the same continuations cancel, even when they differ. A budget that admits only checkpointing still leaves two counts of the past.",
+   "article": "the-price-of-another-world"},
+  {"type": "conclusion",
+   "title": "Exact readback prices independent records, not output addresses",
+   "id": "independent-record-capacity",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "For n binary records with all joint patterns admissible, an archive that by itself supports exact retrieval at every address needs at least n bits, and n suffice. When every address repeats one shared bit, a single saved bit suffices. Applying this bound to observer measure requires a premise connecting qualifying histories to independently variable records."},
   {"type": "conclusion",
    "title": "Local insensitivity characterizes separate deterministic updates",
    "proofs":
@@ -2628,10 +2715,36 @@
    "In a d-dimensional nearest-neighbor circuit starting from independent zeros, a box of side b + 2D suffices for all local interactions in a central block of side b through D layers. One slot per site per layer suffices. With r layers remaining after a gate, only gates touching the output cube of side b + 2r need be included. Summing those volumes gives a smaller reservation for the same experiment. Neither schedule gives a minimum cost or a price for a human life."},
   {"type": "conclusion",
    "title": "Repeated labels may be insufficient to resume a world",
+   "proofs":
+   [{"summary": "Characterize when a label suffices for a deterministic output",
+     "name": "Research.labelFactorization",
+     "kind": "abstraction"},
+    {"summary": "Apply the criterion to repeated past labels",
+     "name": "Research.insufficientCheckpoint",
+     "kind": "extension"},
+    {"summary": "Replay an endpoint transcript from its backward cone",
+     "name": "Research.localCheckpoint",
+     "kind": "synthesis"},
+    {"summary": "Characterize every exact endpoint checkpoint for a shift",
+     "name": "Research.shiftCheckpointExact",
+     "kind": "synthesis"},
+    {"summary":
+     "Preserve responses when each allowed action respects a projection",
+     "name": "Research.interventionProjection",
+     "kind": "extension"},
+    {"summary":
+     "Characterize exact deterministic checkpoints for bounded adaptive policies",
+     "name": "Research.adaptiveCheckpointExact",
+     "kind": "extension"},
+    {"summary":
+     "Show how a new probe invalidates a checkpoint that preserves repeated readouts",
+     "name": "Research.laterProbeBreaksCheckpoint",
+     "kind": "counterexample"}],
    "id": "checkpoint-sufficiency",
    "epistemics": {"status": "accepted", "confidence": "high"},
    "body":
-   "A deterministic replay from labels exists exactly when equal labels have equal required outputs. For adaptive probes this means preserving the joint transcript of each allowed policy. A two-bit toy world shows how a checkpoint can fail once a policy can probe a hidden bit. Conversely, when every allowed action respects a projection, an observer with only projected readouts sees the same responses for the full and projected dynamics."},
+   "A deterministic replay from labels exists exactly when equal labels have equal required outputs. For adaptive probes this means preserving the joint transcript of each allowed policy. A two-bit toy world shows how a checkpoint can fail once a policy can probe a hidden bit. Conversely, when every allowed action respects a projection, an observer with only projected readouts sees the same responses for the full and projected dynamics.",
+   "article": "the-price-of-another-world"},
   {"type": "conclusion",
    "title": "Feedback can reduce the number of probes a task needs",
    "proofs":
@@ -2802,6 +2915,17 @@
    "body":
    "Under one deterministic isolated dynamics, two equal complete local seeds agree forever, even with different remote environments. Counting sites can overstate experimental diversity.",
    "article": "the-island-universe"},
+  {"type": "conclusion",
+   "title": "Shared execution needs an adequate result archive",
+   "proofs":
+   [{"summary": "Test archive capacity and extra work together",
+     "name": "Research.archivedExpansion",
+     "kind": "synthesis"}],
+   "id": "archive-budget",
+   "epistemics": {"status": "accepted", "confidence": "high"},
+   "body":
+   "To distinguish n outcomes and pay for k extra jobs from savings, the archive needs at least n symbols and avoided work must cover overhead plus those jobs.",
+   "article": "the-price-of-another-world"},
   {"type": "conclusion",
    "title": "A concurrent capacity bound can coexist with unbounded total work",
    "proofs":
@@ -3892,6 +4016,26 @@
    "self-simulation-prerequisites-explains-description-execution-distinction",
    "from": "self-simulation-prerequisites"},
   {"type": "explains",
+   "to": "physical-reproduction-cost",
+   "id": "solar-capacity-informs-reproduction-cost",
+   "from": "solar-simulation-capacity"},
+  {"type": "explains",
+   "to": "uneven-quantum-fidelity",
+   "id": "solar-capacity-informs-uneven-fidelity",
+   "from": "solar-simulation-capacity"},
+  {"type": "explains",
+   "to": "checkpoint-savings",
+   "id": "solar-checkpoint-uses-checkpoint-savings",
+   "from": "solar-checkpoint-native-comparison"},
+  {"type": "depends-on",
+   "to": "solar-simulation-capacity",
+   "id": "solar-checkpoint-constrained-by-capacity",
+   "from": "solar-checkpoint-native-comparison"},
+  {"type": "depends-on",
+   "to": "checkpoint-sufficiency",
+   "id": "independent-records-use-checkpoint-sufficiency",
+   "from": "independent-record-capacity"},
+  {"type": "explains",
    "to": "joint-record-access",
    "note":
    "Arrival of both records is a geometric condition. Recovery of the law also depends on the error process.",
@@ -3982,6 +4126,12 @@
    "id": "local-circuit-budget-explains-deferred-work",
    "from": "local-circuit-budget"},
   {"type": "explains",
+   "to": "local-circuit-budget",
+   "note":
+   "The same assumed resources provide a comparison budget. The host need not share our physics.",
+   "id": "local-circuit-budget-uses-solar-comparison",
+   "from": "solar-simulation-capacity"},
+  {"type": "explains",
    "to": "reachable-world-scenery",
    "note":
    "The deterministic checkpoint example illustrates a constraint on deferred computation. A new observation can require information an earlier description omitted.",
@@ -4053,6 +4203,18 @@
    "to": "repeating-pasts",
    "id": "spatial-seed-limit-depends-on-repeating-pasts",
    "from": "spatial-seed-limit"},
+  {"type": "depends-on",
+   "to": "checkpoint-savings",
+   "id": "archive-budget-depends-on-checkpoint-savings",
+   "from": "archive-budget"},
+  {"type": "depends-on",
+   "to": "fragment-records",
+   "id": "archive-budget-depends-on-fragment-records",
+   "from": "archive-budget"},
+  {"type": "explains",
+   "to": "work-without-measure",
+   "id": "archive-budget-explains-work-without-measure",
+   "from": "archive-budget"},
   {"type": "explains",
    "to": "historical-substitution",
    "id": "spatial-seed-limit-explains-historical-substitution",
@@ -4061,6 +4223,10 @@
    "to": "historical-substitution",
    "id": "emergent-branches-explains-historical-substitution",
    "from": "emergent-branches"},
+  {"type": "explains",
+   "to": "historical-substitution",
+   "id": "archive-budget-explains-historical-substitution",
+   "from": "archive-budget"},
   {"type": "explains",
    "to": "fermi-question",
    "id": "historical-substitution-explains-fermi-question",
