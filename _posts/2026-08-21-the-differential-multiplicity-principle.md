@@ -12,86 +12,22 @@ tags:
   - Cosmology
 ---
 
-Imagine that every possible universe is copied a thousand times.
+There are two equally represented kinds of world, A and B. Only A produces civilizations that build worlds. If each A world makes one child of its own kind and the census counts parents and children equally, A goes from half the census to two thirds.
 
-Nothing about their relative frequency changes. If half the observer measure was in one class before the copying, half remains there afterward.
+**Differential Multiplicity Principle.** [A group gains share when its average multiplier exceeds that of everything outside the group.](#argument-map?node=differential-multiplicity){:.mapped-claim}
 
-Now imagine that only some universes are copied—specifically, the universes whose laws make it easy for their inhabitants to construct observer-containing worlds.
+## When is reweighting neutral?
 
-The relative frequency changes.
+Start with a finite distribution `q` after conditioning on the chosen evidence. Let `M` be a nonnegative multiplier with positive overall mean. Reweight each case by `M` and normalize.
 
-> **Differential Multiplicity Principle:** multiplicity changes anthropic probabilities whenever the process producing multiplicity correlates with production of the observer measure relevant to the inference.
+When `A` and its complement both have positive mass, the share of `A` is multiplied by `mean(M | A) / mean(M)`. [Its share stays fixed exactly when both sides have the same mean multiplier.](#argument-map?node=neutral-multiplicity){:.mapped-claim} Equal scaling and independence both suffice. The [two-class comparison in Lean]({{ '/research/bostrom-2003/' | relative_url }}#Research.shareEquality) gives the underlying equality and ordering tests.
 
-[Multiplicity is neutral only under an independence condition.](#argument-map?node=differential-multiplicity){:.mapped-claim}
+Independence is stronger than needed. Take four equally weighted cases with multipliers 1 and 3 inside `A`, and 2 and 2 outside. The multiplier tells us which side a case belongs to, yet each side keeps half the mass.
 
-## Neutrality is the special case
+For readers familiar with evolutionary biology, take membership in *A* as a zero-or-one trait. Its change under faithful copying is the covariance of that trait with the multiplier, divided by the mean multiplier. This is the selection term in the [Price equation](https://gardner.wp.st-andrews.ac.uk/files/2015/05/Gardner_2008.pdf#page=2). The application here concerns the laws experienced by observers. If the children can have different laws, transmission enters the comparison too.
 
-Let `q(theta)` be the normalized seed weighting over laws supplied by a particular model, after conditioning on the evidence used at this stage. Let `M(theta)` be its world-multiplicity factor and `F(theta)` its capacity to produce descendant observer measure.
+## What changes when worlds reproduce?
 
-Neutrality requires `M` not to favor laws on the basis of `F` under that specified seed distribution. In the simplest linear setting, zero seed-weighted covariance is a useful diagnostic:
+[Different laws may affect which worlds can produce observers.](#argument-map?node=variable-law-fertility){:.mapped-claim} A builder can also choose to make worlds unlike its own. The [reproduction kernel]({{ '/when-worlds-make-worlds/' | relative_url }}) tracks where those new lives appear.
 
-```text
-Cov_q(M(theta), F(theta)) = 0
-```
-
-Zero covariance alone is not a general definition of conditional independence. The substantive requirement is that the multiplicity mechanism supply no information about observer fertility once the relevant model and evidence are fixed.
-
-[Uniform multiplication leaves normalized anthropic odds unchanged.](#argument-map?node=neutral-multiplicity){:.mapped-claim}
-
-But if world-production favors laws with unusually high or low reproductive capacity under `q`, the multiplication mechanism is part of the evidence model.
-
-This is why a multiverse cannot simply be declared irrelevant to simulation odds. Its relevance depends on whether the way it populates physical laws correlates with the later production of simulated observer-histories.
-
-## Laws participate in reproduction
-
-Physical laws affect whether stars form, complex chemistry persists, intelligence evolves, civilizations survive, computation is affordable, and constructed minds are possible. They also affect what kinds of child worlds those civilizations can implement.
-
-[Different physical laws can therefore produce radically different amounts and kinds of descendant observer measure.](#argument-map?node=variable-law-fertility){:.mapped-claim}
-
-Using the reproduction kernel from the previous essay:
-
-```text
-K(theta_i, theta_j)
-    = observer-history measure with child laws theta_j
-      produced by worlds with host laws theta_i
-```
-
-The off-diagonal terms matter. A host is not limited to reproducing its own physics.
-
-> [A computation-friendly host can implement a child whose laws serve some other purpose, so child physics does not reveal host fertility directly.](#argument-map?node=host-child-laws){:.mapped-claim}
-
-## Selection over the genealogy of realities
-
-Repeated construction can make some law sets common in the observer-weighted descendants even if they were rare among the initial worlds.
-
-[Recursive world construction can create selection over physical laws in the observer-weighted genealogy of realities.](#argument-map?node=observer-weighted-law-selection){:.mapped-claim}
-
-This resembles Lee Smolin's cosmological natural selection, in which black-hole production is proposed as a reproduction mechanism for physical universes with inherited parameters.[^smolin] But the mechanisms and the populations are different.
-
-```text
-Smolin:
-laws -> black holes -> daughter universes -> selection among physical universes
-
-Constructed worlds:
-laws -> intelligence -> implemented worlds -> selection in observer measure
-```
-
-[Smolin provides a conceptual template for reproductive laws, not evidence that simulated worlds exist.](#argument-map?node=smolin-reproduction-analogy){:.mapped-claim}
-
-The second process need not change the distribution of base universes at all. It changes the distribution sampled by observers across a genealogy containing both upstream and downstream worlds.
-
-## No automatic privilege for the root
-
-If the descendant process is productive, most observer measure might lie far from its initial conditions. If reproduction is costly, rare, unconscious, or convergent, it might not.
-
-Nothing in the word *base* settles the balance.
-
-> [An upstream world's ontological priority gives its observers no automatic anthropic priority.](#argument-map?node=base-no-anthropic-privilege){:.mapped-claim}
-
-Any preference for base reality has to emerge from the prior over worlds, the limits of implementation and consciousness, reproduction costs, or the behavior of the kernel. It cannot be inserted by naming one layer fundamental.
-
-This brings us to a more disciplined version of the simulation question. We no longer ask only whether civilizations *can* make simulated people. We ask which worlds produce persistent observer-histories, at what cost, under which laws, and through how many generations.
-
-Only after that foundation should we ask why a civilization would pay for an expensive world at all.
-
-[^smolin]: Lee Smolin, [“The Status of Cosmological Natural Selection”](https://arxiv.org/abs/hep-th/0612185) (2006), reviews the proposal and its possible observational tests. The analogy here concerns differential reproduction, not a claim that black-hole offspring are simulations.
+[Reproduction can change which laws are common among descendants](#argument-map?node=observer-weighted-law-selection){:.mapped-claim} while leaving the starting mix fixed. The comparison of physical laws compares construction with [Smolin’s natural analogue](#argument-map?node=smolin-reproduction-analogy){:.mapped-claim}. Even a universe full of descendants could leave our odds of seeing particular laws unchanged if the histories matching our evidence grow by the same factor under every set of laws.

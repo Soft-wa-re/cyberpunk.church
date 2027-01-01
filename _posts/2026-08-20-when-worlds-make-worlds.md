@@ -11,81 +11,48 @@ tags:
   - Measure
 ---
 
-Bostrom's Simulation Argument contains an intuition that survives every complication: once minds can be constructed, a civilization might produce many more observer-histories than biology produced on the way to that civilization.
+Imagine the first artificial mind asking us how long it took to make her. Should we count the time it took to evolve the people who built her? How much of that time will it take to make her sister?
 
-Call this the **replication advantage**.
+Biology had to get a civilization into the business of making minds only once. After that, each new mind might cost a fraction of what it took to develop the first one. [A civilization could conceivably produce more conscious lives than biology produced on the way to that civilization.](#argument-map?node=simulation-replication-advantage){:.mapped-claim}
 
-Against it stands an equally simple constraint: every constructed history requires a physical implementation. It consumes some combination of energy, matter, time, memory, and error correction.
+Against that replication advantage stands [the physical cost of producing those lives](#argument-map?node=physical-reproduction-cost){:.mapped-claim}. It includes the world they interact with and the work their own decisions bring into the calculation. The most successful of them may want to make worlds of their own.
 
-Call this the **reproduction cost**.
+[When realities can reproduce](#argument-map?node=world-reproduction){:.mapped-claim}, what becomes of the population that got the process started?
 
-> [The important contest is descendant observer measure versus the physical cost of producing it.](#argument-map?node=world-reproduction){:.mapped-claim}
+## How much reality can intelligence make?
 
-## The intuitive reproduction rate
+Give a civilization a finite supply of energy, equipment, time and accessible matter. Ask it to maximize the number of independent lives. Now ask it to maximize the duration of a single life. Finally ask for the largest possible collection of answers to the question *What would have happened if we had done something else?*
 
-For one kind of world, we can imagine a rough ratio:
+A civilization that maximizes headcount might spend tomorrow’s resources starting new lives while everyone alive today wants to wake up tomorrow. The third project has a powerful incentive to share as much of the past as possible. It might produce an immense collection of futures with very few people in the part we recognize as our own time.
 
-```text
-R_sim = descendant observer-history measure
-        -----------------------------------
-           parent observer-history measure
-```
+Pick one question about our origins. Let *E* be the evidence that makes a life relevant to it. For a project that requires additional work, compare
 
-[Cheap replication can give constructed observers a numerical advantage.](#argument-map?node=simulation-replication-advantage){:.mapped-claim} But [finite resources can keep that advantage small or drive it below replacement.](#argument-map?node=physical-reproduction-cost){:.mapped-claim}
+    Y(E) = additional observer weight with evidence E
+           ───────────────────────────────────────────
+                     additional work
 
-The numerator is deliberately not “number of simulations.” A short empty world, a frozen copy, and a civilization containing billions of persistent conscious lives should not be treated as equal outputs. The units must match whatever observer-history measure we eventually defend.
+The two quantities must refer to the **same change** in what gets run. Give a thousand new futures to yesterday’s observer. Under a rule that counts executions of yesterday, the gain in yesterday’s population is zero. Spend the same work on independent runs and it might be substantial. [Sharing can make a whole set of experiments cheaper](#argument-map?node=work-without-measure){:.mapped-claim} without increasing the number of people who were there to ask the question.
 
-## Worlds can produce different kinds of worlds
+If no feasible plan produces more than *Y* units of new weight per unit of work, [a budget of *W* can add at most *YW*](#argument-map?node=limits-of-creation){:.mapped-claim}. This requires a bound that survives reuse, including projects that share setup costs. We do not have such a bound for minds like ours. Even if we did, maximum output and actual production could be very far apart.
 
-A single ratio is not enough when a host with laws `theta_i` can implement children with different laws `theta_j`.
+## How much comes back in the next generation?
 
-Define:
+Now fix a rule for counting experience. In a world that produces only worlds of its own kind, write *R* for the expected weight of the first generation of children per unit of parent weight. If the same rate applies at every generation, one unit at the root gives
 
-```text
-K_ij = expected descendant observer-history measure
-       in worlds with laws theta_j
-       produced per unit of parent observer-history measure
-       in worlds with laws theta_i
-```
+    1 + R + R² + R³ + …
 
-> [A reproduction kernel records both how much observer measure a world produces and which kinds of worlds receive it.](#argument-map?node=reproduction-kernel){:.mapped-claim}
+At *R* = ½ all descendants together approach the weight of the original generation. At *R* = 1 each generation contributes as much as the first. The model allows arbitrarily many generations in either case. Only the first series has a finite sum. [Depth alone tells us very little.](#argument-map?node=reproduction-convergence){:.mapped-claim}
 
-The kernel can incorporate many bottlenecks without pretending they are independent: the probability intelligence develops, whether it survives, its accessible resources, the cost of computation, the possibility of artificial consciousness, and the purposes for which it constructs worlds.
+Now let the children have different laws. A [reproduction table](#argument-map?node=reproduction-kernel){:.mapped-claim} has one row for each kind of parent and one column for each kind of child. Entry *Kᵢⱼ* is the expected weight of children of kind *j* produced per unit of parent weight of kind *i*. For a fixed table with nonnegative entries and linear production, the expected weights in the [next generation](#argument-map?node=recursive-observer-reproduction){:.mapped-claim} are
 
-This is the formal version of simulation fertility. The units come before the matrix.
+    m(next) = m(now) K
 
-## Recursion changes the result
+The row totals tell us how prolific the parents are. The columns tell us where their children live. Multiplying the table again assumes that the children have the resources to repeat the process. A civilization running inside another civilization’s computers cannot budget the same machinery a second time.
 
-Constructed civilizations may construct further worlds. If `m_n` is the observer-measure distribution at depth `n`, a simplified model evolves as:
+## Who pays for the grandchildren?
 
-```text
-m_(n+1) = m_n K
-```
+A program can instruct each world to start another copy of itself. [Those few words can be cheap to specify and impossibly expensive to execute.](#argument-map?node=description-execution-distinction){:.mapped-claim} Reusing a computer limits how much machinery we need at once. It still takes work to run the computer again. If each generation uses at most half the work of its predecessor, [the total through any finite depth is at most twice the first bill](#argument-map?node=cumulative-reproduction-work){:.mapped-claim}.
 
-[Nested simulations form a branching process, so total measure depends on reproduction across the entire tree rather than the existence of a single simulated layer.](#argument-map?node=recursive-observer-reproduction){:.mapped-claim}
+Natural reproduction poses a different question. If a physical process gives rise to a region with its own resources, charging every subsequent event to a parent computer would be a mistake. [Clément Vidal](https://arxiv.org/abs/0803.1087) explores the gap between simulating a universe and bringing one into existence.
 
-In a finite, stationary toy model, the spectral radius of `K` gives a useful dividing line for the full matrix series:
-
-```text
-spectral radius(K) < 1  -> I + K + K^2 + ... converges
-spectral radius(K) = 1  -> the series does not converge
-spectral radius(K) > 1  -> the series does not converge and expanding modes grow
-```
-
-For a particular starting distribution `m_0`, only the part of the kernel reachable from `m_0` matters. In the standard nonnegative case, if an accessible reproductive mode has spectral radius at least one, its infinite descendant sum fails to converge without an additional cutoff or weighting rule.
-
-[Whether recursive observer measure converges is a property of reproduction rates and the measure—not of depth by itself.](#argument-map?node=reproduction-convergence){:.mapped-claim}
-
-Real models may have changing resources, nonstationary civilizations, finite lifetimes, or infinite measures. They may impose a physical cutoff, normalization, discount, or different measure rule. The toy criterion is not a cosmological result. It shows which quantity a serious model must constrain.
-
-## Short descriptions can be expensive to run
-
-One earlier intuition was that deeper simulations should receive lower prior probability because they require longer descriptions. That need not follow.
-
-“Run this world-generator recursively one more time” may add almost nothing to a program's description. Executing the additional world may still require enormous resources.
-
-> [Description complexity and physical execution cost are separate constraints.](#argument-map?node=description-execution-distinction){:.mapped-claim}
-
-Algorithmic priors may tell us how much prior weight to give a compact generative rule. Resource accounting tells us whether that rule can actually produce the observer histories it describes. Neither substitutes for the other.
-
-We now have the pieces needed to ask when adding more worlds changes anthropic odds. The answer is not “always” and not “never.” It depends on whether reproduction is differential.
+And if a mathematical structure already contains its inhabitants, perhaps nothing we do increases the number of structures at all. The question then becomes whether our activity changes the weight of their inhabitants. The answer we give to the child on the swing reaches all the way into cosmology.
