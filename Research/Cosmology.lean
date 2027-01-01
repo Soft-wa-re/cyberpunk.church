@@ -1,8 +1,11 @@
-import Research.IndependentRecords
 import Research.Model
 import Research.AdaptiveCheckpoint
 import Research.Identifiability
 import Research.RecordNoise
+import Research.Endpoint
+import Research.EndpointSampling
+import Research.VisibleReset
+import Research.PeriodicCensus
 import Research.SolarCompute
 
 namespace Research.Cosmology
@@ -28,6 +31,46 @@ def nodes : List Node := [
     proofs? := some [
       ⟨``Research.checkpointAgainstNative, .extension, "Find the strict break-even condition against independent physical trials"⟩,
       ⟨``Research.nativeCheckpointExample, .extension, "Check the switch from native trials to a reusable virtual setup"⟩] },
+  { id := "periodic-observer-census", type := .conclusion, article? := some "where-does-erased-information-go",
+    title := "An equal-step census of a finite reversible world has a stable cycle average",
+    body := "A bounded state-based readout repeats after a period no longer than the finite complete state space. With one sampling ticket per step, the discrepancy between the accumulated matching weight and the cycle mean times the elapsed step count is at most the number of steps in the partial cycle. This regularizes a time census under the specified measure.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.finitePeriodicReadout, .extension, "Lift recurrence of a complete state to a periodic observation sequence"⟩,
+      ⟨``Research.periodicCensusBlocks, .abstraction, "Decompose the census into complete cycles and a partial cycle"⟩,
+      ⟨``Research.periodicCensusError, .extension, "Bound the discrepancy caused by stopping partway through a cycle"⟩,
+      ⟨``Research.finiteReadoutCensus, .synthesis, "Bound cutoff error for readouts of any finite reversible system"⟩] },
+  { id := "finite-recurrence-arrow", type := .conclusion, article? := some "where-does-erased-information-go",
+    title := "A finite reversible world cannot keep making one-way progress forever",
+    body := "For any injective update of a finite complete state space, the starting state returns within the number of available states. A score of the complete state that increases on the next step must later decrease before the first return. This bounds a closed discrete model and says nothing about recurrence times in continuous physical systems.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.finiteReversibleReturn, .abstraction, "Bound the first exact return in a finite reversible state space"⟩,
+      ⟨``Research.risingScoreMustFall, .extension, "Show that a score increase must be followed by a decrease"⟩] },
+  { id := "visible-reset-memory", type := .conclusion, article? := some "where-does-erased-information-go",
+    title := "An apparent reset in a reversible world needs a place for the old state",
+    body := "A surjective microscopic transition cannot induce a nonsurjective visible law valid on every microscopic state. A prepared blank register allows a restricted reset: swapping it with the visible word maps every input to the same visible output while storing the old input. If all n-bit inputs are allowed and the update can be undone, the entire hidden output must have at least n bits.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.projectedLawSurjective, .abstraction, "Preserve surjectivity under an exact projection"⟩,
+      ⟨``Research.reversibleResetMemory, .synthesis, "Charge a reversible visible reset for its hidden record"⟩,
+      ⟨``Research.swapResetAttains, .extension, "Attain the memory bound by swapping with a blank word"⟩] },
+  { id := "endpoint-weights", type := .conclusion, article? := some "can-you-simulate-a-world-backward",
+    title := "Reversing a history retains the need to weight its starting state",
+    body := "In a deterministic reversible model, the reference weight of a complete endpoint comes from the prior and past-evidence likelihood of its inverse state, multiplied by the endpoint likelihood. A coarse endpoint label can determine each candidate's score exactly when candidates sharing it have equal weights. A reversible two-state example makes uniform endpoint selection disagree with the forward-conditioned ensemble.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.reverseBoundaryWeight, .abstraction, "Carry the reference weight to a complete endpoint"⟩,
+      ⟨``Research.endpointWeightFactorization, .extension, "Characterize when a coarse endpoint can supply the exact candidate weight"⟩,
+      ⟨``Research.reversibleEndpointBias, .counterexample, "Show that matching the endpoint can preserve the wrong frequencies"⟩] },
+  { id := "endpoint-sampling-cost", type := .conclusion, article? := some "can-you-simulate-a-world-backward",
+    title := "A cheap endpoint proposal can lose its advantage when corrected",
+    body := "With fixed per-attempt work, forward hit rate h, and a proposal corrected only by rejection, matching forward sampling's expected work per accepted history requires proposal mass at least (reverse work × h / forward work) times target mass at every outcome. A single undersupplied outcome defeats that proposal even if every draw reaches the coarse target.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.exactAcceptanceRate, .abstraction, "Characterize attainable acceptance rates for a fixed proposal"⟩,
+      ⟨``Research.endpointSamplingBreakEven, .abstraction, "Compare work per accepted draw at fixed attempt costs"⟩,
+      ⟨``Research.endpointProposalBreakEven, .extension, "Combine exact correction and the forward work budget"⟩] },
   { id := "joint-record-access", type := .conclusion, article? := some "when-two-labs-compare-notes",
     title := "Identical local records can conceal different joint laws",
     body := "Two labs can each see a fair bit while their joint X parity distinguishes two Bell phases. One prediction shared by both phases incurs at least one-half error on the parity event for one phase. On an integer line with simultaneous records and unit propagation speed, a collection point exists by time h exactly when the separation is at most 2h.",
@@ -202,7 +245,17 @@ def nodes : List Node := [
       { title := "Theory of Trotter Error with Commutator Scaling", url := "https://arxiv.org/abs/1912.08854",
         note? := some "Established local-observable simulation results under model assumptions. Extending the idea to an inhabited world is our proposal." },
       { title := "Operational Markov condition for quantum processes", url := "https://arxiv.org/abs/1801.09811",
-        note? := some "Detectable memory depends on the interventions available." }] }
+        note? := some "Detectable memory depends on the interventions available." }] },
+  { id := "type-selection", type := .conclusion, article? := some "the-reproductive-advantage-of-physical-laws",
+    title := "Off-diagonal reproduction can shift shares at equal fertility",
+    body := "For two types, offspring mass depends on the type of each child as well as total output. When type is preserved the earlier differential replication rule returns. Inferring a distribution of observed laws requires a seed distribution, a sampling rule across generations, and evidence likelihoods.",
+    epistemics := { status := .accepted, confidence := .high },
+    proofs? := some [
+      ⟨``Research.selectionCriterion, .extension, "Derive the exact two-type growth criterion"⟩,
+      ⟨``Research.diagonalSelection, .extension, "Recover replication without type changes"⟩,
+      ⟨``Research.equalFertilitySwitch, .counterexample, "Reverse a minority at equal total fertility"⟩,
+      ⟨``Research.crossoverThreshold, .abstraction, "Solve the worked example’s majority threshold"⟩,
+      ⟨``Research.threeGenerations, .abstraction, "Check the switch between generations two and three"⟩] }
 ]
 
 def edges : List Edge := [
@@ -214,10 +267,36 @@ def edges : List Edge := [
     «from» := "solar-checkpoint-native-comparison", to := "checkpoint-savings", type := .explains },
   { id := "solar-checkpoint-constrained-by-capacity",
     «from» := "solar-checkpoint-native-comparison", to := "solar-simulation-capacity", type := .«depends-on» },
+  { id := "periodic-census-depends-on-finite-recurrence",
+    «from» := "periodic-observer-census", to := "finite-recurrence-arrow", type := .«depends-on» },
+  { id := "periodic-census-informs-observer-measure",
+    «from» := "periodic-observer-census", to := "observer-history-measure", type := .explains,
+    note? := some "Counting visits under an equal-step measure can produce a stable frequency. Counting each distinct observer history is a different convention." },
+  { id := "finite-recurrence-informs-visible-reset",
+    «from» := "finite-recurrence-arrow", to := "visible-reset-memory", type := .explains },
+  { id := "finite-recurrence-informs-repeating-pasts",
+    «from» := "finite-recurrence-arrow", to := "repeating-pasts", type := .explains,
+    note? := some "One closed trajectory returning to its initial state differs from recurrence across independent spatial regions." },
+  { id := "visible-reset-depends-on-record-capacity",
+    «from» := "visible-reset-memory", to := "independent-record-capacity", type := .«depends-on» },
+  { id := "visible-reset-qualifies-endpoint-weights",
+    «from» := "visible-reset-memory", to := "endpoint-weights", type := .explains },
+  { id := "visible-reset-informs-uneven-fidelity",
+    «from» := "visible-reset-memory", to := "uneven-quantum-fidelity", type := .explains },
   { id := "independent-records-explain-represented-positions",
     «from» := "independent-record-capacity", to := "represented-positions", type := .explains },
   { id := "independent-records-use-checkpoint-sufficiency",
     «from» := "independent-record-capacity", to := "checkpoint-sufficiency", type := .«depends-on» },
+  { id := "endpoint-cost-depends-on-endpoint-weights",
+    «from» := "endpoint-sampling-cost", to := "endpoint-weights", type := .«depends-on» },
+  { id := "endpoint-cost-constrains-history-search",
+    «from» := "endpoint-sampling-cost", to := "worlds-as-history-search", type := .explains },
+  { id := "endpoint-weights-use-checkpoint-factorization",
+    «from» := "endpoint-weights", to := "checkpoint-sufficiency", type := .«depends-on» },
+  { id := "endpoint-weights-qualify-history-search",
+    «from» := "endpoint-weights", to := "worlds-as-history-search", type := .explains },
+  { id := "endpoint-weights-qualify-replay-matches",
+    «from» := "endpoint-weights", to := "faithful-evidence", type := .explains },
   { id := "joint-record-noise-qualifies-joint-access",
     «from» := "joint-record-noise", to := "joint-record-access", type := .explains,
     note? := some "Arrival of both records is a geometric condition. Recovery of the law also depends on the error process." },
@@ -317,7 +396,15 @@ def edges : List Edge := [
     «from» := "feedback-probe-budget", to := "uneven-quantum-fidelity", type := .explains,
     note? := some "A policy can target the next probe using a record, so the simulator's workload depends on the intervention schedule." },
   { id := "uneven-quantum-fidelity-explains-description-execution-distinction",
-    «from» := "uneven-quantum-fidelity", to := "description-execution-distinction", type := .explains }
+    «from» := "uneven-quantum-fidelity", to := "description-execution-distinction", type := .explains },
+  { id := "type-selection-depends-on-reproduction-kernel",
+    «from» := "type-selection", to := "reproduction-kernel", type := .«depends-on» },
+  { id := "type-selection-depends-on-two-class-replication",
+    «from» := "type-selection", to := "two-class-replication", type := .«depends-on» },
+  { id := "type-selection-supports-observer-weighted-law-selection",
+    «from» := "type-selection", to := "observer-weighted-law-selection", type := .supports },
+  { id := "type-selection-explains-variable-law-fertility",
+    «from» := "type-selection", to := "variable-law-fertility", type := .explains }
 ]
 
 def views : List View := [
@@ -325,6 +412,15 @@ def views : List View := [
     description := "How much work reaches one reader in a local circuit, compared with two ways to run a planet.",
     nodes := ["local-circuit-budget", "independent-record-capacity", "checkpoint-sufficiency", "reachable-world-scenery", "solar-simulation-capacity", "solar-checkpoint-native-comparison", "checkpoint-savings",
       "physical-reproduction-cost", "uneven-quantum-fidelity"] },
+  { id := "where-does-erased-information-go", title := "Where Does Erased Information Go?",
+    description := "Where reversible dynamics leave information that a visible reset appears to discard.",
+    nodes := ["visible-reset-memory", "finite-recurrence-arrow", "periodic-observer-census",
+      "observer-history-measure", "independent-record-capacity", "endpoint-weights",
+      "uneven-quantum-fidelity", "checkpoint-sufficiency"] },
+  { id := "can-you-simulate-a-world-backward", title := "Can You Simulate a World Backward?",
+    description := "Reversible trajectories, endpoint selection, and the weights needed to recover a reference ensemble.",
+    nodes := ["endpoint-weights", "endpoint-sampling-cost", "checkpoint-sufficiency", "worlds-as-history-search",
+      "faithful-evidence", "matching-histories"] },
   { id := "when-two-labs-compare-notes", title := "When Two Labs Compare Notes",
     description := "How paired records let a Bell test reject explanations based on advance local instructions.",
     nodes := ["joint-record-access", "bell-coordination", "joint-record-noise", "correlated-islands", "uneven-quantum-fidelity",
@@ -360,6 +456,11 @@ def views : List View := [
     nodes := ["quantum-architecture-conjecture", "quantum-reconstruction", "layers-of-possibility", "quantum-history-space", "path-integral-history-weighting",
       "phase-memory", "emergent-branches", "fragment-records", "formal-machinery-not-design-evidence",
       "worlds-as-history-search", "simulation-relational", "host-child-laws"] },
+  { id := "the-reproductive-advantage-of-physical-laws", title := "The Reproductive Advantage of Physical Laws",
+    description := "Which laws spread through fertility, and which become common because parents produce children unlike themselves?",
+    nodes := ["type-selection", "architecture-budget", "mutual-reproduction-capacity", "reproduction-kernel", "two-class-replication",
+      "observer-weighted-law-selection", "smolin-reproduction-analogy", "variable-law-fertility", "differential-multiplicity",
+      "recursive-observer-reproduction"] },
   { id := "in-defense-of-simulating-with-quantum-mechanics",
     title := "In Defense of Simulating with Quantum Mechanics",
     description := "When can locality, records, or limited entanglement let us omit detail while preserving the available experiments?",

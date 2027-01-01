@@ -1108,7 +1108,7 @@ private def views : List View := [
       "research-simulation"] },
   { id := "when-worlds-make-worlds", title := "When Worlds Make Worlds",
     description := "The competition between simulated-observer replication and physical reproduction cost, represented by a measure-weighted reproduction kernel.",
-    nodes := ["world-reproduction", "limits-of-creation", "work-without-measure", "artificial-cosmogenesis", "reproduction-kernel", "simulation-replication-advantage", "physical-reproduction-cost", "recursive-observer-reproduction", "reproduction-convergence", "cumulative-reproduction-work", "description-execution-distinction", "multiplicity-not-probability", "observer-history-measure", "mostly-simulated", "abundant-compute"] },
+    nodes := ["world-reproduction", "limits-of-creation", "work-without-measure", "artificial-cosmogenesis", "reproduction-kernel", "simulation-replication-advantage", "physical-reproduction-cost", "recursive-observer-reproduction", "reproduction-convergence", "cumulative-reproduction-work", "architecture-budget", "description-execution-distinction", "multiplicity-not-probability", "observer-history-measure", "mostly-simulated", "abundant-compute"] },
   { id := "differential-multiplicity", title := "The Differential Multiplicity Principle",
     description := "When equal mean multipliers preserve a group’s share and what changes if parents can produce worlds with different laws.",
     nodes := [

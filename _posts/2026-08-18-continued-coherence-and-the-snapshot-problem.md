@@ -29,7 +29,7 @@ There is a trap here. Suppose a machine makes a separate snapshot for every day 
 
 Two experiments have come apart. Follow Thursday’s observer and ask what she experiences next. Or draw a present observer from the machine’s output and ask what she remembers. The first experiment needs a rule for following a person. The second can find evidence of apparent continuity in every draw.
 
-A third possibility is to start a genuine continuing life on Friday with Thursday’s diary already in place. Every subsequent entry could be authentic. Even running known reversible laws backward from a partial record would leave open which past prepared it.
+A third possibility is to start a genuine continuing life on Friday with Thursday’s diary already in place. Every subsequent entry could be authentic. Even [running known reversible laws backward]({{ '/can-you-simulate-a-world-backward/' | relative_url }}) from a partial record would leave open which past prepared it.
 
 ## Two ways to get a persistent history
 
