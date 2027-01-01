@@ -77,6 +77,7 @@ class ResearchLibraryTest < Minitest::Test
     assert_includes library["papers"].fetch("vidal-2003")["proofs"], "Research.signObstruction"
     assert_equal "counterexample", library["proofs"].fetch("Research.signObstruction")["kind"]
     assert_includes library["articles"].fetch("the-price-of-another-world"), "Research.archivedExpansion"
+    assert_empty library["proofs"].fetch("Research.generationBudget")["papers"]
   end
 
   def test_checkpoint_proofs_are_shared_by_the_paper_and_article

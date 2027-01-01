@@ -1,8 +1,8 @@
 # Choosing which quantum histories to follow
 
-Unpublished draft for [The Architecture of Many Worlds](../_posts/2026-12-23-the-architecture-of-many-worlds.md). The material below comes from [In Defense of Simulating with Quantum Mechanics](../_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md) and Can You Simulate a World Backward?.
+Unpublished draft for [The Architecture of Many Worlds](../_posts/2026-12-23-the-architecture-of-many-worlds.md). The material below comes from [In Defense of Simulating with Quantum Mechanics](../_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md) and [Can You Simulate a World Backward?](../_posts/2026-12-23-can-you-simulate-a-world-backward.md).
 
-An operator studying one island's industrial transition could run forward from many starting points or propose full states that match a desired endpoint. Unitary evolution can be reversed from a full state. A description of the transition leaves many such states possible. Finding and checking good proposals is part of the cost of working backward. [Léonard on endpoint-conditioned histories](https://arxiv.org/abs/1308.0215)
+An operator studying one island's industrial transition could run forward from many starting points or propose full states that match a desired endpoint. Unitary evolution can be reversed from a full state. A description of the transition leaves many such states possible. Finding and checking good proposals is part of the cost of [working backward](../_posts/2026-12-23-can-you-simulate-a-world-backward.md). [Léonard on endpoint-conditioned histories](https://arxiv.org/abs/1308.0215)
 
 An implementation can carry the full coherent evolution or approximate alternatives separately when available experiments cannot recover the discarded interference. Choosing only favored outcomes to continue can also change how often inhabitants encounter each kind of record. [Wallace on emergent branching](../_research/wallace-2012.md) · [Gell-Mann and Hartle on persistent records](https://arxiv.org/abs/gr-qc/9509054)
 
