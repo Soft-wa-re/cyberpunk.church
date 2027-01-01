@@ -1,0 +1,55 @@
+Research/Cosmology.lean
+  s_4c414fbab68540::t_aaf91f453544f1 1,64,67-92,99-120,122,125-137,217-218,235-236,241-248,251-258,261-262,265-279,332-345,348-353
+Research/EverettianSimulation.md
+  s_4c414fbab68540::t_92f76d201ceb7d 55,107
+Research/Identifiability.md
+  s_4c414fbab68540::t_29c06eb74b8705 35,81
+Research/IndependentRecords.lean
+  s_4c414fbab68540::t_fb4fb9986deed4 1-70
+Research/Literature.lean
+  s_4c414fbab68540::t_3ee3d05248983e 158,166,174,180,191,197,208-209,217,226,235,243,251,261,269,276,285,293,301
+Research/README.md
+  s_4c414fbab68540::t_83d3308e187de9 66-67,70-75
+_data/library.json
+  s_4c414fbab68540::t_62b5220e38f0fe 3-11,48-67,161-162,207-209,253-255,336-337,899-900,1326-1327,1368-1369,1912-2011,2022-2111
+_posts/2026-08-15-are-you-living-in-a-computer-simulation.md
+  s_4c414fbab68540::t_8bafda21d70b2a 36
+_posts/2026-08-17-what-receives-measure.md
+  s_4c414fbab68540::t_9890b8f5ed8312 24
+_posts/2026-08-20-when-worlds-make-worlds.md
+  s_4c414fbab68540::t_8b001dff1dda6f 26
+_posts/2026-12-23-can-observer-measure-survive-optimization.md
+  s_4c414fbab68540::t_3f9a964bdaa97a 1-57
+_posts/2026-12-23-how-many-times-did-yesterday-happen.md
+  s_4c414fbab68540::t_ba6e303ae95100 1-47
+_posts/2026-12-23-the-price-of-another-world.md
+  s_4c414fbab68540::t_f79021f18e833c 9
+_posts/2026-12-23-when-evidence-beats-multiplicity.md
+  s_4c414fbab68540::t_481d67bcc9ae89 1-27
+_posts/2026-12-23-which-observers-count.md
+  s_4c414fbab68540::t_5e6a20a0e79da3 1-19
+_research/bostrom-kulczycki-2011.md
+  s_4c414fbab68540::t_97c67fde92e36c 15
+_research/kipping-2020.md
+  s_4c414fbab68540::t_3290e901b17b73 25
+_research/schwitzgebel-2013.md
+  s_4c414fbab68540::t_1cf4185b5a1336 14
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_eb435c172fc379 338-372,377,388-404,2318-2319,2676-2685,2689-2733,2745-2785,2788-2800,2804-2823,4215-4218,4251-4254,4263-4278,4283-4298,4303-4306,4311-4340
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "786d229ef638542481cc6aa63a7452d440553232",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
