@@ -21,7 +21,7 @@ We use the word **measure** for how much weight to give something in a compariso
 
 - **A person.** A census of people can count yesterday and today as parts of one continuing life. A count taken at noon answers how many people are present then.
 - **A moment.** A measure can count yesterday's experience and today's separately. Giving each equal interval the same weight then gives longer lives more total weight.
-- **A copy.** Two separately run copies can get two entries under a rule that counts executions. In a world with a shared yesterday, one stretch of experience can belong to two paths even if it ran once.
+- **A copy.** Two separately run copies can get two entries under a rule that counts executions. In [a world with a shared yesterday]({{ '/how-many-times-did-yesterday-happen/' | relative_url }}), one stretch of experience can belong to two paths even if it ran once.
 
 [Comparing biological and artificial observers requires a unit both can share.](#argument-map?node=incommensurable-counts){:.mapped-claim} A frozen copy with apparent memories poses a different problem from a life in which those events actually happened. The [snapshot essay]({{ '/continued-coherence-and-the-snapshot-problem/' | relative_url }}) asks what another day of ordinary experience can tell us about the difference.
 

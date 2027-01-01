@@ -23,7 +23,7 @@ Against that replication advantage stands [the physical cost of producing those 
 
 Give a civilization a finite supply of energy, equipment, time and accessible matter. Ask it to maximize the number of independent lives. Now ask it to maximize the duration of a single life. Finally ask for the largest possible collection of answers to the question *What would have happened if we had done something else?*
 
-A civilization that maximizes headcount might spend tomorrow’s resources starting new lives while everyone alive today wants to wake up tomorrow. The third project has a powerful incentive to share as much of the past as possible. It might produce an immense collection of futures with very few people in the part we recognize as our own time.
+A civilization that maximizes headcount might spend tomorrow’s resources starting new lives while everyone alive today wants to wake up tomorrow. The third project has a powerful incentive to [share as much of the past as possible]({{ '/how-many-times-did-yesterday-happen/' | relative_url }}). It might produce an immense collection of futures with very few people in the part we recognize as our own time.
 
 Pick one question about our origins. Let *E* be the evidence that makes a life relevant to it. For a project that requires additional work, compare
 

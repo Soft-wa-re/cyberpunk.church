@@ -1,5 +1,14 @@
 {
   "articles": {
+    "when-evidence-beats-multiplicity": [
+      "Research.posteriorCeiling",
+      "Research.posteriorWitness",
+      "Research.neutralEvidence",
+      "Research.evidenceDirection",
+      "Research.evidenceMajority",
+      "Research.replicationAfterEvidence",
+      "Research.selectionWitness"
+    ],
     "the-price-of-another-world": [
       "Research.checkpointCriterion",
       "Research.checkpointBudget",
@@ -35,6 +44,26 @@
       "Research.chshLocalBound",
       "Research.chshCoordinationBound",
       "Research.adaptiveSelectedBit"
+    ],
+    "which-observers-count": [
+      "Research.matchingHistoryBound",
+      "Research.matchingMajority",
+      "Research.finerEvidenceWitness"
+    ],
+    "how-many-times-did-yesterday-happen": [
+      "Research.competingMeasures",
+      "Research.branchingAfterEvidence"
+    ],
+    "can-observer-measure-survive-optimization": [
+      "Research.sharingConflict",
+      "Research.pathCharacterization",
+      "Research.prefixRefinement",
+      "Research.fixedReferenceRefinement",
+      "Research.independentRecordBits",
+      "Research.probabilisticRecordBits",
+      "Research.sharedRecordBit",
+      "Research.mergeOrDuplicate",
+      "Research.positionAmbiguity"
     ],
     "the-island-universe": [
       "Research.islandFactorization",
@@ -129,7 +158,8 @@
         "more-copies-are-not-more-probability",
         "when-worlds-make-worlds",
         "simulation-argument",
-        "population-and-models"
+        "population-and-models",
+        "which-observers-count"
       ],
       "related": [
         "bostrom-kulczycki-2011",
@@ -174,7 +204,9 @@
         "more-copies-are-not-more-probability",
         "differential-multiplicity",
         "simulation-argument",
-        "population-and-models"
+        "population-and-models",
+        "which-observers-count",
+        "when-evidence-beats-multiplicity"
       ],
       "related": [
         "bostrom-2003",
@@ -218,7 +250,9 @@
         "what-receives-measure",
         "simulation-is-relational",
         "simulation-argument",
-        "population-and-models"
+        "population-and-models",
+        "which-observers-count",
+        "when-evidence-beats-multiplicity"
       ],
       "related": [
         "bostrom-2003",
@@ -299,6 +333,8 @@
         "continued-coherence",
         "simulation-is-relational",
         "when-worlds-make-worlds",
+        "how-many-times-did-yesterday-happen",
+        "can-observer-measure-survive-optimization",
         "the-architecture-of-many-worlds"
       ],
       "related": [
@@ -860,6 +896,8 @@
       "proofs": [],
       "article_views": [
         "where-is-everybody",
+        "which-observers-count",
+        "when-evidence-beats-multiplicity",
         "branching-universe",
         "interstellar-competition"
       ],
@@ -1285,6 +1323,8 @@
       "proofs": [],
       "article_views": [
         "where-is-everybody",
+        "which-observers-count",
+        "when-evidence-beats-multiplicity",
         "branching-universe",
         "interstellar-competition"
       ],
@@ -1325,6 +1365,8 @@
       "proofs": [],
       "article_views": [
         "where-is-everybody",
+        "which-observers-count",
+        "when-evidence-beats-multiplicity",
         "branching-universe",
         "interstellar-competition"
       ],
@@ -1867,6 +1909,106 @@
       "claim": "joint-record-noise",
       "papers": []
     },
+    "Research.matchingHistoryBound": {
+      "code": "/-- Our finite version of Bostrom & Kulczycki's second patch (pp. 3–5).\nOf P producer histories a fraction f contain matches, averaging A matches\namong those. Interpret f as a fraction only when f ≤ 1. Q counts other\nhistories with matches, averaging C. S counts simulated matches. Faithful replication supplies the lower bound. -/\ntheorem matchingHistoryBound (P f A Q C N S : Rat)\n    (hp : 0 < P) (hf : 0 < f) (ha : 0 < A) (hq : 0 ≤ Q) (hc : 0 ≤ C)\n    (hn : 0 < N) (copies : N*(P*f)*A ≤ S) :\n    share (N*(P*f)*A) (N*(P*f)*A + (Q*C + P*f*A)) ≤\n      share S (S + (Q*C + P*f*A)) :=\n  patchLowerBound (P*f) Q N A C S (Rat.mul_pos hp hf) hq hn ha hc copies",
+      "file": "Research/Evidence.lean",
+      "summary": "Bound the simulated share among matches",
+      "name": "Research.matchingHistoryBound",
+      "kind": "restricted",
+      "label": "Restricted model",
+      "claim": "matching-histories",
+      "papers": []
+    },
+    "Research.matchingMajority": {
+      "code": "/-- A sufficient producer coverage condition for a strict majority of\nmatches. No inference that the observer knows all relevant evidence. -/\ntheorem matchingMajority (P f A Q C N S : Rat)\n    (hp : 0 < P) (hf : 0 < f) (ha : 0 < A) (hq : 0 ≤ Q) (hc : 0 ≤ C)\n    (hn : 0 < N) (copies : N*(P*f)*A ≤ S) (coverage : Q*C < (N-1)*(P*f)*A) :\n    1/2 < share S (S + (Q*C + P*f*A)) := by\n  have lower := matchingHistoryBound P f A Q C N S hp hf ha hq hc hn copies\n  have := Rat.mul_pos (Rat.mul_pos hp hf) ha\n  have := Rat.mul_nonneg hq hc\n  have := Rat.mul_pos (Rat.mul_pos hn (Rat.mul_pos hp hf)) ha\n  have more := shareComparison 1 1 (N*(P*f)*A) (Q*C + P*f*A) (by decide +kernel) (by grind)\n  rw [show (1:Rat)/2 = share 1 (1+1) by decide +kernel]\n  grind",
+      "file": "Research/Evidence.lean",
+      "summary": "Give a sufficient condition for a matching majority",
+      "name": "Research.matchingMajority",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "matching-histories",
+      "papers": []
+    },
+    "Research.finerEvidenceWitness": {
+      "code": "/-- Example of the no-defeater issue. Two of ten producers have one\nmatch each, eight other histories have one each, and there are ten copies\nper producer. A finer observation keeps 1 of 20 versus 5 of 10 matches. -/\ntheorem finerEvidenceWitness :\n    let producers : Rat := 10\n    let fraction : Rat := 1/5\n    let hits := producers*fraction\n    let simulated := 10*hits\n    let base := 8+hits\n    8 < (10-1)*hits ∧ share simulated (simulated+base) = 2/3 ∧\n      conditionalShare simulated base (1/20) (1/2) = some (1/6) := by\n  decide +kernel",
+      "file": "Research/Evidence.lean",
+      "summary": "Reverse a majority with a finer observation",
+      "name": "Research.finerEvidenceWitness",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "matching-histories",
+      "papers": []
+    },
+    "Research.neutralEvidence": {
+      "code": "/-- Conditioning on equal positive rates leaves even unequal masses unchanged. -/\ntheorem neutralEvidence (S B r : Rat) (hs : 0 ≤ S) (hb : 0 ≤ B)\n    (ht : 0 < S+B) (hr : 0 < r) (hu : r ≤ 1) :\n    conditionalShare S B r r = some (share S (S+B)) := by\n  have pos := Rat.mul_pos ht hr\n  unfold conditionalShare\n  rw [← Rat.add_mul, if_pos (by grind), uniformReplication _ _ _ hr]",
+      "file": "Research/Evidence.lean",
+      "summary": "Preserve shares under equal positive retention",
+      "name": "Research.neutralEvidence",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "evidence-threshold",
+      "papers": []
+    },
+    "Research.evidenceDirection": {
+      "code": "/-- Exact direction of an update, including observations excluding one\nclass entirely. Two initially positive classes and a defined posterior. -/\ntheorem evidenceDirection (S B x y q : Rat) (hs : 0 < S) (hb : 0 < B)\n    (observed : conditionalShare S B x y = some q) :\n    (share S (S+B) < q ↔ y < x) ∧ (q < share S (S+B) ↔ x < y) ∧\n      (q = share S (S+B) ↔ x = y) := by\n  unfold conditionalShare at observed\n  split at observed\n  · obtain ⟨_,_,_,_,_,_,pos⟩ := ‹0 ≤ S ∧ _›\n    cases observed\n    have total : 0 < S+B := by grind\n    have up := shareComparison S B (S*x) (B*y) total pos\n    have down := shareComparison (S*x) (B*y) S B pos total\n    have forward := Rat.mul_lt_mul_left (a := y) (b := x) (Rat.mul_pos hs hb)\n    have reverse := Rat.mul_lt_mul_left (a := x) (b := y) (Rat.mul_pos hs hb)\n    have equal := shareEquality (S*x) (B*y) S B pos total\n    grind\n  · contradiction",
+      "file": "Research/Evidence.lean",
+      "summary": "Characterize increases, decreases and equality",
+      "name": "Research.evidenceDirection",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "evidence-threshold",
+      "papers": []
+    },
+    "Research.evidenceMajority": {
+      "code": "/-- The majority after filtering depends on retained mass. If S > B\ninitially, a strict majority for B is a reversal. -/\ntheorem evidenceMajority (S B x y q : Rat)\n    (observed : conditionalShare S B x y = some q) :\n    (q < 1/2 ↔ S*x < B*y) ∧ (1/2 < q ↔ B*y < S*x) ∧\n      (q = 1/2 ↔ S*x = B*y) := by\n  unfold conditionalShare at observed\n  split at observed\n  · obtain ⟨_,_,_,_,_,_,pos⟩ := ‹0 ≤ S ∧ _›\n    cases observed\n    have two : (0:Rat) < 1+1 := by decide +kernel\n    have left := shareComparison (S*x) (B*y) 1 1 pos two\n    have right := shareComparison 1 1 (S*x) (B*y) two pos\n    have equal := shareEquality (S*x) (B*y) 1 1 pos two\n    rw [show (1:Rat)/2 = share 1 (1+1) by decide +kernel]\n    grind\n  · contradiction",
+      "file": "Research/Evidence.lean",
+      "summary": "Find the majority threshold including ties",
+      "name": "Research.evidenceMajority",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "evidence-threshold",
+      "papers": []
+    },
+    "Research.replicationAfterEvidence": {
+      "code": "/-- N copies per simulated unit followed by a filter. With positive\nretention, the replication criterion applies to the combined factors. -/\ntheorem replicationAfterEvidence (S B N x y : Rat)\n    (hs : 0 < S) (hb : 0 < B) (hn : 0 < N) (hx : 0 < x) (hy : 0 < y) :\n    share S (S+B) < share (S*N*x) (S*N*x+B*y) ↔ y < N*x := by\n  rw [Rat.mul_assoc]\n  exact differentialReplication S B (N*x) y hs hb (Rat.mul_pos hn hx) hy",
+      "file": "Research/Evidence.lean",
+      "summary": "Combine replication and filtering",
+      "name": "Research.replicationAfterEvidence",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "evidence-threshold",
+      "papers": []
+    },
+    "Research.selectionWitness": {
+      "code": "/-- In billions, a thousandfold lead flips when one class matches at\none in ten thousand. Equal rates, a tie and impossible evidence differ. -/\ntheorem selectionWitness :\n    share 1000 1001 = 1000/1001 ∧\n    conditionalShare 1000 1 (1/10000) 1 = some (1/11) ∧\n    conditionalShare 1000 1 (1/1000) 1 = some (1/2) ∧\n    conditionalShare 1000 1 0 0 = none ∧\n    conditionalShare 1000 1 0 1 = some 0 ∧\n    conditionalShare 1000 1 1 0 = some 1 := by decide +kernel",
+      "file": "Research/Evidence.lean",
+      "summary": "Reverse a thousandfold lead and test zero matches",
+      "name": "Research.selectionWitness",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "evidence-threshold",
+      "papers": []
+    },
+    "Research.competingMeasures": {
+      "code": "/-- Both candidate measures satisfy the replication premise. They sacrifice\ndifferent invariances, so the hypotheses above are separately realizable. -/\ntheorem competingMeasures :\n    countsCopies executionMass ∧ futureIndependent executionMass ∧\n    ¬ sharingInvariant executionMass ∧\n    countsCopies pathMass ∧ sharingInvariant pathMass ∧ ¬ futureIndependent pathMass := by\n  refine ⟨fun _ _ => rfl, fun _ _ => rfl, ?_, fun _ _ => rfl, fun _ _ _ _ => rfl, ?_⟩\n  · intro invariant\n    exact absurd (invariant 2 2 (by decide) (by decide)) (by decide)\n  · intro independent\n    exact absurd (independent 2 (by decide)) (by decide)",
+      "file": "Research/Branching.lean",
+      "summary": "Check both counting rules against the premises",
+      "name": "Research.competingMeasures",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "past-counts",
+      "papers": []
+    },
+    "Research.branchingAfterEvidence": {
+      "code": "/-- The same past vs a fixed reference class. A common positive retention\nrate cannot erase a difference between execution and path measures. -/\ntheorem branchingAfterEvidence (paths base rate : Rat)\n    (many : 1 < paths) (hb : 0 < base) (hr : 0 < rate) (hu : rate ≤ 1) :\n    ∃ single replicated,\n      conditionalShare 1 base rate rate = some single ∧\n      conditionalShare paths base rate rate = some replicated ∧ single < replicated := by\n  rw [neutralEvidence 1 base rate (by decide) (by grind) (by grind) hr hu,\n      neutralEvidence paths base rate (by grind) (by grind) (by grind) hr hu]\n  exact ⟨_, _, rfl, rfl, (shareComparison 1 base paths base (by grind) (by grind)).mpr\n    (Rat.mul_lt_mul_of_pos_right many hb)⟩",
+      "file": "Research/Branching.lean",
+      "summary": "Test the disagreement after a common filter",
+      "name": "Research.branchingAfterEvidence",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "past-counts",
+      "papers": []
+    },
     "Research.cheaperButDisputed": {
       "code": "/-- A budget can separate implementations without settling the mass\nassigned to the very same shared checkpoint by the two rules. -/\ntheorem cheaperButDisputed (past overhead : Nat) (costs : List Nat)\n    (saves : overhead < (costs.length - 1) * past) :\n    (∃ budget, checkpointCost past overhead costs ≤ budget ∧\n      budget < independentCost past costs) ∧\n    executionMass 1 costs.length < pathMass 1 costs.length := by\n  refine ⟨(separatingBudget past overhead costs).mpr saves, ?_⟩\n  change 1 < costs.length\n  by_cases h : 1 < costs.length\n  · exact h\n  · rw [show costs.length - 1 = 0 by omega, Nat.zero_mul] at saves\n    omega",
       "file": "Research/Branching.lean",
@@ -1875,6 +2017,96 @@
       "kind": "synthesis",
       "label": "Our synthesis",
       "claim": "work-without-measure",
+      "papers": []
+    },
+    "Research.sharingConflict": {
+      "code": "/-- Sharing and future independence make any positive number of independent\ncopies carry the same past mass as one, even without unit normalization. -/\ntheorem sharingConflict (m : PastMeasure) (shared : sharingInvariant m)\n    (localPast : futureIndependent m) (n : Nat) (positive : 0 < n) :\n    m n n = m 1 1 := by\n  rw [shared n n positive (Nat.le_refl _), localPast n positive]",
+      "file": "Research/Branching.lean",
+      "summary": "Rule out copy sensitivity at every positive copy count",
+      "name": "Research.sharingConflict",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "branching-conflict",
+      "papers": []
+    },
+    "Research.pathCharacterization": {
+      "code": "/-- Fixing the delivered paths makes path counting the unique invariant\nrule on this two-count domain when independent copies each count once. -/\ntheorem pathCharacterization (m : PastMeasure) (shared : sharingInvariant m)\n    (copies : countsCopies m) (e n : Nat) (he : 0 < e) (en : e ≤ n) :\n    m e n = n := by\n  have hn := Nat.lt_of_lt_of_le he en\n  rw [shared e n he en, ← shared n n hn (Nat.le_refl _), copies n hn]",
+      "file": "Research/Branching.lean",
+      "summary": "Characterize invariant measures with unit copy counts",
+      "name": "Research.pathCharacterization",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "branching-conflict",
+      "papers": []
+    },
+    "Research.prefixRefinement": {
+      "code": "/-- A finite partition of each prefix into disjoint, exhaustive continuations.\nThe list contains their weights. Old evidence has one likelihood per prefix.\nTesting all groups includes singletons. For a measure use nonnegative weights\nand likelihoods in [0,1]. The algebra also holds for signed rational inputs. -/\ntheorem prefixRefinement {H : Type} (mass : H → Rat) (children : H → List Rat) :\n    (∀ h, (children h).sum = mass h) ↔\n    (∀ (group : List H) (likelihood : H → Rat),\n      (group.map fun h => ((children h).map fun w => w * likelihood h).sum).sum =\n      (group.map fun h => mass h * likelihood h).sum) := by\n  have distribute (ws : List Rat) (r : Rat) :\n      (ws.map fun w => w*r).sum = ws.sum*r := by\n    induction ws with\n    | nil => simp\n    | cons w rest ih => simp only [List.map_cons, List.sum_cons, ih, Rat.add_mul]\n  constructor\n  · intro balanced group likelihood\n    apply congrArg List.sum\n    apply List.map_congr_left\n    intro h _\n    exact (distribute _ _).trans (congrArg (· * likelihood h) (balanced h))\n  · intro preserve h\n    simpa [distribute, Rat.add_zero] using preserve [h] (fun _ => 1)",
+      "file": "Research/Branching.lean",
+      "summary": "Preserve every earlier evidence weight under finite refinement",
+      "name": "Research.prefixRefinement",
+      "kind": "restricted",
+      "label": "Restricted model",
+      "claim": "prefix-refinement",
+      "papers": []
+    },
+    "Research.fixedReferenceRefinement": {
+      "code": "/-- A fixed positive comparison class makes local conservation necessary\nas well as sufficient. A common rescaling is no longer available. -/\ntheorem fixedReferenceRefinement (a b : Rat) (xs : List Rat)\n    (ha : 0 < a) (hb : 0 < b) (hx : 0 ≤ xs.sum) :\n    share xs.sum (xs.sum + b) = share a (a+b) ↔ xs.sum = a := by\n  rw [shareEquality _ _ _ _ (by grind) (by grind)]\n  have cancel := Rat.mul_lt_mul_right (a := xs.sum) (b := a) hb\n  have reverse := Rat.mul_lt_mul_right (a := a) (b := xs.sum) hb\n  grind",
+      "file": "Research/Branching.lean",
+      "summary": "Hold the comparison weight fixed",
+      "name": "Research.fixedReferenceRefinement",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "prefix-refinement",
+      "papers": []
+    },
+    "Research.independentRecordBits": {
+      "code": "/-- Exact readback of any independently set bit from a single saved\nlabel requires at least as many storage bits as independently set bits.\nEvery joint bit pattern is allowed, with no additional decoder input. -/\ntheorem independentRecordBits (records storage : Nat) :\n    (∃ save : BitVec records → BitVec storage, ∃ read : BitVec storage → Nat → Bool,\n      ∀ word i, i < records → read (save word) i = word.getLsbD i) ↔ records ≤ storage := by\n  constructor\n  · rintro ⟨save, read, correct⟩\n    have injective : Function.Injective save := by\n      intro a b same\n      apply BitVec.eq_of_getLsbD_eq\n      intro i valid\n      rw [← correct a i valid, ← correct b i valid, same]\n    have writer : Function.Injective (fun t : Fin (2^records) => (save (BitVec.ofFin t)).toFin) := by\n      intro a b same\n      exact congrArg BitVec.toFin (injective (BitVec.eq_of_toFin_eq same))\n    apply Nat.le_of_not_lt\n    intro greater\n    obtain ⟨a,b,different,same⟩ := repeatedPast\n      (Nat.pow_lt_pow_right (by decide : 1 < 2) greater)\n      (fun t : Fin (2^records) => (save (BitVec.ofFin t)).toFin)\n    exact different (writer same)\n  · intro room\n    have slots : 2^records ≤ 2^storage := Nat.pow_le_pow_right (by decide) room\n    refine ⟨fun word => BitVec.ofFin (word.toFin.castLE slots),\n      fun saved i => (BitVec.ofNat records saved.toNat).getLsbD i, ?_⟩\n    intro word i _\n    have same : BitVec.ofNat records word.toNat = word := by simp\n    change (BitVec.ofNat records word.toNat).getLsbD i = word.getLsbD i\n    rw [same]",
+      "file": "Research/IndependentRecords.lean",
+      "summary": "Find the exact storage required for independently variable bit records",
+      "name": "Research.independentRecordBits",
+      "kind": "synthesis",
+      "label": "Our synthesis",
+      "claim": "independent-record-capacity",
+      "papers": []
+    },
+    "Research.probabilisticRecordBits": {
+      "code": "/-- For the independent-record-capacity node. A decoder predicts the\nprobability of a true record. If each query succeeds more often than\nnot for every admissible word, thresholding gives exact readback. The\nprobability law has access only to the saved label and query address. -/\ntheorem probabilisticRecordBits (records storage : Nat)\n    (save : BitVec records → BitVec storage)\n    (probTrue : BitVec storage → Nat → Rat)\n    (accurate : ∀ word i, i < records →\n      if word.getLsbD i then (1/2 : Rat) < probTrue (save word) i\n      else probTrue (save word) i < 1/2) :\n    records ≤ storage := by\n  apply (independentRecordBits records storage).1\n  refine ⟨save, fun label i => decide ((1/2 : Rat) < probTrue label i), ?_⟩\n  intro word i valid\n  have accuracy := accurate word i valid\n  cases value : word.getLsbD i with\n  | false =>\n    simp only [value, Bool.false_eq_true, ↓reduceIte] at accuracy\n    apply decide_eq_false\n    grind\n  | true =>\n    simp only [value, ↓reduceIte] at accuracy\n    exact decide_eq_true accuracy",
+      "file": "Research/IndependentRecords.lean",
+      "summary": "Preserve the storage bound when every query may err with probability below one half",
+      "name": "Research.probabilisticRecordBits",
+      "kind": "extension",
+      "label": "Our extension",
+      "claim": "independent-record-capacity",
+      "papers": []
+    },
+    "Research.sharedRecordBit": {
+      "code": "/-- If the only admissible pattern copies one shared bit to all records,\na single bit suffices for any number of readout addresses. -/\ntheorem sharedRecordBit (records : Nat) :\n    ∃ save : Bool → BitVec 1, ∃ read : BitVec 1 → Nat → Bool,\n      ∀ bit i, i < records → read (save bit) i = bit := by\n  refine ⟨fun b => if b then 1 else 0, fun saved _ => saved.getLsbD 0, ?_⟩\n  intro b i _\n  cases b <;> rfl",
+      "file": "Research/IndependentRecords.lean",
+      "summary": "Use one bit to support arbitrarily many correlated readout addresses",
+      "name": "Research.sharedRecordBit",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "independent-record-capacity",
+      "papers": []
+    },
+    "Research.mergeOrDuplicate": {
+      "code": "/-- Each list entry counts disjoint positions carried by an execution.\nMerging two groups preserves their sum. Duplicating with fresh positions doubles it. -/\ntheorem mergeOrDuplicate (left right : List Nat) (a b : Nat) :\n    (left ++ a :: b :: right).sum = (left ++ (a+b) :: right).sum ∧\n    (left ++ left).sum = 2 * left.sum := by\n  simp [Nat.add_assoc, Nat.two_mul]",
+      "file": "Research/Branching.lean",
+      "summary": "Check the bookkeeping for merges and duplication",
+      "name": "Research.mergeOrDuplicate",
+      "kind": "abstraction",
+      "label": "Our abstraction",
+      "claim": "represented-positions",
+      "papers": []
+    },
+    "Research.positionAmbiguity": {
+      "code": "/-- An execution with two positions and one with a single position copied\nlater have the same execution and path counts. -/\ntheorem positionAmbiguity (m : PastMeasure) :\n    ¬ (m 1 2 = [2].sum ∧ m 1 2 = [1].sum) := by\n  simp\n  omega",
+      "file": "Research/Branching.lean",
+      "summary": "Show why two counts cannot recover position labels",
+      "name": "Research.positionAmbiguity",
+      "kind": "counterexample",
+      "label": "Our counterexample",
+      "claim": "represented-positions",
       "papers": []
     },
     "Research.islandFactorization": {
