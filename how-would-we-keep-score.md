@@ -18,19 +18,45 @@ It would be a little embarrassing to spend centuries trying to reconcile quantum
 
 ## Where the people come in
 
-Start with [Many Maths]({{ '/simulation-is-a-relationship/' | relative_url }}). Grant for a moment that mathematical realities can exist on their own. We can still find out what one can do with another. Take two grids of cells, each with its own rules. Try to get one grid to run the other. Count the space and the steps, including the work of translating the answers. Then try it the other way around.
+[Max Tegmark’s Ultimate Ensemble](https://arxiv.org/abs/gr-qc/9704009) gives physical existence to every mathematical structure, including worlds governed by entirely different equations.
 
-**Many Physics** adds a question about abundance. A rule might allow magnificent computers. How often does nature supply both the rule and enough organized matter to build one?
+Let’s give him that for a moment.
 
-Even with the laws fixed we have **Many Worlds**. Start some histories with conditions that make stars easy to form and others with conditions that make them hard. How often do we get a civilization? The answer depends on how often we start each way.
+**Can they run each other?**
 
-By the time we get to **Many Agents**, one history can contain billions of points of view. How much of that history does it take to sustain one of them?
+Start with **Many Maths**. Take two grids of cells with different rules. If we can get one to run the other, we know how much time and space will suffice, translation included. Can we prove that any faster method would sometimes give the wrong answer? Now turn the experiment around.
+
+We can compare a dozen such worlds without settling whether Tegmark is right. And if the mathematics alone gives somebody a life, what does running it add?
+
+**Many Physics** asks which laws get realized and how often. The same equations can accommodate many values of a physical constant. Even if they’re all realized somewhere, which values turn up most often in a particular family of universes?
+
+[Lee Smolin](https://arxiv.org/abs/gr-qc/9404011) proposed that black holes might give birth to expanding universes with slightly altered physical parameters. Over many generations that could favor universes particularly good at making black holes.
+
+How much universe do you get for a black hole?
+
+We’d like to know how long the daughter lasts, how much computation it can support and how many daughters it can have. If it evolves independently, we’d need a physical reason to expect it to have less of anything than its parent.
+
+We’d also like to know whether the constants that are good for making black holes are any good for making people.
 
 Then the people get hold of the mathematics.
 
-We can try out laws that never prevailed in our universe. If the mathematics alone already gives somebody a life, we still have to ask what running it adds. But if we could give a mind a world by running the calculation, **which physics would we choose?**
+Suppose a civilization learns to [manufacture black holes](https://arxiv.org/pdf/1912.06518#page=3). Under Smolin’s proposal, it could change how many universes are born. Give it some say over what the daughters inherit and cosmological natural selection has produced a species capable of [artificial selection](https://arxiv.org/pdf/1002.3905#page=19).
 
-Suppose we want to start a universe that will go on without us. We might look for laws that let life evolve from scratch. If we can put minds straight into a world we keep running, we might give them laws under which life would never have got started. Both choices could change which laws inhabitants encounter. [Clément Vidal on cosmological artificial selection](https://arxiv.org/pdf/1002.3905#page=19)
+With **Many Worlds** we can leave the laws alone. Suppose in 2050 we’d like to find out what would have happened if we’d invested in a different approach to AI in 2020.
+
+It seems a little extravagant to start with the Big Bang.
+
+We have the software, scientific papers, correspondence and quite possibly an embarrassing amount of video. We could reconstruct several plausible versions of 2020 and see whether the answer depends on what we had to guess. Every time we save a new version of a program we may be making our little piece of history cheaper to reconstruct.
+
+A [checkpoint]({{ '/the-price-of-another-world/' | relative_url }}) gives us a different luxury. Save the state of a classical simulation on Tuesday and spend the rest of the week trying different Wednesdays.
+
+With **Many Agents**, we might want to give a million minds the same Wednesday. Do they share one city, meet one another and have to live with one another’s decisions? Or does each get a city of its own, built from the same records?
+
+For one mind learning to do a job, a workplace and a handful of colleagues might do. How much of the city would we need once they all went home?
+
+Those [four questions]({{ '/simulation-is-a-relationship/' | relative_url }}) can have very different answers. Give us one mathematical reality, one set of physical laws and no quantum branching at all. If computation can sustain a mind, we could still have an extraordinary number of inhabited worlds.
+
+For a universe we set going on its own, we might choose laws that let life evolve from scratch. For minds we put there ourselves, we might happily choose laws under which life would never have got started.
 
 ## Cheap for what?
 
