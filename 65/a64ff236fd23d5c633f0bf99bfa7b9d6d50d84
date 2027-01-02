@@ -1,19 +1,33 @@
 Research/Map.lean
   s_4c414fbab68540::t_e942897c70d309 813-815,936-938,941-942
+  s_4c414fbab68540::t_116995831ff429 813-815,938,941
+  s_4c414fbab68540::t_fc37113ceffda2 936-937,942
 Research/README.md
   s_4c414fbab68540::t_dd0c17460f653f 172
+  s_4c414fbab68540::t_aa378af4af7590 172
 _data/library.json
   s_4c414fbab68540::t_70292bc2e7e2ef 264
+  s_4c414fbab68540::t_d120a399c2d133 264
 _posts/2026-08-17-what-receives-measure.md
   s_4c414fbab68540::t_02b0e7850d8a9e 3,14-45,48-60,62,64,66,68,70,72,74,76,78,80,82
+  s_4c414fbab68540::t_60bd0a9955e202 31-32,40,50,74
+  s_4c414fbab68540::t_840b627dda0fea 14-19,21,23,25,35-37,39,41-46,48,52,54
+  s_4c414fbab68540::t_273a630eb72cd4 22,24,26-30,34,38,56-62,64,66,68-72,76-80
+  s_4c414fbab68540::t_234bede7254c61 3,20,82
 _posts/2026-12-23-how-many-times-did-yesterday-happen.md
   s_4c414fbab68540::t_5639373ea9e695 37-40
+  s_4c414fbab68540::t_8a1461aff0a167 37-40
 assets/argument-graphs/epistemic-map.json
   s_4c414fbab68540::t_5af395715f6449 16,19-22,32,34,3951-3956
+  s_4c414fbab68540::t_72805f39b9dd21 3951-3956
+  s_4c414fbab68540::t_3ddd96e1804f71 19-20,32
+  s_4c414fbab68540::t_a9dc1aa53006f8 16,21-22,34
 missions.md
   s_4c414fbab68540::t_a70892750874a3 16
+  s_4c414fbab68540::t_5e95b242d10553 16
 outline.md
   s_4c414fbab68540::t_fd1218d81d7783 18,43
+  s_4c414fbab68540::t_6c818a8d4e7272 18,43
 ---
 {
   "schema_version": "authorship/3.0.0",
