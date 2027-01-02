@@ -50,9 +50,31 @@ We have the software, scientific papers, correspondence and quite possibly an em
 
 A [checkpoint]({{ '/the-price-of-another-world/' | relative_url }}) gives us a different luxury. Save the state of a classical simulation on Tuesday and spend the rest of the week trying different Wednesdays.
 
-With **Many Agents**, we might want to give a million minds the same Wednesday. Do they share one city, meet one another and have to live with one another’s decisions? Or does each get a city of its own, built from the same records?
+**But how much of Wednesday do we have to calculate?**
 
-For one mind learning to do a job, a workplace and a handful of colleagues might do. How much of the city would we need once they all went home?
+For comparison, run the entire simulation from midnight to midnight, right down to the last wave on an empty ocean.
+
+We could have arrived at midnight by running the physics from some earlier date, by generating a world complete with records of its past, or by combining the two. A convincing memory of Tuesday leaves open whether anybody lived through it.
+
+However we got to midnight, the host could try a different schedule. Start with [one person on an island]({{ '/the-island-universe/' | relative_url }}). Work backward from the next moment of her life to find what it depends on. Run the missing pieces forward just in time for their effects to reach her. What can safely wait? A wave can wake her up long before she takes an interest in the ocean.
+
+Could we generate an island in an ocean we’ve been calculating for centuries? Could we calculate an island in an ocean we’ve barely bothered to generate?
+
+Eventually somebody might build a boat.
+
+By then the currents have already brought driftwood ashore. She’s kept a tide log for years. Now she can sail out, drop a buoy and see where it goes. Whatever we supply offshore has to fit the ocean that’s been washing up on her beach.
+
+With **Many Agents**, what does the second islander cost?
+
+We can calculate the tide once for both of them. Now one can take the boat out while the other stays ashore. One logs where and when each numbered buoy went overboard. The other logs which ones wash ashore. Over dinner they can compare notes and plan Thursday’s experiment.
+
+Would it be cheaper to give a million people one island or a million islands? On separate islands we could reuse the same geography. On one island we could share the weather. We’d also have a million people finding things to do.
+
+A million people watching the tide might be considerably cheaper than the same million people building a particle accelerator.
+
+Double the size of the ocean. Does Wednesday cost twice as much? What if we give the islanders a thousand years to explore it?
+
+We’d like to know whether a host can change how fast the work grows with the size, age and population of a world. Tracing causes, reconciling the islanders’ records and preserving [quantum correlations]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#what-has-to-survive) for experiments they’re still free to choose could eat up the entire saving.
 
 Those [four questions]({{ '/simulation-is-a-relationship/' | relative_url }}) can have very different answers. Give us one mathematical reality, one set of physical laws and no quantum branching at all. If computation can sustain a mind, we could still have an extraordinary number of inhabited worlds.
 
