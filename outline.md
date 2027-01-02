@@ -40,7 +40,7 @@ The following thematic notes preserve the earlier chapter groupings. The publica
 
 ### Whose History?
 
-[Yesterday’s observer](_posts/2026-08-17-what-receives-measure.md) raises a question about identity before we count anybody. A remembered past, a [continuing life](_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md) and a [past shared by several futures](_posts/2026-12-23-how-many-times-did-yesterday-happen.md) can agree on today’s evidence. Reversibility, saved state and the conflict between counting rules are the technical studies behind that distinction.
+[What Receives Measure?](_posts/2026-08-17-what-receives-measure.md) asks whether our timing looks extraordinary when we change the baseline or count moments instead of people. A remembered past, a [continuing life](_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md) and a [past shared by several futures](_posts/2026-12-23-how-many-times-did-yesterday-happen.md) can agree on today’s evidence. Reversibility, saved state and the conflict between counting rules are the technical studies behind that distinction.
 
 ### When Realities Reproduce
 
