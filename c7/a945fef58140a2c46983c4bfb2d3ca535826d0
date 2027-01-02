@@ -1,0 +1,32 @@
+_posts/2026-08-17-what-receives-measure.md
+  s_4c414fbab68540::t_273a630eb72cd4 22,24,26-30,34,38,56-62,64,66,68-72,76-80
+  s_4c414fbab68540::t_234bede7254c61 3,20,82
+Research/Map.lean
+  s_4c414fbab68540::t_fc37113ceffda2 936-937,942
+Research/README.md
+  s_4c414fbab68540::t_aa378af4af7590 172
+missions.md
+  s_4c414fbab68540::t_5e95b242d10553 16
+outline.md
+  s_4c414fbab68540::t_6c818a8d4e7272 18,43
+_data/library.json
+  s_4c414fbab68540::t_d120a399c2d133 264
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_a9dc1aa53006f8 16,21-22,34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c7a945fef58140a2c46983c4bfb2d3ca535826d0",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
