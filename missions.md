@@ -13,7 +13,7 @@ The numbers follow the main reading path. The unnumbered studies are available b
 | Reading | Perspective | Question |
 | --- | --- | --- |
 | 1. [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) | Architecture | Does mathematical existence suffice for experience, or must something implement the world? Why would either answer make us likely to live at the foundation? |
-| 2. [What Receives Measure?](_posts/2026-08-17-what-receives-measure.md) | Created | Am I the same observer I was yesterday? What could justify giving a history, a moment or an implementation weight? |
+| 2. [Islands or Scenery?](_posts/2026-08-17-what-receives-measure.md) | Created | How surprising is our timing without preferential replays? Could intelligence give ordinary histories a greater share of experience? Compare like reference classes and counting rules across both accounts. |
 | 3. [Continued Coherence and the Snapshot Problem](_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md) | Created | What can another ordinary day tell us about a past that may never have occurred? |
 | Study · [More Copies Are Not More Probability](_posts/2026-08-16-more-copies-are-not-more-probability.md) | Architecture | How much do the odds change if we sample lives or minutes of experience? |
 

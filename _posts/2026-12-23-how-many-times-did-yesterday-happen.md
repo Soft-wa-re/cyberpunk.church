@@ -34,6 +34,10 @@ There is a further wrinkle. If the researchers decide tomorrow to add a fourth e
 
 That change need not send a signal into the past. It does make the weight assigned to my present experience depend on a research grant that might be approved next year.
 
+Take two of the continuations. In each, somebody remembers watching the storm and can carry out yesterday’s plans. If they’re distinct people today, they can’t both be identical to yesterday’s observer in the strict sense of being one and the same person. Both can carry on that person’s life.
+
+What if the machine updates one mind until the first difference between the two? Is there a second point of view before that difference? [Bostrom’s analysis of duplication](https://nickbostrom.com/papers/duplication.pdf) shows how little even a commitment to computational minds settles about their number.
+
 ## What did we buy?
 
 Let the cost of running yesterday be *P*. Saving, copying and recovering a classical state at midnight costs *O* in total. Three independent runs cost two extra yesterdays. If the continuations cost the same either way, the [saving is 2P − O](#argument-map?node=checkpoint-savings){:.mapped-claim}. The [technical comparison]({{ '/the-price-of-another-world/' | relative_url }}) explains what has to survive at midnight and why we cannot simply clone an arbitrary unknown quantum state.

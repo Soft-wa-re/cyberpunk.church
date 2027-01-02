@@ -15,7 +15,7 @@ The [homepage](index.html) gives the three questions behind each milestone. Revi
 | Milestone | Existing readings and resources | Drafts for later review |
 | --- | --- | --- |
 | Establish a formally checked research library | Existing Research · Argument Map · How Would We Keep Score? | — |
-| What does it mean to exist and be counted? | Simulation Is a Relationship · What Receives Measure? · Continued Coherence and the Snapshot Problem · More Copies Are Not More Probability | — |
+| What does it mean to exist and be counted? | Simulation Is a Relationship · Islands or Scenery? · Continued Coherence and the Snapshot Problem · More Copies Are Not More Probability | — |
 | Can realities reproduce? | Are You Living in a Computer Simulation? · When Worlds Make Worlds · The Differential Multiplicity Principle | — |
 | Why would anyone make us? | What Is an AI Nursery? · Are We Building AI Nurseries? · Why Here? Why Now? · Is Our World Nursery-Shaped? | — |
 | Could quantum mechanics enable just-in-time reality? | Chiribella, D’Ariano and Perinotti | The Architecture of Many Worlds · The Island Universe · When Two Labs Compare Notes · In Defense of Simulating with Quantum Mechanics |
@@ -40,7 +40,7 @@ The following thematic notes preserve the earlier chapter groupings. The publica
 
 ### Whose History?
 
-[Yesterday’s observer](_posts/2026-08-17-what-receives-measure.md) raises a question about identity before we count anybody. A remembered past, a [continuing life](_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md) and a [past shared by several futures](_posts/2026-12-23-how-many-times-did-yesterday-happen.md) can agree on today’s evidence. Reversibility, saved state and the conflict between counting rules are the technical studies behind that distinction.
+[Islands or Scenery?](_posts/2026-08-17-what-receives-measure.md) distinguishes surprise within a history from a change in the share of experience devoted to histories like ours. A remembered past, a [continuing life](_posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md) and a [past shared by several futures](_posts/2026-12-23-how-many-times-did-yesterday-happen.md) can agree on today’s evidence. Reversibility, saved state and the conflict between counting rules are the technical studies behind that distinction.
 
 ### When Realities Reproduce
 

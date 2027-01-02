@@ -13,9 +13,13 @@
    "id": "more-copies-are-not-more-probability",
    "description":
    "How the same observer headcount can support different self-location odds under different weights."},
-  {"title": "What Receives Measure?",
+  {"title": "Islands or Scenery?",
    "nodes":
    ["measure-target-question",
+    "timing-selection",
+    "recursive-creation",
+    "differential-multiplicity",
+    "neutral-multiplicity",
     "multiplicity-not-probability",
     "self-location",
     "reference-class",
@@ -25,8 +29,9 @@
     "incommensurable-counts",
     "boltzmann-snapshot-problem"],
    "id": "what-receives-measure",
+   "focus": "measure-target-question",
    "description":
-   "What changes when a census counts people, moments, copies, or connected histories."},
+   "How surprising is our timing without preferential replays? Holding the reference class and counting rule fixed, would replays increase our era’s share of experience?"},
   {"title": "Continued Coherence and the Snapshot Problem",
    "nodes":
    ["observer-history-measure",
@@ -3943,6 +3948,12 @@
    "Current AI development makes the proposed milestone intelligible. It leaves the origin of this civilization open.",
    "id": "threshold-supports-recursive",
    "from": "ai-threshold"},
+  {"type": "explains",
+   "to": "timing-selection",
+   "note":
+   "Restricting the comparison to people who have interacted with an AI already excludes earlier observers, even without preferential replays.",
+   "id": "reference-class-explains-timing",
+   "from": "reference-class"},
   {"type": "attacks",
    "to": "recursive-creation",
    "id": "timing-attacks-recursive",
