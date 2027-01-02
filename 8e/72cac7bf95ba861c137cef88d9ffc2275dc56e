@@ -1,0 +1,32 @@
+outline.md
+  s_4c414fbab68540::t_60bd0a9955e202 43
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_72805f39b9dd21 3949-3954
+  s_4c414fbab68540::t_3ddd96e1804f71 19-20,30,32
+_posts/2026-08-17-what-receives-measure.md
+  s_4c414fbab68540::t_60bd0a9955e202 22,26-28,30,36,46,54,60
+  s_4c414fbab68540::t_363cef37c7c800 62,64
+  s_4c414fbab68540::t_840b627dda0fea 14-21,23-25,31-35,37-42,44,48,50,52,56,58
+Research/Map.lean
+  s_4c414fbab68540::t_116995831ff429 813-815,937-938,941
+_posts/2026-12-23-how-many-times-did-yesterday-happen.md
+  s_4c414fbab68540::t_8a1461aff0a167 37-40
+missions.md
+  s_4c414fbab68540::t_5e623cac09bfa0 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8e72cac7bf95ba861c137cef88d9ffc2275dc56e",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
