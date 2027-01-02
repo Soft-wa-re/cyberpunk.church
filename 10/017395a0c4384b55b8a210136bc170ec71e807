@@ -1,0 +1,51 @@
+Research/BranchingUniverse.lean
+  s_4c414fbab68540::t_7c8e75840856fa 124-128,165-170,175-176
+Research/Cosmology.lean
+  s_4c414fbab68540::t_c3b575301e5078 5,10-29,67,70-75,114,117-125,148-157,203-205,226-229,234-236
+Research/EverettianSimulation.md
+  s_4c414fbab68540::t_9c276665277b08 69
+Research/Identifiability.md
+  s_4c414fbab68540::t_d2610184c01c07 35
+Research/Literature.lean
+  s_4c414fbab68540::t_09e8a82d4a83d4 240
+Research/README.md
+  s_4c414fbab68540::t_5b3018ccbd560c 62-63,66
+Research/SolarCompute.lean
+  s_4c414fbab68540::t_c92db54abcc44e 1-72
+Research/SolarSystemSimulationAppendix.md
+  s_4c414fbab68540::t_264762ad461c31 1-107
+_data/library.json
+  s_4c414fbab68540::t_fcbe271f63a14f 3-24,260,336,711,1157,1244,1720-1779,1870-1879,1920-1989,2143-2152
+_posts/2026-12-23-in-defense-of-simulating-with-quantum-mechanics.md
+  s_4c414fbab68540::t_f24c48712961a4 93
+_posts/2026-12-23-the-island-universe.md
+  s_4c414fbab68540::t_bbb4fa50348c8d 43
+_posts/2026-12-23-the-price-of-another-world.md
+  s_4c414fbab68540::t_5652ba34c72659 1-43
+_posts/2026-12-24-can-a-solar-system-simulate-a-planet.md
+  s_4c414fbab68540::t_943275d54d9adf 1-84
+_research/schwitzgebel-2013.md
+  s_4c414fbab68540::t_4b18e2cf7265cc 12
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_94ef3c3abec3b7 312-325,338-351,416,2387-2388,2501-2546,2628-2631,2635-2642,2718-2742,2746-2747,2918-2928,4018-4037,4128-4133,4206-4217,4226-4229
+how-would-we-keep-score.md
+  s_4c414fbab68540::t_da5f462942f34e 43
+test/argument_graph_test.rb
+  s_4c414fbab68540::t_06fd3468d84825 79-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "10017395a0c4384b55b8a210136bc170ec71e807",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
