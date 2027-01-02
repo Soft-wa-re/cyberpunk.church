@@ -12,7 +12,11 @@ Give a civilization [the resources of our solar system]({{ '/can-a-solar-system-
 
 We’ve used our physics twice. Once to describe the world we want to run and again to price the computer running it.
 
-Suppose our physics is extraordinarily cheap to run somewhere else. Places like that might be rare. They might be terrible places for life to get started. Yet a few civilizations there could [sustain most inhabited worlds](#argument-map?node=production-by-host){:.mapped-claim}.
+Suppose our physics is extraordinarily cheap to run somewhere else. Nature might make a billion universes before it gets around to making one civilization. What if that civilization goes on to [run a billion inhabited worlds of its own](#argument-map?node=production-by-host){:.mapped-claim}?
+
+That’s a tie if we’re counting worlds. Is it even close if we’re counting conscious experience?
+
+How much do the laws we find ourselves living under owe to what nature produces, and how much to what intelligence chooses to reproduce?
 
 ## Where the people come in
 
