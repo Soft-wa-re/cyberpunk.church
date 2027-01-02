@@ -1,0 +1,33 @@
+Research/Map.lean
+  s_4c414fbab68540::t_42146ace924225 111-114,625-631,1166-1167,1169-1172,1177-1178
+Research/README.md
+  s_4c414fbab68540::t_379ee3925bdede 85-120
+_data/library.json
+  s_4c414fbab68540::t_70f54310533fb8 400,437,472,1143,1189,1283,1332,1377
+_posts/2026-12-23-how-many-times-did-yesterday-happen.md
+  s_4c414fbab68540::t_392e8c1901595a 41-42
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_68311117c1c94b 290-301,306-309,333,335,1266-1270,3570-3583
+how-would-we-keep-score.md
+  s_4c414fbab68540::t_2d20625daa46e3 9,11,13,15,17,19-134,138,140,142,144,146,148,150,154-156,158,160,162,164-171,173,175,177,179-180,182,184-186,188,190,192,194-215,227,229,236,238,240,242,244,246,248
+missions.md
+  s_4c414fbab68540::t_79e66689ed69d6 82
+otherQuestions.md
+  s_4c414fbab68540::t_43286680485fd4 81-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "776e05f006e1ed11080b6e7eea2f832a1319fffd",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
