@@ -4,7 +4,25 @@
 
 > If possible realities differ both in their ability to create observers and in those observers' ability to create further observer-containing realities, what measure over observer histories results—and where should an observer like us expect to lie in that reproductive structure?
 
-The project proceeds in this order:
+## Publication roadmap
+
+The [homepage](index.html) gives the three questions behind each milestone. Review roughly one article per week. A milestone can span several PRs. The first column of readings covers the existing site, including supporting studies. The last column maps drafts in `publication-backlog` without publishing them.
+
+| Milestone | Existing readings and resources | Drafts for later review |
+| --- | --- | --- |
+| Establish a formally checked research library | Existing Research · Argument Map · How Would We Keep Score? | — |
+| What does it mean to exist and be counted? | Simulation Is a Relationship · What Receives Measure? · Continued Coherence and the Snapshot Problem · More Copies Are Not More Probability | — |
+| Can realities reproduce? | Are You Living in a Computer Simulation? · When Worlds Make Worlds · The Differential Multiplicity Principle | — |
+| Why would anyone make us? | What Is an AI Nursery? · Are We Building AI Nurseries? · Why Here? Why Now? · Is Our World Nursery-Shaped? | — |
+| Could quantum mechanics enable just-in-time reality? | Chiribella, D’Ariano and Perinotti | The Architecture of Many Worlds · The Island Universe · When Two Labs Compare Notes · In Defense of Simulating with Quantum Mechanics |
+| How expensive is a reality? | Bibeau-Delisle and Brassard | The Price of Another World · Can a Solar System Simulate a Planet? |
+| Who counts when histories are shared? | Schwitzgebel | Who Counts as a Witness? · When Evidence Beats Multiplicity · How Many Times Did Yesterday Happen? · Can Observer Measure Survive Optimization? |
+| What survives, and what reproduces? | Garriga and Vilenkin | Can You Simulate a World Backward? · Where Does Erased Information Go? · The Reproductive Advantage of Physical Laws |
+| Where should we expect to be? | Where Is Everybody? | What Would a Fast Frontier Look Like? · How Much of a Rival Must We Simulate? · Why Aren’t We in the Populated Era? · Which Reports Reach the Observer? · Why Wouldn't They Tell Us? · Where Should We Expect to Be? |
+
+## Original argument outline
+
+The sequence below records the reasoning behind the project. Its numbered topics retain the earlier working titles and open problems.
 
 ```text
 What realities and observers are generated?

@@ -2,8 +2,8 @@
 layout: post
 title: "Is Our World Nursery-Shaped?"
 date: "2026-08-25"
-section: "World Purposes"
-order: 4
+section: "Why would anyone make us?"
+order: 18
 argument_graph: epistemic-map
 argument_graph_view: is-our-world-nursery-shaped
 tags:

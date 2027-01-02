@@ -64,6 +64,8 @@ Lean resolves the declaration names and supplies compiler-recorded source ranges
 
 ## Publish an essay
 
+Use the [publication roadmap](outline.md#publication-roadmap) to choose a primary question. Copy its exact heading from [the homepage](index.html) into `section`. The homepage lists every question, including those with no articles yet. Give main readings a unique numeric `order` consistent with the homepage sequence for previous and next links. Omit `order` for a supporting study. Keep dated filenames stable to preserve URLs.
+
 For the argument map, add a view with `id`, `title`, `description` and a nonempty `nodes` list. Every edge with both endpoints in that list appears automatically. Include these fields using your view ID.
 
 ```yaml

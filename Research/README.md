@@ -49,6 +49,8 @@ Searched the public web and GitHub-indexed results by author, title, simulation 
 
 ## Proofs across the book
 
+The [book outline](../outline.md) gives the chapter sequence. Several chapters share results from the views in [Cosmology](Cosmology.lean). Read the graph for attribution and the declarations for exact hypotheses.
+
 
 ### Reproductive depth and work
 

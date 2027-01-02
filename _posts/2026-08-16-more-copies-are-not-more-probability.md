@@ -2,8 +2,7 @@
 layout: post
 title: "More Copies Are Not More Probability"
 date: "2026-08-16"
-section: "Foundations"
-order: 1
+section: "What does it mean to exist and be counted?"
 argument_graph: epistemic-map
 argument_graph_view: more-copies-are-not-more-probability
 tags:
