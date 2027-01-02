@@ -42,47 +42,29 @@ Suppose a civilization learns to [manufacture black holes](https://arxiv.org/pdf
 
 With **Many Worlds** we can leave the laws alone and ask how many histories we could sustain.
 
-Suppose we already have a whole universe in a form particularly well suited to computation. We have its quantum state and the laws for evolving it. We still have to work out what happens next.
+Suppose we already have a whole universe in a form particularly well suited to computation. We have its quantum state and the laws for evolving it.
 
 Pick a person. Pick a Wednesday.
 
 **How much of the universe do we have to calculate for you to live through that day?**
 
-Where we can afford to run the whole thing, we have a price to beat. Now put yourself on [an island]({{ '/the-island-universe/' | relative_url }}), asleep. Work backward from the next moment of your life. How far out to sea do we have to go, and how far back in time, to find out whether a wave will wake you?
+Running the whole thing gives us a price to beat. Could a host work backward from each moment of your life to find what it depends on, then calculate the consequences just in time? How far back would it have to go? What could it skip altogether?
 
-A host could try to follow those causes forward just in time for their effects to reach you. Perhaps there’s a shortcut from a distant storm to the wave on your beach. If some detail of the storm can never make a difference to anything in your life, could we leave it uncalculated forever?
+How we got to Wednesday is a separate choice. We could run Tuesday and save a [classical checkpoint]({{ '/the-price-of-another-world/' | relative_url }}), or reconstruct Tuesday from surviving records. We might give you convincing memories of a day you never lived.
 
-How we got to Wednesday is a separate choice. Run Tuesday in a classical simulation and a [checkpoint]({{ '/the-price-of-another-world/' | relative_url }}) could let us try different Wednesdays. Or generate Wednesday morning complete with memories of a Tuesday you never lived. A historian in 2050 might reconstruct several plausible versions of 2020 from the surviving records and try a different approach to AI in each.
-
-We could even mix the two methods.
-
-Could we generate an island in an ocean we’ve been calculating for centuries? Could we calculate an island in an ocean we’ve barely bothered to generate?
+We could generate part of a world and run its physics from then on. Could we [generate an island]({{ '/the-island-universe/' | relative_url }}) in an ocean we’ve been calculating for centuries? Could we calculate an island in an ocean we’ve barely bothered to generate?
 
 Eventually somebody might build a boat.
 
-We might generate a stretch of ocean as you sail into it and run its physics from then on. The currents had better account for the driftwood already on your beach. Drop a numbered buoy overboard on Wednesday and we have a problem to carry into Thursday. What do we keep in memory? What can we afford to work out again?
-
-Now try **Many Agents**.
+With **Many Agents**, I’d like a seat in that boat.
 
 **Having calculated your Wednesday, how much more would it cost to calculate mine?**
 
-Where would you put me to get the best price? I’d suggest the seat beside you at sunset. We could share most of the calculation of the sky. You’d still have to account for the fact that I’m there to see it.
+We’d like upper and lower bounds on what each additional life costs. Does the millionth inhabitant cost more or less than the second?
 
-Put me on the other side of the planet and I might need a whole day’s weather of my own. Put us in distant physics labs and we might be considerably more expensive the minute we get on the phone.
+We could share the work of calculating the ocean. We can also [compare notes]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#the-third-reading) and discover something neither of us could have found out alone. A shortcut that worked for either of us can fail the moment we get together.
 
-Take [an experiment with three readings]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#the-third-reading). Your lab gets two. Mine gets one. Separately we each see random results. Together we can tell whether an odd or even number of a million switches were left on.
-
-The host can supply either lab’s results alone without checking a single switch. To get all three right together it has to check every switch, provided the settings were fixed independently and it can only read them one at a time.
-
-And having compared notes, we get to design Thursday’s experiment.
-
-Now give us a thousand inhabitants. A million. A billion.
-
-A million people on one island can share the weather. On a million separate islands we could reuse the geography and run each Wednesday in turn, freeing up memory as we go. Try that when somebody on one island is waiting for an answer from somebody on another.
-
-And a million people watching the tide might be considerably cheaper than the same million people building a particle accelerator.
-
-We’d like upper and lower bounds on what each additional life costs. Double the size of the world, the length of the experiment or the number of histories we pursue. What happens to the work? How much information has to travel between machines?
+Double the size of the world, the length of the experiment or the number of histories we pursue. What happens to the work? How much information has to travel between machines?
 
 I’m particularly interested in how much memory we need at any one time. In the usual full list of amplitudes for a pure quantum state, each extra qubit doubles the length of the list. At fixed precision, a shortcut that halves the storage bill buys us exactly one more qubit.
 
