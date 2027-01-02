@@ -82,6 +82,42 @@ For a finite stationary reproduction matrix *K*, the full series *I + K + K² + 
 
 A machine can host one generation at a time using the same capacity, while each generation adds to the cumulative work. If the first generation spends ten work units and the next spends at most four fifths as much at each step, the total through any finite depth stays below fifty units. In the two-type model, strict slack in the cross-type budget lets us choose positive rational weights with a common contraction factor. A capacity weight becomes a work weight only after accounting for the duration and resource use of each generation.
 
+### Which hosts supply the worlds?
+
+[How Would We Keep Score?](../how-would-we-keep-score.md) asks a different question from which laws gain share in [Selection](Selection.lean). Retain the parent label when counting descendants. The following is a finite sensitivity calculation, with illustrative inputs only. It uses the existing arithmetic of shares and offspring. The cost and choice assumptions are additional modeling choices, not Lean results or measurements.
+
+**Fix a service before comparing costs.** For target *j*, specify a preparation, elapsed time on the target clock, allowed interventions, records and tolerance. A terminal sample, an interactive history and a conscious life are three different specifications. Even for a finite grid, require one encoding and decoding rule for all allowed inputs, and charge for preparation and readout. Otherwise the decoder could do the whole simulation. Compare finite families up to a stated equivalence (for example relabeling cells and states), and check sensitivity to the size cutoff and weighting. No uniform distribution over all mathematics follows.
+
+For each host *i*, compare ways of providing that service. Count host clock ticks, peak storage, traffic across bottlenecks, energy and entropy disposal where applicable, each against a local allowance. [Lloyd](https://arxiv.org/pdf/quant-ph/9908043) discusses limits under our laws. [Cubitt, Montanaro and Piddock](https://arxiv.org/pdf/1701.05182#page=9) distinguish system size and energy overhead for specific quantum simulations. An exponential overhead in a construction is not a lower bound on all implementations. A complexity class gives no price for a finite job.
+
+In the simplest additive model let *cᵢⱼ* be the fraction of a specified host budget needed for one target run. Compare costs within a row. Across rows compare target completions under stated endowments and deadlines, or the change relative to a common benchmark task on each host. The former includes wealth, the latter depends on the benchmark. If time, memory and work trade off, keep the feasible combinations of runs instead of a single price. For shared work, price the schedule jointly. An infeasible target has zero capacity.
+
+**From costs to births.** With probability *pᵢ* intelligence arises, and conditional on that, with probability *qᵢ* it builds. Among builders let *sᵢⱼ* be the share of the budget used on *j*, summing to at most one. With divisible, constant costs, expected completed runs per initial world are
+
+    Fᵢⱼ = pᵢ qᵢ E[sᵢⱼ / cᵢⱼ | builds, i].
+
+Use zero for nonbuilders, round down within each realized plan for indivisible runs, and include the cost of failed attempts. Keep correlated inputs together. If *nᵢ* worlds start, sum *nᵢ Fᵢⱼ* across a row for a producer's contribution or down a column for a target's abundance. To count inhabited runs require an inhabitant. To count experience weight each run by its contribution before taking expectations. An empty forecast can cost as much as a lived one.
+
+In the article, these are capacities of independently endowed civilizations. The rows cannot be reused as capacity exchange rates between active programs on a single machine.
+
+If parent weight per world is fixed at *wᵢ > 0* and every child of type *j* carries fixed weight *wⱼ*, the existing kernel is *Kᵢⱼ = Fᵢⱼ wⱼ / wᵢ*. With variable yields use expected total child weight per specified unit of parent weight. Counts cannot in general be recovered from that kernel. A parent with zero observer weight that can still give rise to inhabited worlds needs separate world counts or a source term. If the host, remaining budget or policy changes future production, include it in the type or abandon stationary iteration.
+
+**When does a minority dominate?** With initial share *f* strictly between zero and one and positive mean outputs *a, b* including nonbuilders, its share of expected output exceeds half exactly when *a/b > (1−f)/f*. This is the two-class comparison in [Multiplicity](Multiplicity.lean). For fixed output bounds, the lead survives every permitted choice if the lower bound on *fa* exceeds the upper bound on *(1−f)b*. If total production vanishes the share is undefined. Count comparable target completions, not a fraction of all operations performed across unlike physics.
+
+- One A and 99 Bs, each B producing one B. A builds 1,000 Bs with probability *q* and otherwise none. Its expected output leads for *q > 99/1000*. At *q = 1/10*, its share of expected totals is 100/199, its expected share in a single census is 100/1099, and its chance of leading is 1/10. A tenfold reduction in either emergence or willingness can use up almost the entire advantage. If each B made by A supplies half as much observer-time, the expected comparison becomes 50 to 99.
+- Vary the target while holding the hosts fixed. A can deliver 10 A runs or 1,000 B runs per budget. Each B can deliver one of either. All build. With fraction *x* of A's budget going to B, A supplies *10 + 990x* runs against 99. The winner changes at *x = 89/990*. Even an advantage for every target fails to determine who supplies most worlds.
+- Give the two root groups separate rows and apply [offspring](Selection.lean) twice. If A makes 1,000 Bs and each B makes one A, the first generation favors the A lineage 1,000 to 99. The second favors the B lineage 99,000 to 1,000. Each two-step cycle multiplies both starting rows by 1,000. The lead alternates indefinitely in this unconstrained model. Under fixed positive capacity prices with parents replaced, [mutualReproductionBudget](ReproductionBudget.lean) requires the two cross rates to have product at most one when direct rates vanish. The example fails. Independently endowed daughters would require a physical account of their resources. Reusing capacity also leaves [cumulative work](CumulativeBudget.lean) to pay.
+
+**Concentration and the cutoff.** Rank 10,000 hosts by hypothetical productivity. Sum the first 100 outputs and divide by the sum of all outputs. A finite rank curve illustrates sensitivity to extreme producers without assuming a probability law for actual universes. For background see [Newman on power laws and rank](https://arxiv.org/abs/cond-mat/0412004).
+
+    from math import fsum
+    for s in (0.5, 1, 1.5):
+        for cap in (1000, 1):
+            y = [min(cap, 1000 / r**s) for r in range(1, 10001)]
+            print(s, cap, fsum(y[:100]) / fsum(y))
+
+The top one percent supply 9.36%, 53.00% and 93.08% respectively. Cap each producer at one unit of expected output and those shares fall to 1.00%, 3.03% and 35.78%. Even the steepest example loses its majority. The cap could represent a common limit on access to a necessary input. A tail fitted to computing capacity alone says little if the most capable hosts rarely build.
+
 ### Two world types and capacity
 
 [The Reproductive Advantage of Physical Laws](../_posts/2026-12-23-the-reproductive-advantage-of-physical-laws.md) starts with an example at equal fertility. This example uses [Selection](Selection.lean) for the crossover and [ReproductionBudget](ReproductionBudget.lean) for capacity accounting.
