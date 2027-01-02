@@ -1,0 +1,14 @@
+_posts/2026-12-23-how-many-times-did-yesterday-happen.md
+  h_b4e8fce3b624b4 10,12,14-24,32-33,37-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "00966754e6075b36f504c1dcc1ec6fb6db9a2100",
+  "prompts": {},
+  "humans": {
+    "h_b4e8fce3b624b4": {
+      "author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
