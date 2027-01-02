@@ -5,8 +5,8 @@ permalink: /argument-map/
 graph_page: true
 ---
 
-This is the canonical reasoning map for cyberpunk.church. Posts show filtered views of this graph; claims, evidence, objections, assumptions, and epistemic judgments are authored and revised here once.
+Some arguments ask what civilizations could build. Others ask what inhabitants can infer about their own origins. [Simulation Is a Relationship]({{ '/simulation-is-a-relationship/' | relative_url }}) gives the shared vocabulary. Posts show filtered views of this map.
 
-Select a node to inspect its sources, cruxes, and relationships. The map records our current model—it does not calculate probabilities or turn compatibility into evidence.
+Select a node to inspect its sources, assumptions, and relationships. Edges record editorial judgments. A linked Lean proof establishes the result in its stated model.
 
 {% include argument-graph.html graph_id="epistemic-map" heading="Full epistemic map" %}

@@ -1,0 +1,75 @@
+name: Verify research atlas
+
+on:
+  pull_request:
+  push:
+    branches: [main, publication-series]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    env:
+      SOCIAL_CARD_PORTABLE: '1'
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.2'
+          bundler-cache: true
+      - name: Install Lean and the card renderer
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y elan librsvg2-bin fonts-liberation
+          elan toolchain install "$(cat lean-toolchain)"
+          expected="$(sed 's/.*:v//' lean-toolchain)"
+          lean --version | grep -F "version ${expected},"
+      - run: npm ci
+      - name: Check Lean, theorem dependencies, site data, and layouts
+        run: npm test
+      - name: Build the website
+        env:
+          JEKYLL_ENV: ${{ github.ref == 'refs/heads/publication-series' && 'preview' || 'production' }}
+        run: |
+          npm run build
+          git diff --exit-code -- assets/argument-graphs _data/library.json assets/js/argument-graph.js cyberpunk-church-og.svg
+          test -s _site/index.html
+          test -s _site/research/index.html
+          test -s _site/argument-map/index.html
+      - name: Prepare the static preview
+        if: github.event_name == 'push' && github.ref == 'refs/heads/publication-series'
+        run: |
+          mkdir -p .vercel/output/static
+          (cd _site && tar -cf - index.html */index.html research/*/index.html favicon.* cyberpunk-church-og.* assets) |
+            tar -xf - -C .vercel/output/static
+          if grep -rF 'googletagmanager.com' .vercel/output/static --include='*.html'; then exit 1; fi
+          cat > .vercel/output/config.json <<'JSON'
+          {
+            "version": 3,
+            "routes": [
+              {"src": "/(.*)", "headers": {"X-Robots-Tag": "noindex, nofollow"}, "continue": true},
+              {"src": "/(.*)/", "dest": "/$1/index.html"},
+              {"src": "/", "dest": "/index.html"}
+            ]
+          }
+          JSON
+      - name: Deploy a protected Vercel preview
+        if: github.event_name == 'push' && github.ref == 'refs/heads/publication-series' && vars.VERCEL_PROJECT_ID != ''
+        env:
+          VERCEL_PROJECT_ID: ${{ vars.VERCEL_PROJECT_ID }}
+          VERCEL_ORG_ID: ${{ vars.VERCEL_ORG_ID }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          : "${VERCEL_ORG_ID:?Missing team ID}" "${VERCEL_TOKEN:?Missing Vercel token}"
+          curl -fsS -H "Authorization: Bearer $VERCEL_TOKEN" \
+            "https://api.vercel.com/v9/projects/$VERCEL_PROJECT_ID?teamId=$VERCEL_ORG_ID" |
+            jq -e '.ssoProtection.deploymentType | IN("all", "all_except_custom_domains", "preview", "prod_deployment_urls_and_all_previews")' >/dev/null ||
+            { echo "Check the project IDs and enable Vercel Authentication for previews."; exit 1; }
+          url=$(npx --yes vercel@69.12.0 deploy --prebuilt --yes --token "$VERCEL_TOKEN")
+          echo "[Open the development preview]($url)" >> "$GITHUB_STEP_SUMMARY"

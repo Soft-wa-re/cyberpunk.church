@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "What Receives Measure?"
+title: "Islands or Scenery?"
 date: "2026-08-17"
-section: "Foundations"
+section: "What does it mean to exist and be counted?"
 order: 2
 argument_graph: epistemic-map
 argument_graph_view: what-receives-measure
@@ -11,65 +11,72 @@ tags:
   - Measure
 ---
 
-Suppose reality contains ten people, ten thousand conscious programs, and a quantum state with an enormous number of distinguishable branches.
+Suppose nobody picked this particular century for us to live in.
 
-How many observers is that?
+I’d still expect people to wonder whether somebody made them. I’d expect a few more of them to take the idea seriously once they’d started trying to make minds themselves.
 
-There is no theory-neutral answer. A person persists through time. A program may be copied, paused, resumed, or run twice on the same machine. A branch can be divided into finer branches without changing the physical state. Even before assigning probabilities, we have to decide what the probability is *over*.
+So how surprised should I be to find myself writing about artificial origins just as we’re getting somewhere with artificial intelligence?
 
-> [Anthropic reasoning needs a defined unit of measure, not merely a large population.](#argument-map?node=measure-target-question){:.mapped-claim}
+## What would we expect anyway?
 
-## The denominator comes first
+There are two ways our century might stand out.
 
-The familiar question is whether simulated observers outnumber biological ones. That comparison treats two uncertain categories as if they came from a shared census.
+**How surprising is our timing?** For a baseline, let civilizations develop without anyone singling out the arrival of AI for extra attention. [How often would people wondering about their origins find themselves living through that transition?](#argument-map?node=self-location){:.mapped-claim}
 
-But what belongs in that census?
+**Could intelligence make times like ours more common?** Somebody might run that part of a civilization’s history over and over. Every run could look perfectly ordinary from the inside.
 
-- organisms capable of report;
-- all conscious animals;
-- artificial systems with persistent identities;
-- every physical implementation of the same computation;
-- distinct conscious moments;
-- or complete observer-histories?
+For the moment, think of the distribution of experience we’d get without those extra runs as the *scenery*. Where a particular kind of history gains a disproportionate share of experience, we might see an *island*.
 
-The choice can reverse the conclusion. A measure over moments favors long or fast-lived minds. A measure over implementations may favor cheap duplication. A measure over branches needs a principled branch weight. A measure over histories must say when two histories are distinct and how much each receives.
+The people living there needn’t see anything of the sort.
 
-[Counts of humans, animals, and artificial systems are not directly comparable until the relevant unit and reference class are specified.](#argument-map?node=incommensurable-counts){:.mapped-claim}
+## What receives measure?
 
-Our own world may eventually provide empirical information about which artificial systems deserve inclusion. It cannot eliminate the conceptual choice by counting first.
+Let’s include everyone in a civilization’s history who wonders whether somebody made their world. That’s our [reference class](#argument-map?node=reference-class){:.mapped-claim}. Suppose we find a hundred people. Ninety-nine give the question an hour apiece, all long before the arrival of AI.
 
-## Why histories are attractive
+The hundredth spends ninety-nine hours on it, all in the decade the first AIs appear.
 
-An isolated observer-moment can contain apparent memories of a past that never occurred. If we count such moments exactly like lives with long causal histories, cheap copies and accidental observers can dominate simply because they are cheap to instantiate.
+Pick one of the hundred people at random. The chance they asked during that decade is one in a hundred. Give each of the 198 hours equal weight instead. Half those hours belong to that decade.
 
-That motivates a measure over observer-histories. Let `H` represent a persisting history rather than one frozen mental state:
+**What looked extraordinary by the headcount is a coin toss by the clock.** Nobody had to run the decade twice.
 
-```text
-mu(H) = measure assigned to observer-history H
-```
+A **measure** tells us how much weight something gets in a comparison. We’ve changed [what counts as one](#argument-map?node=measure-target-question){:.mapped-claim}. The arithmetic can’t tell us which draw, if either, describes what it’s like to find ourselves here.
 
-> [Persistent observer-histories are a more promising unit than isolated observer-moments when our evidence includes continued experience and memory.](#argument-map?node=observer-history-measure){:.mapped-claim}
+## Who kept the appointment?
 
-This is a proposal about the *domain* of the measure. It is not yet a rule for assigning its values.
+I am not the same person I was yesterday. Do I count as two observers?
 
-[Writing `mu(H)` names what needs to be weighted; it does not tell us how histories should be weighted.](#argument-map?node=measure-rule-unsettled){:.mapped-claim}
+On Monday I call my doctor to make an appointment for Tuesday. A census of patients counts me once. I spend five minutes on the phone and fifty in the waiting room. Pick a moment at random from those two stretches of my life and you’re ten times as likely to catch me waiting as calling.
 
-Should measure track duration, computational work, causal integration, physical amplitude, implementation count, or something else? Do two identical implementations receive twice the weight of one? How should partly overlapping histories be handled? A notation can conceal these choices just as easily as a raw count can.
+Follow a [connected history](#argument-map?node=observer-history-measure){:.mapped-claim} and we can ask whether the person who made the appointment kept it. Continuity lets us ask that question. It [doesn’t establish that there was more experience](#argument-map?node=measure-rule-unsettled){:.mapped-claim}. Insist on a connected past as the price of admission and we’ve already excluded somebody who [only remembers making the appointment]({{ '/continued-coherence-and-the-snapshot-problem/' | relative_url }}).
 
-## Stock, flow, and history
+We could describe everything an artificial agent does and still disagree about whether it experiences anything. Comparing [artificial and biological experience](#argument-map?node=incommensurable-counts){:.mapped-claim} calls for a common unit. [Counting a past shared by several futures]({{ '/how-many-times-did-yesterday-happen/' | relative_url }}) raises a further question about who lived it.
 
-The distinction can be made concrete.
+## What would stand out?
 
-- A **stock** asks how many qualifying systems exist at one time.
-- A **flow** asks how much qualifying experience or computation occurs over an interval.
-- A **history** asks which temporally connected trajectories receive measure.
+Go back to our hundred people. Our **null model** has no preferential replays. Half the time spent asking the question falls in the decade AI arrives.
 
-These answer different questions. None is automatically correct for anthropic reasoning.
+Our **selection hypothesis** is that a later civilization studying the development of AI runs just that decade a second time. Suppose the replay adds another ninety-nine conscious hours spent on the question, each worth as much as an original hour.
 
-For now, observer-history measure is our working language because it lets later observations update a persisting trajectory rather than a succession of unrelated snapshots. We will keep the weighting rule explicit and unsettled.
+The decade now accounts for 198 of the 297 hours. **Its share went from half to two thirds.** Dividing by the total number of qualifying hours under each account is called *normalization*. Replay the entire history instead and [the share stays at half]({{ '/the-differential-multiplicity-principle/' | relative_url }}).
 
-Only then can we ask the self-locating question cleanly:
+One comparison changed the counting rule and left history alone. The other kept the rule and [changed which histories got reproduced](#argument-map?node=differential-multiplicity){:.mapped-claim}.
 
-> [Given the observer-histories compatible with our evidence, where does our measure come from?](#argument-map?node=self-location){:.mapped-claim}
+We could do the same calculation for entire realities. A set of physical laws might turn up very rarely in nature. If civilizations like building worlds with those laws, what fraction of all conscious hours would be lived under them? Even a hundredfold gain in share could leave them rare. And the inhabitants might never see a thing out of the ordinary.
 
-The next step is to test that language against its most hostile case: an observer with our present evidence but no genuine past.
+## What could we tell from here?
+
+We don’t know how many people will ask our question in the next thousand years, or whether they’ll keep asking for a million. Those futures give us different baselines.
+
+Then there’s **who gets to ask**. If we include only people who have actually asked an AI whether it’s conscious, we’ve ruled out every earlier century ourselves. That [observer-selection effect](#argument-map?node=timing-selection){:.mapped-claim} operates in either world. If we go by published accounts, we also need to know whose questions got written down and survived.
+
+Here’s [how I’d keep score]({{ '/how-would-we-keep-score/' | relative_url }}#what-would-change-our-minds). Specify the milestone, the interval around it and whose observations qualify, preferably before looking. Compare [our chances of finding ourselves there]({{ '/why-here-why-now/' | relative_url }}) with and without the proposed replays. Use the same counting rule on both sides. Then repeat the comparison with other defensible rules and plausible histories of civilization.
+
+We picked AI with the benefit of hindsight. How many other turning points would we have been willing to write this essay about? We owe the ordinary account all those chances to surprise us. And if we try a dozen ways of counting and publish the one that makes us look exceptional, we’ve done some selecting ourselves.
+
+If both accounts give our timing one chance in a hundred, it’s a surprise either way and evidence for neither over the other. In our little experiment the timing was already a coin toss, yet the extra run made it more likely.
+
+Suppose my appointment fell in the decade somebody chose to run again. I spent the fifty minutes in the waiting room wondering whether anybody made our world.
+
+They wanted to study the arrival of artificial intelligence. They got my Tuesday into the bargain.
+
+**What if the island is an ordinary Tuesday?**

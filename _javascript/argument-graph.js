@@ -22,7 +22,6 @@ const RELATION_PHRASES = {
   "alternative-to": "is an alternative to"
 };
 
-const capitalize = (value) => value ? value.charAt(0).toUpperCase() + value.slice(1) : "";
 const GRAPH_TARGET_PATTERN = /^#argument-map\?node=([a-z0-9]+(?:-[a-z0-9]+)*)$/;
 
 function graphTargetFromHash(hash = window.location.hash) {
@@ -41,13 +40,6 @@ function appendMeta(container, label, value) {
   const row = element("div", "argument-graph__meta-row");
   row.append(element("dt", "", label), element("dd", "", value));
   container.append(row);
-}
-
-function beliefLabel(belief) {
-  if (!belief) return null;
-  if (belief.type === "probability") return `${Math.round(belief.value * 100)}%`;
-  if (belief.type === "qualitative") return belief.value;
-  return "Unknown";
 }
 
 function selectGraphView(canonicalGraph, viewId) {
@@ -70,6 +62,7 @@ function selectGraphView(canonicalGraph, viewId) {
     ...canonicalGraph,
     title: view.title,
     description: view.description || canonicalGraph.description,
+    focus: view.focus,
     nodes,
     edges,
     activeView: view.id,
@@ -83,7 +76,7 @@ function renderOverview(container, graph) {
   container.append(
     element("p", "argument-graph__inspector-kicker", "Map overview"),
     element("h3", "argument-graph__inspector-title", graph.title),
-    element("p", "argument-graph__inspector-body", graph.description || "Select a node to inspect its reasoning and epistemic metadata.")
+    element("p", "argument-graph__inspector-body", graph.description || "Select a node to inspect its reasoning and sources.")
   );
 
   const counts = element("dl", "argument-graph__meta");
@@ -95,6 +88,7 @@ function renderOverview(container, graph) {
 }
 
 function renderInspector(container, graph, node) {
+  const library = container.closest("[data-argument-graph]").dataset.library;
   container.replaceChildren();
   container.append(
     element("p", `argument-graph__inspector-kicker argument-graph__type--${node.type}`, NODE_TYPE_LABELS[node.type]),
@@ -104,15 +98,20 @@ function renderInspector(container, graph, node) {
   if (node.body) container.append(element("p", "argument-graph__inspector-body", node.body));
 
   const epistemics = node.epistemics || {};
-  const metadata = element("dl", "argument-graph__meta");
-  appendMeta(metadata, "Status", capitalize(epistemics.status));
-  appendMeta(metadata, "Belief", beliefLabel(epistemics.belief));
-  appendMeta(metadata, "Confidence", capitalize(epistemics.confidence));
-  if (metadata.children.length) container.append(metadata);
+
+  for (const [heading, detail] of [
+    ["Premises", epistemics.premises],
+    ["Empirical support", epistemics.empiricalSupport],
+  ]) {
+    if (!detail) continue;
+    const section = element("section", "argument-graph__detail-section");
+    section.append(element("h4", "", heading), element("p", "", detail));
+    container.append(section);
+  }
 
   if (epistemics.cruxes?.length) {
     const section = element("section", "argument-graph__detail-section");
-    section.append(element("h4", "", "Cruxes"));
+    section.append(element("h4", "", "What remains unresolved"));
     const list = element("ul", "argument-graph__detail-list");
     epistemics.cruxes.forEach((crux) => list.append(element("li", "", crux)));
     section.append(list);
@@ -120,8 +119,8 @@ function renderInspector(container, graph, node) {
   }
 
   [
-    ["up", "Raises this claim"],
-    ["down", "Lowers this claim"]
+    ["up", "What would strengthen the case"],
+    ["down", "What would weaken the case"]
   ].forEach(([direction, heading]) => {
     const observations = epistemics.updates?.[direction];
     if (!observations?.length) return;
@@ -152,9 +151,33 @@ function renderInspector(container, graph, node) {
         item.append(element("span", "", label));
       }
 
+      if (source.paper) {
+        const entry = element("a", "", "Read research entry →");
+        entry.href = `${library}${source.paper}/`;
+        item.append(document.createElement("br"), entry);
+      }
       if (source.note) item.append(element("p", "", source.note));
       list.append(item);
     });
+    section.append(list);
+    container.append(section);
+  }
+
+  if (node.proofs?.length) {
+    const section = element("section", "argument-graph__detail-section");
+    section.append(element("h4", "", "Formal results checked in Lean"));
+    section.append(element("p", "", "Each proof applies under its stated hypotheses."));
+    const list = element("ul", "argument-graph__source-list");
+    const destination = node.article
+      ? new URL(`../${node.article}/`, new URL(library, document.baseURI)).href
+      : `${library}${node.sources.find(source => source.paper).paper}/`;
+    for (const proof of node.proofs) {
+      const item = element("li");
+      const link = element("a", "", proof.name.replace(/^Research\./, ""));
+      link.href = document.getElementById(proof.name) ? `#${proof.name}` : `${destination}#${proof.name}`;
+      item.append(link, element("p", "", proof.summary));
+      list.append(item);
+    }
     section.append(list);
     container.append(section);
   }
@@ -170,10 +193,11 @@ function renderInspector(container, graph, node) {
       const outgoing = edge.from === node.id;
       const other = nodeById.get(outgoing ? edge.to : edge.from);
       const phrase = RELATION_PHRASES[edge.type] || edge.type;
-      const sentence = outgoing
-        ? `This node ${phrase} “${other.title}”.`
-        : `“${other.title}” ${phrase} this node.`;
-      const item = element("li", `argument-graph__relation--${edge.type}`, sentence);
+      const link = element("a", "", other.title);
+      link.href = `#argument-map?node=${other.id}`;
+      const item = element("li", `argument-graph__relation--${edge.type}`);
+      if (outgoing) item.append(`This node ${phrase} “`, link, "”.");
+      else item.append("“", link, `” ${phrase} this node.`);
       if (edge.note) item.append(element("p", "", edge.note));
       list.append(item);
     });
@@ -232,7 +256,7 @@ function cytoscapeStyles() {
         "text-background-opacity": 0.92,
         "text-background-padding": 2,
         "text-rotation": "autorotate",
-        width: "data(weight)"
+        width: 2
       }
     },
     {
@@ -304,8 +328,7 @@ function graphElements(graph, positions) {
       id: edge.id,
       source: edge.from,
       target: edge.to,
-      type: edge.type,
-      weight: edge.strength === undefined ? 2 : 1 + (edge.strength * 3)
+      type: edge.type
     }
   }));
 
@@ -510,7 +533,10 @@ async function initializeGraph(root) {
       cy.resize();
       if (!syncTargetFromUrl()) {
         fitGraph();
-        const initialNode = graph.nodes.find((node) => node.type === "question") || graph.nodes[0];
+        const initialNode = nodeById.get(root.dataset.initialNode)
+          || nodeById.get(graph.focus)
+          || graph.nodes.find((node) => node.type === "question")
+          || graph.nodes[0];
         if (initialNode) selectNode(initialNode.id);
       }
     });
@@ -532,7 +558,17 @@ async function initializeGraph(root) {
   }
 }
 
+function revealProof() {
+  const proof = document.getElementById(window.location.hash.slice(1));
+  if (proof?.matches("details.proof")) {
+    proof.open = true;
+    proof.scrollIntoView({ block: "start" });
+  }
+}
+
 function initializeArgumentGraphs() {
+  revealProof();
+  window.addEventListener("hashchange", revealProof);
   document.querySelectorAll("[data-argument-graph]").forEach(initializeGraph);
 }
 

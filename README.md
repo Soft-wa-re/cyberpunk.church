@@ -1,111 +1,86 @@
 # cyberpunk.church
 
-A clean Jekyll blog shell using the Hacker theme.
+An evolving book using Jekyll and the Hacker theme. [Research/Map.lean](Research/Map.lean) assembles the canonical argument graph, including [literature nodes and views](Research/Literature.lean). Lean exports schema v1 JSON for the existing Cytoscape inspector and deterministic layout. Ruby checks article references and writes or compares the export.
 
-Add new posts under `_posts/` with filenames like `2026-08-16-first-post.md`.
+How little reality could sustain one point of view? How much could intelligence bring into existence? [Simulation Is a Relationship](_posts/2026-08-19-simulation-is-a-relationship.md) opens with the relation between mathematical structure and lived experience. [Where Should We Expect to Be?](_posts/2026-12-28-where-should-we-expect-to-be.md) asks what the reproduction of realities could mean for our own position. See the [outline](outline.md), [essay questions](missions.md), [research checkpoint](otherQuestions.md) and [technical notes](Research/README.md).
 
-## Argument graphs
+## Set up and build
 
-The site's claims live in one canonical, human-editable graph: `_arguments/epistemic-map.yml`. It is validated and compiled to normalized JSON in `assets/argument-graphs/`, then rendered with Cytoscape.js. The full graph appears at `/argument-map/`; each post can select a smaller named view of that same graph.
-
-The layers are intentionally separate:
-
-1. `_arguments/epistemic-map.yml` — author-edited source of truth, including named views
-2. `lib/argument_graph.rb` — YAML loader, normalized model validation, and post-reference checks
-3. `assets/argument-graphs/*.json` — generated canonical JSON for the browser and future non-visual consumers
-4. `_javascript/semantic-layout.mjs` — deterministic topology- and relation-driven layout shared by every view
-5. `_javascript/argument-graph.js` — reusable Cytoscape visualization and inspector
-6. `_includes/argument-graph.html` — Jekyll integration
-
-The canonical schema is documented in `_schemas/argument-graph.schema.json`.
-
-### Extend the graph for a post
-
-Add nodes and edges to `_arguments/epistemic-map.yml`:
-
-```yaml
-nodes:
-  - id: central-question
-    type: question
-    title: What are we trying to explain?
-    epistemics:
-      status: open
-      belief:
-        type: unknown
-      cruxes:
-        - The uncertainty most capable of reversing this claim
-      updates:
-        up:
-          - An observable result that would raise this claim
-        down:
-          - An observable result that would lower this claim
-
-  - id: first-observation
-    type: evidence
-    title: An observation relevant to the question
-
-edges:
-  - id: observation-supports-question
-    from: first-observation
-    to: central-question
-    type: supports
-```
-
-Then add a named view containing the nodes the post should show. A view is an induced subgraph: every canonical edge whose endpoints are both listed is included automatically.
-
-```yaml
-views:
-  - id: my-post
-    title: My post's argument
-    description: The portion of the canonical map used by this essay.
-    nodes:
-      - central-question
-      - first-observation
-```
-
-Node types are `question`, `claim`, `hypothesis`, `evidence`, `objection`, `assumption`, and `conclusion`.
-
-Relationship types are `supports`, `attacks`, `contradicts`, `entails`, `assumes`, `depends-on`, `explains`, and `alternative-to`. Use `entails` only for a logical consequence; use `supports` when something merely provides evidence or makes another node more plausible.
-
-Directional `epistemics.updates` are displayed in the inspector and remain part of the normalized graph, so claims can be queried by observations that would raise or lower them.
-
-To map an important proposition in a post to one of its graph nodes, use an ordinary Kramdown link with the `mapped-claim` class:
-
-```markdown
-[Recognizable evaluations can distort behavior.](#argument-map?node=evaluation-awareness){:.mapped-claim}
-```
-
-The node ID must exist in the canonical graph and in the post's selected view. The build validates both conditions. Activating the link records the node in the URL, opens the post's graph, and focuses the corresponding node.
-
-Reference the canonical graph and view in the post's frontmatter:
-
-```yaml
-argument_graph: epistemic-map
-argument_graph_view: my-post
-```
-
-Then compile and validate it:
+Use Node.js, Ruby with Bundler, librsvg for the social card, and Elan for Lean. On macOS, from the repository root, run
 
 ```sh
-npm run arguments:build
-```
-
-Graphs are optional. A post without `argument_graph` renders exactly as before. Omitting `argument_graph_view` displays the full canonical graph, which is how the `/argument-map/` page works.
-
-Every view is laid out independently from its induced nodes and edges. Supporting, entailing, and explanatory relationships flow from reasons toward their targets; assumptions and dependencies flow from prerequisites toward dependents; attackers enter from a lower challenge lane. Edge attraction, same-layer separation, and deterministic tie-breaking organize the remaining space. There are no saved coordinates or per-view layout rules.
-
-### Development commands
-
-```sh
-npm install
+brew install elan-init librsvg
+elan toolchain install "$(cat lean-toolchain)"
+bundle install
+npm ci
+lake build
 npm test
 npm run build
 ```
 
-`npm test` checks the validator, JavaScript syntax, post references, committed JSON freshness, and the semantic layout of every named view plus the full canonical graph. `npm run layouts:check` runs the layout experiment by itself. `npm run build` regenerates argument JSON and the browser bundle before running Jekyll.
+Elan selects the pinned toolchain in this directory. The npm scripts run Ruby under Bundler so the JSON exporter uses the version in `Gemfile.lock`. Lake compiles the exporter and checks the proofs using Lean's standard library. After editing research, run `npm run arguments:build` before `npm test`. Tests check graph integrity, article references, committed JSON freshness, JavaScript syntax, social cards and all layouts. Run `npm run layouts:check` for layouts alone.
 
-The Open Graph card takes its title, description, featured link text, taglines,
-and domain from `_config.yml`. `npm run social-card:build` renders both
-`cyberpunk-church-og.svg` and `cyberpunk-church-og.png`; the normal site build
-runs this automatically. Rendering requires `rsvg-convert` from librsvg
-(`brew install librsvg` on macOS).
+`npm run build` regenerates the graph, browser bundle and social card before building `_site/`. Commit the generated assets with source changes. GitHub Pages can serve the checked-in assets through Jekyll without running Lean. For local preview run `JEKYLL_NO_BUNDLER_REQUIRE=true bundle exec jekyll serve` after building.
+
+[CI](.github/workflows/verify.yml) runs the pinned Lean build, theorem audit, freshness and layout checks, and a production Jekyll build. It compares the generated JSON, JavaScript, and SVG byte-for-byte. Font rasterization varies by platform, so CI regenerates and checks the social PNG dimensions while the local check compares the PNG byte-for-byte. The atlas shows checked conclusions alongside their premises, evidence, and unresolved questions.
+
+## Extend the map
+
+Add a record to the appropriate topic list in `Research/Map.lean`. Reuse its ID across views. For a new topic, append its list to `graph.nodes`. See [Research/Model.lean](Research/Model.lean) for the complete vocabulary.
+
+```lean
+  { id := "sample-claim", type := .claim,
+    title := "The instrument drifted",
+    body := "The zero reading changed during the run.",
+    epistemics? := some { cruxes? := some ["Was the reference stable?"],
+                         updates? := some { down? := some ["A repeat test finds a faulty reference."] } } }
+```
+
+Use `type` to distinguish evidence, objections, assumptions, hypotheses, questions, claims and conclusions. Cite evidence with `sources? := some [{ title := "Calibration log", url := "/log/" }]`. Use `epistemics?` when you have a premise, empirical support, a crux, or a directional update to record. For a numerical estimate, state what it measures, the assumptions used to derive it, and the source. A view can specify a default node with `focus?`.
+
+Add relationships to `edges` after defining both endpoints. Use unique lowercase kebab-case IDs.
+
+```lean
+  { id := "log-supports-drift", «from» := "calibration-log",
+    to := "sample-claim", type := .supports }
+```
+
+Use `.attacks` for a challenge and `.assumes` from a claim to its premise. A `.supports` edge records why a claim bears on another. An `.entails` edge records an author's assertion of logical consequence. Use the linked proofs to check formal consequences and [the scoring reference](how-would-we-keep-score.md) for the evidence needed to update a claim.
+
+## Formal results
+
+Keep mathematics in separate Lean modules. In [Research/Multiplicity.lean](Research/Multiplicity.lean), `def share` defines a rational ratio. The statement after the theorem's colon is a proposition. The `by` block proves it under the explicit positive-factor hypothesis. For measure shares, use a positive total and a part between zero and the total.
+
+To add a result, write a `def` for each new concept, state the precise proposition with explicit hypotheses, supply its proof and import the module from the graph section that cites it. Run `lake build`. Put reusable statements in their mathematical module and attach each proof to one graph node. Include that node in other views and link to it from related articles to share the result. For an open conjecture use a named `def ... : Prop` without claiming a proof. Link the node ID and scope in the theorem docstring and mention the theorem beside the node. For example, `Research.uniformReplication` covers only the uniform scaling clause of `neutral-multiplicity`. The broader independence claim remains informal.
+
+## Add an Existing Research entry
+
+1. Define a `Paper` in the appropriate graph section and add it to its `papers` list. See [Literature](Research/Literature.lean) and [The Branching Universe](Research/BranchingUniverse.lean). Give it a stable kebab-case ID, a graph view and a few relevant claim IDs in `anchors`. Articles whose views include these claims link to the entry and vice versa.
+2. Cite it with `paper.cite` on relevant nodes. For each checked result, add one `ProofRef` to a node in the paper’s view. Use a Lean double-backtick name as in the examples, an attribution and a short description. Every paper cited on that node will display the proof. Put shared work on a joint node and keep paper-specific translations on their own nodes. Leave unproved ideas without proof references.
+3. Add `_research/<id>.md` with empty front matter (two lines of `---`). Write a brief contribution, its relevance, assumptions and an open question. Link a claim in the selected view using the syntax below. The first mapped link selects the initial node.
+4. Run `npm run arguments:build`, `npm test` and `npm run build`. Review `/research/<id>/`. Commit both generated JSON files and any regenerated browser bundle. Never edit `_data/library.json` or the browser graph by hand.
+
+Lean resolves the declaration names and supplies compiler-recorded source ranges for theorem excerpts. The export audits all declarations in the research import graph, including unmapped theorems, and rejects modules outside that graph and dependencies beyond `propext`, `Classical.choice`, and `Quot.sound`. The collection uses local proof text, so readers can inspect the checked version without a remote source checkout. Related entries share a graph view or a proof. These reading links do not imply historical influence.
+
+## Publish an essay
+
+Use the [publication roadmap](outline.md#publication-roadmap) to choose a primary question. Copy its exact heading from [the homepage](index.html) into `section`. The homepage lists every question, including those with no articles yet. Give main readings a unique numeric `order` consistent with the homepage sequence for previous and next links. Omit `order` for a supporting study. Keep dated filenames stable to preserve URLs.
+
+For the argument map, add a view with `id`, `title`, `description` and a nonempty `nodes` list. Every edge with both endpoints in that list appears automatically. Include these fields using your view ID.
+
+```yaml
+argument_graph: epistemic-map
+argument_graph_view: differential-multiplicity
+```
+
+Link a claim in that view with Kramdown.
+
+```markdown
+[Uniform multiplication preserves the share.](#argument-map?node=neutral-multiplicity){:.mapped-claim}
+```
+
+Omit the view for the full map, or both fields for a post without a graph. The standalone map lives at `/argument-map/`. Edit `_config.yml` for the social-card text.
+
+For a proof in an original article, set the claim’s `article?` to the post slug in Lean. Include that claim in the view of the same name, use that view as `argument_graph_view` and keep the default post permalink. The library builder resolves the post and the shared proof include renders its declarations. Reserve paper sources for claims you can attribute to the literature.
+
+See the [research notes](Research/README.md) for the literature, proof dependencies, scope limits and publication queue.

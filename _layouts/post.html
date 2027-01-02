@@ -2,13 +2,53 @@
 layout: default
 ---
 
-<h1>{{ page.title }}</h1>
-
-<!-- <p class="view">by {{ page.author | default: site.author }}</p> -->
+{% if page.section %}<p>{% unless page.order %}Supporting study · {% endunless %}<a href="{{ '/' | relative_url }}#{{ page.section | slugify }}">{{ page.section | escape }}</a></p>{% endif %}
+<h1>{{ page.title | escape }}</h1>
 
 {{content}}
 
+{% assign book = site.posts | where_exp: "post", "post.order" | sort: "order" %}
+{% for post in book %}
+  {% if post.url == page.url %}
+    <nav aria-label="Book navigation">
+      {% unless forloop.first %}
+        {% assign previous_index = forloop.index0 | minus: 1 %}
+        {% assign previous = book[previous_index] %}
+        <p><a rel="prev" href="{{ previous.url | relative_url }}">← Previous · {{ previous.title | escape }}</a></p>
+      {% endunless %}
+      {% unless forloop.last %}
+        {% assign next = book[forloop.index] %}
+        <p><a rel="next" href="{{ next.url | relative_url }}">Next · {{ next.title | escape }} →</a></p>
+      {% endunless %}
+      <p><a href="{{ '/' | relative_url }}#contents">Book contents</a></p>
+    </nav>
+    {% break %}
+  {% endif %}
+{% endfor %}
+
 {% if page.argument_graph %}
+  <p><a href="{{ '/research/' | relative_url }}#what-lean-checks">How to read the Lean proofs</a></p>
+  {% assign article_proofs = site.data.library.articles[page.argument_graph_view] %}
+  {% if article_proofs %}
+    <div class="paper-copy">
+      {% include proofs.html names=article_proofs %}
+    </div>
+  {% endif %}
+  {% capture readings %}
+    {% for pair in site.data.library.papers %}
+      {% assign paper = pair[1] %}
+      {% if paper.article_views contains page.argument_graph_view %}
+        {% include research-link.html paper=paper %}
+      {% endif %}
+    {% endfor %}
+  {% endcapture %}
+  {% assign readings = readings | strip %}
+  {% if readings != empty %}
+    <section class="research-links">
+      <h2><a href="{{ '/research/' | relative_url }}">Existing Research</a></h2>
+      <ul>{{ readings }}</ul>
+    </section>
+  {% endif %}
   {% include argument-graph.html graph_id=page.argument_graph view_id=page.argument_graph_view %}
 {% endif %}
 

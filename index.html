@@ -1,67 +1,106 @@
 ---
 layout: default
+sections:
+  - name: Establish a formally checked research library
+    questions:
+      - What has already been established by researchers investigating simulation, cosmology, computation and consciousness?
+      - Which mathematical arguments can we independently verify, extend or challenge?
+      - Where do established results end and physical assumptions, philosophical commitments and speculation begin?
+  - name: What does it mean to exist and be counted?
+    questions:
+      - Is mathematical existence sufficient for conscious experience? What does physical realization or computational execution add?
+      - I am not the same person I was yesterday. Do I count as two observers?
+      - If there are many versions of me, what determines which experience I should expect to have next?
+  - name: Can realities reproduce?
+    questions:
+      - Could universes give rise to other universes through natural processes, intelligent intervention or computational implementation?
+      - Could intelligence eventually produce more conscious experience than the natural processes that originally produced intelligence?
+      - Could differential reproduction explain something about the physical laws and circumstances we find ourselves experiencing?
+  - name: Why would anyone make us?
+    questions:
+      - What would motivate a civilization to invest substantial resources in creating inhabited realities?
+      - Could we be an experiment, a historical reconstruction, a strategic forecast, entertainment or a nursery for developing intelligence?
+      - Are we already beginning to do the very things that might explain our own existence?
+  - name: Could quantum mechanics enable just-in-time reality?
+    questions:
+      - What if quantum mechanics provides a mathematical catalogue of possible histories, only some of which ever need to be pursued?
+      - Could conscious experience determine which parts of a world need to be calculated, and when?
+      - What obligations do interference, entanglement, reversibility and shared records impose on such a system?
+    paper: chiribella-et-al-2011
+  - name: How expensive is a reality?
+    questions:
+      - What is the minimum computation necessary to sustain one conscious experience, a civilization or an entire inhabited world?
+      - How much work could be avoided through historical reuse, causal isolation, deferred calculation and the structure of quantum mechanics?
+      - What could a civilization with the computational resources of an entire solar system realistically bring into existence?
+    paper: bibeau-delisle-brassard-2021
+  - name: Who counts when histories are shared?
+    questions:
+      - If a million futures emerge from one shared past, how many people experienced that past?
+      - Does optimizing the computation of a world change the amount of conscious experience it contains?
+      - How should we assign probability across overlapping histories, duplicated minds and observers whose experiences differ only after a particular event?
+    paper: schwitzgebel-2013
+  - name: What survives, and what reproduces?
+    questions:
+      - In a physically reversible universe, what happens to information that appears to have been destroyed?
+      - Could histories be reconstructed, replayed, branched or recur naturally? Under what circumstances would those histories contain the same observers?
+      - Could selection operate across generations of realities, favoring particular physical laws, computational architectures or forms of intelligence?
+    paper: garriga-vilenkin-2001
+  - name: Where should we expect to be?
+    questions:
+      - Why do we find ourselves in an apparently isolated civilization, under a quiet sky, so early in the potential history of intelligent life?
+      - Is it significant that we are asking these questions just as artificial intelligence, autonomous industry and interplanetary expansion become plausible?
+      - Given everything we know about our existence, which accounts of our origins would lead us to expect a world like this one?
 ---
 
 <div class="home">
-  {% if site.posts.size > 0 %}
-    {% assign dilemma_posts = site.posts | where: "section", "Dilemmas" | sort: "order" %}
-    <section class="home__section">
-      <h2>Dilemmas</h2>
-      <ol class="post-list">
-        {% for post in dilemma_posts %}
-          <li>
-            <h3>
-              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            </h3>
-          </li>
-        {% endfor %}
-      </ol>
-    </section>
-
-    {% assign foundation_posts = site.posts | where: "section", "Foundations" | sort: "order" %}
-    <section class="home__section">
-      <h2>Foundations</h2>
-      <ol class="post-list">
-        {% for post in foundation_posts %}
-          <li>
-            <h3>
-              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            </h3>
-          </li>
-        {% endfor %}
-      </ol>
-    </section>
-
-    {% assign reproduction_posts = site.posts | where: "section", "Reproductive Reality" | sort: "order" %}
-    <section class="home__section">
-      <h2>Reproductive Reality</h2>
-      <ol class="post-list">
-        {% for post in reproduction_posts %}
-          <li>
-            <h3>
-              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            </h3>
-          </li>
-        {% endfor %}
-      </ol>
-    </section>
-
-    {% assign purpose_posts = site.posts | where: "section", "World Purposes" | sort: "order" %}
-    <section class="home__section">
-      <h2>World Purposes</h2>
-      <ol class="post-list">
-        {% for post in purpose_posts %}
-          <li>
-            <h3>
-              <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-            </h3>
-          </li>
-        {% endfor %}
-      </ol>
-    </section>
-
-    <p class="home__map-link"><a href="{{ site.argument_map.url | relative_url }}">{{ site.argument_map.text }}</a></p>
-  {% else %}
-    <p>No posts yet.</p>
-  {% endif %}
+  {% assign book = site.posts | where_exp: "post", "post.order" | sort: "order" %}
+  {% assign studies = site.posts | where_exp: "post", "post.order == nil" | sort: "title" %}
+  {% assign first = book | first %}
+  <section class="home__section">
+    <h2>How much of a universe does it take to make a person?</h2>
+    <p>It took this universe billions of years to produce a civilization that could ask the question. If we ever learn how to make an artificial conscious mind, how long will it take us to make the next one?</p>
+    <p>Suppose the minds we make can make minds of their own. Given enough time, where in that family of realities should we expect to find ourselves?</p>
+    <p>Start with <a href="{{ first.url | relative_url }}">{{ first.title | escape }}</a> or <a href="#contents">explore the questions</a>.</p>
+  </section>
+  <nav aria-labelledby="contents" id="what-ifs">
+    <h2 id="contents">Research questions</h2>
+    {% for chapter in page.sections %}
+      {% assign readings = book | where: "section", chapter.name %}
+      {% assign related = studies | where: "section", chapter.name %}
+      <section class="home__section" id="{{ chapter.name | slugify }}">
+        <h3>{{ chapter.name | escape }}</h3>
+        <ul>
+          {% for question in chapter.questions %}
+            <li>{{ question | escape }}</li>
+          {% endfor %}
+        </ul>
+        {% if forloop.first %}
+          <p><a href="{{ '/research/' | relative_url }}">Research library</a> · <a href="{{ site.argument_map.url | relative_url }}">Argument map</a> · <a href="{{ '/how-would-we-keep-score/' | relative_url }}">How Would We Keep Score?</a></p>
+        {% elsif readings.size == 0 and related.size == 0 %}
+          <p><em>Open research direction</em></p>
+        {% endif %}
+        {% if chapter.paper %}
+          {% assign paper = site.data.library.papers[chapter.paper] %}
+          <p>Related research · <a href="{{ '/research/' | append: paper.id | append: '/' | relative_url }}">{{ paper.title | escape }}</a></p>
+        {% endif %}
+        {% if readings.size > 0 %}
+          <ol class="post-list">
+            {% for post in readings %}
+              <li><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+            {% endfor %}
+          </ol>
+        {% endif %}
+        {% if related.size > 0 %}
+          <details>
+            <summary>Supporting studies ({{ related.size }})</summary>
+            <ul>
+              {% for post in related %}
+                <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+              {% endfor %}
+            </ul>
+          </details>
+        {% endif %}
+      </section>
+    {% endfor %}
+  </nav>
 </div>

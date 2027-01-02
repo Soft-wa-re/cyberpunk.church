@@ -20,9 +20,8 @@ social_card:
   tagline: passing obsessions, taken slightly too seriously.
   prompt: follow the rabbit hole_
 
-# Secondary annotation shown below the homepage's post sections.
+# Homepage link to the canonical argument map.
 argument_map:
-  text: Explore the full argument map →
   url: /argument-map/
 
 # jekyll-seo-tag reads its fallback image from front-matter defaults.
@@ -35,17 +34,36 @@ defaults:
         width: 1200
         height: 627
 
+  - scope:
+      path: ""
+      type: research
+    values:
+      layout: research
+
 # Build settings
 markdown: kramdown
 permalink: /:title/
 exclude:
-  - lib
+  - .lake
+  - AGENTS.md
+  - Main.lean
+  - Research
+  - lakefile.toml
+  - lake-manifest.json
+  - lean-toolchain
+  - missions.md
   - node_modules
   - package-lock.json
   - package.json
+  - review-notes.md
   - scripts
   - test
   - vendor
 
 theme: jekyll-theme-hacker
 show_downloads: false
+
+collections:
+  research:
+    output: true
+    permalink: /research/:name/

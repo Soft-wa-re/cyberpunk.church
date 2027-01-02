@@ -1,0 +1,26 @@
+---
+layout: page
+title: Existing Research
+permalink: /research/
+description: Explore the papers behind our articles, the results we verified in Lean and the questions still open.
+---
+<div class="library">
+  <p>These sources inform both what civilizations could build and what inhabitants might learn about their origins. Each entry separates the authors’ contribution from our models and extensions.</p>
+  <p id="what-lean-checks">Lean is a proof checker. It verifies that a conclusion follows from its stated assumptions. Whether those assumptions hold in the world is a separate question for evidence.</p>
+  {% for group in site.data.library.topics %}
+    <section>
+      <h2>{{ group[0] | escape }}</h2>
+      <ol>
+        {% for id in group[1] %}
+          {% assign paper = site.data.library.papers[id] %}
+          <li>
+            <h3><a href="{{ '/research/' | append: id | append: '/' | relative_url }}">{{ paper.title | escape }}</a></h3>
+            <p class="byline">{{ paper.authors | join: " & " | escape }} · {{ paper.year }} · {{ paper.status }}</p>
+            <p>{{ paper.question | escape }}</p>
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+  {% endfor %}
+  <p class="home__map-link"><a href="{{ '/argument-map/' | relative_url }}">Explore the full argument map →</a></p>
+</div>
