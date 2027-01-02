@@ -1,0 +1,21 @@
+how-would-we-keep-score.md
+  s_4c414fbab68540::t_ae44697851b216 27-29,31,43,49,51,55-57,59
+  s_4c414fbab68540::t_0b187d4d679635 21,23,25,30,32-39,44-48,50,52-53
+  s_4c414fbab68540::t_03b85271cfac6a 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4e528d01bf9b822f117933f60acddd014327169e",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
