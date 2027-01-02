@@ -303,6 +303,8 @@
     "posterior-weight",
     "intervention-memory",
     "joint-record-access",
+    "third-reading",
+    "description-execution-distinction",
     "worlds-as-history-search",
     "snapshot-observers",
     "coherence-discriminates-snapshots",

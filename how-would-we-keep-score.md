@@ -26,11 +26,11 @@ Let’s give him that for a moment.
 
 **Can they run each other?**
 
-Start with **Many Maths**. Take two grids of cells with different rules. If we can get one to run the other, we know how much time and space will suffice, translation included. Can we prove that any faster method would sometimes give the wrong answer? Now turn the experiment around.
+**Many Maths** asks which mathematical structures exist and which can implement others. Take two grids of cells with different rules. Get one to run the other and we know how much time and space will suffice, translation included. Could we prove that any faster method sometimes gets the answer wrong? Now turn the experiment around.
 
 We can compare a dozen such worlds without settling whether Tegmark is right. And if the mathematics alone gives somebody a life, what does running it add?
 
-**Many Physics** asks which laws get realized and how often. The same equations can accommodate many values of a physical constant. Even if they’re all realized somewhere, which values turn up most often in a particular family of universes?
+**Many Physics** asks which laws and constants get realized, how often and what they produce. The questions overlap. One set of equations can accommodate a whole range of constants. Which values give us universes that make more universes?
 
 [Lee Smolin](https://arxiv.org/abs/gr-qc/9404011) proposed that black holes might give birth to expanding universes with slightly altered physical parameters. Over many generations that could favor universes particularly good at making black holes.
 
@@ -52,11 +52,13 @@ A **snapshot** could be a [state we saved]({{ '/the-price-of-another-world/' | r
 
 *Last Thursdayism* makes a lovely skeptical thought experiment. If you’re paying for the computation, it might be a perfectly practical engineering decision.
 
-From a saved classical state we could **branch** into alternative histories by varying a decision. How much of each branch would we have to calculate? Could we trace what one person’s next experience depends on and calculate the consequences [just in time]({{ '/the-island-universe/' | relative_url }})?
+But what does Thursday cost? In a deterministic world, simple initial conditions and a few laws might give us a [very short description](#argument-map?node=description-execution-distinction){:.mapped-claim} of a complicated present. Storing the present in full could take enormous amounts of memory. Computing it from that description could take an age.
 
-A **hybrid** might run some regions continuously and generate others on demand. Where they meet, the physics has to agree.
+If the memories, records and correlations have to stand up to investigation, could the cheapest way to get Thursday be to run the history that led to it?
 
-Give a civilization an enormous catalogue of physically possible histories to choose from and artificial selection can operate on histories as well as laws.
+From a saved classical state we could **branch** by varying a decision. Could we trace what one person’s next experience depends on and calculate the consequences [just in time]({{ '/the-island-universe/' | relative_url }})? A **hybrid** might run some regions continuously and generate others on demand. Where they meet, the physics has to agree.
+
+Artificial selection could operate on histories as well as laws.
 
 Somebody could choose the laws and initial conditions, then leave the universe alone. Even [keeping it running](#argument-map?node=causal-ancestry-not-simulation){:.mapped-claim} needn’t mean meddling in it. By choosing which histories to start or continue, they could change how often inhabitants see an outcome without changing a single event in any history they keep.
 
@@ -72,9 +74,9 @@ We can’t read the odds off a list of branches. Quantum outcomes needn’t be e
 
 We’d like upper and lower bounds on what each additional life costs. Does the millionth inhabitant cost more or less than the second?
 
-We can share the work of calculating our surroundings. We can also [compare notes]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#the-third-reading). A shortcut that worked for either of us can fail the moment we get together.
+We can share the work of calculating our surroundings. We can also compare notes. In [our model of a quantum experiment]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#the-third-reading), there are a million switches. Three readings together tell us whether the number left on is odd or even. We can generate any two readings without checking a single switch. If our only access to the fixed settings is one switch at a time, the third [costs us all million lookups](#argument-map?node=third-reading){:.mapped-claim}.
 
-Double the size of the world, the length of the experiment or the number of histories we pursue. What happens to the work? How much information has to travel between machines?
+Double the world’s size, the experiment’s duration or the number of histories. How much more work do we do? How much information has to travel between machines?
 
 I’m particularly interested in how much memory we need at any one time. In the usual full list of amplitudes for a pure quantum state, each extra qubit doubles the length of the list. At fixed precision, a shortcut that halves the storage bill buys us exactly one more qubit.
 
@@ -88,15 +90,15 @@ For a universe we set going on its own, we might choose laws that let life evolv
 
 A flat grid of quantum spins can imitate systems very different from itself. To imitate a system where every pair interacts, one known construction needs a number of extra spins that grows polynomially with the size of the target, but the strength of their interactions has to grow exponentially. The machine might fit in the room while the interactions are beyond anything we can arrange. [Cubitt, Montanaro and Piddock](https://arxiv.org/pdf/1701.05182#page=9)
 
-Cheap depends on the job. Give the inhabitants a year by their clocks. Agree on what they can do during it and how accurately we have to reproduce the consequences. Now compare how many such years each host could supply from a stated budget. Each can keep its own units. If the inhabitants need answers in real time, we also have to say how long the host has to deliver them. A rich civilization with inefficient computers could still win. The next job might favor whoever can get a message across the machine in time.
+Cheap depends on the job. Give the inhabitants a year by their clocks. Agree on what they can do and how accurately we have to reproduce the consequences. Compare how many such years each host could supply from its own budget, in its own units. If the inhabitants need answers in real time, the job might favor whoever can get a message across the machine in time.
 
-Suppose we’re simulating a million identical steel balls bouncing around in a box.
+Suppose a million steel balls manufactured to the same specification are bouncing around in a simulated box.
 
 **How many times do we have to calculate a steel ball?**
 
-Could we store one description and record only each ball’s position, motion and individual differences? Reusing a formula for a ball’s internal quantum state is one thing. Letting one ball’s physical state stand in for a million is quite another. How much of the description survives a few collisions? Entanglement with their surroundings could leave [correlations a later experiment would reveal](#argument-map?node=intervention-memory){:.mapped-claim}.
+How much of the description and the calculation can we reuse? Besides each ball’s position and motion, we might have to keep track of tiny differences in the steel. With every collision, one ball’s history can become part of another’s. Entanglement can leave [correlations a later experiment would reveal](#argument-map?node=intervention-memory){:.mapped-claim}.
 
-If we cache common results, compress the differences and generate or recompute details just in time, can we change how fast the work and memory grow with the number of balls? How quickly do a million different histories eat up the savings?
+We could cache common results, compress the differences and generate details from a rule or recompute them just in time. How does that change the way work and memory grow as we add balls and let them bounce?
 
 ## One world in a hundred
 
@@ -107,23 +109,27 @@ Take a hundred naturally occurring worlds. One has physics A. The other 99 have 
 | A | 10 | 1,000 |
 | B | 1 | 1 |
 
-Give everyone the same assignment. First, ask them to build A worlds. The lone A civilization can build ten. Each B civilization can build only one, but together they build ninety-nine.
+Ask everyone to build A worlds. The lone A civilization can build ten. The B civilizations can build ninety-nine between them.
 
-Now ask for B worlds. The B civilizations still build ninety-nine. This time the lone A builds a thousand. **Every inhabitant who measures the local laws in those worlds finds B.**
+Now ask for B worlds. The B civilizations still build ninety-nine. The lone A builds 1,000 of the 1,099 worlds.
 
-All we changed was which world everybody wanted.
+**About 91% of the constructed worlds come from 1% of the naturally occurring worlds.** In all 1,099, anyone who measures the local laws finds B.
 
-One A world has ninety-nine rivals. If it were one in a million, it would have to beat the combined output of nearly a million others. We can work out how rare the better physics could afford to be.
+The physics that runs most of these worlds governs none of them from the inside. All we changed was which world everybody wanted.
+
+Our physics could be exceptionally poor at hosting simulations and exceptionally attractive to simulate. Pricing our physics on our own hardware might tell us surprisingly little about how often somebody else runs it.
+
+We know A’s share of the worlds. Its share of the conscious experience could be quite different.
 
 Keep B as the target. Now give A only one chance in ten of producing a civilization that undertakes the project. A still leads in expected production, 100 to 99. In nine cases out of ten it produces nothing.
 
 Pool the output of many such experiments and we’d expect A to supply just over half the worlds. Visit one experiment at random and we’d usually find that B supplied every last one.
 
-Now follow the children. Suppose each B civilization builds an A world. Could each of those new A worlds fire up another thousand B worlds?
+Now suppose each B civilization builds an A world. Can each new A turn around and build a thousand Bs?
 
 If the whole arrangement runs on the original computers, **where did the extra computers come from?**
 
-Suppose the same machine runs both generations. An active A makes room for a thousand active Bs by shutting down. If every world of a given kind takes up the same space, the reverse trip takes at least a thousand Bs to [make room for one A]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}#Research.mutualReproductionBudget).
+On a fixed budget, with a fixed cost per active world of each kind, [the round trip can’t multiply capacity]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}#Research.mutualReproductionBudget). If shutting down one A frees enough space for a thousand Bs, it takes at least a thousand Bs to make room for one A.
 
 An [unattended daughter universe]({{ '/research/vidal-2008/' | relative_url }}) with resources of its own would change the calculation entirely. The parent would have to pay for a beginning. The daughter could supply its own future.
 

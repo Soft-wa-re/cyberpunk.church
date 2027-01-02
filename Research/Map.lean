@@ -1174,7 +1174,7 @@ private def views : List View := [
       "self-location",
       "posterior-weight",
       "intervention-memory",
-      "joint-record-access",
+      "joint-record-access", "third-reading", "description-execution-distinction",
       "worlds-as-history-search", "snapshot-observers", "coherence-discriminates-snapshots",
       "checkpoint-savings",
       "fermi-constraint",
