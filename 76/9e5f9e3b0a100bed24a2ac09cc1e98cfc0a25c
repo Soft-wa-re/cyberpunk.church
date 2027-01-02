@@ -1,0 +1,28 @@
+how-would-we-keep-score.md
+  s_4c414fbab68540::t_f136398e9a7229 67
+  s_4c414fbab68540::t_a371e466aeeda1 51,53,63,69,73
+  s_4c414fbab68540::t_1760c672d88945 55,57,59,65
+  s_4c414fbab68540::t_cb783a16a43057 47,49,61,66,68,79
+Research/Map.lean
+  s_4c414fbab68540::t_f7326ce341c102 1166,1177
+_data/library.json
+  s_4c414fbab68540::t_7a01284fbc3e15 1141,1187,1281,1330,1375
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_e86587e0e1d329 304-305,331
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "769e5f9e3b0a100bed24a2ac09cc1e98cfc0a25c",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
