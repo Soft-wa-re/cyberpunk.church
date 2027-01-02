@@ -1167,6 +1167,7 @@ private def views : List View := [
     focus? := some "production-by-host",
     nodes := [
       "production-by-host", "host-child-laws", "physical-reproduction-cost",
+      "simulation-relational", "causal-ancestry-not-simulation",
       "layers-of-possibility", "limits-of-creation", "world-reproduction",
       "reproduction-kernel", "type-selection", "variable-law-fertility",
       "evidence-ledger",

@@ -58,7 +58,9 @@ A **hybrid** might run some regions continuously and generate others on demand. 
 
 Give a civilization an enormous catalogue of physically possible histories to choose from and artificial selection can operate on histories as well as laws.
 
-**Could we tell if [somebody picked ours](#argument-map?node=worlds-as-history-search){:.mapped-claim}?**
+Somebody could choose the laws and initial conditions, then leave the universe alone. Even [keeping it running](#argument-map?node=causal-ancestry-not-simulation){:.mapped-claim} needn’t mean meddling in it. By choosing which histories to start or continue, they could change how often inhabitants see an outcome without changing a single event in any history they keep.
+
+**Could we tell whether somebody made our world, [picked our history](#argument-map?node=worlds-as-history-search){:.mapped-claim} or keeps interfering with it?** Even an intervention might obey the local laws and leave no trace we could recognize.
 
 A chosen history could obey every physical law and still be wildly improbable. So could almost any history described in enough detail.
 
@@ -87,6 +89,14 @@ For a universe we set going on its own, we might choose laws that let life evolv
 A flat grid of quantum spins can imitate systems very different from itself. To imitate a system where every pair interacts, one known construction needs a number of extra spins that grows polynomially with the size of the target, but the strength of their interactions has to grow exponentially. The machine might fit in the room while the interactions are beyond anything we can arrange. [Cubitt, Montanaro and Piddock](https://arxiv.org/pdf/1701.05182#page=9)
 
 Cheap depends on the job. Give the inhabitants a year by their clocks. Agree on what they can do during it and how accurately we have to reproduce the consequences. Now compare how many such years each host could supply from a stated budget. Each can keep its own units. If the inhabitants need answers in real time, we also have to say how long the host has to deliver them. A rich civilization with inefficient computers could still win. The next job might favor whoever can get a message across the machine in time.
+
+Suppose we’re simulating a million identical steel balls bouncing around in a box.
+
+**How many times do we have to calculate a steel ball?**
+
+Could we store one description and record only each ball’s position, motion and individual differences? Reusing a formula for a ball’s internal quantum state is one thing. Letting one ball’s physical state stand in for a million is quite another. How much of the description survives a few collisions? Entanglement with their surroundings could leave [correlations a later experiment would reveal](#argument-map?node=intervention-memory){:.mapped-claim}.
+
+If we cache common results, compress the differences and generate or recompute details just in time, can we change how fast the work and memory grow with the number of balls? How quickly do a million different histories eat up the savings?
 
 ## One world in a hundred
 
