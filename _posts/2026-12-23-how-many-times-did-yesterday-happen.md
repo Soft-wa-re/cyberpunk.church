@@ -7,11 +7,21 @@ argument_graph: epistemic-map
 argument_graph_view: how-many-times-did-yesterday-happen
 ---
 
-Yesterday you watched a storm roll in. Today three researchers want to know what you would do if the power failed, the river flooded, or the sun came out.
+Suppose you live in a simulation.
 
-They can run yesterday three times, once for each experiment. Or they can run it once, save the world at midnight, and begin all three experiments from the same file.
+Yesterday you watched a storm roll in. You brought the furniture inside, checked the weather forecast and went to bed.
 
-What happened to the other two thunderstorms?
+Somewhere outside your universe, three researchers are interested in what you’ll do tomorrow. One wants to know what you’ll do if the power fails. Another wants to see what happens if the river floods. The third wants to give you a beautiful sunny morning.
+
+They have two ways to conduct their experiments.
+
+They could each run an identical simulation of yesterday, then introduce their respective weather conditions at midnight.
+
+Or they could run yesterday once, save the state of the simulation at midnight and give each researcher a copy.
+
+The second approach saves them the computational expense of running yesterday twice more. Either way, three people wake up in the morning remembering the storm.
+
+How many people watched it roll in?
 
 ## Two ways to count a past
 
@@ -19,12 +29,26 @@ What happened to the other two thunderstorms?
 
 | What we count | Independent runs | Shared midnight |
 |---|---:|---:|
-| Executions of yesterday | 3 | 1 |
-| Completed paths through yesterday | 3 | 3 |
+| Times yesterday was calculated | 3 | 1 |
+| Lives that include yesterday | 3 | 3 |
 
 [Both rules agree on three independent runs.](#argument-map?node=past-counts){:.mapped-claim} The disagreement concerns the person who watched the storm before the file was saved.
 
-Suppose there is also one observer elsewhere watching an indistinguishable storm. Give that observer one unit of weight. In the shared design, the observer in the shared-midnight experiments gets one unit under execution counting and three under path counting. That gives the experiments half the combined weight under the first rule and three quarters under the second.
+
+## Would it make a difference to us?
+
+Suppose a civilization runs a million variations of your life, all beginning tomorrow.
+
+How much more likely should you be to find yourself living through today?
+
+If we count executions, the researchers have done nothing to make today more common. They calculated it once.
+
+If we count complete lives, a million lives now include today.
+
+What if the researchers haven't even decided how many experiments to run yet?
+
+**Could the weight of your present experience depend on a research grant that won't be approved until next year?**
+
 
 ## Can better evidence settle it?
 
