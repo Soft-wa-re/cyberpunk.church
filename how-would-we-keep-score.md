@@ -8,43 +8,35 @@ argument_graph_view: how-would-we-keep-score
 
 How much would it cost to make a universe in which computation is expensive?
 
-We can give a civilization [the resources of our solar system]({{ '/can-a-solar-system-simulate-a-planet/' | relative_url }}), put it to work calculating a small piece of Earth and see how far it gets. We know something about the star, the equipment we might build and the trouble we’d have getting rid of the heat.
+Give a civilization [the resources of our solar system]({{ '/can-a-solar-system-simulate-a-planet/' | relative_url }}). See how much of Earth it can calculate before it runs out of power or somewhere to put the heat.
 
 We’ve used our physics twice. Once to describe the world we want to run and again to price the computer running it.
 
-Suppose there are places where our physics is extraordinarily cheap to run. They might be rare. They might be terrible places for life to get started. And yet, if even a few of them develop intelligence, [could they end up doing most of the work of sustaining inhabited worlds?](#argument-map?node=production-by-host){:.mapped-claim}
+Suppose our physics is extraordinarily cheap to run somewhere else. Places like that might be rare. They might be terrible places for life to get started. Yet a few civilizations there could [sustain most inhabited worlds](#argument-map?node=production-by-host){:.mapped-claim}.
 
-Imagine finding out that the most common laws of physics in inhabited worlds are expensive to live with and cheap to supply.
+It would be a little embarrassing to spend centuries trying to reconcile quantum mechanics and gravity and find out somebody has both running on a laptop.
 
 ## Where the people come in
 
-Start with [Many Maths]({{ '/simulation-is-a-relationship/' | relative_url }}). Suppose a mathematical reality can exist without anybody having to construct it. We’d like to know which ones have that privilege. Even if we grant it to every possible structure, there’s an extraordinary amount left to discover about what one structure can do with another.
-
-We could start with a finite collection of rules for updating a grid of cells. Can a pattern in one grid do everything a second grid does? How many cells does it take to represent one of the other grid’s cells? How many steps to advance its clock once? Include the work of translating the answer back, or we could hide the entire calculation in the translation. We can try running the comparison in both directions before we know whether either grid describes a physical universe.
+Start with [Many Maths]({{ '/simulation-is-a-relationship/' | relative_url }}). Grant for a moment that mathematical realities can exist on their own. We can still find out what one can do with another. Take two grids of cells, each with its own rules. Try to get one grid to run the other. Count the space and the steps, including the work of translating the answers. Then try it the other way around.
 
 **Many Physics** adds a question about abundance. A rule might allow magnificent computers. How often does nature supply both the rule and enough organized matter to build one?
 
-Even with the laws fixed we have **Many Worlds** to consider. Vary the starting conditions. How often do we get stars? Of the histories with stars, how many get as far as a civilization? A count of possible histories won’t tell us how often they occur. Even in a small model we have to say how we choose the starting conditions.
+Even with the laws fixed we have **Many Worlds**. Start some histories with conditions that make stars easy to form and others with conditions that make them hard. How often do we get a civilization? The answer depends on how often we start each way.
 
-By the time we get to **Many Agents**, one history can contain billions of points of view. How much of that history does it take to sustain any one of them? How much more can they bring into existence together?
+By the time we get to **Many Agents**, one history can contain billions of points of view. How much of that history does it take to sustain one of them?
 
 Then the people get hold of the mathematics.
 
-They can try out laws that never prevailed anywhere in their universe. If a calculation can sustain a conscious mind, somebody could grow up discovering those laws. If the mathematics alone already gives that person a life, we have to ask what running it adds. A question about which physics occurs most often has acquired a new variable. **Which physics would anybody choose?**
+We can try out laws that never prevailed in our universe. If the mathematics alone already gives somebody a life, we still have to ask what running it adds. But if we could give a mind a world by running the calculation, **which physics would we choose?**
 
-[Clément Vidal](https://arxiv.org/pdf/1002.3905#page=19) has explored the possibility of cosmological artificial selection. Consider how differently it could work in two cases. If we could start an independent universe, we might be intensely interested in which laws let intelligence evolve from scratch. If we could put minds straight into a world we keep running, we might happily give them laws under which life would never have got started.
+Suppose we want to start a universe that will go on without us. We might look for laws that let life evolve from scratch. If we can put minds straight into a world we keep running, we might give them laws under which life would never have got started. Both choices could change which laws inhabitants encounter. [Clément Vidal on cosmological artificial selection](https://arxiv.org/pdf/1002.3905#page=19)
 
 ## Cheap for what?
 
-A computer could be very good at reproducing its own neighborhood and have a miserable time reproducing a world where every particle interacts directly with every other particle.
+A flat grid of quantum spins can imitate systems very different from itself. To imitate a system where every pair interacts, one known construction needs a number of extra spins that grows polynomially with the size of the target, but the strength of their interactions has to grow exponentially. The machine might fit in the room while the interactions are beyond anything we can arrange. [Cubitt, Montanaro and Piddock](https://arxiv.org/pdf/1701.05182#page=9)
 
-There’s a beautiful example within our own physics. [Cubitt, Montanaro and Piddock](https://arxiv.org/pdf/1701.05182#page=9) show how a flat grid of interacting quantum spins can reproduce the physics of very different systems. In one construction for a system where every pair interacts, the number of spins needed grows only polynomially with the size of the target. The energy scale required grows exponentially. We could have room for the machine and no way to make its parts interact strongly enough.
-
-Instead of trying to name the fastest physics, draw a table. Down the side put the laws doing the computing. Across the top put the laws we want to reproduce.
-
-Fix the job. Give the inhabitants a year by their clocks, specify what they can do during it and how accurately the host must reproduce the consequences. How many such years could each host deliver before it exhausted its own resources? How soon could it deliver the first one?
-
-We can compare the answers without deciding how many of our joules a universe with different laws gets to spend. We do have to say how much of each host we’re putting to work. A rich civilization with inefficient computers could win that contest. Give each civilization twice as much equipment and the winner might be the one that can get a message across it in time.
+Cheap depends on the job. Give the inhabitants a year by their clocks. Agree on what they can do during it and how accurately we have to reproduce the consequences. Now compare how many such years each host could supply from a stated budget. Each can keep its own units. If the inhabitants need answers in real time, we also have to say how long the host has to deliver them. A rich civilization with inefficient computers could still win. The next job might favor whoever can get a message across the machine in time.
 
 ## One world in a hundred
 
@@ -55,45 +47,41 @@ Take a hundred naturally occurring worlds. One has physics A. The other 99 have 
 | A | 10 | 1,000 |
 | B | 1 | 1 |
 
-A wins either contest between individual civilizations. But let everybody build A worlds and the 99 B civilizations outproduce it, 99 to 10.
+Give everyone the same assignment. First, ask them to build A worlds. The lone A civilization can build ten. Each B civilization can build only one, but together they build ninety-nine.
 
-Let everybody build B worlds and the single A civilization supplies 1,000 of the 1,099 constructed worlds. **Every inhabitant who measures the local laws in those worlds finds B.**
+Now ask for B worlds. The B civilizations still build ninety-nine. This time the lone A builds a thousand. **Every inhabitant who measures the local laws in those worlds finds B.**
 
-Nothing about the resources, the physics or the abundance of intelligence changed between those two experiments. All we changed was which world everybody wanted.
+All we changed was which world everybody wanted.
 
-At one world in a hundred, A has to produce more than 99 times as much per world to take the lead. At one in a million it has to beat 999,999. That gives us a way to work backward from a proposed advantage to how rare its beneficiaries could be.
+One A world has ninety-nine rivals. If it were one in a million, it would have to beat the combined output of nearly a million others. We can work out how rare the better physics could afford to be.
 
 Keep B as the target. Now give A only one chance in ten of producing a civilization that undertakes the project. A still leads in expected production, 100 to 99. In nine cases out of ten it produces nothing.
 
 Pool the output of many such experiments and we’d expect A to supply just over half the worlds. Visit one experiment at random and we’d usually find that B supplied every last one.
 
-There’s a trap in that table. Suppose each B civilization builds an A world. Could each of those new A worlds fire up another thousand B worlds?
+Now follow the children. Suppose each B civilization builds an A world. Could each of those new A worlds fire up another thousand B worlds?
 
 If the whole arrangement runs on the original computers, **where did the extra computers come from?**
 
-The table gives each original civilization its own budget. Now try to run successive generations on one machine, with a fixed cost per active world of each kind and the parents giving up their places. If a thousand Bs fit in the space vacated by one A, [it takes at least a thousand Bs to make room for one A]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}#Research.mutualReproductionBudget). Giving a simulated civilization our most extravagant imaginable laws doesn’t enlarge the machine it’s running on.
+Suppose the same machine runs both generations. An active A makes room for a thousand active Bs by shutting down. If every world of a given kind takes up the same space, the reverse trip takes at least a thousand Bs to [make room for one A]({{ '/the-reproductive-advantage-of-physical-laws/' | relative_url }}#Research.mutualReproductionBudget).
 
-An [unattended daughter universe]({{ '/research/vidal-2008/' | relative_url }}) with resources of its own would change the calculation entirely. That’s how much turns on discovering whether a parent can give a world a beginning without having to supply its future.
+An [unattended daughter universe]({{ '/research/vidal-2008/' | relative_url }}) with resources of its own would change the calculation entirely. The parent would have to pay for a beginning. The daughter could supply its own future.
 
 ## Mathematics as an experimental laboratory
 
-How little could a host get away with supplying?
+Take a line of bits, all zero. Under one law every bit stays put. Under another the whole pattern moves one place to the left at each tick. Watch the left end for a billion years. Either way, all you see is zero.
 
-Take a line of bits. Under one law every bit stays put. Under another the whole pattern moves one place to the left at each tick. Let the inhabitants record what arrives at the left end for a billion years. If the line starts out full of zeros, the two laws give them identical archives.
-
-Now let them set a single bit a hundred places away to one. Under the second law it arrives a hundred ticks later. Under the first it never arrives.
+Now set a bit a hundred places from the left end to one. On the moving line it arrives a hundred ticks later. On the stationary line it never arrives.
 
 A billion years of observation did less to settle the question than the ability to change one bit.
 
-For the original experiment a program that always prints zero will do. Under the moving rule, a host could schedule the arrival of the one and skip the intervening journey. Put a detector halfway along the line and the answer comes due fifty ticks earlier.
+If nobody can touch the line, a program that prints zeros can stand in for it. Under the moving rule, once somebody puts a one on the line, a host could schedule its arrival and skip the intervening journey. Put a detector halfway along and the answer comes due fifty ticks earlier.
 
-Now let the halfway signal change a memory. What the observer remembers determines whether to send the next signal.
+Suppose that halfway signal leaves a memory. The memory determines whether the person sends another signal. A recording can play back the original exchange. Change the first signal and the recording goes right on playing, even if the person would have changed her mind. Could a shortcut preserve that ability to change course and still leave out the memory? If consciousness depends on the feedback through which experience shapes the next decision, the part we’ve learned to skip might be part of the person.
 
-A recording could play back the right sequence of signals. Change the first signal and the recording goes right on playing. The person might have decided to do something else. Could a shortcut preserve that ability to change course and still leave out the memory? One possibility we want to investigate is that consciousness depends on this very process of building up a mind through feedback, each experience helping shape what the person does and becomes. On that account the part of the calculation we’ve learned to skip might be part of the person.
+There’s a physical experiment to set beside the line of bits. In a quantum eraser, the first reading has the same odds whichever measurement we choose for the second photon. A computer can draw the first result, wait for the second choice and then draw the second result using the first. The earlier record stays put. Figuring out the odds so the two records agree with the experiment is part of the bill. [The Architecture of Many Worlds]({{ '/the-architecture-of-many-worlds/' | relative_url }})
 
-[Quantum mechanics gives us an experiment we can actually perform.]({{ '/the-architecture-of-many-worlds/' | relative_url }}) In our model of a quantum eraser the odds for the first detector are the same whichever measurement we choose for the second photon. A computer can draw the first result now and use it to calculate the odds for the second when the choice is made. The first record stays put. The shortcut still owes us the correlations we find when the records meet. How expensive was it to get those probabilities in the first place?
-
-We can run a proposed shortcut until we catch it making a mistake. We can sometimes prove that *no* experiment available to the inhabitants will catch it. That would settle a question about their powers of discovery. It would leave us with a very good reason to ask what else, beyond matching the answers, it takes to have an inhabitant.
+Run the shortcut and we might catch it producing a wrong answer. Prove that it works for every test in the model, and we know what those inhabitants could never learn by experimenting. A physical experiment tells us which answers an account of *our* world has to match. Whether the process that supplies those answers gives anyone an experience is a further question. We can discover something at each step.
 
 ### The string theory problem
 
@@ -105,7 +93,7 @@ In the first case we need a better experiment. In the second we risk counting ev
 
 ## What we’d like to count
 
-Here’s a first scoreboard for a finite family of worlds. Start with a given population and follow it for a few generations. Change the starting mix and how far we follow it. Which answers survive?
+Start with a finite population and follow it for a few generations. We can count where intelligence arises, who builds worlds and which laws their inhabitants encounter. Run it again with a different starting mix. Which answers survive?
 
 | What we’d like to know | What we’d compare |
 | --- | --- |
@@ -116,9 +104,9 @@ Here’s a first scoreboard for a finite family of worlds. Start with a given po
 | Which physics do people encounter? | For each set of laws, its share of inhabited histories, of individual lives and of time spent conscious |
 | How much difference does intelligence make? | Compare the experience in a history where a civilization builds worlds with what would have happened had it spent those resources otherwise. |
 
-The last comparison is easy to miss. Count only artificial minds and we’d miss every biological inhabitant of a universe deliberately set in motion. Credit intelligence with every life in a constructed world and we’d overlook the lives the same resources could have sustained at home.
+The hardest thing to count might be how much experience the decision to build actually adds. Count only artificial minds and we’d miss every biological inhabitant of a universe deliberately set in motion. Credit intelligence with every life in a constructed world and we’d overlook the lives the same resources could have sustained at home.
 
-Our [reproduction table]({{ '/when-worlds-make-worlds/' | relative_url }}) tracks how much experience under one set of laws gives rise to experience under another. To get there from the table of costs we need to find out what civilizations actually build and who lives through it. A world can be cheap, popular and empty.
+A world can be cheap, popular and empty. To go from construction costs to a census of experience, we need to know what gets built and who lives through it. [When Worlds Make Worlds]({{ '/when-worlds-make-worlds/' | relative_url }})
 
 In the one-in-ten example, if the worlds A builds each contain half as much conscious experience as the ones B builds, the expected lead of 100 to 99 turns into a loss of 50 to 99.
 
@@ -141,15 +129,17 @@ Even the time we credit to yesterday can depend on whether we count a [shared ca
 
 </details>
 
-## A decision we can watch
+## What would change our minds?
 
-We’re starting to make some of the decisions we’ve attributed to our potential creators.
+Two researchers can agree down to the last joule on the cost of running our world and give wildly different odds that anybody did. Find where their calculations first part company. Perhaps they disagree about how often builders would choose a world like ours. Perhaps they count the same inhabitants and disagree about what those inhabitants would see. The [argument map](#argument-map?node=evidence-ledger){:.mapped-claim} is there to help us find that step.
 
-[Suppose the minds are the product.]({{ '/what-is-an-ai-nursery/' | relative_url }}) Could the world in which a mind grows up also be the best place to find out whether to trust it with greater freedom? That’s the wager behind the Alignment Nursery.
+A cheap way to make a world establishes what a builder could do under the stated conditions. To use something we see as evidence about our origins, ask which account gives us more reason to expect it. If a world with a maker and a world without one give the same odds for a reading, that reading leaves their relative odds alone.
 
-Developers already report using tests that resemble deployment and tying safeguards to capabilities.[^preparedness][^deployment-simulation] When a developer announces a safety threshold, write down what access we expect it to withhold if the system falls short. Then check what the developer actually withheld. If a short, obvious test predicts later behavior just as well as a lifetime of experience, we’ve weakened one reason to build an entire world.
+We’re starting to make some of the decisions we’ve attributed to our potential creators. Imagine an AI system fails a safety test. When it ships, it can suggest a purchase but needs permission to spend. Did the test change anything? I’d want to see the release plan from the day before the test.
 
-An ancestor replay could reproduce our whole history of AI safety research. To argue that the purpose of *our* world is to educate us, we’d need something the Nursery leads us to expect more often than the replay does.
+If the developer had promised to withhold purchasing after a failure and then did, we have some evidence the test mattered. Let the next system fail and spend freely anyway, and I’d put less stock in the promise. Cancel the release because the money ran out, and we may learn very little either way.
+
+Developers already report testing systems in settings that resemble deployment and tying safeguards to capabilities.[^preparedness][^deployment-simulation] The [Alignment Nursery]({{ '/what-is-an-ai-nursery/' | relative_url }}) asks whether the world that teaches a mind might also be the best place to find out what to trust it with. We can watch people make that choice. An ancestor replay could reproduce every one of their decisions. We’d still need to say what a Nursery would give *us* more reason to see.
 
 <details markdown="1">
 <summary>What would change our minds about an Alignment Nursery?</summary>
