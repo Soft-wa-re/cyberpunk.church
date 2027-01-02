@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "What Receives Measure?"
+title: "Islands or Scenery?"
 date: "2026-08-17"
 section: "What does it mean to exist and be counted?"
 order: 2
@@ -17,21 +17,25 @@ I’d still expect people to wonder whether somebody made them. I’d expect a f
 
 So how surprised should I be to find myself writing about artificial origins just as we’re getting somewhere with artificial intelligence?
 
-## Islands or scenery?
+## What would we expect anyway?
 
-Suppose somebody takes a particular interest in civilizations on the verge of making minds and runs that part of their history over and over. We might find a great many people asking our question right about now.
+There are two ways our century might stand out.
 
-We might also find a great many without a single replay. Before I can say we’re overrepresented, I need a baseline. [What fraction of the people asking that question would I expect to be living now anyway?](#argument-map?node=self-location){:.mapped-claim}
+**How surprising is our timing?** For a baseline, let civilizations develop without anyone singling out the arrival of AI for extra attention. [How often would people wondering about their origins find themselves living through that transition?](#argument-map?node=self-location){:.mapped-claim}
 
-For the moment, call a feature that stands out against a background we’ve specified in advance an *island*. Ordinary variation is the *scenery*. Some of it can look quite spectacular, especially if we get to look around first and decide afterward what would have impressed us.
+**Could intelligence make times like ours more common?** Somebody might run that part of a civilization’s history over and over. Every run could look perfectly ordinary from the inside.
+
+For the moment, think of the distribution of experience we’d get without those extra runs as the *scenery*. Where a particular kind of history gains a disproportionate share of experience, we might see an *island*.
+
+The people living there needn’t see anything of the sort.
 
 ## What receives measure?
 
-Take a hundred people across the history of a civilization who wonder whether somebody made their world. Ninety-nine give the question an hour apiece, all long before the arrival of AI.
+Let’s include everyone in a civilization’s history who wonders whether somebody made their world. That’s our [reference class](#argument-map?node=reference-class){:.mapped-claim}. Suppose we find a hundred people. Ninety-nine give the question an hour apiece, all long before the arrival of AI.
 
 The hundredth spends ninety-nine hours on it, all in the decade the first AIs appear.
 
-Pick one of the hundred people at random. The chance they asked during that decade is one in a hundred. Pick an hour at random from all the time they spent on the question. Half those hours belong to that decade.
+Pick one of the hundred people at random. The chance they asked during that decade is one in a hundred. Give each of the 198 hours equal weight instead. Half those hours belong to that decade.
 
 **What looked extraordinary by the headcount is a coin toss by the clock.** Nobody had to run the decade twice.
 
@@ -49,16 +53,30 @@ We could describe everything an artificial agent does and still disagree about w
 
 ## What would stand out?
 
-Go back to our century. The **null model** leaves out the preferential replays. It still needs a history of civilization. How many people will ask our question in the next thousand years? What if they keep asking for a million? We don’t know which future to put in the calculation.
+Go back to our hundred people. Our **null model** has no preferential replays. Half the time spent asking the question falls in the decade AI arrives.
 
-The **selection hypothesis** adds runs concentrated around the arrival of AI. The word *concentrated* matters. Replay the entire history a hundred times and [the same fraction of it falls in our decade]({{ '/the-differential-multiplicity-principle/' | relative_url }}).
+Our **selection hypothesis** is that a later civilization studying the development of AI runs just that decade a second time. Suppose the replay adds another ninety-nine conscious hours spent on the question, each worth as much as an original hour.
 
-Then there’s **who gets to ask**. If we include only people who have actually asked an AI whether it’s conscious, we’ve ruled out every earlier century ourselves. That [observer-selection effect](#argument-map?node=timing-selection){:.mapped-claim} operates in either world. If we try to reconstruct the history of the question from published accounts, we also need to know whose answers got written down and survived.
+The decade now accounts for 198 of the 297 hours. **Its share went from half to two thirds.** Dividing by the total number of qualifying hours under each account is called *normalization*. Replay the entire history instead and [the share stays at half]({{ '/the-differential-multiplicity-principle/' | relative_url }}).
 
-Here’s [how I’d keep score]({{ '/how-would-we-keep-score/' | relative_url }}#what-would-change-our-minds). Specify the milestone, the interval around it and whose observations qualify, preferably before looking. Which account gives someone asking our question the greater chance of living in that interval? Use the same counting rule on both sides. Then repeat the comparison with other defensible rules and other plausible histories of civilization.
+One comparison changed the counting rule and left history alone. The other kept the rule and [changed which histories got reproduced](#argument-map?node=differential-multiplicity){:.mapped-claim}.
+
+We could do the same calculation for entire realities. A set of physical laws might turn up very rarely in nature. If civilizations like building worlds with those laws, what fraction of all conscious hours would be lived under them? Even a hundredfold gain in share could leave them rare. And the inhabitants might never see a thing out of the ordinary.
+
+## What could we tell from here?
+
+We don’t know how many people will ask our question in the next thousand years, or whether they’ll keep asking for a million. Those futures give us different baselines.
+
+Then there’s **who gets to ask**. If we include only people who have actually asked an AI whether it’s conscious, we’ve ruled out every earlier century ourselves. That [observer-selection effect](#argument-map?node=timing-selection){:.mapped-claim} operates in either world. If we go by published accounts, we also need to know whose questions got written down and survived.
+
+Here’s [how I’d keep score]({{ '/how-would-we-keep-score/' | relative_url }}#what-would-change-our-minds). Specify the milestone, the interval around it and whose observations qualify, preferably before looking. Compare [our chances of finding ourselves there]({{ '/why-here-why-now/' | relative_url }}) with and without the proposed replays. Use the same counting rule on both sides. Then repeat the comparison with other defensible rules and plausible histories of civilization.
 
 We picked AI with the benefit of hindsight. How many other turning points would we have been willing to write this essay about? We owe the ordinary account all those chances to surprise us. And if we try a dozen ways of counting and publish the one that makes us look exceptional, we’ve done some selecting ourselves.
 
-If both accounts give [our timing]({{ '/why-here-why-now/' | relative_url }}) one chance in a hundred, that’s a surprise either way. It gives us no reason to prefer the replays. If counting people favors replays and counting hours favors ordinary history, we’ve learned exactly where the argument turns.
+If both accounts give our timing one chance in a hundred, it’s a surprise either way and evidence for neither over the other. In our little experiment the timing was already a coin toss, yet the extra run made it more likely.
 
-I can see why somebody might want to replay our century. Before I call it an island, I’d like to see how much of the surprise survives a fair account of the scenery.
+Suppose my appointment fell in the decade somebody chose to run again. I spent the fifty minutes in the waiting room wondering whether anybody made our world.
+
+They wanted to study the arrival of artificial intelligence. They got my Tuesday into the bargain.
+
+**What if the island is an ordinary Tuesday?**
