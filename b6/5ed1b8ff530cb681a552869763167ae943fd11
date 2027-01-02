@@ -1,0 +1,32 @@
+missions.md
+  s_4c414fbab68540::t_bbb95018b0a39f 82
+Research/README.md
+  s_4c414fbab68540::t_bbb95018b0a39f 85-120
+otherQuestions.md
+  s_4c414fbab68540::t_bbb95018b0a39f 81-82
+how-would-we-keep-score.md
+  s_4c414fbab68540::t_5599ec47e36563 25,27,29,33-41,68,72,94,96,98,100,102,104,106,108,110-117,119,121,123-126,140-144,146,148,150,152-155,176,178,180,182,184
+  s_4c414fbab68540::t_ebd0a160baffea 9,11,13,15,17,19,21,23,42-60,62,64,66-67,69-71,73-76,80,88-92,186,188
+Research/Map.lean
+  s_4c414fbab68540::t_74448ce854c1f0 111-114,625-631,1166-1167,1169-1171
+_data/library.json
+  s_4c414fbab68540::t_ffa5b6419a8338 470
+assets/argument-graphs/epistemic-map.json
+  s_4c414fbab68540::t_19b639e109b1ba 290-299,327,329,1260-1264,3564-3577
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b65ed1b8ff530cb681a552869763167ae943fd11",
+  "prompts": {},
+  "sessions": {
+    "s_4c414fbab68540": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a4ae-2efa-7cc1-9ea7-027f25b29422",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "thomas beckenhauer <thomas.beckenhauer.developer@gmail.com>"
+    }
+  }
+}
