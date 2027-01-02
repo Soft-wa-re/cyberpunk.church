@@ -301,6 +301,8 @@
     "posterior-weight",
     "intervention-memory",
     "joint-record-access",
+    "worlds-as-history-search",
+    "snapshot-observers",
     "coherence-discriminates-snapshots",
     "checkpoint-savings",
     "fermi-constraint",
@@ -326,7 +328,7 @@
    "id": "how-would-we-keep-score",
    "focus": "production-by-host",
    "description":
-   "Compare the laws that produce intelligence, the laws that sustain worlds and the laws their inhabitants experience. The Alignment Nursery illustrates how to investigate a motive for construction."},
+   "Compare the laws that produce intelligence, the laws that sustain worlds and the laws their inhabitants experience. Could a preference for certain histories leave a trace in our records? The Alignment Nursery illustrates how to investigate a motive for construction."},
   {"title": "Civilizations, observers and model uncertainty",
    "nodes":
    ["simulation-argument",

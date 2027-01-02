@@ -1163,7 +1163,7 @@ private def views : List View := [
       "bell-coordination",
       "checkpoint-sufficiency"] },
   { id := "how-would-we-keep-score", title := "How Would We Keep Score?",
-    description := "Compare the laws that produce intelligence, the laws that sustain worlds and the laws their inhabitants experience. The Alignment Nursery illustrates how to investigate a motive for construction.",
+    description := "Compare the laws that produce intelligence, the laws that sustain worlds and the laws their inhabitants experience. Could a preference for certain histories leave a trace in our records? The Alignment Nursery illustrates how to investigate a motive for construction.",
     focus? := some "production-by-host",
     nodes := [
       "production-by-host", "host-child-laws", "physical-reproduction-cost",
@@ -1174,7 +1174,7 @@ private def views : List View := [
       "posterior-weight",
       "intervention-memory",
       "joint-record-access",
-      "coherence-discriminates-snapshots",
+      "worlds-as-history-search", "snapshot-observers", "coherence-discriminates-snapshots",
       "checkpoint-savings",
       "fermi-constraint",
       "nursery-question",

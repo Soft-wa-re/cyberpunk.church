@@ -44,35 +44,39 @@ Then the people get hold of the mathematics.
 
 Suppose a civilization learns to [manufacture black holes](https://arxiv.org/pdf/1912.06518#page=3). Under Smolin’s proposal, it could change how many universes are born. Give it some say over what the daughters inherit and cosmological natural selection has produced a species capable of [artificial selection](https://arxiv.org/pdf/1002.3905#page=19).
 
-With **Many Worlds** we can leave the laws alone and ask how many histories we could sustain.
+With **Many Worlds** we can leave the laws alone and try a different history.
 
-Suppose we already have a whole universe in a form particularly well suited to computation. We have its quantum state and the laws for evolving it.
+Suppose we have a universe in a form particularly well suited to computation. We could calculate the whole thing from the beginning. Or we could start last Thursday.
 
-Pick a person. Pick a Wednesday.
+A **snapshot** could be a [state we saved]({{ '/the-price-of-another-world/' | relative_url }}) during an earlier run. Or we could generate last Thursday from scratch, complete with [memories of a past nobody lived through]({{ '/continued-coherence-and-the-snapshot-problem/' | relative_url }}).
 
-**How much of the universe do we have to calculate for you to live through that day?**
+*Last Thursdayism* makes a lovely skeptical thought experiment. If you’re paying for the computation, it might be a perfectly practical engineering decision.
 
-Running the whole thing gives us a price to beat. Could a host work backward from each moment of your life to find what it depends on, then calculate the consequences just in time? How far back would it have to go? What could it skip altogether?
+From a saved classical state we could **branch** into alternative histories by varying a decision. How much of each branch would we have to calculate? Could we trace what one person’s next experience depends on and calculate the consequences [just in time]({{ '/the-island-universe/' | relative_url }})?
 
-How we got to Wednesday is a separate choice. We could run Tuesday and save a [classical checkpoint]({{ '/the-price-of-another-world/' | relative_url }}), or reconstruct Tuesday from surviving records. We might give you convincing memories of a day you never lived.
+A **hybrid** might run some regions continuously and generate others on demand. Where they meet, the physics has to agree.
 
-We could generate part of a world and run its physics from then on. Could we [generate an island]({{ '/the-island-universe/' | relative_url }}) in an ocean we’ve been calculating for centuries? Could we calculate an island in an ocean we’ve barely bothered to generate?
+Give a civilization an enormous catalogue of physically possible histories to choose from and artificial selection can operate on histories as well as laws.
 
-Eventually somebody might build a boat.
+**Could we tell if [somebody picked ours](#argument-map?node=worlds-as-history-search){:.mapped-claim}?**
 
-With **Many Agents**, I’d like a seat in that boat.
+A chosen history could obey every physical law and still be wildly improbable. So could almost any history described in enough detail.
 
-**Having calculated your Wednesday, how much more would it cost to calculate mine?**
+I’d start with recent history. We still have the forecasts people made before they knew the answers. How surprising was each development given what we knew the day before? Could a particular rule for choosing histories predict a pattern of surprises we’d rarely see otherwise, even allowing for our own bad forecasting?
+
+We can’t read the odds off a list of branches. Quantum outcomes needn’t be equally likely, and our [records give us only part of the full quantum state]({{ '/can-you-simulate-a-world-backward/' | relative_url }}). Even if nobody picked our history, we could only find ourselves in one that produced people like us.
+
+**Many Agents** brings us back to the bill. Having calculated a day of your life, how much more would it cost to calculate mine?
 
 We’d like upper and lower bounds on what each additional life costs. Does the millionth inhabitant cost more or less than the second?
 
-We could share the work of calculating the ocean. We can also [compare notes]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#the-third-reading) and discover something neither of us could have found out alone. A shortcut that worked for either of us can fail the moment we get together.
+We can share the work of calculating our surroundings. We can also [compare notes]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#the-third-reading). A shortcut that worked for either of us can fail the moment we get together.
 
 Double the size of the world, the length of the experiment or the number of histories we pursue. What happens to the work? How much information has to travel between machines?
 
 I’m particularly interested in how much memory we need at any one time. In the usual full list of amplitudes for a pure quantum state, each extra qubit doubles the length of the list. At fixed precision, a shortcut that halves the storage bill buys us exactly one more qubit.
 
-[Some states have much shorter descriptions]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#what-has-to-survive). Can we avoid that exponential growth through a lifetime of experiments? Quantum alternatives can interfere, and a correlation that looks dispensable on Wednesday might be exactly what we set out to measure on Thursday. Finding the relevant causes and keeping those possibilities open could consume the entire saving.
+[Some states have much shorter descriptions]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#what-has-to-survive). Can we avoid that exponential growth through a lifetime of experiments? Quantum alternatives can interfere, and a correlation that looks dispensable today might be exactly what we set out to measure tomorrow. Finding the relevant causes and keeping those possibilities open could consume the entire saving.
 
 Those [four questions]({{ '/simulation-is-a-relationship/' | relative_url }}) can have very different answers. Give us one mathematical reality, one set of physical laws and no quantum branching at all. If computation can sustain a mind, we could still have an extraordinary number of inhabited worlds.
 
