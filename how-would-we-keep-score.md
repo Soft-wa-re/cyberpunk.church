@@ -14,8 +14,6 @@ We’ve used our physics twice. Once to describe the world we want to run and ag
 
 Suppose our physics is extraordinarily cheap to run somewhere else. Places like that might be rare. They might be terrible places for life to get started. Yet a few civilizations there could [sustain most inhabited worlds](#argument-map?node=production-by-host){:.mapped-claim}.
 
-It would be a little embarrassing to spend centuries trying to reconcile quantum mechanics and gravity and find out somebody has both running on a laptop.
-
 ## Where the people come in
 
 [Max Tegmark’s Ultimate Ensemble](https://arxiv.org/abs/gr-qc/9704009) gives physical existence to every mathematical structure, including worlds governed by entirely different equations.
@@ -42,39 +40,53 @@ Then the people get hold of the mathematics.
 
 Suppose a civilization learns to [manufacture black holes](https://arxiv.org/pdf/1912.06518#page=3). Under Smolin’s proposal, it could change how many universes are born. Give it some say over what the daughters inherit and cosmological natural selection has produced a species capable of [artificial selection](https://arxiv.org/pdf/1002.3905#page=19).
 
-With **Many Worlds** we can leave the laws alone. Suppose in 2050 we’d like to find out what would have happened if we’d invested in a different approach to AI in 2020.
+With **Many Worlds** we can leave the laws alone and ask how many histories we could sustain.
 
-It seems a little extravagant to start with the Big Bang.
+Suppose we already have a whole universe in a form particularly well suited to computation. We have its quantum state and the laws for evolving it. We still have to work out what happens next.
 
-We have the software, scientific papers, correspondence and quite possibly an embarrassing amount of video. We could reconstruct several plausible versions of 2020 and see whether the answer depends on what we had to guess. Every time we save a new version of a program we may be making our little piece of history cheaper to reconstruct.
+Pick a person. Pick a Wednesday.
 
-A [checkpoint]({{ '/the-price-of-another-world/' | relative_url }}) gives us a different luxury. Save the state of a classical simulation on Tuesday and spend the rest of the week trying different Wednesdays.
+**How much of the universe do we have to calculate for you to live through that day?**
 
-**But how much of Wednesday do we have to calculate?**
+Where we can afford to run the whole thing, we have a price to beat. Now put yourself on [an island]({{ '/the-island-universe/' | relative_url }}), asleep. Work backward from the next moment of your life. How far out to sea do we have to go, and how far back in time, to find out whether a wave will wake you?
 
-For comparison, run the entire simulation from midnight to midnight, right down to the last wave on an empty ocean.
+A host could try to follow those causes forward just in time for their effects to reach you. Perhaps there’s a shortcut from a distant storm to the wave on your beach. If some detail of the storm can never make a difference to anything in your life, could we leave it uncalculated forever?
 
-We could have arrived at midnight by running the physics from some earlier date, by generating a world complete with records of its past, or by combining the two. A convincing memory of Tuesday leaves open whether anybody lived through it.
+How we got to Wednesday is a separate choice. Run Tuesday in a classical simulation and a [checkpoint]({{ '/the-price-of-another-world/' | relative_url }}) could let us try different Wednesdays. Or generate Wednesday morning complete with memories of a Tuesday you never lived. A historian in 2050 might reconstruct several plausible versions of 2020 from the surviving records and try a different approach to AI in each.
 
-However we got to midnight, the host could try a different schedule. Start with [one person on an island]({{ '/the-island-universe/' | relative_url }}). Work backward from the next moment of her life to find what it depends on. Run the missing pieces forward just in time for their effects to reach her. What can safely wait? A wave can wake her up long before she takes an interest in the ocean.
+We could even mix the two methods.
 
 Could we generate an island in an ocean we’ve been calculating for centuries? Could we calculate an island in an ocean we’ve barely bothered to generate?
 
 Eventually somebody might build a boat.
 
-By then the currents have already brought driftwood ashore. She’s kept a tide log for years. Now she can sail out, drop a buoy and see where it goes. Whatever we supply offshore has to fit the ocean that’s been washing up on her beach.
+We might generate a stretch of ocean as you sail into it and run its physics from then on. The currents had better account for the driftwood already on your beach. Drop a numbered buoy overboard on Wednesday and we have a problem to carry into Thursday. What do we keep in memory? What can we afford to work out again?
 
-With **Many Agents**, what does the second islander cost?
+Now try **Many Agents**.
 
-We can calculate the tide once for both of them. Now one can take the boat out while the other stays ashore. One logs where and when each numbered buoy went overboard. The other logs which ones wash ashore. Over dinner they can compare notes and plan Thursday’s experiment.
+**Having calculated your Wednesday, how much more would it cost to calculate mine?**
 
-Would it be cheaper to give a million people one island or a million islands? On separate islands we could reuse the same geography. On one island we could share the weather. We’d also have a million people finding things to do.
+Where would you put me to get the best price? I’d suggest the seat beside you at sunset. We could share most of the calculation of the sky. You’d still have to account for the fact that I’m there to see it.
 
-A million people watching the tide might be considerably cheaper than the same million people building a particle accelerator.
+Put me on the other side of the planet and I might need a whole day’s weather of my own. Put us in distant physics labs and we might be considerably more expensive the minute we get on the phone.
 
-Double the size of the ocean. Does Wednesday cost twice as much? What if we give the islanders a thousand years to explore it?
+Take [an experiment with three readings]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#the-third-reading). Your lab gets two. Mine gets one. Separately we each see random results. Together we can tell whether an odd or even number of a million switches were left on.
 
-We’d like to know whether a host can change how fast the work grows with the size, age and population of a world. Tracing causes, reconciling the islanders’ records and preserving [quantum correlations]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#what-has-to-survive) for experiments they’re still free to choose could eat up the entire saving.
+The host can supply either lab’s results alone without checking a single switch. To get all three right together it has to check every switch, provided the settings were fixed independently and it can only read them one at a time.
+
+And having compared notes, we get to design Thursday’s experiment.
+
+Now give us a thousand inhabitants. A million. A billion.
+
+A million people on one island can share the weather. On a million separate islands we could reuse the geography and run each Wednesday in turn, freeing up memory as we go. Try that when somebody on one island is waiting for an answer from somebody on another.
+
+And a million people watching the tide might be considerably cheaper than the same million people building a particle accelerator.
+
+We’d like upper and lower bounds on what each additional life costs. Double the size of the world, the length of the experiment or the number of histories we pursue. What happens to the work? How much information has to travel between machines?
+
+I’m particularly interested in how much memory we need at any one time. In the usual full list of amplitudes for a pure quantum state, each extra qubit doubles the length of the list. At fixed precision, a shortcut that halves the storage bill buys us exactly one more qubit.
+
+[Some states have much shorter descriptions]({{ '/in-defense-of-simulating-with-quantum-mechanics/' | relative_url }}#what-has-to-survive). Can we avoid that exponential growth through a lifetime of experiments? Quantum alternatives can interfere, and a correlation that looks dispensable on Wednesday might be exactly what we set out to measure on Thursday. Finding the relevant causes and keeping those possibilities open could consume the entire saving.
 
 Those [four questions]({{ '/simulation-is-a-relationship/' | relative_url }}) can have very different answers. Give us one mathematical reality, one set of physical laws and no quantum branching at all. If computation can sustain a mind, we could still have an extraordinary number of inhabited worlds.
 
@@ -161,7 +173,7 @@ In the one-in-ten example, if the worlds A builds each contain half as much cons
 <details markdown="1">
 <summary>How could we compare biological and artificial experience?</summary>
 
-Could artificial minds eventually account for most of the time spent conscious? We can work out what it would take even while we disagree about whether any exist today.
+Add up all the conscious experience that occurred in nature on the way to producing our civilization. Could the artificial minds we make eventually have more between them?
 
 For a comparison of time spent conscious, one proposed contribution to **expected observer-time** is
 
@@ -169,7 +181,11 @@ For a comparison of time spent conscious, one proposed contribution to **expecte
 
 The rate asks how much experience a process would have per hour *if conscious*. The last factor says whose experiences we include and how much weight we give them. We may have no defensible common clock for minds as different as ours and theirs. Keep the raw counts of people, animals, active processes, messages, tokens and computation separate so we can [try different answers]({{ '/what-receives-measure/' | relative_url }}).
 
-Give a million identical runs an hour apiece. Suppose each conscious run would count for one human hour and we put the chance that this kind of machine is conscious at one in a thousand. That gives us a thousand hours in expectation. If the only uncertainty is whether this design supports consciousness, the machines actually contribute a million hours or none.
+Give a million artificial individuals an hour apiece. They share a cognitive architecture. Each has a life of their own, with different memories, friendships and plans for the evening.
+
+Suppose conscious hours add across individuals and each of these hours, if conscious, counts as one human hour. Our only uncertainty is whether this architecture supports consciousness at all. Put the chance at one in a thousand.
+
+That gives us a thousand hours in expectation. The population actually experiences a million hours or none. The uncertainty is shared even though the lives are different.
 
 Now ask how far we have to turn down our estimate of machine consciousness before natural processes account for most of the expected observer-time. If the artificial share wins only above ninety percent, nearly everything hangs on our theory of consciousness. If it wins even at one chance in a million, the scale of artificial activity is doing extraordinary work. If including insects reverses the answer, we’ve found another disagreement worth having.
 
