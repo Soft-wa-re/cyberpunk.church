@@ -79,4 +79,4 @@ The numbers follow the main reading path. The unnumbered studies are available b
 | Study · [Which Reports Reach the Observer?](_posts/2026-12-23-which-reports-reach-the-observer.md) | Architecture | How much can deleting reports conceal if nothing can be altered? |
 | Study · [Why Wouldn't They Tell Us?](_posts/2026-12-28-why-wouldnt-they-tell-us.md) | Created | What could an evaluator gain by concealing an entire world’s origin when it could conceal far less? |
 
-[How Would We Keep Score?](how-would-we-keep-score.md) is the reference for deciding what would change a verdict. Which claims can a mathematical experiment settle, and where do we need evidence about the world?
+[How Would We Keep Score?](how-would-we-keep-score.md) asks which laws produce intelligence, which sustain most inhabited worlds and which their inhabitants encounter. What can we measure or bound before we know who, if anyone, made us?

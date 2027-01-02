@@ -38,6 +38,8 @@ That change need not send a signal into the past. It does make the weight assign
 
 Let the cost of running yesterday be *P*. Saving, copying and recovering a classical state at midnight costs *O* in total. Three independent runs cost two extra yesterdays. If the continuations cost the same either way, the [saving is 2P − O](#argument-map?node=checkpoint-savings){:.mapped-claim}. The [technical comparison]({{ '/the-price-of-another-world/' | relative_url }}) explains what has to survive at midnight and why we cannot simply clone an arbitrary unknown quantum state.
 
+Scale up the experiment at midnight. The very shortcut that might put a million tomorrows within reach calls a million yesterdays into question.
+
 Suppose I insist on three things. Combining two identical executions that serve the same two futures should leave yesterday’s weight alone. Adding a second future to a single execution should also leave yesterday alone. And running two separate copies should count for more than running one.
 
 Follow the first two instructions. Two executions serving two futures count as much as one execution serving two futures. That counts as much as one execution serving one future. We have contradicted the third instruction.
