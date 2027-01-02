@@ -1,39 +1,81 @@
 README.md
   s_4c414fbab68540::t_228ef458d04bad 67-68
+  s_4c414fbab68540::t_28c07bdf57a89f 68
+  s_4c414fbab68540::t_9ec14a97442f97 68
+  s_4c414fbab68540::t_187122bdc4799e 67
 Research/README.md
   s_4c414fbab68540::t_6b332fed641b16 52-53
+  s_4c414fbab68540::t_5fc1f798252abf 52-53
+  s_4c414fbab68540::t_d0023aa6cc7354 52-53
 _layouts/post.html
   s_4c414fbab68540::t_5614d840fa90f1 5,10-28
+  s_4c414fbab68540::t_b41f33a678101e 5,10-28
+  s_4c414fbab68540::t_7000b93b1089ba 5,10-28
 _posts/2026-08-14-where-is-everybody.md
   s_4c414fbab68540::t_4a5437386a342b 5-6
+  s_4c414fbab68540::t_9803b9390aa3be 5-6
 _posts/2026-08-15-are-you-living-in-a-computer-simulation.md
   s_4c414fbab68540::t_d31781af456ded 5-6
+  s_4c414fbab68540::t_ac63d089ea4c38 6
+  s_4c414fbab68540::t_ef736996422d34 6
+  s_4c414fbab68540::t_6450f5128a14ec 5
 _posts/2026-08-16-more-copies-are-not-more-probability.md
   s_4c414fbab68540::t_1716f08fc87c61 5
+  s_4c414fbab68540::t_78616321c8abe7 5
 _posts/2026-08-17-what-receives-measure.md
   s_4c414fbab68540::t_3da8cfdd2220e2 5-6
+  s_4c414fbab68540::t_4665cfd23a00a6 6
+  s_4c414fbab68540::t_4233c3a2a77352 6
+  s_4c414fbab68540::t_0f89c266e53ac1 5
 _posts/2026-08-18-continued-coherence-and-the-snapshot-problem.md
   s_4c414fbab68540::t_af7d4d790005d5 5-6
+  s_4c414fbab68540::t_2752f060f5d642 6
+  s_4c414fbab68540::t_9de9709dd118ae 6
+  s_4c414fbab68540::t_cca1c4f6c0ca7a 5
 _posts/2026-08-19-simulation-is-a-relationship.md
   s_4c414fbab68540::t_777ffd07942aa9 5-6
+  s_4c414fbab68540::t_44989a85f6aa78 6
+  s_4c414fbab68540::t_c37a30f2fb3335 6
+  s_4c414fbab68540::t_1b113d24402689 5
 _posts/2026-08-20-when-worlds-make-worlds.md
   s_4c414fbab68540::t_2ffcb8683d5531 5-6
+  s_4c414fbab68540::t_9cbad1c40c8363 6
+  s_4c414fbab68540::t_99fc38f6241ffb 6
+  s_4c414fbab68540::t_47c105fde2935a 5
 _posts/2026-08-21-the-differential-multiplicity-principle.md
   s_4c414fbab68540::t_a856c99c013fb1 5
+  s_4c414fbab68540::t_bc10bb2bc4323e 5
 _posts/2026-08-22-what-is-an-ai-nursery.md
   s_4c414fbab68540::t_6d7ac1323ef3a5 5-6
+  s_4c414fbab68540::t_df588f362403ce 6
+  s_4c414fbab68540::t_4051b1208ad509 6
+  s_4c414fbab68540::t_97c7716e14e0fe 5
 _posts/2026-08-23-why-here-why-now.md
   s_4c414fbab68540::t_0b55e933eac994 5-6
+  s_4c414fbab68540::t_a2a7b87fdb71a1 6
+  s_4c414fbab68540::t_74f8f900330c01 6
+  s_4c414fbab68540::t_5e44ae1ab7cf04 5
 _posts/2026-08-24-are-we-building-ai-nurseries.md
   s_4c414fbab68540::t_88a898e3c205a3 5-6
+  s_4c414fbab68540::t_8049619071d30d 6
+  s_4c414fbab68540::t_e35941eda88918 6
+  s_4c414fbab68540::t_e149978b166c98 5
 _posts/2026-08-25-is-our-world-nursery-shaped.md
   s_4c414fbab68540::t_03c28d71ff7e53 5-6
+  s_4c414fbab68540::t_e1de71e16874e0 6
+  s_4c414fbab68540::t_35a72a2cb8dd1f 6
+  s_4c414fbab68540::t_75c2c2fc324184 5
 index.html
   s_4c414fbab68540::t_28c8263205e085 3-52,56-105
+  s_4c414fbab68540::t_adc80a564f8282 56-57,58-62,64,70-71,75,93-105
+  s_4c414fbab68540::t_23ab6d7cc1912b 56-57,58-62,64,70-71,75,93-105
+  s_4c414fbab68540::t_d8b96aefbbc14c 3-52,63,65-69,72-74,76-92
 otherQuestions.md
   s_4c414fbab68540::t_9c2a7e45708ec2 3-11
+  s_4c414fbab68540::t_187122bdc4799e 3-11
 outline.md
   s_4c414fbab68540::t_602895ff0cabf2 7-25
+  s_4c414fbab68540::t_187122bdc4799e 7-25
 ---
 {
   "schema_version": "authorship/3.0.0",
